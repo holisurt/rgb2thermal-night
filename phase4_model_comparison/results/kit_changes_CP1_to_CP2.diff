@@ -1,0 +1,89 @@
+--- CP1/eval_common.py
++++ CP2/eval_common.py
+@@ -62,11 +62,13 @@
+ 
+     def dist_metrics(names):
+         fid = FrechetInceptionDistance(feature=2048).to(a.device)
++        torch.manual_seed(0)   # KID draws random subsets -> fixed seed makes it repeatable
+         kid = KernelInceptionDistance(subset_size=min(50, len(names)), subsets=50).to(a.device)
+         for i in range(0, len(names), 32):
+             ch = names[i:i + 32]
+             r = to_rgb_u8([gts[s] for s in ch]).to(a.device); f_ = to_rgb_u8([prs[s] for s in ch]).to(a.device)
+             fid.update(r, real=True); fid.update(f_, real=False); kid.update(r, real=True); kid.update(f_, real=False)
++        torch.manual_seed(0)
+         km, ks = kid.compute()
+         return float(fid.compute()), float(km), float(ks)
+ 
+--- CP1/struct_eval.py
++++ CP2/struct_eval.py
+@@ -97,6 +97,22 @@
+     m = rng.choice(x, (n, len(x)), replace=True).mean(1)
+     return float(x.mean()), float(np.percentile(m, 2.5)), float(np.percentile(m, 97.5))
+ 
++def normalize_pred(pred, gt, mode):
++    """ORACLE diagnostic (uses GT): remove per-image tone/AGC mismatch before scoring structure.
++    affine = least-squares a*pred+b fitted to gt; hist = skimage match_histograms(pred, gt)."""
++    if mode == "none": return pred
++    if mode == "affine":
++        x = pred.astype(np.float64).ravel()
++        A = np.stack([x, np.ones_like(x)], 1)
++        (a, b), *_ = np.linalg.lstsq(A, gt.astype(np.float64).ravel(), rcond=None)
++        out = a * pred.astype(np.float64) + b
++    elif mode == "hist":
++        from skimage.exposure import match_histograms
++        out = match_histograms(pred, gt)
++    else:
++        raise ValueError(mode)
++    return np.clip(np.rint(out), 0, 255).astype(np.uint8)
++
+ def strata_masks(rgb_gray, t_dark, t_lit):
+     return {"dark": rgb_gray < t_dark, "dim": (rgb_gray >= t_dark) & (rgb_gray < t_lit), "lit": rgb_gray >= t_lit}
+ 
+@@ -109,7 +125,12 @@
+     ap.add_argument("--tol", type=int, default=2, help="edge tolerance radius in px at --size")
+     ap.add_argument("--t-dark", type=int, default=25); ap.add_argument("--t-lit", type=int, default=80)
+     ap.add_argument("--no-torch", action="store_true"); ap.add_argument("--device", default="cuda")
++    ap.add_argument("--norm", choices=["none", "affine", "hist"], default="none",
++                    help="per-image ORACLE tone normalization of pred vs GT before metrics (diagnostic only); "
++                         "appends _affine/_hist to --tag")
+     a = ap.parse_args()
++    if a.norm != "none" and not a.tag.endswith(f"_{a.norm}"):
++        a.tag = f"{a.tag}_{a.norm}"
+     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
+     cond = {}
+     if a.manifest:
+@@ -117,7 +138,10 @@
+             cond[Path(it["name"]).stem] = it["cond"]
+     R, G = index_dir(a.rgb), index_dir(a.gt)
+     summary = {"tag": a.tag, "size": a.size, "tol": a.tol, "canny_high": CANNY_HIGH,
+-               "strata_thresholds": [a.t_dark, a.t_lit]}
++               "strata_thresholds": [a.t_dark, a.t_lit], "norm": a.norm}
++    if a.norm != "none":
++        summary["norm_note"] = ("ORACLE diagnostic: pred tone-normalized per image using GT; "
++                                "separates tone/AGC error from structural error, does NOT replace raw metrics")
+ 
+     if a.pred:
+         P = index_dir(a.pred)
+@@ -134,6 +158,7 @@
+         rows = []
+         for s in stems:
+             rgb, gt, gen = (load_gray(R[s], a.size), load_gray(G[s], a.size), load_gray(P[s], a.size))
++            gen = normalize_pred(gen, gt, a.norm)
+             row = {"name": s, "cond": cond.get(s, "unknown"),
+                    "ssim": structural_similarity(gen, gt, data_range=255),
+                    "mef1": mef1(gen, gt, a.tol)}
+--- CP1/tg_infer_dir.py
++++ CP2/tg_infer_dir.py
+@@ -99,8 +99,10 @@
+             raise RuntimeError(f"expected exact NFE {a.nfe}, observed {nfe}")
+         save_prediction(out / f"{p.stem}.png", pred.float().cpu())
+         mem = torch.cuda.max_memory_allocated() / 2**20 if torch.cuda.is_available() else 0
+-        with open(out / "_timing.csv", "a", encoding="utf-8") as f:
+-            f.write(f"{p.stem}.png,{dt:.3f},{mem:.0f},{a.seed + i},{nfe}\n")
++        with open(out / "_timing.csv", "a", encoding="utf-8") as f:   # same format as TherA: name,sec,MiB
++            f.write(f"{p.stem}.png,{dt:.3f},{mem:.0f}\n")
++        with open(out / "_seeds.csv", "a", encoding="utf-8") as f:    # name,sample_seed,nfe
++            f.write(f"{p.stem}.png,{a.seed + i},{nfe}\n")
+     print(f"[tg] done -> {out}")
+ 
+ 

@@ -1,0 +1,68 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261026160532
+Username: DESKTOP-SHH2DHF\DuyenHung
+RunAs User: DESKTOP-SHH2DHF\DuyenHung
+Configuration Name: 
+Machine: DESKTOP-SHH2DHF (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -File W:\RGB2Thermal\P4\checkpoint1.ps1 -PreflightOnly
+Process ID: 13064
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+==== Checkpoint 1 | 2026-10-26 16:05:32 | log: W:\RGB2Thermal\P4\logs\checkpoint1_20261026_160532.log
+
+---- Preflight
+  OK  W:\RGB2Thermal\P4\TherA\weights\model.pt  (4,152.3 MB)
+  OK  W:\RGB2Thermal\P4\TherA\weights\palettes\NIGHT.pt  (4.7 MB)
+  OK  W:\RGB2Thermal\P4\TherA\weights\palettes\SUNNY.pt  (4.7 MB)
+  OK  W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe  (0.3 MB)
+  OK  W:\RGB2Thermal\P4\thera_pid_kit\run_local.ps1  (0.0 MB)
+  OK  infer_custom.py patched (PATCH_RGB2THERMAL)
+  C1\msrs\rgb_night = 182 ảnh, C1\msrs\rgb_day = 179 ảnh
+  GPU NVIDIA GeForce RTX 5060 Ti: used 1496 / 8151 MiB (free 6655 MiB), util 5%
+  compute apps:
+    8392, [Insufficient Permissions], [N/A]
+    6268, C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\CrossDeviceResume.exe, [N/A]
+    27180, C:\Windows\explorer.exe, [N/A]
+    5556, C:\Windows\SystemApps\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\StartMenuExperienceHost.exe, [N/A]
+    19536, C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\SearchHost.exe, [N/A]
+    19908, C:\Program Files (x86)\Microsoft\EdgeWebView\Application\155.0.4283.62\msedgewebview2.exe, [N/A]
+    19268, C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\NVIDIA Overlay.exe, [N/A]
+    3668, [Insufficient Permissions], [N/A]
+    18996, C:\Windows\SystemApps\Microsoft.LockApp_cw5n1h2txyewy\LockApp.exe, [N/A]
+    4672, C:\Program Files\Cloudflare\Cloudflare WARP\Cloudflare WARP.exe, [N/A]
+    1404, C:\Program Files\Riot Vanguard\vgtray.exe, [N/A]
+    10780, C:\Users\hhadu\AppData\Local\Discord\app-1.0.9265\Discord.exe, [N/A]
+    27576, C:\Program Files (x86)\Microsoft\EdgeWebView\Application\155.0.4283.62\msedgewebview2.exe, [N/A]
+    14792, C:\Program Files\WindowsApps\MSTeams_26260.1717.5229.7049_x64__8wekyb3d8bbwe\ms-teams.exe, [N/A]
+    21180, C:\Program Files (x86)\Steam\bin\cef\cef.win64\steamwebhelper.exe, [N/A]
+    16756, C:\Program Files\WindowsApps\MSTeams_26260.1717.5229.7049_x64__8wekyb3d8bbwe\ms-teams.exe, [N/A]
+    1316, C:\Program Files\Google\Chrome\Application\chrome.exe, [N/A]
+    9084, C:\Program Files\WindowsApps\Microsoft.MicrosoftOfficeHub_19.2610.35011.0_x64__8wekyb3d8bbwe\M365Copilot.exe, [N/A]
+    27208, C:\Program Files (x86)\Microsoft\EdgeWebView\Application\155.0.4283.62\msedgewebview2.exe, [N/A]
+    10872, C:\Program Files\Adobe\Adobe Creative Cloud\ACC\Creative Cloud UI Helper.exe, [N/A]
+    24572, C:\Program Files\Common Files\Adobe\Adobe OS Extension\AdobeNotificationClient.exe, [N/A]
+    13092, C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\TextInputHost.exe, [N/A]
+    10660, C:\Program Files\Google\Chrome\Application\chrome.exe, [N/A]
+    19560, C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\NVIDIA Overlay.exe, [N/A]
+    13624, C:\Users\hhadu\AppData\Local\Programs\Antigravity IDE\Antigravity IDE.exe, [N/A]
+    5520, C:\Users\hhadu\AppData\Local\Programs\Antigravity IDE\Antigravity IDE.exe, [N/A]
+    28740, C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.24.12741.0_x64__8wekyb3d8bbwe\WindowsTerminal.exe, [N/A]
+    3744, C:\Windows\System32\ShellHost.exe, [N/A]
+    11768, C:\Program Files\WindowsApps\Microsoft.YourPhone_1.26082.121.0_x64__8wekyb3d8bbwe\PhoneExperienceHost.exe, [N/A]
+    2188, C:\Windows\System32\ApplicationFrameHost.exe, [N/A]
+    29160, C:\Windows\ImmersiveControlPanel\SystemSettings.exe, [N/A]
+  Output dir: W:\RGB2Thermal\P4\runs\thera_matched_msrs_s42 (đã có 0 / 361 ảnh -> sẽ skip)
+
+Preflight OK (-PreflightOnly: dừng ở đây).
+**********************
+Windows PowerShell transcript end
+End time: 20261026160532
+**********************

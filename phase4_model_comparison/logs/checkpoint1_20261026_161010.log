@@ -1,0 +1,86 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261026161010
+Username: DESKTOP-SHH2DHF\DuyenHung
+RunAs User: DESKTOP-SHH2DHF\DuyenHung
+Configuration Name: 
+Machine: DESKTOP-SHH2DHF (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -File W:\RGB2Thermal\P4\checkpoint1.ps1
+Process ID: 7744
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+==== Checkpoint 1 | 2026-10-26 16:10:10 | log: W:\RGB2Thermal\P4\logs\checkpoint1_20261026_161010.log
+
+---- Preflight
+  OK  W:\RGB2Thermal\P4\TherA\weights\model.pt  (4,152.3 MB)
+  OK  W:\RGB2Thermal\P4\TherA\weights\palettes\NIGHT.pt  (4.7 MB)
+  OK  W:\RGB2Thermal\P4\TherA\weights\palettes\SUNNY.pt  (4.7 MB)
+  OK  W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe  (0.3 MB)
+  OK  W:\RGB2Thermal\P4\thera_pid_kit\run_local.ps1  (0.0 MB)
+  OK  infer_custom.py patched (PATCH_RGB2THERMAL)
+  C1\msrs\rgb_night = 182 ảnh, C1\msrs\rgb_day = 179 ảnh
+  GPU NVIDIA GeForce RTX 5060 Ti: used 1348 / 8151 MiB (free 6803 MiB), util 1%
+  Output dir: W:\RGB2Thermal\P4\runs\thera_matched_msrs_s42 (đã có 0 / 361 ảnh -> sẽ skip)
+
+---- Power (AC): standby=0, hibernate=0
+
+
+
+---- run_local.ps1 -Block A  (start 16:10:11)
+python.exe : W1026 16:10:14.919000 20032
+.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not
+supported in Windows or MacOs.
+At W:\RGB2Thermal\P4\thera_pid_kit\run_local.ps1:23 char:3
++   & "$THERA\.venv\Scripts\python.exe" infer_custom.py --rgb-dir $in - ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1026 16:10:14....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+Traceback (most recent call last):
+  File "W:\RGB2Thermal\P4\TherA\infer_custom.py", line 546, in <module>
+
+================================================================================
+Custom Dataset Inference (Reference Cache Mode)
+================================================================================
+RGB directory: W:\RGB2Thermal\P4\C1\msrs\rgb_night
+Checkpoint: weights
+Reference cache: weights\palettes\NIGHT.pt
+Output directory: W:\RGB2Thermal\P4\runs\thera_matched_msrs_s42
+DDIM steps: 100
+CFG scales: text=3.5, image=1.5
+================================================================================
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+    main()
+  File "W:\RGB2Thermal\P4\TherA\infer_custom.py", line 415, in main
+    vae, unet, adapter, scheduler, llava_extractor, device = load_models(args)
+                                                             ^^^^^^^^^^^^^^^^^
+  File "W:\RGB2Thermal\P4\TherA\infer_custom.py", line 140, in load_models
+    print("\u2713 VAE loaded")
+  File "C:\Users\hhadu\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2713' in position 0: character maps to <undefined>
+
+---- Summary  (wall 0h 0m 6s)
+  night: 0 / 182 output/input
+  day  : 0 / 179 output/input
+  total: 0 / 361
+  (không có W:\RGB2Thermal\P4\runs\thera_matched_msrs_s42\_timing.csv)
+  !! Chưa đủ ảnh -> xem lỗi trong log, rồi chạy lại đúng lệnh này để resume.
+  Log: W:\RGB2Thermal\P4\logs\checkpoint1_20261026_161010.log
+**********************
+Windows PowerShell transcript end
+End time: 20261026161017
+**********************

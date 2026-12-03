@@ -1,0 +1,82 @@
+﻿browsers: chromex29
+"W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe" infer_custom.py --rgb-dir "W:\RGB2Thermal\P4\_tmp_thera_timing_in" --output-dir "W:\RGB2Thermal\P4\_tmp_thera_timing_out" --reference-cache weights\palettes\NIGHT.pt --checkpoint weights --seed 42 --per-image-seed --skip-existing
+W1026 21:47:11.100000 31648 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Custom Dataset Inference (Reference Cache Mode)
+================================================================================
+RGB directory: W:\RGB2Thermal\P4\_tmp_thera_timing_in
+Checkpoint: weights
+Reference cache: weights\palettes\NIGHT.pt
+Output directory: W:\RGB2Thermal\P4\_tmp_thera_timing_out
+DDIM steps: 100
+CFG scales: text=3.5, image=1.5
+================================================================================
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+✓ VAE loaded
+
+[2/5] Loading scheduler...
+✓ Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+✓ New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+✓ UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+✓ TextAdapter loaded (4096→768)
+  ✓ FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+✓ Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+
+Loading reference cache from: weights\palettes\NIGHT.pt
+✓ Reference cache loaded: torch.Size([1, 596, 4096])
+
+Found 10 images
+
+================================================================================
+Generating predictions...
+================================================================================
+Processing images:   0%|          | 0/10 [00:00<?, ?it/s]Processing images:  10%|█         | 1/10 [00:30<04:37, 30.80s/it]Processing images:  20%|██        | 2/10 [01:00<04:01, 30.14s/it]Processing images:  30%|███       | 3/10 [01:37<03:53, 33.29s/it]Processing images:  40%|████      | 4/10 [02:18<03:38, 36.40s/it]Processing images:  50%|█████     | 5/10 [02:56<03:03, 36.79s/it]Processing images:  60%|██████    | 6/10 [03:34<02:29, 37.40s/it]Processing images:  70%|███████   | 7/10 [04:12<01:52, 37.61s/it]Processing images:  80%|████████  | 8/10 [04:49<01:14, 37.42s/it]Processing images:  90%|█████████ | 9/10 [05:28<00:37, 37.96s/it]Processing images: 100%|██████████| 10/10 [06:06<00:00, 37.93s/it]Processing images: 100%|██████████| 10/10 [06:06<00:00, 36.68s/it]
+
+================================================================================
+INFERENCE COMPLETE
+================================================================================
+Total images: 10
+Successful: 10
+Failed: 0
+Success rate: 100.0%
+Predictions saved to: W:\RGB2Thermal\P4\_tmp_thera_timing_out
+================================================================================

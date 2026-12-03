@@ -1,0 +1,87 @@
+﻿
+===== 2026-10-26 20:55:21 "W:\RGB2Thermal\P4\PID\.venv\Scripts\python.exe" scripts\rgb2ir_vqf8.py --steps 200 --ddim_eta 0.0 --config "W:\RGB2Thermal\P4\PID\configs\latent-diffusion\PID-FLIR-c=M_P4.yaml" --checkpoint "W:\RGB2Thermal\P4\PID\pretrained\PID-FLIR-c=M\flir_c_M.ckpt" --seed 456 --skip-existing --indir "W:\RGB2Thermal\P4\C1\msrs\rgb_night30" --outdir "W:\RGB2Thermal\P4\runs\pid_flirCM_night30_local_s456"
+W:\RGB2Thermal\P4\PID\.venv\Lib\site-packages\pytorch_lightning\utilities\distributed.py:258: LightningDeprecationWarning: `pytorch_lightning.utilities.distributed.rank_zero_only` has been deprecated in v1.8.1 and will be removed in v2.0.0. You can import it from `pytorch_lightning.utilities` instead.
+  rank_zero_deprecation(
+W:\RGB2Thermal\P4\PID\ldm\models\autoencoder.py:79: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  sd = torch.load(path, map_location="cpu")["state_dict"]
+W:\RGB2Thermal\P4\PID\ldm\modules\HADARNet\modules.py:27: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  sd = torch.load(path, map_location=lambda storage, loc: storage)["state_dict"]
+W:\RGB2Thermal\P4\PID\scripts\rgb2ir_vqf8.py:80: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  model.load_state_dict(torch.load(opt.checkpoint,map_location='cuda:0')["state_dict"],
+Found 30 inputs.
+LatentDiffusion: Running in eps-prediction mode
+DiffusionWrapper has 241.49 M params.
+Keeping EMAs of 278.
+making attention of type 'vanilla' with 512 in_channels
+making attention of type 'vanilla' with 512 in_channels
+making attention of type 'vanilla' with 512 in_channels
+Working with z of shape (1, 4, 32, 32) = 4096 dimensions.
+making attention of type 'vanilla' with 512 in_channels
+making attention of type 'vanilla' with 512 in_channels
+making attention of type 'vanilla' with 512 in_channels
+making attention of type 'vanilla' with 512 in_channels
+Restored from ./pretrained/vqf8_pretrained/model.ckpt with 0 missing and 49 unexpected keys
+Spatial Rescaler mapping from 3 to 3 channels after resizing.
+Restored from ./pretrained/TeVNet_FLIR/epoch_1000.pth with 0 missing and 0 unexpected keys
+Successfully load
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+Data shape for DDIM sampling is (1, 4, 64, 64), eta 0.0
+Running DDIM Sampling with 200 timesteps
+===== exit=0 2026-10-26 20:59:30

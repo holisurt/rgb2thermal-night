@@ -1,0 +1,22 @@
+# 20 uniform-index of ThermalGen flir_361.txt (FLIR ADAS aligned, validation split)
+stem	selection_position	source_index	rgb_path	thermal_path
+FLIR_09593	0	0	datasets_raw/FLIR/align/JPEGImages/FLIR_09593_RGB.jpg	datasets_raw/FLIR/align/JPEGImages/FLIR_09593_PreviewData.jpeg
+FLIR_09637	19	53	datasets_raw/FLIR/align/JPEGImages/FLIR_09637_RGB.jpg	datasets_raw/FLIR/align/JPEGImages/FLIR_09637_PreviewData.jpeg
+FLIR_09549	38	106	datasets_raw/FLIR/align/JPEGImages/FLIR_09549_RGB.jpg	datasets_raw/FLIR/align/JPEGImages/FLIR_09549_PreviewData.jpeg
+FLIR_09762	57	159	datasets_raw/FLIR/align/JPEGImages/FLIR_09762_RGB.jpg	datasets_raw/FLIR/align/JPEGImages/FLIR_09762_PreviewData.jpeg
+FLIR_09377	76	213	datasets_raw/FLIR/align/JPEGImages/FLIR_09377_RGB.jpg	datasets_raw/FLIR/align/JPEGImages/FLIR_09377_PreviewData.jpeg
+FLIR_09191	95	266	datasets_raw/FLIR/align/JPEGImages/FLIR_09191_RGB.jpg	datasets_raw/FLIR/align/JPEGImages/FLIR_09191_PreviewData.jpeg
+FLIR_09041	114	319	datasets_raw/FLIR/align/JPEGImages/FLIR_09041_RGB.jpg	datasets_raw/FLIR/align/JPEGImages/FLIR_09041_PreviewData.jpeg
+FLIR_09269	133	373	datasets_raw/FLIR/align/JPEGImages/FLIR_09269_RGB.jpg	datasets_raw/FLIR/align/JPEGImages/FLIR_09269_PreviewData.jpeg
+FLIR_09870	152	426	datasets_raw/FLIR/align/JPEGImages/FLIR_09870_RGB.jpg	datasets_raw/FLIR/align/JPEGImages/FLIR_09870_PreviewData.jpeg
+FLIR_09780	171	479	datasets_raw/FLIR/align/JPEGImages/FLIR_09780_RGB.jpg	datasets_raw/FLIR/align/JPEGImages/FLIR_09780_PreviewData.jpeg
+FLIR_10149	189	530	datasets_raw/FLIR/align/JPEGImages/FLIR_10149_RGB.jpg	datasets_raw/FLIR/align/JPEGImages/FLIR_10149_PreviewData.jpeg
+FLIR_09914	208	583	datasets_raw/FLIR/align/JPEGImages/FLIR_09914_RGB.jpg	datasets_raw/FLIR/align/JPEGImages/FLIR_09914_PreviewData.jpeg
+FLIR_09024	227	636	datasets_raw/FLIR/align/JPEGImages/FLIR_09024_RGB.jpg	datasets_raw/FLIR/align/JPEGImages/FLIR_09024_PreviewData.jpeg
+FLIR_10186	246	690	datasets_raw/FLIR/align/JPEGImages/FLIR_10186_RGB.jpg	datasets_raw/FLIR/align/JPEGImages/FLIR_10186_PreviewData.jpeg
+FLIR_09327	265	743	datasets_raw/FLIR/align/JPEGImages/FLIR_09327_RGB.jpg	datasets_raw/FLIR/align/JPEGImages/FLIR_09327_PreviewData.jpeg
+FLIR_09683	284	796	datasets_raw/FLIR/align/JPEGImages/FLIR_09683_RGB.jpg	datasets_raw/FLIR/align/JPEGImages/FLIR_09683_PreviewData.jpeg
+FLIR_10080	303	850	datasets_raw/FLIR/align/JPEGImages/FLIR_10080_RGB.jpg	datasets_raw/FLIR/align/JPEGImages/FLIR_10080_PreviewData.jpeg
+FLIR_09408	322	903	datasets_raw/FLIR/align/JPEGImages/FLIR_09408_RGB.jpg	datasets_raw/FLIR/align/JPEGImages/FLIR_09408_PreviewData.jpeg
+FLIR_09835	341	956	datasets_raw/FLIR/align/JPEGImages/FLIR_09835_RGB.jpg	datasets_raw/FLIR/align/JPEGImages/FLIR_09835_PreviewData.jpeg
+FLIR_08865	360	1010	datasets_raw/FLIR/align/JPEGImages/FLIR_08865_RGB.jpg	datasets_raw/FLIR/align/JPEGImages/FLIR_08865_PreviewData.jpeg

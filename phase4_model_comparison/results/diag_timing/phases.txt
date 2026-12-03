@@ -1,0 +1,17 @@
+﻿2026-10-27 00:42:14 infer begin | gpu log W:\RGB2Thermal\P4\results\diag_timing\gpu_20261027_004213.csv | browsers: none | 1758 MiB
+2026-10-27 00:42:14 start tg_day30 (ThermalGen L/2 euler20 cfg2 MSRS seed 42) | browsers: none
+2026-10-27 00:43:37 end   tg_day30: 30/30 png | mean 1.15 s/img, peak 3,313 MiB | browsers: none
+2026-10-27 00:43:37 start day30_s42 (PID FLIR c=M ddim200 eta0 seed 42) | browsers: none
+2026-10-27 00:48:08 end   day30_s42: 30/30 png | mean 7.78 s/img, peak 4,132 MiB | browsers: chromex22
+2026-10-27 00:48:08 start flir20_s42 (PID FLIR c=M ddim200 eta0 seed 42) | browsers: chromex22
+2026-10-27 00:50:57 end   flir20_s42: 20/20 png | mean 8.01 s/img, peak 4,132 MiB | browsers: chromex19
+2026-10-27 00:50:57 start night30enh_s42 (PID FLIR c=M ddim200 eta0 seed 42) | browsers: chromex19
+2026-10-27 00:55:06 end   night30enh_s42: 30/30 png | mean 8.00 s/img, peak 4,132 MiB | browsers: chromex19
+2026-10-27 00:55:06 start thera_day30 (TherA SUNNY seed 42) | browsers: chromex19
+2026-10-27 01:11:34 end   thera_day30: 30/30 png | mean 31.33 s/img, peak 5,372 MiB | browsers: chromex19
+2026-10-27 01:11:34 start thera_night30enh (TherA NIGHT seed 42) | browsers: chromex19
+2026-10-27 01:27:10 end   thera_night30enh: 30/30 png | mean 30.71 s/img, peak 5,372 MiB | browsers: chromex19
+2026-10-27 01:27:10 infer end
+2026-10-27 01:28:15 eval diag_day30
+2026-10-27 01:28:38 eval diag_flir20
+2026-10-27 01:28:52 eval diag_night30_enh

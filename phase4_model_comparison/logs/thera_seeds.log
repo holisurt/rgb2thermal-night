@@ -1,0 +1,164 @@
+﻿===== 2026-10-26T21:07:19 "W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe" infer_custom.py --rgb-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --output-dir W:\RGB2Thermal\P4\runs\thera_matched_night30_s123 --reference-cache weights\palettes\NIGHT.pt --checkpoint weights --seed 123 --per-image-seed --skip-existing
+W1026 21:07:23.254000 29116 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Custom Dataset Inference (Reference Cache Mode)
+================================================================================
+RGB directory: W:\RGB2Thermal\P4\C1\msrs\rgb_night30
+Checkpoint: weights
+Reference cache: weights\palettes\NIGHT.pt
+Output directory: W:\RGB2Thermal\P4\runs\thera_matched_night30_s123
+DDIM steps: 100
+CFG scales: text=3.5, image=1.5
+================================================================================
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+✓ VAE loaded
+
+[2/5] Loading scheduler...
+✓ Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+✓ New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+✓ UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+✓ TextAdapter loaded (4096→768)
+  ✓ FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+✓ Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+
+Loading reference cache from: weights\palettes\NIGHT.pt
+✓ Reference cache loaded: torch.Size([1, 596, 4096])
+
+Found 30 images
+
+================================================================================
+Generating predictions...
+================================================================================
+Processing images:   0%|          | 0/30 [00:00<?, ?it/s]Processing images:   3%|▎         | 1/30 [00:30<14:31, 30.06s/it]Processing images:   7%|▋         | 2/30 [01:07<15:59, 34.27s/it]Processing images:  10%|█         | 3/30 [01:43<15:53, 35.30s/it]Processing images:  13%|█▎        | 4/30 [02:20<15:30, 35.81s/it]Processing images:  17%|█▋        | 5/30 [02:56<15:01, 36.05s/it]Processing images:  20%|██        | 6/30 [03:33<14:26, 36.11s/it]Processing images:  23%|██▎       | 7/30 [04:09<13:55, 36.31s/it]Processing images:  27%|██▋       | 8/30 [04:46<13:20, 36.41s/it]Processing images:  30%|███       | 9/30 [05:23<12:47, 36.54s/it]Processing images:  33%|███▎      | 10/30 [06:01<12:23, 37.16s/it]Processing images:  37%|███▋      | 11/30 [06:42<12:03, 38.10s/it]Processing images:  40%|████      | 12/30 [07:21<11:31, 38.40s/it]Processing images:  43%|████▎     | 13/30 [08:00<10:56, 38.63s/it]Processing images:  47%|████▋     | 14/30 [08:39<10:21, 38.83s/it]Processing images:  50%|█████     | 15/30 [09:18<09:44, 38.94s/it]Processing images:  53%|█████▎    | 16/30 [09:58<09:07, 39.10s/it]Processing images:  57%|█████▋    | 17/30 [10:37<08:30, 39.26s/it]Processing images:  60%|██████    | 18/30 [11:17<07:52, 39.35s/it]Processing images:  63%|██████▎   | 19/30 [11:57<07:13, 39.42s/it]Processing images:  67%|██████▋   | 20/30 [12:36<06:33, 39.36s/it]Processing images:  70%|███████   | 21/30 [13:15<05:55, 39.45s/it]Processing images:  73%|███████▎  | 22/30 [13:55<05:14, 39.34s/it]Processing images:  77%|███████▋  | 23/30 [14:34<04:34, 39.26s/it]Processing images:  80%|████████  | 24/30 [15:13<03:55, 39.21s/it]Processing images:  83%|████████▎ | 25/30 [15:52<03:15, 39.16s/it]Processing images:  87%|████████▋ | 26/30 [16:31<02:36, 39.10s/it]Processing images:  90%|█████████ | 27/30 [17:10<01:57, 39.30s/it]Processing images:  93%|█████████▎| 28/30 [17:50<01:18, 39.28s/it]Processing images:  97%|█████████▋| 29/30 [18:29<00:39, 39.39s/it]Processing images: 100%|██████████| 30/30 [19:08<00:00, 39.32s/it]Processing images: 100%|██████████| 30/30 [19:08<00:00, 38.30s/it]
+
+================================================================================
+INFERENCE COMPLETE
+================================================================================
+Total images: 30
+Successful: 30
+Failed: 0
+Success rate: 100.0%
+Predictions saved to: W:\RGB2Thermal\P4\runs\thera_matched_night30_s123
+================================================================================
+===== exit=0 2026-10-26T21:26:43
+===== 2026-10-26T21:26:43 "W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe" infer_custom.py --rgb-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --output-dir W:\RGB2Thermal\P4\runs\thera_matched_night30_s456 --reference-cache weights\palettes\NIGHT.pt --checkpoint weights --seed 456 --per-image-seed --skip-existing
+W1026 21:26:47.175000 29480 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Custom Dataset Inference (Reference Cache Mode)
+================================================================================
+RGB directory: W:\RGB2Thermal\P4\C1\msrs\rgb_night30
+Checkpoint: weights
+Reference cache: weights\palettes\NIGHT.pt
+Output directory: W:\RGB2Thermal\P4\runs\thera_matched_night30_s456
+DDIM steps: 100
+CFG scales: text=3.5, image=1.5
+================================================================================
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+✓ VAE loaded
+
+[2/5] Loading scheduler...
+✓ Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+✓ New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+✓ UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+✓ TextAdapter loaded (4096→768)
+  ✓ FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+✓ Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+
+Loading reference cache from: weights\palettes\NIGHT.pt
+✓ Reference cache loaded: torch.Size([1, 596, 4096])
+
+Found 30 images
+
+================================================================================
+Generating predictions...
+================================================================================
+Processing images:   0%|          | 0/30 [00:00<?, ?it/s]Processing images:   3%|▎         | 1/30 [00:30<14:56, 30.91s/it]Processing images:   7%|▋         | 2/30 [01:01<14:17, 30.63s/it]Processing images:  10%|█         | 3/30 [01:41<15:38, 34.77s/it]Processing images:  13%|█▎        | 4/30 [02:20<15:49, 36.51s/it]Processing images:  17%|█▋        | 5/30 [02:59<15:39, 37.59s/it]Processing images:  20%|██        | 6/30 [03:38<15:14, 38.12s/it]Processing images:  23%|██▎       | 7/30 [04:18<14:48, 38.64s/it]Processing images:  27%|██▋       | 8/30 [04:57<14:12, 38.77s/it]Processing images:  30%|███       | 9/30 [05:35<13:30, 38.59s/it]Processing images:  33%|███▎      | 10/30 [06:14<12:49, 38.48s/it]Processing images:  37%|███▋      | 11/30 [06:53<12:13, 38.63s/it]Processing images:  40%|████      | 12/30 [07:31<11:33, 38.52s/it]Processing images:  43%|████▎     | 13/30 [08:09<10:53, 38.44s/it]Processing images:  47%|████▋     | 14/30 [08:47<10:14, 38.38s/it]Processing images:  50%|█████     | 15/30 [09:26<09:35, 38.36s/it]Processing images:  53%|█████▎    | 16/30 [10:04<08:59, 38.51s/it]Processing images:  57%|█████▋    | 17/30 [10:43<08:19, 38.45s/it]Processing images:  60%|██████    | 18/30 [11:21<07:41, 38.48s/it]Processing images:  63%|██████▎   | 19/30 [12:00<07:03, 38.47s/it]Processing images:  67%|██████▋   | 20/30 [12:39<06:28, 38.82s/it]Processing images:  70%|███████   | 21/30 [13:17<05:46, 38.47s/it]Processing images:  73%|███████▎  | 22/30 [13:54<05:04, 38.08s/it]Processing images:  77%|███████▋  | 23/30 [14:31<04:23, 37.58s/it]Processing images:  80%|████████  | 24/30 [15:07<03:42, 37.17s/it]Processing images:  83%|████████▎ | 25/30 [15:44<03:05, 37.02s/it]Processing images:  87%|████████▋ | 26/30 [16:20<02:27, 36.88s/it]Processing images:  90%|█████████ | 27/30 [16:57<01:50, 36.84s/it]Processing images:  93%|█████████▎| 28/30 [17:34<01:13, 36.94s/it]Processing images:  97%|█████████▋| 29/30 [18:12<00:37, 37.22s/it]Processing images: 100%|██████████| 30/30 [18:50<00:00, 37.34s/it]Processing images: 100%|██████████| 30/30 [18:50<00:00, 37.67s/it]
+
+================================================================================
+INFERENCE COMPLETE
+================================================================================
+Total images: 30
+Successful: 30
+Failed: 0
+Success rate: 100.0%
+Predictions saved to: W:\RGB2Thermal\P4\runs\thera_matched_night30_s456
+================================================================================
+===== exit=0 2026-10-26T21:45:45

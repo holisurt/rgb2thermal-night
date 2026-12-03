@@ -1,0 +1,321 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261026161146
+Username: DESKTOP-SHH2DHF\DuyenHung
+RunAs User: DESKTOP-SHH2DHF\DuyenHung
+Configuration Name: 
+Machine: DESKTOP-SHH2DHF (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -File W:\RGB2Thermal\P4\checkpoint1.ps1
+Process ID: 15892
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+==== Checkpoint 1 | 2026-10-26 16:11:46 | log: W:\RGB2Thermal\P4\logs\checkpoint1_20261026_161146.log
+
+---- Preflight
+  OK  W:\RGB2Thermal\P4\TherA\weights\model.pt  (4,152.3 MB)
+  OK  W:\RGB2Thermal\P4\TherA\weights\palettes\NIGHT.pt  (4.7 MB)
+  OK  W:\RGB2Thermal\P4\TherA\weights\palettes\SUNNY.pt  (4.7 MB)
+  OK  W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe  (0.3 MB)
+  OK  W:\RGB2Thermal\P4\thera_pid_kit\run_local.ps1  (0.0 MB)
+  OK  infer_custom.py patched (PATCH_RGB2THERMAL)
+  C1\msrs\rgb_night = 182 ảnh, C1\msrs\rgb_day = 179 ảnh
+  GPU NVIDIA GeForce RTX 5060 Ti: used 1356 / 8151 MiB (free 6795 MiB), util 0%
+  Output dir: W:\RGB2Thermal\P4\runs\thera_matched_msrs_s42 (đã có 0 / 361 ảnh -> sẽ skip)
+
+---- Power (AC): standby=0, hibernate=0
+
+
+
+---- run_local.ps1 -Block A  (start 16:11:46)
+python.exe : W1026 16:11:50.739000 28600
+.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not
+supported in Windows or MacOs.
+At W:\RGB2Thermal\P4\thera_pid_kit\run_local.ps1:24 char:3
++   & "$THERA\.venv\Scripts\python.exe" infer_custom.py --rgb-dir $in - ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1026 16:11:50....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+
+================================================================================
+Custom Dataset Inference (Reference Cache Mode)
+================================================================================
+RGB directory: W:\RGB2Thermal\P4\C1\msrs\rgb_night
+Checkpoint: weights
+Reference cache: weights\palettes\NIGHT.pt
+Output directory: W:\RGB2Thermal\P4\runs\thera_matched_msrs_s42
+DDIM steps: 100
+CFG scales: text=3.5, image=1.5
+================================================================================
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+
+Loading reference cache from: weights\palettes\NIGHT.pt
+Γ£ô Reference cache loaded: torch.Size([1, 596, 4096])
+
+Found 182 images
+
+================================================================================
+Generating predictions...
+================================================================================
+
+Processing images:   0%|          | 0/182 [00:00<?, ?it/s]
+Processing images:   1%|          | 1/182 [00:30<1:31:59, 30.50s/it]
+Processing images:   1%|          | 2/182 [01:00<1:30:01, 30.01s/it]
+Processing images:   2%|ΓûÅ         | 3/182 [01:37<1:39:08, 33.23s/it]
+Processing images:   2%|ΓûÅ         | 4/182 [02:16<1:45:53, 35.69s/it]
+Processing images:   3%|ΓûÄ         | 5/182 [02:55<1:48:27, 36.77s/it]
+Processing images:   3%|ΓûÄ         | 6/182 [03:38<1:53:52, 38.82s/it]
+Processing images:   4%|Γûì         | 7/182 [04:19<1:55:58, 39.76s/it]
+Processing images:   4%|Γûì         | 8/182 [04:57<1:53:21, 39.09s/it]
+Processing images:   5%|Γûì         | 9/182 [05:34<1:50:53, 38.46s/it]
+Processing images:   5%|Γûî         | 10/182 [06:11<1:48:59, 38.02s/it]
+Processing images:   6%|Γûî         | 11/182 [06:50<1:49:26, 38.40s/it]
+Processing images:   7%|Γûï         | 12/182 [07:29<1:49:08, 38.52s/it]
+Processing images:   7%|Γûï         | 13/182 [08:08<1:48:30, 38.53s/it]
+Processing images:   8%|Γûè         | 14/182 [08:49<1:49:58, 39.28s/it]
+Processing images:   8%|Γûè         | 15/182 [09:33<1:53:32, 40.79s/it]
+Processing images:   9%|Γûë         | 16/182 [10:10<1:49:27, 39.56s/it]
+Processing images:   9%|Γûë         | 17/182 [10:52<1:50:47, 40.29s/it]
+Processing images:  10%|Γûë         | 18/182 [11:32<1:50:22, 40.38s/it]
+Processing images:  10%|Γûê         | 19/182 [12:15<1:51:44, 41.13s/it]
+Processing images:  11%|Γûê         | 20/182 [12:59<1:53:01, 41.86s/it]
+Processing images:  12%|ΓûêΓûÅ        | 21/182 [13:45<1:55:30, 43.05s/it]
+Processing images:  12%|ΓûêΓûÅ        | 22/182 [14:26<1:53:52, 42.70s/it]
+Processing images:  13%|ΓûêΓûÄ        | 23/182 [15:05<1:49:53, 41.47s/it]
+Processing images:  13%|ΓûêΓûÄ        | 24/182 [15:46<1:48:43, 41.29s/it]
+Processing images:  14%|ΓûêΓûÄ        | 25/182 [16:27<1:47:51, 41.22s/it]
+Processing images:  14%|ΓûêΓûì        | 26/182 [17:07<1:46:24, 40.93s/it]
+Processing images:  15%|ΓûêΓûì        | 27/182 [17:47<1:44:56, 40.62s/it]
+Processing images:  15%|ΓûêΓûî        | 28/182 [18:27<1:43:40, 40.39s/it]
+Processing images:  16%|ΓûêΓûî        | 29/182 [19:07<1:42:27, 40.18s/it]
+Processing images:  16%|ΓûêΓûï        | 30/182 [19:47<1:41:58, 40.25s/it]
+Processing images:  17%|ΓûêΓûï        | 31/182 [20:27<1:41:00, 40.13s/it]
+Processing images:  18%|ΓûêΓûè        | 32/182 [21:07<1:40:09, 40.06s/it]
+Processing images:  18%|ΓûêΓûè        | 33/182 [21:47<1:39:24, 40.03s/it]
+Processing images:  19%|ΓûêΓûè        | 34/182 [22:27<1:38:50, 40.07s/it]
+Processing images:  19%|ΓûêΓûë        | 35/182 [23:07<1:37:59, 40.00s/it]
+Processing images:  20%|ΓûêΓûë        | 36/182 [23:47<1:37:25, 40.04s/it]
+Processing images:  20%|ΓûêΓûê        | 37/182 [24:27<1:36:24, 39.89s/it]
+Processing images:  21%|ΓûêΓûê        | 38/182 [25:06<1:35:30, 39.80s/it]
+Processing images:  21%|ΓûêΓûêΓûÅ       | 39/182 [25:46<1:34:43, 39.74s/it]
+Processing images:  22%|ΓûêΓûêΓûÅ       | 40/182 [26:25<1:34:00, 39.72s/it]
+Processing images:  23%|ΓûêΓûêΓûÄ       | 41/182 [27:05<1:33:14, 39.68s/it]
+Processing images:  23%|ΓûêΓûêΓûÄ       | 42/182 [27:45<1:32:51, 39.80s/it]
+Processing images:  24%|ΓûêΓûêΓûÄ       | 43/182 [28:25<1:32:02, 39.73s/it]
+Processing images:  24%|ΓûêΓûêΓûì       | 44/182 [29:04<1:31:18, 39.70s/it]
+Processing images:  25%|ΓûêΓûêΓûì       | 45/182 [29:44<1:30:32, 39.65s/it]
+Processing images:  25%|ΓûêΓûêΓûî       | 46/182 [30:23<1:29:49, 39.63s/it]
+Processing images:  26%|ΓûêΓûêΓûî       | 47/182 [31:03<1:29:23, 39.73s/it]
+Processing images:  26%|ΓûêΓûêΓûï       | 48/182 [31:43<1:28:39, 39.70s/it]
+Processing images:  27%|ΓûêΓûêΓûï       | 49/182 [32:23<1:28:04, 39.73s/it]
+Processing images:  27%|ΓûêΓûêΓûï       | 50/182 [33:02<1:27:21, 39.71s/it]
+Processing images:  28%|ΓûêΓûêΓûè       | 51/182 [33:42<1:26:30, 39.62s/it]
+Processing images:  29%|ΓûêΓûêΓûè       | 52/182 [34:22<1:26:14, 39.80s/it]
+Processing images:  29%|ΓûêΓûêΓûë       | 53/182 [35:02<1:25:30, 39.77s/it]
+Processing images:  30%|ΓûêΓûêΓûë       | 54/182 [35:41<1:24:48, 39.75s/it]
+Processing images:  30%|ΓûêΓûêΓûê       | 55/182 [36:21<1:24:00, 39.69s/it]
+Processing images:  31%|ΓûêΓûêΓûê       | 56/182 [37:00<1:23:11, 39.61s/it]
+Processing images:  31%|ΓûêΓûêΓûêΓûÅ      | 57/182 [37:40<1:22:30, 39.60s/it]
+Processing images:  32%|ΓûêΓûêΓûêΓûÅ      | 58/182 [38:20<1:22:07, 39.73s/it]
+Processing images:  32%|ΓûêΓûêΓûêΓûÅ      | 59/182 [39:00<1:21:20, 39.68s/it]
+Processing images:  33%|ΓûêΓûêΓûêΓûÄ      | 60/182 [39:39<1:20:35, 39.64s/it]
+Processing images:  34%|ΓûêΓûêΓûêΓûÄ      | 61/182 [40:19<1:19:51, 39.60s/it]
+Processing images:  34%|ΓûêΓûêΓûêΓûì      | 62/182 [40:59<1:19:27, 39.73s/it]
+Processing images:  35%|ΓûêΓûêΓûêΓûì      | 63/182 [41:38<1:18:39, 39.66s/it]
+Processing images:  35%|ΓûêΓûêΓûêΓûî      | 64/182 [42:18<1:18:00, 39.67s/it]
+Processing images:  36%|ΓûêΓûêΓûêΓûî      | 65/182 [42:57<1:17:16, 39.63s/it]
+Processing images:  36%|ΓûêΓûêΓûêΓûï      | 66/182 [43:37<1:16:35, 39.62s/it]
+Processing images:  37%|ΓûêΓûêΓûêΓûï      | 67/182 [44:17<1:16:10, 39.75s/it]
+Processing images:  37%|ΓûêΓûêΓûêΓûï      | 68/182 [44:57<1:15:28, 39.72s/it]
+Processing images:  38%|ΓûêΓûêΓûêΓûè      | 69/182 [45:36<1:14:47, 39.72s/it]
+Processing images:  38%|ΓûêΓûêΓûêΓûè      | 70/182 [46:16<1:14:10, 39.73s/it]
+Processing images:  39%|ΓûêΓûêΓûêΓûë      | 71/182 [46:56<1:13:30, 39.73s/it]
+Processing images:  40%|ΓûêΓûêΓûêΓûë      | 72/182 [47:36<1:12:52, 39.75s/it]
+Processing images:  40%|ΓûêΓûêΓûêΓûê      | 73/182 [48:16<1:12:20, 39.82s/it]
+Processing images:  41%|ΓûêΓûêΓûêΓûê      | 74/182 [48:55<1:11:38, 39.80s/it]
+Processing images:  41%|ΓûêΓûêΓûêΓûê      | 75/182 [49:35<1:10:49, 39.71s/it]
+Processing images:  42%|ΓûêΓûêΓûêΓûêΓûÅ     | 76/182 [50:14<1:10:02, 39.65s/it]
+Processing images:  42%|ΓûêΓûêΓûêΓûêΓûÅ     | 77/182 [50:54<1:09:17, 39.59s/it]
+Processing images:  43%|ΓûêΓûêΓûêΓûêΓûÄ     | 78/182 [51:33<1:08:34, 39.56s/it]
+Processing images:  43%|ΓûêΓûêΓûêΓûêΓûÄ     | 79/182 [52:13<1:07:52, 39.54s/it]
+Processing images:  44%|ΓûêΓûêΓûêΓûêΓûì     | 80/182 [52:53<1:07:23, 39.65s/it]
+Processing images:  45%|ΓûêΓûêΓûêΓûêΓûì     | 81/182 [53:32<1:06:40, 39.61s/it]
+Processing images:  45%|ΓûêΓûêΓûêΓûêΓûî     | 82/182 [54:12<1:05:56, 39.56s/it]
+Processing images:  46%|ΓûêΓûêΓûêΓûêΓûî     | 83/182 [54:51<1:05:14, 39.54s/it]
+Processing images:  46%|ΓûêΓûêΓûêΓûêΓûî     | 84/182 [55:31<1:04:33, 39.53s/it]
+Processing images:  47%|ΓûêΓûêΓûêΓûêΓûï     | 85/182 [56:10<1:03:56, 39.55s/it]
+Processing images:  47%|ΓûêΓûêΓûêΓûêΓûï     | 86/182 [56:50<1:03:14, 39.52s/it]
+Processing images:  48%|ΓûêΓûêΓûêΓûêΓûè     | 87/182 [57:30<1:02:48, 39.67s/it]
+Processing images:  48%|ΓûêΓûêΓûêΓûêΓûè     | 88/182 [58:09<1:02:04, 39.62s/it]
+Processing images:  49%|ΓûêΓûêΓûêΓûêΓûë     | 89/182 [58:49<1:01:20, 39.58s/it]
+Processing images:  49%|ΓûêΓûêΓûêΓûêΓûë     | 90/182 [59:28<1:00:38, 39.55s/it]
+Processing images:  50%|ΓûêΓûêΓûêΓûêΓûê     | 91/182 [1:00:08<59:58, 39.54s/it]
+Processing images:  51%|ΓûêΓûêΓûêΓûêΓûê     | 92/182 [1:00:47<59:17, 39.52s/it]
+Processing images:  51%|ΓûêΓûêΓûêΓûêΓûê     | 93/182 [1:01:27<58:40, 39.55s/it]
+Processing images:  52%|ΓûêΓûêΓûêΓûêΓûêΓûÅ    | 94/182 [1:02:07<58:15, 39.72s/it]
+Processing images:  52%|ΓûêΓûêΓûêΓûêΓûêΓûÅ    | 95/182 [1:02:47<57:35, 39.72s/it]
+Processing images:  53%|ΓûêΓûêΓûêΓûêΓûêΓûÄ    | 96/182 [1:03:26<56:54, 39.70s/it]
+Processing images:  53%|ΓûêΓûêΓûêΓûêΓûêΓûÄ    | 97/182 [1:04:06<56:13, 39.69s/it]
+Processing images:  54%|ΓûêΓûêΓûêΓûêΓûêΓûì    | 98/182 [1:04:46<55:39, 39.75s/it]
+Processing images:  54%|ΓûêΓûêΓûêΓûêΓûêΓûì    | 99/182 [1:05:26<55:03, 39.80s/it]
+Processing images:  55%|ΓûêΓûêΓûêΓûêΓûêΓûì    | 100/182 [1:06:06<54:24, 39.81s/it]
+Processing images:  55%|ΓûêΓûêΓûêΓûêΓûêΓûî    | 101/182 [1:06:46<53:58, 39.98s/it]
+Processing images:  56%|ΓûêΓûêΓûêΓûêΓûêΓûî    | 102/182 [1:07:26<53:06, 39.83s/it]
+Processing images:  57%|ΓûêΓûêΓûêΓûêΓûêΓûï    | 103/182 [1:08:05<52:18, 39.73s/it]
+Processing images:  57%|ΓûêΓûêΓûêΓûêΓûêΓûï    | 104/182 [1:08:45<51:36, 39.69s/it]
+Processing images:  58%|ΓûêΓûêΓûêΓûêΓûêΓûè    | 105/182 [1:09:24<50:51, 39.63s/it]
+Processing images:  58%|ΓûêΓûêΓûêΓûêΓûêΓûè    | 106/182 [1:10:04<50:10, 39.61s/it]
+Processing images:  59%|ΓûêΓûêΓûêΓûêΓûêΓûë    | 107/182 [1:10:43<49:32, 39.63s/it]
+Processing images:  59%|ΓûêΓûêΓûêΓûêΓûêΓûë    | 108/182 [1:11:23<48:50, 39.60s/it]
+Processing images:  60%|ΓûêΓûêΓûêΓûêΓûêΓûë    | 109/182 [1:12:03<48:23, 39.77s/it]
+Processing images:  60%|ΓûêΓûêΓûêΓûêΓûêΓûê    | 110/182 [1:12:43<47:41, 39.74s/it]
+Processing images:  61%|ΓûêΓûêΓûêΓûêΓûêΓûê    | 111/182 [1:13:22<46:58, 39.69s/it]
+Processing images:  62%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûÅ   | 112/182 [1:14:02<46:20, 39.73s/it]
+Processing images:  62%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûÅ   | 113/182 [1:14:42<45:42, 39.74s/it]
+Processing images:  63%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûÄ   | 114/182 [1:15:22<45:00, 39.71s/it]
+Processing images:  63%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûÄ   | 115/182 [1:16:02<44:25, 39.78s/it]
+Processing images:  64%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûÄ   | 116/182 [1:16:41<43:39, 39.69s/it]
+Processing images:  64%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûì   | 117/182 [1:17:21<43:02, 39.73s/it]
+Processing images:  65%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûì   | 118/182 [1:18:00<42:17, 39.65s/it]
+Processing images:  65%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûî   | 119/182 [1:18:40<41:32, 39.56s/it]
+Processing images:  66%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûî   | 120/182 [1:19:19<40:50, 39.52s/it]
+Processing images:  66%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûï   | 121/182 [1:19:58<40:08, 39.49s/it]
+Processing images:  67%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûï   | 122/182 [1:20:38<39:37, 39.62s/it]
+Processing images:  68%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûè   | 123/182 [1:21:18<38:57, 39.62s/it]
+Processing images:  68%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûè   | 124/182 [1:21:58<38:18, 39.63s/it]
+Processing images:  69%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûè   | 125/182 [1:22:37<37:39, 39.64s/it]
+Processing images:  69%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûë   | 126/182 [1:23:17<36:58, 39.62s/it]
+Processing images:  70%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûë   | 127/182 [1:23:57<36:27, 39.77s/it]
+Processing images:  70%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûê   | 128/182 [1:24:38<35:59, 39.99s/it]
+Processing images:  71%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûê   | 129/182 [1:25:18<35:27, 40.14s/it]
+Processing images:  71%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûÅ  | 130/182 [1:25:59<34:55, 40.30s/it]
+Processing images:  72%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûÅ  | 131/182 [1:26:39<34:20, 40.40s/it]
+Processing images:  73%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûÄ  | 132/182 [1:27:20<33:41, 40.43s/it]
+Processing images:  73%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûÄ  | 133/182 [1:28:00<33:03, 40.47s/it]
+Processing images:  74%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûÄ  | 134/182 [1:28:41<32:21, 40.45s/it]
+Processing images:  74%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûì  | 135/182 [1:29:20<31:28, 40.18s/it]
+Processing images:  75%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûì  | 136/182 [1:30:00<30:37, 39.95s/it]
+Processing images:  75%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûî  | 137/182 [1:30:39<29:50, 39.80s/it]
+Processing images:  76%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûî  | 138/182 [1:31:19<29:07, 39.72s/it]
+Processing images:  76%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûï  | 139/182 [1:31:59<28:30, 39.77s/it]
+Processing images:  77%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûï  | 140/182 [1:32:38<27:50, 39.76s/it]
+Processing images:  77%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûï  | 141/182 [1:33:18<27:09, 39.73s/it]
+Processing images:  78%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûè  | 142/182 [1:33:58<26:26, 39.67s/it]
+Processing images:  79%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûè  | 143/182 [1:34:37<25:46, 39.65s/it]
+Processing images:  79%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûë  | 144/182 [1:35:17<25:05, 39.62s/it]
+Processing images:  80%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûë  | 145/182 [1:35:57<24:28, 39.70s/it]
+Processing images:  80%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê  | 146/182 [1:36:36<23:46, 39.62s/it]
+Processing images:  81%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê  | 147/182 [1:37:16<23:07, 39.64s/it]
+Processing images:  81%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûÅ | 148/182 [1:37:55<22:25, 39.58s/it]
+Processing images:  82%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûÅ | 149/182 [1:38:35<21:45, 39.55s/it]
+Processing images:  82%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûÅ | 150/182 [1:39:14<21:05, 39.55s/it]
+Processing images:  83%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûÄ | 151/182 [1:39:54<20:28, 39.63s/it]
+Processing images:  84%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûÄ | 152/182 [1:40:34<19:47, 39.60s/it]
+Processing images:  84%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûì | 153/182 [1:41:13<19:07, 39.58s/it]
+Processing images:  85%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûì | 154/182 [1:41:52<18:26, 39.53s/it]
+Processing images:  85%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûî | 155/182 [1:42:32<17:47, 39.53s/it]
+Processing images:  86%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûî | 156/182 [1:43:12<17:11, 39.67s/it]
+Processing images:  86%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûï | 157/182 [1:43:52<16:30, 39.64s/it]
+Processing images:  87%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûï | 158/182 [1:44:31<15:50, 39.61s/it]
+Processing images:  87%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûï | 159/182 [1:45:11<15:10, 39.61s/it]
+Processing images:  88%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûè | 160/182 [1:45:50<14:30, 39.56s/it]
+Processing images:  88%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûè | 161/182 [1:46:30<13:50, 39.53s/it]
+Processing images:  89%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûë | 162/182 [1:47:10<13:12, 39.64s/it]
+Processing images:  90%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûë | 163/182 [1:47:49<12:32, 39.60s/it]
+Processing images:  90%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê | 164/182 [1:48:28<11:51, 39.55s/it]
+Processing images:  91%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê | 165/182 [1:49:08<11:12, 39.54s/it]
+Processing images:  91%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê | 166/182 [1:49:48<10:34, 39.68s/it]
+Processing images:  92%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûÅ| 167/182 [1:50:27<09:54, 39.62s/it]
+Processing images:  92%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûÅ| 168/182 [1:51:07<09:13, 39.56s/it]
+Processing images:  93%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûÄ| 169/182 [1:51:46<08:33, 39.52s/it]
+Processing images:  93%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûÄ| 170/182 [1:52:26<07:55, 39.66s/it]
+Processing images:  94%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûì| 171/182 [1:53:06<07:15, 39.60s/it]
+Processing images:  95%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûì| 172/182 [1:53:45<06:36, 39.61s/it]
+Processing images:  95%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûî| 173/182 [1:54:25<05:56, 39.56s/it]
+Processing images:  96%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûî| 174/182 [1:55:04<05:16, 39.54s/it]
+Processing images:  96%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûî| 175/182 [1:55:45<04:38, 39.73s/it]
+Processing images:  97%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûï| 176/182 [1:56:24<03:58, 39.70s/it]
+Processing images:  97%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûï| 177/182 [1:57:04<03:18, 39.75s/it]
+Processing images:  98%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûè| 178/182 [1:57:44<02:38, 39.74s/it]
+Processing images:  98%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûè| 179/182 [1:58:23<01:59, 39.73s/it]
+Processing images:  99%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûë| 180/182 [1:59:04<01:20, 40.03s/it]
+Processing images:  99%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûë| 181/182 [1:59:45<00:40, 40.23s/it]
+Processing images: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 182/182 [2:00:26<00:00, 40.37s/it]
+Processing images: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 182/182 [2:00:26<00:00, 39.70s/it]
+
+================================================================================
+INFERENCE COMPLETE
+================================================================================
+Total images: 182
+Successful: 182
+Failed: 0
+Success rate: 100.0%
+Predictions saved to: W:\RGB2Thermal\P4\runs\thera_matched_msrs_s42
+================================================================================
+
+---- Summary  (wall 2h 0m 36s)
+  night: 182 / 182 output/input
+  day  : 0 / 179 output/input
+  total: 182 / 361
+  night timing rows=182  mean 39.70 s/ảnh  peak VRAM 5,372 MiB
+  all   timing rows=182  mean 39.70 s/ảnh  peak VRAM 5,372 MiB
+  !! Chưa đủ ảnh -> xem lỗi trong log, rồi chạy lại đúng lệnh này để resume.
+  Log: W:\RGB2Thermal\P4\logs\checkpoint1_20261026_161146.log
+**********************
+Windows PowerShell transcript end
+End time: 20261026181223
+**********************

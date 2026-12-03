@@ -1,0 +1,36 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261026160552
+Username: DESKTOP-SHH2DHF\DuyenHung
+RunAs User: DESKTOP-SHH2DHF\DuyenHung
+Configuration Name: 
+Machine: DESKTOP-SHH2DHF (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -File W:\RGB2Thermal\P4\checkpoint1.ps1 -PreflightOnly
+Process ID: 15164
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+==== Checkpoint 1 | 2026-10-26 16:05:52 | log: W:\RGB2Thermal\P4\logs\checkpoint1_20261026_160552.log
+
+---- Preflight
+  OK  W:\RGB2Thermal\P4\TherA\weights\model.pt  (4,152.3 MB)
+  OK  W:\RGB2Thermal\P4\TherA\weights\palettes\NIGHT.pt  (4.7 MB)
+  OK  W:\RGB2Thermal\P4\TherA\weights\palettes\SUNNY.pt  (4.7 MB)
+  OK  W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe  (0.3 MB)
+  OK  W:\RGB2Thermal\P4\thera_pid_kit\run_local.ps1  (0.0 MB)
+  OK  infer_custom.py patched (PATCH_RGB2THERMAL)
+  C1\msrs\rgb_night = 182 ảnh, C1\msrs\rgb_day = 179 ảnh
+  GPU NVIDIA GeForce RTX 5060 Ti: used 1506 / 8151 MiB (free 6645 MiB), util 2%
+  Output dir: W:\RGB2Thermal\P4\runs\thera_matched_msrs_s42 (đã có 0 / 361 ảnh -> sẽ skip)
+
+Preflight OK (-PreflightOnly: dừng ở đây).
+**********************
+Windows PowerShell transcript end
+End time: 20261026160552
+**********************

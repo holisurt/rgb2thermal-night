@@ -1,0 +1,77 @@
+{
+ "select": [
+  {
+   "step": 2000,
+   "weights": "lora",
+   "pearson": 0.470724,
+   "hot_frac": 0.549462
+  },
+  {
+   "step": 4000,
+   "weights": "lora",
+   "pearson": 0.466697,
+   "hot_frac": 0.51996
+  },
+  {
+   "step": 6000,
+   "weights": "lora",
+   "pearson": 0.480856,
+   "hot_frac": 0.571481
+  },
+  {
+   "step": 8000,
+   "weights": "lora",
+   "pearson": 0.48093,
+   "hot_frac": 0.550886
+  },
+  {
+   "step": 8000,
+   "weights": "ema",
+   "pearson": 0.482114,
+   "hot_frac": 0.554934
+  }
+ ],
+ "val_loss_per_1000": [
+  {
+   "step": 1000,
+   "val_loss": 0.158654,
+   "rel_drop": 0.05519229165922273
+  },
+  {
+   "step": 2000,
+   "val_loss": 0.158005,
+   "rel_drop": 0.004090662699963335
+  },
+  {
+   "step": 3000,
+   "val_loss": 0.157711,
+   "rel_drop": 0.0018607006107402707
+  },
+  {
+   "step": 4000,
+   "val_loss": 0.157556,
+   "rel_drop": 0.0009828103302876052
+  },
+  {
+   "step": 5000,
+   "val_loss": 0.157308,
+   "rel_drop": 0.0015740435146868303
+  },
+  {
+   "step": 6000,
+   "val_loss": 0.15722,
+   "rel_drop": 0.0005594121087294018
+  },
+  {
+   "step": 7000,
+   "val_loss": 0.157189,
+   "rel_drop": 0.00019717593181531133
+  },
+  {
+   "step": 8000,
+   "val_loss": 0.157144,
+   "rel_drop": 0.00028627957427039736
+  }
+ ],
+ "converged_at": 2000
+}

@@ -1,0 +1,46 @@
+﻿
+===== 2026-11-12 00:50:03 W:\RGB2Thermal\P4\thera_pid_kit\extract_vlm_cache.py --images W:\RGB2Thermal\P4\P5\C1\train_night\rgb_all --out W:\RGB2Thermal\P4\P6\vlm_cache\train_night --prompt How would this RGB scene appear in long-wave thermal infrared spectrum at night? Nighttime thermal scene: asphalt and walls have cooled, sky is cold, people and running vehicles are the hottest objects --limit 8
+W1112 00:50:32.729000 23416 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+You are using a model of type llava to instantiate a model of type llava_llama. This is not supported for all configurations of models and can yield errors.
+F:\RGB2Thermal_P5\vlm_venv\Lib\site-packages\huggingface_hub\file_download.py:1150: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+W1112 00:50:35.592000 23416 Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+Loading frozen LLaVA from: F:\RGB2Thermal_P5\weights\llava-v1.5-7b
+  + LoRA weights from: W:\RGB2Thermal\P4\TherA\weights\TherA_VLM
+System.Management.Automation.RemoteException
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|ΓûêΓûêΓûêΓûêΓûê     | 1/2 [00:09<00:09,  9.96s/it]
+Loading checkpoint shards: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 2/2 [00:13<00:00,  6.30s/it]
+Loading checkpoint shards: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 2/2 [00:13<00:00,  6.85s/it]
+Loading LoRA adapter...
+Loading mm_projector weights...
+Γ£ô LLaVA model loaded and frozen
+[2c] 00005N.png L=627
+[2c] 00006N.png L=627
+[2c] 00007N.png L=627
+[2c] 00009N.png L=627
+[2c] 00010N.png L=627
+[2c] 00011N.png L=627
+[2c] 00013N.png L=627
+[2c] 00014N.png L=627
+{
+ "prompt": "How would this RGB scene appear in long-wave thermal infrared spectrum at night? Nighttime thermal scene: asphalt and walls have cooled, sky is cold, people and running vehicles are the hottest objects",
+ "base": "F:\\RGB2Thermal_P5\\weights\\llava-v1.5-7b",
+ "lora": "W:\\RGB2Thermal\\P4\\TherA\\weights\\TherA_VLM",
+ "quant": "4-bit NF4 double-quant, fp16 compute",
+ "skip_modules": [
+  "mm_projector",
+  "lm_head"
+ ],
+ "load_s": 27.34393309999723,
+ "peak_alloc_MiB": 5676.51953125,
+ "peak_reserved_MiB": 6096.0,
+ "L_values": [
+  627
+ ],
+ "night_palette_L": 596,
+ "cos_text_tail15_vs_NIGHT_mean": 0.2900646962225437,
+ "cos_image_tokens_vs_NIGHT_note": "NIGHT comes from an unknown reference image -> image tokens not comparable",
+ "merge_lora": false
+}
+===== exit=0 2026-11-12 00:51:05

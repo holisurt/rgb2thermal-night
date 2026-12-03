@@ -1,0 +1,45 @@
+﻿
+===== 2026-11-12 08:10:49 W:\RGB2Thermal\P4\thera_pid_kit\pack_p6.py --session P1 --gpu-log W:\RGB2Thermal\P4\P6\logs\gpu_p6_20261112_011540.csv
+figures -> W:\RGB2Thermal\P4\P6\figures
+RUNS.csv: 6 rows
+W:\RGB2Thermal\P4\handoff_P6_P1.zip 9.3 MiB, report W:\RGB2Thermal\P4\P6\SESSION_P1_REPORT.md
+===== exit=0 2026-11-12 08:10:55
+
+===== 2026-11-12 16:43:58 W:\RGB2Thermal\P4\thera_pid_kit\pack_p6.py --session P2 --gpu-log W:\RGB2Thermal\P4\P6\logs\gpu_p6_20261112_112243.csv
+figures -> W:\RGB2Thermal\P4\P6\figures
+RUNS.csv: 7 rows
+W:\RGB2Thermal\P4\handoff_P6_P2.zip 15.7 MiB, report W:\RGB2Thermal\P4\P6\SESSION_P2_REPORT.md
+===== exit=0 2026-11-12 16:44:12
+
+===== 2026-11-13 09:50:43 W:\RGB2Thermal\P4\thera_pid_kit\pack_p6.py --session P3 --gpu-log W:\RGB2Thermal\P4\P6\logs\gpu_p6_20261113_022921.csv
+figures -> W:\RGB2Thermal\P4\P6\figures
+RUNS.csv: 12 rows
+W:\RGB2Thermal\P4\handoff_P6_P3.zip 28.4 MiB, report W:\RGB2Thermal\P4\P6\SESSION_P3_REPORT.md
+===== exit=0 2026-11-13 09:51:08
+
+===== 2026-11-15 09:46:03 W:\RGB2Thermal\P4\thera_pid_kit\pack_p6.py --session P4 --gpu-log W:\RGB2Thermal\P4\P6\logs\gpu_p6_20261115_021333.csv
+RUNS.csv: 14 rows
+W:\RGB2Thermal\P4\P6\figures\forest_vs_B0_4000.svg
+W:\RGB2Thermal\P4\P6\figures\sm_val_loss.svg
+W:\RGB2Thermal\P4\P6\figures\sm_monitor_pearson.svg
+W:\RGB2Thermal\P4\P6\figures\sm_monitor_hot_frac.svg
+W:\RGB2Thermal\P4\handoff_P6_P4.zip 9.4 MiB, report W:\RGB2Thermal\P4\P6\SESSION_P4_REPORT.md
+===== exit=0 2026-11-15 09:46:45
+
+===== 2026-11-15 19:39:19 W:\RGB2Thermal\P4\thera_pid_kit\pack_p6.py --session P5 --gpu-log W:\RGB2Thermal\P4\P6\logs\gpu_p6_20261115_114615.csv --zip-tag P5a
+RUNS.csv: 16 rows
+W:\RGB2Thermal\P4\P6\figures\forest_vs_B0_4000.svg
+W:\RGB2Thermal\P4\P6\figures\sm_val_loss.svg
+W:\RGB2Thermal\P4\P6\figures\sm_monitor_pearson.svg
+W:\RGB2Thermal\P4\P6\figures\sm_monitor_hot_frac.svg
+W:\RGB2Thermal\P4\handoff_P6_P5a.zip 13.0 MiB, report W:\RGB2Thermal\P4\P6\SESSION_P5_REPORT.md
+===== exit=0 2026-11-15 19:40:15
+
+===== 2026-11-16 07:29:41 W:\RGB2Thermal\P4\thera_pid_kit\pack_p6.py --session P5b --gpu-log W:\RGB2Thermal\P4\P6\logs\gpu_p6_20261116_002616.csv --zip-tag final
+RUNS.csv: 16 rows
+W:\RGB2Thermal\P4\P6\figures\forest_vs_B0_4000.svg
+W:\RGB2Thermal\P4\P6\figures\sm_val_loss.svg
+W:\RGB2Thermal\P4\P6\figures\sm_monitor_pearson.svg
+W:\RGB2Thermal\P4\P6\figures\sm_monitor_hot_frac.svg
+W:\RGB2Thermal\P4\handoff_P6_final.zip 18.9 MiB, report W:\RGB2Thermal\P4\P6\SESSION_P5b_REPORT.md
+===== exit=0 2026-11-16 07:30:42

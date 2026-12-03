@@ -1,0 +1,2 @@
+step,weights,n,pearson,hot_frac,hot_precision,false_hot_per_img,dists,psnr,ssim,mean_int,eval_dir,pred_dir
+50,smoke,12,0.385657,0.530521,0.400371,8.583333,0.239330,21.157874,0.565110,19.343306,W:\RGB2Thermal\P4\P6\smoke\E3a\eval_val12,W:\RGB2Thermal\P4\P6\smoke\E3a\gen_val12

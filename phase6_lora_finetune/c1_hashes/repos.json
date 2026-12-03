@@ -1,0 +1,30 @@
+[
+ {
+  "label": "TherA weights",
+  "repo": "donkeymouse/TherA",
+  "local_root": "W:\\RGB2Thermal\\P4\\TherA\\weights",
+  "local_revision": "f06978ac1f99b167ecfa6d0b8a67a397fa7a6ce8",
+  "hub_revision_checked": "f06978ac1f99b167ecfa6d0b8a67a397fa7a6ce8"
+ },
+ {
+  "label": "ThermalGen L/2",
+  "repo": "xjh19972/ThermalGen-L-2",
+  "local_root": "C:\\Users\\hhadu\\.cache\\huggingface\\hub\\models--xjh19972--ThermalGen-L-2\\snapshots\\a57367b490e6dd0eacbd415cd8594b601ca259fe",
+  "local_revision": "a57367b490e6dd0eacbd415cd8594b601ca259fe",
+  "hub_revision_checked": "a57367b490e6dd0eacbd415cd8594b601ca259fe"
+ },
+ {
+  "label": "LLaVA-1.5-7B base (vlm_venv)",
+  "repo": "liuhaotian/llava-v1.5-7b",
+  "local_root": "F:\\RGB2Thermal_P5\\weights\\llava-v1.5-7b",
+  "local_revision": "4481d270cc22fd5c4d1bb5df129622006ccd9234",
+  "hub_revision_checked": "4481d270cc22fd5c4d1bb5df129622006ccd9234"
+ },
+ {
+  "label": "CLIP ViT-L/14-336 (vlm_venv)",
+  "repo": "openai/clip-vit-large-patch14-336",
+  "local_root": "C:\\Users\\hhadu\\.cache\\huggingface\\hub\\models--openai--clip-vit-large-patch14-336\\snapshots\\ce19dc912ca5cd21c8a653c79e251e808ccabcd1",
+  "local_revision": "ce19dc912ca5cd21c8a653c79e251e808ccabcd1",
+  "hub_revision_checked": "ce19dc912ca5cd21c8a653c79e251e808ccabcd1"
+ }
+]

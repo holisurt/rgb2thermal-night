@@ -1,0 +1,730 @@
+﻿2026-11-12 00:50:02 P6 queue begin | stages SMOKE,B0,E1 | until 2026-11-12T08:30 (GPU work stops by 08:24) | gpu log W:\RGB2Thermal\P4\P6\logs\gpu_p6_20261112_005002.csv | browsers: chromex19,msedgex7 | pid 15956
+2026-11-12 00:50:03 start E6 VLM extract (8 train_night images)
+2026-11-12 00:51:05 end   E6 VLM extract
+2026-11-12 00:51:05 start smoke train B0
+2026-11-12 00:55:29 WARN browser running before gen B0 mon (chromex19,msedgex7) - continuing (warn-only rule)
+2026-11-12 00:55:29 start gen B0 mon step_0050.pt -> W:\RGB2Thermal\P4\P6\smoke\B0\gen_val12
+2026-11-12 00:57:56 end   gen B0 mon: 12 img, 147 s
+2026-11-12 00:57:56 start eval B0 mon -> W:\RGB2Thermal\P4\P6\smoke\B0\eval_val12
+2026-11-12 00:58:07 end   eval B0 mon
+2026-11-12 00:58:07 end   smoke B0
+2026-11-12 00:58:07 start smoke train E1
+2026-11-12 01:02:03 WARN browser running before gen E1 mon (chromex19,msedgex7) - continuing (warn-only rule)
+2026-11-12 01:02:03 start gen E1 mon step_0050.pt -> W:\RGB2Thermal\P4\P6\smoke\E1\gen_val12
+2026-11-12 01:03:54 end   gen E1 mon: 12 img, 111 s
+2026-11-12 01:03:54 start eval E1 mon -> W:\RGB2Thermal\P4\P6\smoke\E1\eval_val12
+2026-11-12 01:04:02 end   eval E1 mon
+2026-11-12 01:04:03 end   smoke E1
+2026-11-12 01:04:03 start smoke train E2
+2026-11-12 01:09:15 WARN browser running before gen E2 mon (chromex19,msedgex7) - continuing (warn-only rule)
+2026-11-12 01:09:15 start gen E2 mon step_0050.pt -> W:\RGB2Thermal\P4\P6\smoke\E2\gen_val12
+2026-11-12 01:12:24 end   gen E2 mon: 12 img, 189 s
+2026-11-12 01:12:24 start eval E2 mon -> W:\RGB2Thermal\P4\P6\smoke\E2\eval_val12
+2026-11-12 01:12:32 end   eval E2 mon
+2026-11-12 01:12:33 end   smoke E2
+2026-11-12 01:12:33 start smoke train E3a
+2026-11-12 01:15:40 MANUAL restart of queue (lighter GPU monitor during train; CPU-contention finding) - smoke E3a interrupted, resumes
+2026-11-12 01:15:40 P6 queue begin | stages SMOKE,B0,E1 | until 2026-11-12T08:30 (GPU work stops by 08:24) | gpu log W:\RGB2Thermal\P4\P6\logs\gpu_p6_20261112_011540.csv | browsers: chromex19,msedgex7 | pid 25548
+2026-11-12 01:15:40 start smoke train E3a
+2026-11-12 01:15:50 WARN browser running before gen E3a mon (chromex19,msedgex7) - continuing (warn-only rule)
+2026-11-12 01:15:50 start gen E3a mon step_0050.pt -> W:\RGB2Thermal\P4\P6\smoke\E3a\gen_val12
+2026-11-12 01:17:37 end   gen E3a mon: 12 img, 107 s
+2026-11-12 01:17:37 start eval E3a mon -> W:\RGB2Thermal\P4\P6\smoke\E3a\eval_val12
+2026-11-12 01:17:45 end   eval E3a mon
+2026-11-12 01:17:45 end   smoke E3a
+2026-11-12 01:17:45 start smoke train E3b
+2026-11-12 01:20:54 WARN browser running before gen E3b mon (chromex19,msedgex7) - continuing (warn-only rule)
+2026-11-12 01:20:54 start gen E3b mon step_0050.pt -> W:\RGB2Thermal\P4\P6\smoke\E3b\gen_val12
+2026-11-12 01:22:41 end   gen E3b mon: 12 img, 107 s
+2026-11-12 01:22:41 start eval E3b mon -> W:\RGB2Thermal\P4\P6\smoke\E3b\eval_val12
+2026-11-12 01:22:49 end   eval E3b mon
+2026-11-12 01:22:50 end   smoke E3b
+2026-11-12 01:22:50 start smoke train E4
+2026-11-12 01:25:59 WARN browser running before gen E4 mon (chromex19,msedgex7) - continuing (warn-only rule)
+2026-11-12 01:25:59 start gen E4 mon step_0050.pt -> W:\RGB2Thermal\P4\P6\smoke\E4\gen_val12
+2026-11-12 01:27:47 end   gen E4 mon: 12 img, 108 s
+2026-11-12 01:27:47 start eval E4 mon -> W:\RGB2Thermal\P4\P6\smoke\E4\eval_val12
+2026-11-12 01:27:55 end   eval E4 mon
+2026-11-12 01:27:55 end   smoke E4
+2026-11-12 01:27:55 start smoke train E5
+2026-11-12 01:31:05 WARN browser running before gen E5 mon (chromex19,msedgex7) - continuing (warn-only rule)
+2026-11-12 01:31:05 start gen E5 mon step_0050.pt -> W:\RGB2Thermal\P4\P6\smoke\E5\gen_val12
+2026-11-12 01:32:53 end   gen E5 mon: 12 img, 108 s
+2026-11-12 01:32:53 start eval E5 mon -> W:\RGB2Thermal\P4\P6\smoke\E5\eval_val12
+2026-11-12 01:33:01 end   eval E5 mon
+2026-11-12 01:33:01 end   smoke E5
+2026-11-12 01:33:01 start smoke train E6
+2026-11-12 01:35:46 WARN browser running before gen E6 mon (chromex19,msedgex7) - continuing (warn-only rule)
+2026-11-12 01:35:46 start gen E6 mon step_0050.pt -> W:\RGB2Thermal\P4\P6\smoke\E6\gen_val12
+2026-11-12 01:37:35 end   gen E6 mon: 12 img, 109 s
+2026-11-12 01:37:35 start eval E6 mon -> W:\RGB2Thermal\P4\P6\smoke\E6\eval_val12
+2026-11-12 01:37:43 end   eval E6 mon
+2026-11-12 01:37:43 end   smoke E6
+2026-11-12 01:37:43 start smoke train E7
+2026-11-12 01:41:02 WARN browser running before gen E7 mon (chromex19,msedgex7) - continuing (warn-only rule)
+2026-11-12 01:41:02 start gen E7 mon step_0050.pt -> W:\RGB2Thermal\P4\P6\smoke\E7\gen_val12
+2026-11-12 01:43:09 end   gen E7 mon: 12 img, 126 s
+2026-11-12 01:43:09 start eval E7 mon -> W:\RGB2Thermal\P4\P6\smoke\E7\eval_val12
+2026-11-12 01:43:17 end   eval E7 mon
+2026-11-12 01:45:15 end   smoke E7
+2026-11-12 01:45:15 SMOKE gate: B0 True | E7 c True | B0:ok E1:ok E2:ok E3a:ok E3b:ok E4:ok E5:ok E6:ok E7:ok
+2026-11-12 01:45:15 === stage B0 (baseline (P5 S1 config = trainer v1 defaults), 8000 steps)
+2026-11-12 01:45:15 WARN browser running before train B0 (chromex19,msedgex7) - continuing (warn-only rule)
+2026-11-12 01:45:15 start train B0 0->1000 / 8000 ()
+2026-11-12 01:50:46 CPU job 1 (night152 re-eval 256/480) started: 1 thread, IDLE priority
+2026-11-12 01:50:56 CPU job 1 finished (exit 1)
+2026-11-12 01:51:42 CPU job 1 (re)started manually: 1 thread, IDLE priority class (watcher's start command failed)
+2026-11-12 02:13:01 end   train B0 ->1000: 1.354 s/step, torch reserved 3,148 MiB, gpu used max 4,335 MiB, loss first/last50 0.1573/0.1479
+2026-11-12 02:13:01 WARN browser running before gen B0 mon (chromex19,msedgex7) - continuing (warn-only rule)
+2026-11-12 02:13:01 start gen B0 mon step_1000.pt -> W:\RGB2Thermal\P4\P6\runs\B0\gen\monitor_1000
+2026-11-12 02:15:16 end   gen B0 mon: 12 img, 136 s
+2026-11-12 02:15:16 start eval B0 mon -> W:\RGB2Thermal\P4\P6\runs\B0\eval\monitor_1000
+2026-11-12 02:15:26 end   eval B0 mon
+2026-11-12 02:15:26 WARN browser running before train B0 (chromex18,msedgex7) - continuing (warn-only rule)
+2026-11-12 02:15:26 start train B0 1000->2000 / 8000 ()
+2026-11-12 02:44:09 end   train B0 ->2000: 1.405 s/step, torch reserved 3,148 MiB, gpu used max 4,335 MiB, loss first/last50 0.1573/0.1507
+2026-11-12 02:44:09 WARN browser running before gen B0 mon (chromex18,msedgex7) - continuing (warn-only rule)
+2026-11-12 02:44:09 start gen B0 mon step_2000.pt -> W:\RGB2Thermal\P4\P6\runs\B0\gen\monitor_2000
+2026-11-12 02:46:25 end   gen B0 mon: 12 img, 136 s
+2026-11-12 02:46:25 start eval B0 mon -> W:\RGB2Thermal\P4\P6\runs\B0\eval\monitor_2000
+2026-11-12 02:46:34 end   eval B0 mon
+2026-11-12 02:46:35 WARN browser running before gen B0 sel (chromex18,msedgex7) - continuing (warn-only rule)
+2026-11-12 02:46:35 start gen B0 sel step_2000.pt -> W:\RGB2Thermal\P4\P6\runs\B0\gen\select_2000
+2026-11-12 03:02:11 end   gen B0 sel: 30 img, 936 s
+2026-11-12 03:02:11 start eval B0 sel -> W:\RGB2Thermal\P4\P6\runs\B0\eval\select_2000
+2026-11-12 03:02:35 end   eval B0 sel
+2026-11-12 03:02:35 WARN browser running before train B0 (chromex18,msedgex7) - continuing (warn-only rule)
+2026-11-12 03:02:35 start train B0 2000->3000 / 8000 ()
+2026-11-12 03:31:13 end   train B0 ->3000: 1.424 s/step, torch reserved 3,148 MiB, gpu used max 4,335 MiB, loss first/last50 0.1573/0.1481
+2026-11-12 03:31:13 WARN browser running before gen B0 mon (chromex18,msedgex7) - continuing (warn-only rule)
+2026-11-12 03:31:13 start gen B0 mon step_3000.pt -> W:\RGB2Thermal\P4\P6\runs\B0\gen\monitor_3000
+2026-11-12 03:33:02 end   gen B0 mon: 12 img, 109 s
+2026-11-12 03:33:02 start eval B0 mon -> W:\RGB2Thermal\P4\P6\runs\B0\eval\monitor_3000
+2026-11-12 03:33:10 end   eval B0 mon
+2026-11-12 03:33:10 WARN browser running before train B0 (chromex19,msedgex7) - continuing (warn-only rule)
+2026-11-12 03:33:10 start train B0 3000->4000 / 8000 ()
+2026-11-12 03:58:27 end   train B0 ->4000: 1.391 s/step, torch reserved 3,150 MiB, gpu used max 4,337 MiB, loss first/last50 0.1573/0.1516
+2026-11-12 03:58:27 WARN browser running before gen B0 mon (chromex19,msedgex7) - continuing (warn-only rule)
+2026-11-12 03:58:27 start gen B0 mon step_4000.pt -> W:\RGB2Thermal\P4\P6\runs\B0\gen\monitor_4000
+2026-11-12 04:00:15 end   gen B0 mon: 12 img, 108 s
+2026-11-12 04:00:15 start eval B0 mon -> W:\RGB2Thermal\P4\P6\runs\B0\eval\monitor_4000
+2026-11-12 04:00:23 end   eval B0 mon
+2026-11-12 04:00:23 WARN browser running before gen B0 sel (chromex18,msedgex7) - continuing (warn-only rule)
+2026-11-12 04:00:23 start gen B0 sel step_4000.pt -> W:\RGB2Thermal\P4\P6\runs\B0\gen\select_4000
+2026-11-12 04:19:06 end   gen B0 sel: 30 img, 1,122 s
+2026-11-12 04:19:06 start eval B0 sel -> W:\RGB2Thermal\P4\P6\runs\B0\eval\select_4000
+2026-11-12 04:19:28 end   eval B0 sel
+2026-11-12 04:19:28 WARN browser running before train B0 (chromex18,msedgex7) - continuing (warn-only rule)
+2026-11-12 04:19:28 start train B0 4000->5000 / 8000 ()
+2026-11-12 04:44:53 end   train B0 ->5000: 1.373 s/step, torch reserved 3,148 MiB, gpu used max 4,337 MiB, loss first/last50 0.1573/0.1725
+2026-11-12 04:44:53 WARN browser running before gen B0 mon (chromex18,msedgex7) - continuing (warn-only rule)
+2026-11-12 04:44:53 start gen B0 mon step_5000.pt -> W:\RGB2Thermal\P4\P6\runs\B0\gen\monitor_5000
+2026-11-12 04:46:42 end   gen B0 mon: 12 img, 109 s
+2026-11-12 04:46:42 start eval B0 mon -> W:\RGB2Thermal\P4\P6\runs\B0\eval\monitor_5000
+2026-11-12 04:46:50 end   eval B0 mon
+2026-11-12 04:46:50 WARN browser running before train B0 (chromex18,msedgex7) - continuing (warn-only rule)
+2026-11-12 04:46:50 start train B0 5000->6000 / 8000 ()
+2026-11-12 05:12:08 end   train B0 ->6000: 1.360 s/step, torch reserved 3,150 MiB, gpu used max 4,337 MiB, loss first/last50 0.1573/0.1705
+2026-11-12 05:12:08 WARN browser running before gen B0 mon (chromex18,msedgex7) - continuing (warn-only rule)
+2026-11-12 05:12:08 start gen B0 mon step_6000.pt -> W:\RGB2Thermal\P4\P6\runs\B0\gen\monitor_6000
+2026-11-12 05:13:57 end   gen B0 mon: 12 img, 109 s
+2026-11-12 05:13:57 start eval B0 mon -> W:\RGB2Thermal\P4\P6\runs\B0\eval\monitor_6000
+2026-11-12 05:14:05 end   eval B0 mon
+2026-11-12 05:14:05 WARN browser running before gen B0 sel (chromex18,msedgex7) - continuing (warn-only rule)
+2026-11-12 05:14:05 start gen B0 sel step_6000.pt -> W:\RGB2Thermal\P4\P6\runs\B0\gen\select_6000
+2026-11-12 05:32:47 end   gen B0 sel: 30 img, 1,122 s
+2026-11-12 05:32:47 start eval B0 sel -> W:\RGB2Thermal\P4\P6\runs\B0\eval\select_6000
+2026-11-12 05:33:09 end   eval B0 sel
+2026-11-12 05:33:09 WARN browser running before train B0 (chromex19,msedgex7) - continuing (warn-only rule)
+2026-11-12 05:33:09 start train B0 6000->7000 / 8000 ()
+2026-11-12 05:58:27 end   train B0 ->7000: 1.350 s/step, torch reserved 3,148 MiB, gpu used max 4,337 MiB, loss first/last50 0.1573/0.1422
+2026-11-12 05:58:27 WARN browser running before gen B0 mon (chromex19,msedgex7) - continuing (warn-only rule)
+2026-11-12 05:58:27 start gen B0 mon step_7000.pt -> W:\RGB2Thermal\P4\P6\runs\B0\gen\monitor_7000
+2026-11-12 06:00:16 end   gen B0 mon: 12 img, 109 s
+2026-11-12 06:00:16 start eval B0 mon -> W:\RGB2Thermal\P4\P6\runs\B0\eval\monitor_7000
+2026-11-12 06:00:24 end   eval B0 mon
+2026-11-12 06:00:25 WARN browser running before train B0 (chromex18,msedgex7) - continuing (warn-only rule)
+2026-11-12 06:00:25 start train B0 7000->8000 / 8000 ()
+2026-11-12 06:25:41 end   train B0 ->8000: 1.343 s/step, torch reserved 3,148 MiB, gpu used max 4,337 MiB, loss first/last50 0.1573/0.1691
+2026-11-12 06:25:41 WARN browser running before gen B0 mon (chromex18,msedgex7) - continuing (warn-only rule)
+2026-11-12 06:25:41 start gen B0 mon step_8000.pt -> W:\RGB2Thermal\P4\P6\runs\B0\gen\monitor_8000
+2026-11-12 06:27:30 end   gen B0 mon: 12 img, 109 s
+2026-11-12 06:27:30 start eval B0 mon -> W:\RGB2Thermal\P4\P6\runs\B0\eval\monitor_8000
+2026-11-12 06:27:38 end   eval B0 mon
+2026-11-12 06:27:38 WARN browser running before gen B0 sel (chromex18,msedgex7) - continuing (warn-only rule)
+2026-11-12 06:27:38 start gen B0 sel step_8000.pt -> W:\RGB2Thermal\P4\P6\runs\B0\gen\select_8000
+2026-11-12 06:43:12 end   gen B0 sel: 30 img, 933 s
+2026-11-12 06:43:12 start eval B0 sel -> W:\RGB2Thermal\P4\P6\runs\B0\eval\select_8000
+2026-11-12 06:43:34 end   eval B0 sel
+2026-11-12 06:43:34 WARN browser running before gen B0 sel (chromex19,msedgex7) - continuing (warn-only rule)
+2026-11-12 06:43:34 start gen B0 sel step_8000_ema.pt -> W:\RGB2Thermal\P4\P6\runs\B0\gen\select_8000_ema
+2026-11-12 06:59:06 end   gen B0 sel: 30 img, 932 s
+2026-11-12 06:59:06 start eval B0 sel -> W:\RGB2Thermal\P4\P6\runs\B0\eval\select_8000_ema
+2026-11-12 06:59:29 end   eval B0 sel
+2026-11-12 06:59:29 B0 best = step 6000 lora (val30 pearson 0.4809, hot_frac 0.5715)
+2026-11-12 06:59:29 === stage E1 (min-SNR weighting gamma 5, 4000 steps)
+2026-11-12 06:59:29 WARN browser running before train E1 (chromex18,msedgex7) - continuing (warn-only rule)
+2026-11-12 06:59:29 start train E1 0->1000 / 4000 (--min-snr-gamma 5)
+2026-11-12 07:25:44 end   train E1 ->1000: 1.292 s/step, torch reserved 3,148 MiB, gpu used max 4,335 MiB, loss first/last50 0.1572/0.1479
+2026-11-12 07:25:44 WARN browser running before gen E1 mon (chromex18,msedgex7) - continuing (warn-only rule)
+2026-11-12 07:25:44 start gen E1 mon step_1000.pt -> W:\RGB2Thermal\P4\P6\runs\E1\gen\monitor_1000
+2026-11-12 07:27:34 end   gen E1 mon: 12 img, 110 s
+2026-11-12 07:27:34 start eval E1 mon -> W:\RGB2Thermal\P4\P6\runs\E1\eval\monitor_1000
+2026-11-12 07:27:42 end   eval E1 mon
+2026-11-12 07:27:42 WARN browser running before train E1 (chromex18,msedgex7) - continuing (warn-only rule)
+2026-11-12 07:27:42 start train E1 1000->2000 / 4000 (--min-snr-gamma 5)
+2026-11-12 07:52:57 end   train E1 ->2000: 1.292 s/step, torch reserved 3,150 MiB, gpu used max 4,337 MiB, loss first/last50 0.1572/0.1508
+2026-11-12 07:52:57 WARN browser running before gen E1 mon (chromex19,msedgex7) - continuing (warn-only rule)
+2026-11-12 07:52:57 start gen E1 mon step_2000.pt -> W:\RGB2Thermal\P4\P6\runs\E1\gen\monitor_2000
+2026-11-12 07:54:46 end   gen E1 mon: 12 img, 109 s
+2026-11-12 07:54:46 start eval E1 mon -> W:\RGB2Thermal\P4\P6\runs\E1\eval\monitor_2000
+2026-11-12 07:54:54 end   eval E1 mon
+2026-11-12 07:54:54 WARN browser running before gen E1 sel (chromex18,msedgex7) - continuing (warn-only rule)
+2026-11-12 07:54:54 start gen E1 sel step_2000.pt -> W:\RGB2Thermal\P4\P6\runs\E1\gen\select_2000
+2026-11-12 08:10:26 end   gen E1 sel: 30 img, 932 s
+2026-11-12 08:10:26 start eval E1 sel -> W:\RGB2Thermal\P4\P6\runs\E1\eval\select_2000
+2026-11-12 08:10:48 end   eval E1 sel
+2026-11-12 08:10:49 deadline: E1 stays at step 2000 (no 500-step segment fits, 791 s left)
+2026-11-12 08:10:49 stage E1 not finished (deadline)
+2026-11-12 08:10:49 start pack
+2026-11-12 08:10:55 end   pack
+2026-11-12 08:11:02 P6 queue end (ok=True)
+2026-11-12 11:22:43 P6 queue begin | session P2 | stages E1,E7,B0_N152,E2 | until 2026-11-12T17:00 (GPU work stops by 16:54) | gpu log W:\RGB2Thermal\P4\P6\logs\gpu_p6_20261112_112243.csv | browsers: chromex11,msedgex7 | pid 20848
+2026-11-12 11:22:43 === stage E1 (min-SNR weighting gamma 5, 4000 steps)
+2026-11-12 11:22:43 WARN browser running before train E1 (chromex11,msedgex7) - continuing (warn-only rule)
+2026-11-12 11:22:43 start train E1 2000->3000 / 4000 (--min-snr-gamma 5)
+2026-11-12 11:47:56 end   train E1 ->3000: 1.291 s/step, torch reserved 3,148 MiB, gpu used max 4,337 MiB, loss first/last50 0.1572/0.1482
+2026-11-12 11:47:56 WARN browser running before gen E1 mon (chromex12,msedgex7) - continuing (warn-only rule)
+2026-11-12 11:47:56 start gen E1 mon step_3000.pt -> W:\RGB2Thermal\P4\P6\runs\E1\gen\monitor_3000
+2026-11-12 11:49:52 end   gen E1 mon: 12 img, 116 s
+2026-11-12 11:49:52 start eval E1 mon -> W:\RGB2Thermal\P4\P6\runs\E1\eval\monitor_3000
+2026-11-12 11:50:01 end   eval E1 mon
+2026-11-12 11:50:01 WARN browser running before train E1 (chromex11,msedgex7) - continuing (warn-only rule)
+2026-11-12 11:50:01 start train E1 3000->4000 / 4000 (--min-snr-gamma 5)
+2026-11-12 12:15:14 end   train E1 ->4000: 1.291 s/step, torch reserved 3,148 MiB, gpu used max 4,337 MiB, loss first/last50 0.1572/0.1521
+2026-11-12 12:15:14 WARN browser running before gen E1 mon (chromex11,msedgex7) - continuing (warn-only rule)
+2026-11-12 12:15:14 start gen E1 mon step_4000.pt -> W:\RGB2Thermal\P4\P6\runs\E1\gen\monitor_4000
+2026-11-12 12:17:03 end   gen E1 mon: 12 img, 108 s
+2026-11-12 12:17:03 start eval E1 mon -> W:\RGB2Thermal\P4\P6\runs\E1\eval\monitor_4000
+2026-11-12 12:17:11 end   eval E1 mon
+2026-11-12 12:17:11 WARN browser running before gen E1 sel (chromex11,msedgex7) - continuing (warn-only rule)
+2026-11-12 12:17:11 start gen E1 sel step_4000.pt -> W:\RGB2Thermal\P4\P6\runs\E1\gen\select_4000
+2026-11-12 12:32:42 end   gen E1 sel: 30 img, 931 s
+2026-11-12 12:32:42 start eval E1 sel -> W:\RGB2Thermal\P4\P6\runs\E1\eval\select_4000
+2026-11-12 12:33:05 end   eval E1 sel
+2026-11-12 12:33:05 E1 best = step 2000 lora (val30 pearson 0.4731, hot_frac 0.5595)
+2026-11-12 12:33:05 === stage E7 (zero-terminal-SNR + v-prediction + LoRA on convs, 4000 steps)
+2026-11-12 12:33:05 WARN browser running before train E7 (chromex12,msedgex7) - continuing (warn-only rule)
+2026-11-12 12:33:05 start train E7 0->1000 / 4000 (--zt-snr --prediction-type v_prediction --lora-conv)
+2026-11-12 13:03:35 end   train E7 ->1000: 1.537 s/step, torch reserved 3,388 MiB, gpu used max 4,575 MiB, loss first/last50 1.4319/0.3517
+2026-11-12 13:03:35 WARN browser running before gen E7 mon (chromex12,msedgex7) - continuing (warn-only rule)
+2026-11-12 13:03:35 start gen E7 mon step_1000.pt -> W:\RGB2Thermal\P4\P6\runs\E7\gen\monitor_1000
+2026-11-12 13:05:42 end   gen E7 mon: 12 img, 127 s
+2026-11-12 13:05:42 start eval E7 mon -> W:\RGB2Thermal\P4\P6\runs\E7\eval\monitor_1000
+2026-11-12 13:05:50 end   eval E7 mon
+2026-11-12 13:05:50 WARN browser running before train E7 (chromex11,msedgex7) - continuing (warn-only rule)
+2026-11-12 13:05:50 start train E7 1000->2000 / 4000 (--zt-snr --prediction-type v_prediction --lora-conv)
+2026-11-12 13:35:21 end   train E7 ->2000: 1.536 s/step, torch reserved 3,316 MiB, gpu used max 4,575 MiB, loss first/last50 1.4319/0.3375
+2026-11-12 13:35:21 WARN browser running before gen E7 mon (chromex11,msedgex7) - continuing (warn-only rule)
+2026-11-12 13:35:21 start gen E7 mon step_2000.pt -> W:\RGB2Thermal\P4\P6\runs\E7\gen\monitor_2000
+2026-11-12 13:37:28 end   gen E7 mon: 12 img, 127 s
+2026-11-12 13:37:28 start eval E7 mon -> W:\RGB2Thermal\P4\P6\runs\E7\eval\monitor_2000
+2026-11-12 13:37:36 end   eval E7 mon
+2026-11-12 13:37:37 WARN browser running before train E7 (chromex11,msedgex7) - continuing (warn-only rule)
+2026-11-12 13:37:37 start train E7 2000->3000 / 4000 (--zt-snr --prediction-type v_prediction --lora-conv)
+2026-11-12 14:07:08 end   train E7 ->3000: 1.536 s/step, torch reserved 3,316 MiB, gpu used max 4,575 MiB, loss first/last50 1.4319/0.3314
+2026-11-12 14:07:08 WARN browser running before gen E7 mon (chromex11,msedgex7) - continuing (warn-only rule)
+2026-11-12 14:07:08 start gen E7 mon step_3000.pt -> W:\RGB2Thermal\P4\P6\runs\E7\gen\monitor_3000
+2026-11-12 14:09:15 end   gen E7 mon: 12 img, 127 s
+2026-11-12 14:09:15 start eval E7 mon -> W:\RGB2Thermal\P4\P6\runs\E7\eval\monitor_3000
+2026-11-12 14:09:23 end   eval E7 mon
+2026-11-12 14:09:23 WARN browser running before train E7 (chromex11,msedgex7) - continuing (warn-only rule)
+2026-11-12 14:09:23 start train E7 3000->4000 / 4000 (--zt-snr --prediction-type v_prediction --lora-conv)
+2026-11-12 14:38:49 end   train E7 ->4000: 1.535 s/step, torch reserved 3,316 MiB, gpu used max 4,575 MiB, loss first/last50 1.4319/0.3363
+2026-11-12 14:38:49 WARN browser running before gen E7 mon (chromex11,msedgex7) - continuing (warn-only rule)
+2026-11-12 14:38:49 start gen E7 mon step_4000.pt -> W:\RGB2Thermal\P4\P6\runs\E7\gen\monitor_4000
+2026-11-12 14:40:56 end   gen E7 mon: 12 img, 128 s
+2026-11-12 14:40:56 start eval E7 mon -> W:\RGB2Thermal\P4\P6\runs\E7\eval\monitor_4000
+2026-11-12 14:41:04 end   eval E7 mon
+2026-11-12 14:41:05 WARN browser running before gen E7 sel (chromex11,msedgex7) - continuing (warn-only rule)
+2026-11-12 14:41:05 start gen E7 sel step_4000.pt -> W:\RGB2Thermal\P4\P6\runs\E7\gen\select_4000
+2026-11-12 14:57:57 end   gen E7 sel: 30 img, 1,012 s
+2026-11-12 14:57:57 start eval E7 sel -> W:\RGB2Thermal\P4\P6\runs\E7\eval\select_4000
+2026-11-12 14:58:20 end   eval E7 sel
+2026-11-12 14:58:20 WARN browser running before gen E7 sel (chromex12,msedgex7) - continuing (warn-only rule)
+2026-11-12 14:58:20 start gen E7 sel step_4000.pt -> W:\RGB2Thermal\P4\P6\runs\E7\gen\select_4000_darkinit
+2026-11-12 15:15:12 end   gen E7 sel: 30 img, 1,012 s
+2026-11-12 15:15:12 start eval E7 sel -> W:\RGB2Thermal\P4\P6\runs\E7\eval\select_4000_darkinit
+2026-11-12 15:15:35 end   eval E7 sel
+2026-11-12 15:15:35 E7 best = step 4000 lora (val30 pearson 0.4538, hot_frac 0.5197)
+2026-11-12 15:15:35 === stage B0_N152 (night152 report, B0 step 6000)
+2026-11-12 15:15:35 WARN browser running before gen B0_N152 (chromex11,msedgex7) - continuing (warn-only rule)
+2026-11-12 15:15:35 start gen B0_N152 step_6000.pt -> W:\RGB2Thermal\P4\P6\n152\B0_s6000\pred
+2026-11-12 16:33:32 end   gen B0_N152: 152 img, 4,677 s
+2026-11-12 16:33:32 start eval B0_N152 full 256px -> W:\RGB2Thermal\P4\P6\n152\B0_s6000\eval_full_256
+2026-11-12 16:35:22 end   eval B0_N152 full 256px
+2026-11-12 16:35:22 start eval B0_N152 full 480px -> W:\RGB2Thermal\P4\P6\n152\B0_s6000\eval_full_480
+2026-11-12 16:39:47 end   eval B0_N152 full 480px
+2026-11-12 16:39:47 start eval B0_N152 clean 256px -> W:\RGB2Thermal\P4\P6\n152\B0_s6000\eval_clean_256
+2026-11-12 16:41:02 end   eval B0_N152 clean 256px
+2026-11-12 16:41:02 start eval B0_N152 clean 480px -> W:\RGB2Thermal\P4\P6\n152\B0_s6000\eval_clean_480
+2026-11-12 16:43:57 end   eval B0_N152 clean 480px
+2026-11-12 16:43:57 C2 objects v2 (+B0) started on CPU, IDLE, pid 10484
+2026-11-12 16:43:58 === stage E2 (DoRA, 4000 steps)
+2026-11-12 16:43:58 deadline: E2 stays at step 0 (no 500-step segment fits, 602 s left)
+2026-11-12 16:43:58 stage E2 not finished (deadline)
+2026-11-12 16:43:58 start pack
+2026-11-12 16:44:12 end   pack
+2026-11-12 16:44:18 P6 queue end (ok=True)
+2026-11-13 02:29:21 P6 queue begin | session P3 | stages I1,E6,E3a,E3b,E2 | until 2026-11-13T10:00 (GPU work stops by 09:54) | gpu log W:\RGB2Thermal\P4\P6\logs\gpu_p6_20261113_022921.csv | browsers: msedgex7 | pid 21776
+2026-11-13 02:29:21 === stage I1 (inference only: B0 s6000 + VLM night cache + dark init, val30)
+2026-11-13 02:29:22 WARN browser running before gen I1 (msedgex7) - continuing (warn-only rule)
+2026-11-13 02:29:22 start gen I1 (B0 step_6000 + VLM night cache + dark init, val30) -> W:\RGB2Thermal\P4\P6\inf\I1\pred
+2026-11-13 02:45:48 end   gen I1: 30 img, 987 s
+2026-11-13 02:45:48 start eval I1 -> W:\RGB2Thermal\P4\P6\inf\I1\eval
+2026-11-13 02:46:17 end   eval I1
+2026-11-13 02:46:17 WARN browser running before E6 VLM extract (msedgex7) - continuing (warn-only rule)
+2026-11-13 02:46:17 start E6 VLM extract (train_night, 517 images, vlm_venv 4-bit, night prompt of 2c, resumable, smoke files reused only on sha256 match)
+2026-11-13 02:50:00 end   E6 VLM extract: 223 s; new 509, reused (sha256 match) 8, overwritten (sha256 differs) 0; L 627; files 517/517
+2026-11-13 02:50:00 === stage E6 (per-image VLM cache (night prompt) instead of palette, 4000 steps)
+2026-11-13 02:50:00 WARN browser running before train E6 (msedgex7) - continuing (warn-only rule)
+2026-11-13 02:50:00 start train E6 0->1000 / 4000 (--cond-cache-dir W:\RGB2Thermal\P4\P6\vlm_cache\train_night)
+2026-11-13 03:14:26 end   train E6 ->1000: 1.214 s/step, torch reserved 3,680 MiB, gpu used max 4,867 MiB, loss first/last50 0.1568/0.1477
+2026-11-13 03:14:26 WARN browser running before gen E6 mon (msedgex7) - continuing (warn-only rule)
+2026-11-13 03:14:26 start gen E6 mon step_1000.pt -> W:\RGB2Thermal\P4\P6\runs\E6\gen\monitor_1000
+2026-11-13 03:16:12 end   gen E6 mon: 12 img, 106 s
+2026-11-13 03:16:12 start eval E6 mon -> W:\RGB2Thermal\P4\P6\runs\E6\eval\monitor_1000
+2026-11-13 03:16:22 end   eval E6 mon
+2026-11-13 03:16:22 WARN browser running before train E6 (msedgex7) - continuing (warn-only rule)
+2026-11-13 03:16:22 start train E6 1000->2000 / 4000 (--cond-cache-dir W:\RGB2Thermal\P4\P6\vlm_cache\train_night)
+2026-11-13 03:39:41 end   train E6 ->2000: 1.211 s/step, torch reserved 3,676 MiB, gpu used max 4,867 MiB, loss first/last50 0.1568/0.1505
+2026-11-13 03:39:41 WARN browser running before gen E6 mon (msedgex7) - continuing (warn-only rule)
+2026-11-13 03:39:41 start gen E6 mon step_2000.pt -> W:\RGB2Thermal\P4\P6\runs\E6\gen\monitor_2000
+2026-11-13 03:41:26 end   gen E6 mon: 12 img, 106 s
+2026-11-13 03:41:26 start eval E6 mon -> W:\RGB2Thermal\P4\P6\runs\E6\eval\monitor_2000
+2026-11-13 03:41:34 end   eval E6 mon
+2026-11-13 03:41:35 WARN browser running before train E6 (msedgex7) - continuing (warn-only rule)
+2026-11-13 03:41:35 start train E6 2000->3000 / 4000 (--cond-cache-dir W:\RGB2Thermal\P4\P6\vlm_cache\train_night)
+2026-11-13 04:05:08 end   train E6 ->3000: 1.214 s/step, torch reserved 3,676 MiB, gpu used max 4,867 MiB, loss first/last50 0.1568/0.1480
+2026-11-13 04:05:08 WARN browser running before gen E6 mon (msedgex7) - continuing (warn-only rule)
+2026-11-13 04:05:08 start gen E6 mon step_3000.pt -> W:\RGB2Thermal\P4\P6\runs\E6\gen\monitor_3000
+2026-11-13 04:06:52 end   gen E6 mon: 12 img, 105 s
+2026-11-13 04:06:52 start eval E6 mon -> W:\RGB2Thermal\P4\P6\runs\E6\eval\monitor_3000
+2026-11-13 04:07:00 end   eval E6 mon
+2026-11-13 04:07:01 WARN browser running before train E6 (msedgex7) - continuing (warn-only rule)
+2026-11-13 04:07:01 start train E6 3000->4000 / 4000 (--cond-cache-dir W:\RGB2Thermal\P4\P6\vlm_cache\train_night)
+2026-11-13 04:30:27 end   train E6 ->4000: 1.214 s/step, torch reserved 3,678 MiB, gpu used max 4,867 MiB, loss first/last50 0.1568/0.1517
+2026-11-13 04:30:27 WARN browser running before gen E6 mon (msedgex7) - continuing (warn-only rule)
+2026-11-13 04:30:27 start gen E6 mon step_4000.pt -> W:\RGB2Thermal\P4\P6\runs\E6\gen\monitor_4000
+2026-11-13 04:32:13 end   gen E6 mon: 12 img, 106 s
+2026-11-13 04:32:13 start eval E6 mon -> W:\RGB2Thermal\P4\P6\runs\E6\eval\monitor_4000
+2026-11-13 04:32:21 end   eval E6 mon
+2026-11-13 04:32:21 WARN browser running before gen E6 sel (msedgex7) - continuing (warn-only rule)
+2026-11-13 04:32:21 start gen E6 sel step_4000.pt -> W:\RGB2Thermal\P4\P6\runs\E6\gen\select_4000
+2026-11-13 04:47:54 end   gen E6 sel: 30 img, 933 s
+2026-11-13 04:47:54 start eval E6 sel -> W:\RGB2Thermal\P4\P6\runs\E6\eval\select_4000
+2026-11-13 04:48:15 end   eval E6 sel
+2026-11-13 04:48:16 E6 best = step 4000 lora (val30 pearson 0.4813, hot_frac 0.5401)
+2026-11-13 04:48:16 === stage E3a (lr 5e-5, 4000 steps)
+2026-11-13 04:48:16 WARN browser running before train E3a (msedgex7) - continuing (warn-only rule)
+2026-11-13 04:48:16 start train E3a 0->1000 / 4000 (--lr 5e-5)
+2026-11-13 05:12:55 end   train E3a ->1000: 1.206 s/step, torch reserved 3,148 MiB, gpu used max 4,335 MiB, loss first/last50 0.1579/0.1483
+2026-11-13 05:12:55 WARN browser running before gen E3a mon (msedgex7) - continuing (warn-only rule)
+2026-11-13 05:12:55 start gen E3a mon step_1000.pt -> W:\RGB2Thermal\P4\P6\runs\E3a\gen\monitor_1000
+2026-11-13 05:14:40 end   gen E3a mon: 12 img, 106 s
+2026-11-13 05:14:40 start eval E3a mon -> W:\RGB2Thermal\P4\P6\runs\E3a\eval\monitor_1000
+2026-11-13 05:14:48 end   eval E3a mon
+2026-11-13 05:14:49 WARN browser running before train E3a (msedgex7) - continuing (warn-only rule)
+2026-11-13 05:14:49 start train E3a 1000->2000 / 4000 (--lr 5e-5)
+2026-11-13 05:38:36 end   train E3a ->2000: 1.209 s/step, torch reserved 3,148 MiB, gpu used max 4,335 MiB, loss first/last50 0.1579/0.1512
+2026-11-13 05:38:36 WARN browser running before gen E3a mon (msedgex7) - continuing (warn-only rule)
+2026-11-13 05:38:36 start gen E3a mon step_2000.pt -> W:\RGB2Thermal\P4\P6\runs\E3a\gen\monitor_2000
+2026-11-13 05:40:22 end   gen E3a mon: 12 img, 106 s
+2026-11-13 05:40:22 start eval E3a mon -> W:\RGB2Thermal\P4\P6\runs\E3a\eval\monitor_2000
+2026-11-13 05:40:30 end   eval E3a mon
+2026-11-13 05:40:30 WARN browser running before train E3a (msedgex7) - continuing (warn-only rule)
+2026-11-13 05:40:30 start train E3a 2000->3000 / 4000 (--lr 5e-5)
+2026-11-13 06:04:07 end   train E3a ->3000: 1.207 s/step, torch reserved 3,148 MiB, gpu used max 4,335 MiB, loss first/last50 0.1579/0.1488
+2026-11-13 06:04:07 WARN browser running before gen E3a mon (msedgex7) - continuing (warn-only rule)
+2026-11-13 06:04:07 start gen E3a mon step_3000.pt -> W:\RGB2Thermal\P4\P6\runs\E3a\gen\monitor_3000
+2026-11-13 06:05:53 end   gen E3a mon: 12 img, 106 s
+2026-11-13 06:05:53 start eval E3a mon -> W:\RGB2Thermal\P4\P6\runs\E3a\eval\monitor_3000
+2026-11-13 06:06:01 end   eval E3a mon
+2026-11-13 06:06:01 WARN browser running before train E3a (msedgex7) - continuing (warn-only rule)
+2026-11-13 06:06:01 start train E3a 3000->4000 / 4000 (--lr 5e-5)
+2026-11-13 06:29:48 end   train E3a ->4000: 1.208 s/step, torch reserved 3,150 MiB, gpu used max 4,337 MiB, loss first/last50 0.1579/0.1525
+2026-11-13 06:29:48 WARN browser running before gen E3a mon (msedgex7) - continuing (warn-only rule)
+2026-11-13 06:29:48 start gen E3a mon step_4000.pt -> W:\RGB2Thermal\P4\P6\runs\E3a\gen\monitor_4000
+2026-11-13 06:31:34 end   gen E3a mon: 12 img, 106 s
+2026-11-13 06:31:34 start eval E3a mon -> W:\RGB2Thermal\P4\P6\runs\E3a\eval\monitor_4000
+2026-11-13 06:31:42 end   eval E3a mon
+2026-11-13 06:31:42 WARN browser running before gen E3a sel (msedgex7) - continuing (warn-only rule)
+2026-11-13 06:31:42 start gen E3a sel step_4000.pt -> W:\RGB2Thermal\P4\P6\runs\E3a\gen\select_4000
+2026-11-13 06:47:13 end   gen E3a sel: 30 img, 931 s
+2026-11-13 06:47:13 start eval E3a sel -> W:\RGB2Thermal\P4\P6\runs\E3a\eval\select_4000
+2026-11-13 06:47:35 end   eval E3a sel
+2026-11-13 06:47:35 E3a best = step 4000 lora (val30 pearson 0.4362, hot_frac 0.4975)
+2026-11-13 06:47:35 === stage E3b (lr 2e-4, 4000 steps)
+2026-11-13 06:47:35 WARN browser running before train E3b (msedgex7) - continuing (warn-only rule)
+2026-11-13 06:47:35 start train E3b 0->1000 / 4000 (--lr 2e-4)
+2026-11-13 07:12:10 end   train E3b ->1000: 1.201 s/step, torch reserved 3,148 MiB, gpu used max 4,335 MiB, loss first/last50 0.1561/0.1476
+2026-11-13 07:12:10 WARN browser running before gen E3b mon (msedgex7) - continuing (warn-only rule)
+2026-11-13 07:12:10 start gen E3b mon step_1000.pt -> W:\RGB2Thermal\P4\P6\runs\E3b\gen\monitor_1000
+2026-11-13 07:13:56 end   gen E3b mon: 12 img, 107 s
+2026-11-13 07:13:56 start eval E3b mon -> W:\RGB2Thermal\P4\P6\runs\E3b\eval\monitor_1000
+2026-11-13 07:14:05 end   eval E3b mon
+2026-11-13 07:14:05 WARN browser running before train E3b (msedgex7) - continuing (warn-only rule)
+2026-11-13 07:14:05 start train E3b 1000->2000 / 4000 (--lr 2e-4)
+2026-11-13 07:37:47 end   train E3b ->2000: 1.204 s/step, torch reserved 3,148 MiB, gpu used max 4,335 MiB, loss first/last50 0.1561/0.1503
+2026-11-13 07:37:47 WARN browser running before gen E3b mon (msedgex7) - continuing (warn-only rule)
+2026-11-13 07:37:47 start gen E3b mon step_2000.pt -> W:\RGB2Thermal\P4\P6\runs\E3b\gen\monitor_2000
+2026-11-13 07:39:32 end   gen E3b mon: 12 img, 105 s
+2026-11-13 07:39:32 start eval E3b mon -> W:\RGB2Thermal\P4\P6\runs\E3b\eval\monitor_2000
+2026-11-13 07:39:40 end   eval E3b mon
+2026-11-13 07:39:40 WARN browser running before train E3b (msedgex7) - continuing (warn-only rule)
+2026-11-13 07:39:40 start train E3b 2000->3000 / 4000 (--lr 2e-4)
+2026-11-13 08:03:22 end   train E3b ->3000: 1.205 s/step, torch reserved 3,148 MiB, gpu used max 4,335 MiB, loss first/last50 0.1561/0.1476
+2026-11-13 08:03:22 WARN browser running before gen E3b mon (msedgex7) - continuing (warn-only rule)
+2026-11-13 08:03:22 start gen E3b mon step_3000.pt -> W:\RGB2Thermal\P4\P6\runs\E3b\gen\monitor_3000
+2026-11-13 08:05:07 end   gen E3b mon: 12 img, 105 s
+2026-11-13 08:05:07 start eval E3b mon -> W:\RGB2Thermal\P4\P6\runs\E3b\eval\monitor_3000
+2026-11-13 08:05:15 end   eval E3b mon
+2026-11-13 08:05:15 WARN browser running before train E3b (msedgex7) - continuing (warn-only rule)
+2026-11-13 08:05:15 start train E3b 3000->4000 / 4000 (--lr 2e-4)
+2026-11-13 08:29:02 end   train E3b ->4000: 1.206 s/step, torch reserved 3,150 MiB, gpu used max 4,337 MiB, loss first/last50 0.1561/0.1513
+2026-11-13 08:29:02 WARN browser running before gen E3b mon (msedgex7) - continuing (warn-only rule)
+2026-11-13 08:29:03 start gen E3b mon step_4000.pt -> W:\RGB2Thermal\P4\P6\runs\E3b\gen\monitor_4000
+2026-11-13 08:30:49 end   gen E3b mon: 12 img, 106 s
+2026-11-13 08:30:49 start eval E3b mon -> W:\RGB2Thermal\P4\P6\runs\E3b\eval\monitor_4000
+2026-11-13 08:30:57 end   eval E3b mon
+2026-11-13 08:30:57 WARN browser running before gen E3b sel (msedgex7) - continuing (warn-only rule)
+2026-11-13 08:30:57 start gen E3b sel step_4000.pt -> W:\RGB2Thermal\P4\P6\runs\E3b\gen\select_4000
+2026-11-13 08:46:28 end   gen E3b sel: 30 img, 931 s
+2026-11-13 08:46:28 start eval E3b sel -> W:\RGB2Thermal\P4\P6\runs\E3b\eval\select_4000
+2026-11-13 08:46:50 end   eval E3b sel
+2026-11-13 08:46:50 E3b best = step 4000 lora (val30 pearson 0.4829, hot_frac 0.5497)
+2026-11-13 08:46:50 === stage E2 (DoRA, 4000 steps)
+2026-11-13 08:46:50 WARN browser running before train E2 (msedgex7) - continuing (warn-only rule)
+2026-11-13 08:46:50 start train E2 0->1000 / 4000 (--use-dora)
+2026-11-13 09:25:45 end   train E2 ->1000: 1.884 s/step, torch reserved 3,160 MiB, gpu used max 4,347 MiB, loss first/last50 0.1572/0.1479
+2026-11-13 09:25:45 WARN browser running before gen E2 mon (msedgex7) - continuing (warn-only rule)
+2026-11-13 09:25:45 start gen E2 mon step_1000.pt -> W:\RGB2Thermal\P4\P6\runs\E2\gen\monitor_1000
+2026-11-13 09:28:44 end   gen E2 mon: 12 img, 180 s
+2026-11-13 09:28:44 start eval E2 mon -> W:\RGB2Thermal\P4\P6\runs\E2\eval\monitor_1000
+2026-11-13 09:28:53 end   eval E2 mon
+2026-11-13 09:28:53 WARN browser running before train E2 (msedgex7) - continuing (warn-only rule)
+2026-11-13 09:28:53 start train E2 1000->1500 / 4000 (--use-dora)
+2026-11-13 09:47:36 end   train E2 ->1500: 1.883 s/step, torch reserved 3,160 MiB, gpu used max 4,347 MiB, loss first/last50 0.1572/0.1512
+2026-11-13 09:47:36 deadline: E2 stopped at checkpoint 1500
+2026-11-13 09:47:36 WARN browser running before gen E2 mon (msedgex7) - continuing (warn-only rule)
+2026-11-13 09:47:36 start gen E2 mon step_1500.pt -> W:\RGB2Thermal\P4\P6\runs\E2\gen\monitor_1500
+2026-11-13 09:50:34 end   gen E2 mon: 12 img, 179 s
+2026-11-13 09:50:34 start eval E2 mon -> W:\RGB2Thermal\P4\P6\runs\E2\eval\monitor_1500
+2026-11-13 09:50:42 end   eval E2 mon
+2026-11-13 09:50:43 stage E2 not finished (deadline)
+2026-11-13 09:50:43 start pack
+2026-11-13 09:51:08 end   pack
+2026-11-13 09:51:14 P6 queue end (ok=True)
+2026-11-15 02:13:33 P6 queue begin | session P4 | stages E2,DAY,I1_N152,E7_N152,E4 | until 2026-11-15T10:00 (GPU work stops by 09:54) | gpu log W:\RGB2Thermal\P4\P6\logs\gpu_p6_20261115_021333.csv | browsers: chromex15,msedgex7 | pid 21840
+2026-11-15 02:13:33 === stage E2 (DoRA, 4000 steps)
+2026-11-15 02:13:33 WARN browser running before train E2 (chromex15,msedgex7) - continuing (warn-only rule)
+2026-11-15 02:13:33 start train E2 1500->2000 / 4000 (--use-dora)
+2026-11-15 02:32:36 end   train E2 ->2000: 1.886 s/step, torch reserved 3,160 MiB, gpu used max 4,347 MiB, loss first/last50 0.1572/0.1507
+2026-11-15 02:32:36 WARN browser running before gen E2 mon (chromex13,msedgex7) - continuing (warn-only rule)
+2026-11-15 02:32:36 start gen E2 mon step_2000.pt -> W:\RGB2Thermal\P4\P6\runs\E2\gen\monitor_2000
+2026-11-15 02:35:37 end   gen E2 mon: 12 img, 181 s
+2026-11-15 02:35:37 start eval E2 mon -> W:\RGB2Thermal\P4\P6\runs\E2\eval\monitor_2000
+2026-11-15 02:35:46 end   eval E2 mon
+2026-11-15 02:35:46 WARN browser running before train E2 (chromex13,msedgex7) - continuing (warn-only rule)
+2026-11-15 02:35:46 start train E2 2000->3000 / 4000 (--use-dora)
+2026-11-15 03:13:07 end   train E2 ->3000: 1.886 s/step, torch reserved 3,160 MiB, gpu used max 4,347 MiB, loss first/last50 0.1572/0.1482
+2026-11-15 03:13:07 WARN browser running before gen E2 mon (chromex15,msedgex7) - continuing (warn-only rule)
+2026-11-15 03:13:07 start gen E2 mon step_3000.pt -> W:\RGB2Thermal\P4\P6\runs\E2\gen\monitor_3000
+2026-11-15 03:16:03 end   gen E2 mon: 12 img, 176 s
+2026-11-15 03:16:03 start eval E2 mon -> W:\RGB2Thermal\P4\P6\runs\E2\eval\monitor_3000
+2026-11-15 03:16:11 end   eval E2 mon
+2026-11-15 03:16:11 WARN browser running before train E2 (chromex13,msedgex7) - continuing (warn-only rule)
+2026-11-15 03:16:11 start train E2 3000->4000 / 4000 (--use-dora)
+2026-11-15 03:53:19 end   train E2 ->4000: 1.883 s/step, torch reserved 3,160 MiB, gpu used max 4,347 MiB, loss first/last50 0.1572/0.1519
+2026-11-15 03:53:19 WARN browser running before gen E2 mon (chromex15,msedgex7) - continuing (warn-only rule)
+2026-11-15 03:53:19 start gen E2 mon step_4000.pt -> W:\RGB2Thermal\P4\P6\runs\E2\gen\monitor_4000
+2026-11-15 03:56:16 end   gen E2 mon: 12 img, 176 s
+2026-11-15 03:56:16 start eval E2 mon -> W:\RGB2Thermal\P4\P6\runs\E2\eval\monitor_4000
+2026-11-15 03:56:24 end   eval E2 mon
+2026-11-15 03:56:24 WARN browser running before gen E2 sel (chromex13,msedgex7) - continuing (warn-only rule)
+2026-11-15 03:56:24 start gen E2 sel step_4000.pt -> W:\RGB2Thermal\P4\P6\runs\E2\gen\select_4000
+2026-11-15 04:14:32 end   gen E2 sel: 30 img, 1,088 s
+2026-11-15 04:14:32 start eval E2 sel -> W:\RGB2Thermal\P4\P6\runs\E2\eval\select_4000
+2026-11-15 04:14:54 end   eval E2 sel
+2026-11-15 04:14:54 E2 best = step 4000 lora (val30 pearson 0.4645, hot_frac 0.5100)
+2026-11-15 04:14:54 === stage DAY (day-data control: B0 config (lr 1e-4, r16, palette NIGHT) trained on train_day (536), 4000 steps)
+2026-11-15 04:14:54 WARN browser running before train DAY (chromex13,msedgex7) - continuing (warn-only rule)
+2026-11-15 04:14:54 start train DAY 0->1000 / 4000 (--train W:\RGB2Thermal\P4\P5\C1\train_day)
+2026-11-15 04:39:32 end   train DAY ->1000: 1.207 s/step, torch reserved 3,148 MiB, gpu used max 4,335 MiB, loss first/last50 0.1567/0.1432
+2026-11-15 04:39:32 WARN browser running before gen DAY mon (chromex13,msedgex7) - continuing (warn-only rule)
+2026-11-15 04:39:32 start gen DAY mon step_1000.pt -> W:\RGB2Thermal\P4\P6\runs\DAY\gen\monitor_1000
+2026-11-15 04:41:17 end   gen DAY mon: 12 img, 105 s
+2026-11-15 04:41:17 start eval DAY mon -> W:\RGB2Thermal\P4\P6\runs\DAY\eval\monitor_1000
+2026-11-15 04:41:25 end   eval DAY mon
+2026-11-15 04:41:25 WARN browser running before train DAY (chromex13,msedgex7) - continuing (warn-only rule)
+2026-11-15 04:41:25 start train DAY 1000->2000 / 4000 (--train W:\RGB2Thermal\P4\P5\C1\train_day)
+2026-11-15 05:05:12 end   train DAY ->2000: 1.209 s/step, torch reserved 3,148 MiB, gpu used max 4,335 MiB, loss first/last50 0.1567/0.1467
+2026-11-15 05:05:12 WARN browser running before gen DAY mon (chromex13,msedgex7) - continuing (warn-only rule)
+2026-11-15 05:05:12 start gen DAY mon step_2000.pt -> W:\RGB2Thermal\P4\P6\runs\DAY\gen\monitor_2000
+2026-11-15 05:06:57 end   gen DAY mon: 12 img, 105 s
+2026-11-15 05:06:57 start eval DAY mon -> W:\RGB2Thermal\P4\P6\runs\DAY\eval\monitor_2000
+2026-11-15 05:07:05 end   eval DAY mon
+2026-11-15 05:07:05 WARN browser running before train DAY (chromex13,msedgex7) - continuing (warn-only rule)
+2026-11-15 05:07:05 start train DAY 2000->3000 / 4000 (--train W:\RGB2Thermal\P4\P5\C1\train_day)
+2026-11-15 05:30:45 end   train DAY ->3000: 1.208 s/step, torch reserved 3,148 MiB, gpu used max 4,335 MiB, loss first/last50 0.1567/0.1426
+2026-11-15 05:30:45 WARN browser running before gen DAY mon (chromex13,msedgex7) - continuing (warn-only rule)
+2026-11-15 05:30:45 start gen DAY mon step_3000.pt -> W:\RGB2Thermal\P4\P6\runs\DAY\gen\monitor_3000
+2026-11-15 05:32:31 end   gen DAY mon: 12 img, 106 s
+2026-11-15 05:32:31 start eval DAY mon -> W:\RGB2Thermal\P4\P6\runs\DAY\eval\monitor_3000
+2026-11-15 05:32:39 end   eval DAY mon
+2026-11-15 05:32:40 WARN browser running before train DAY (chromex13,msedgex7) - continuing (warn-only rule)
+2026-11-15 05:32:40 start train DAY 3000->4000 / 4000 (--train W:\RGB2Thermal\P4\P5\C1\train_day)
+2026-11-15 05:56:23 end   train DAY ->4000: 1.208 s/step, torch reserved 3,150 MiB, gpu used max 4,337 MiB, loss first/last50 0.1567/0.1479
+2026-11-15 05:56:23 WARN browser running before gen DAY mon (chromex13,msedgex7) - continuing (warn-only rule)
+2026-11-15 05:56:23 start gen DAY mon step_4000.pt -> W:\RGB2Thermal\P4\P6\runs\DAY\gen\monitor_4000
+2026-11-15 05:58:08 end   gen DAY mon: 12 img, 105 s
+2026-11-15 05:58:08 start eval DAY mon -> W:\RGB2Thermal\P4\P6\runs\DAY\eval\monitor_4000
+2026-11-15 05:58:16 end   eval DAY mon
+2026-11-15 05:58:16 WARN browser running before gen DAY sel (chromex15,msedgex7) - continuing (warn-only rule)
+2026-11-15 05:58:16 start gen DAY sel step_4000.pt -> W:\RGB2Thermal\P4\P6\runs\DAY\gen\select_4000
+2026-11-15 06:13:48 end   gen DAY sel: 30 img, 932 s
+2026-11-15 06:13:48 start eval DAY sel -> W:\RGB2Thermal\P4\P6\runs\DAY\eval\select_4000
+2026-11-15 06:14:09 end   eval DAY sel
+2026-11-15 06:14:10 DAY best = step 4000 lora (val30 pearson 0.3200, hot_frac 0.4328)
+2026-11-15 06:14:10 === stage I1_N152 (B0 s6000 + VLM night cache per-image + dark init, night152)
+2026-11-15 06:14:10 TEST_LOG row #18 (I1_N152)
+2026-11-15 06:14:10 WARN browser running before gen I1_N152 (chromex14,msedgex7) - continuing (warn-only rule)
+2026-11-15 06:14:10 start gen I1_N152 (B0 step 6000 + cache VLM night per-image (P5\vlm_cache\night_night152) + khởi tạo tối (DDIM100, CFG 3.5/1.5)) -> W:\RGB2Thermal\P4\P6\n152\I1_s6000\pred
+2026-11-15 07:32:28 end   gen I1_N152: 152 img, 4,699 s
+2026-11-15 07:32:28 start eval I1_N152 full 256px -> W:\RGB2Thermal\P4\P6\n152\I1_s6000\eval_full_256
+2026-11-15 07:34:30 end   eval I1_N152 full 256px
+2026-11-15 07:34:30 start eval I1_N152 full 480px -> W:\RGB2Thermal\P4\P6\n152\I1_s6000\eval_full_480
+2026-11-15 07:39:09 end   eval I1_N152 full 480px
+2026-11-15 07:39:09 start eval I1_N152 clean 256px -> W:\RGB2Thermal\P4\P6\n152\I1_s6000\eval_clean_256
+2026-11-15 07:40:30 end   eval I1_N152 clean 256px
+2026-11-15 07:40:30 start eval I1_N152 clean 480px -> W:\RGB2Thermal\P4\P6\n152\I1_s6000\eval_clean_480
+2026-11-15 07:43:33 end   eval I1_N152 clean 480px
+2026-11-15 07:43:33 objects v2 + paired (I1_s6000 vs B0_s6000/TherA_VLM4b_night_darkinit/ThermalGen) started on CPU, IDLE, pid 18844
+2026-11-15 07:43:33 === stage E7_N152 (E7 step 4000, E7 inference, night152)
+2026-11-15 07:43:33 TEST_LOG row #19 (E7_N152)
+2026-11-15 07:43:33 WARN browser running before gen E7_N152 (chromex15,msedgex7) - continuing (warn-only rule)
+2026-11-15 07:43:33 start gen E7_N152 (E7 step 4000 + palette NIGHT, inference E7 (khởi tạo chuẩn, guidance rescale 0.7; DDIM100, CFG 3.5/1.5)) -> W:\RGB2Thermal\P4\P6\n152\E7_s4000\pred
+2026-11-15 09:08:25 end   gen E7_N152: 152 img, 5,092 s
+2026-11-15 09:08:25 start eval E7_N152 full 256px -> W:\RGB2Thermal\P4\P6\n152\E7_s4000\eval_full_256
+2026-11-15 09:10:26 end   eval E7_N152 full 256px
+2026-11-15 09:10:26 start eval E7_N152 full 480px -> W:\RGB2Thermal\P4\P6\n152\E7_s4000\eval_full_480
+2026-11-15 09:15:05 end   eval E7_N152 full 480px
+2026-11-15 09:15:05 start eval E7_N152 clean 256px -> W:\RGB2Thermal\P4\P6\n152\E7_s4000\eval_clean_256
+2026-11-15 09:16:26 end   eval E7_N152 clean 256px
+2026-11-15 09:16:26 start eval E7_N152 clean 480px -> W:\RGB2Thermal\P4\P6\n152\E7_s4000\eval_clean_480
+2026-11-15 09:19:29 end   eval E7_N152 clean 480px
+2026-11-15 09:19:29 objects v2 + paired (E7_s4000 vs B0_s6000/TherA_NIGHT_darkinit/ThermalGen) started on CPU, IDLE, pid 27500
+2026-11-15 09:19:29 === stage E4 (rank 32 / alpha 32, 4000 steps)
+2026-11-15 09:19:29 WARN browser running before train E4 (chromex13,msedgex7) - continuing (warn-only rule)
+2026-11-15 09:19:29 start train E4 0->1000 / 4000 (--lora-rank 32 --lora-alpha 32)
+2026-11-15 09:44:10 end   train E4 ->1000: 1.208 s/step, torch reserved 3,214 MiB, gpu used max 4,401 MiB, loss first/last50 0.1570/0.1478
+2026-11-15 09:44:10 WARN browser running before gen E4 mon (chromex13,msedgex7) - continuing (warn-only rule)
+2026-11-15 09:44:10 start gen E4 mon step_1000.pt -> W:\RGB2Thermal\P4\P6\runs\E4\gen\monitor_1000
+2026-11-15 09:45:54 end   gen E4 mon: 12 img, 104 s
+2026-11-15 09:45:54 start eval E4 mon -> W:\RGB2Thermal\P4\P6\runs\E4\eval\monitor_1000
+2026-11-15 09:46:02 end   eval E4 mon
+2026-11-15 09:46:03 deadline: E4 stays at step 1000 (no 500-step segment fits, 477 s left)
+2026-11-15 09:46:03 stage E4 not finished (deadline)
+2026-11-15 09:46:03 start pack
+2026-11-15 09:46:45 end   pack
+2026-11-15 09:46:51 P6 queue end (ok=True)
+2026-11-15 11:46:16 P6 queue begin | session P5 | stages F_N152,F_S1,F_S2,FV_N152,E4 | until 2026-11-15T20:00 (GPU work stops by 19:48) | gpu log W:\RGB2Thermal\P4\P6\logs\gpu_p6_20261115_114615.csv | browsers: none | pid 6444
+2026-11-15 11:46:16 === stage F_N152 (F_s0 = E3b lora@4000 + NIGHT + dark init, night152; D14/D15 main variant)
+2026-11-15 11:46:16 TEST_LOG row #20 (F_N152)
+2026-11-15 11:46:16 start gen F_N152 (F_s0 = E3b lora step 4000 + palette NIGHT + khởi tạo tối (DDIM100, CFG 3.5/1.5)) -> W:\RGB2Thermal\P4\P6\n152\F_s0\pred
+2026-11-15 13:04:24 end   gen F_N152: 152 img, 4,689 s
+2026-11-15 13:04:25 start eval F_N152 full 256px -> W:\RGB2Thermal\P4\P6\n152\F_s0\eval_full_256
+2026-11-15 13:06:40 end   eval F_N152 full 256px
+2026-11-15 13:06:40 start eval F_N152 full 480px -> W:\RGB2Thermal\P4\P6\n152\F_s0\eval_full_480
+2026-11-15 13:11:56 end   eval F_N152 full 480px
+2026-11-15 13:11:56 start eval F_N152 clean 256px -> W:\RGB2Thermal\P4\P6\n152\F_s0\eval_clean_256
+2026-11-15 13:13:26 end   eval F_N152 clean 256px
+2026-11-15 13:13:26 start eval F_N152 clean 480px -> W:\RGB2Thermal\P4\P6\n152\F_s0\eval_clean_480
+2026-11-15 13:16:52 end   eval F_N152 clean 480px
+2026-11-15 13:16:52 objects v2 + paired (F_s0 vs B0_s6000/ThermalGen/TherA_VLM4b_night_darkinit/TherA_NIGHT_darkinit) started on CPU, IDLE, pid 18536
+2026-11-15 13:16:53 === stage F_S1 (F seed 1 (= E3b config; data seed 1, LoRA init seed 1), 4000 steps)
+2026-11-15 13:16:53 start train F_S1 0->1000 / 4000 (--lr 2e-4 --seed 1 --init-seed 1)
+2026-11-15 13:41:26 end   train F_S1 ->1000: 1.201 s/step, torch reserved 3,148 MiB, gpu used max 4,335 MiB, loss first/last50 0.1720/0.1524
+2026-11-15 13:41:26 start gen F_S1 mon step_1000.pt -> W:\RGB2Thermal\P4\P6\runs\F_S1\gen\monitor_1000
+2026-11-15 13:43:11 end   gen F_S1 mon: 12 img, 105 s
+2026-11-15 13:43:11 start eval F_S1 mon -> W:\RGB2Thermal\P4\P6\runs\F_S1\eval\monitor_1000
+2026-11-15 13:43:19 end   eval F_S1 mon
+2026-11-15 13:43:20 start train F_S1 1000->2000 / 4000 (--lr 2e-4 --seed 1 --init-seed 1)
+2026-11-15 14:07:01 end   train F_S1 ->2000: 1.203 s/step, torch reserved 3,148 MiB, gpu used max 4,335 MiB, loss first/last50 0.1720/0.1515
+2026-11-15 14:07:01 start gen F_S1 mon step_2000.pt -> W:\RGB2Thermal\P4\P6\runs\F_S1\gen\monitor_2000
+2026-11-15 14:08:47 end   gen F_S1 mon: 12 img, 106 s
+2026-11-15 14:08:47 start eval F_S1 mon -> W:\RGB2Thermal\P4\P6\runs\F_S1\eval\monitor_2000
+2026-11-15 14:08:55 end   eval F_S1 mon
+2026-11-15 14:08:56 start train F_S1 2000->3000 / 4000 (--lr 2e-4 --seed 1 --init-seed 1)
+2026-11-15 14:32:48 end   train F_S1 ->3000: 1.208 s/step, torch reserved 3,150 MiB, gpu used max 4,337 MiB, loss first/last50 0.1720/0.1757
+2026-11-15 14:32:48 start gen F_S1 mon step_3000.pt -> W:\RGB2Thermal\P4\P6\runs\F_S1\gen\monitor_3000
+2026-11-15 14:34:33 end   gen F_S1 mon: 12 img, 105 s
+2026-11-15 14:34:33 start eval F_S1 mon -> W:\RGB2Thermal\P4\P6\runs\F_S1\eval\monitor_3000
+2026-11-15 14:34:41 end   eval F_S1 mon
+2026-11-15 14:34:41 start train F_S1 3000->4000 / 4000 (--lr 2e-4 --seed 1 --init-seed 1)
+2026-11-15 14:58:29 end   train F_S1 ->4000: 1.209 s/step, torch reserved 3,148 MiB, gpu used max 4,337 MiB, loss first/last50 0.1720/0.1610
+2026-11-15 14:58:29 start gen F_S1 mon step_4000.pt -> W:\RGB2Thermal\P4\P6\runs\F_S1\gen\monitor_4000
+2026-11-15 15:00:15 end   gen F_S1 mon: 12 img, 106 s
+2026-11-15 15:00:15 start eval F_S1 mon -> W:\RGB2Thermal\P4\P6\runs\F_S1\eval\monitor_4000
+2026-11-15 15:00:23 end   eval F_S1 mon
+2026-11-15 15:00:23 start gen F_S1 sel step_4000.pt -> W:\RGB2Thermal\P4\P6\runs\F_S1\gen\select_4000
+2026-11-15 15:15:57 end   gen F_S1 sel: 30 img, 934 s
+2026-11-15 15:15:57 start eval F_S1 sel -> W:\RGB2Thermal\P4\P6\runs\F_S1\eval\select_4000
+2026-11-15 15:16:19 end   eval F_S1 sel
+2026-11-15 15:16:19 F_S1 best = step 4000 lora (val30 pearson 0.4728, hot_frac 0.5797)
+2026-11-15 15:16:20 === stage F_S2 (F seed 2 (= E3b config; data seed 2, LoRA init seed 2), 4000 steps)
+2026-11-15 15:16:20 start train F_S2 0->1000 / 4000 (--lr 2e-4 --seed 2 --init-seed 2)
+2026-11-15 15:41:00 end   train F_S2 ->1000: 1.206 s/step, torch reserved 3,148 MiB, gpu used max 4,335 MiB, loss first/last50 0.1537/0.1458
+2026-11-15 15:41:00 start gen F_S2 mon step_1000.pt -> W:\RGB2Thermal\P4\P6\runs\F_S2\gen\monitor_1000
+2026-11-15 15:42:45 end   gen F_S2 mon: 12 img, 106 s
+2026-11-15 15:42:45 start eval F_S2 mon -> W:\RGB2Thermal\P4\P6\runs\F_S2\eval\monitor_1000
+2026-11-15 15:42:53 end   eval F_S2 mon
+2026-11-15 15:42:53 start train F_S2 1000->2000 / 4000 (--lr 2e-4 --seed 2 --init-seed 2)
+2026-11-15 16:06:36 end   train F_S2 ->2000: 1.206 s/step, torch reserved 3,148 MiB, gpu used max 4,335 MiB, loss first/last50 0.1537/0.1582
+2026-11-15 16:06:36 start gen F_S2 mon step_2000.pt -> W:\RGB2Thermal\P4\P6\runs\F_S2\gen\monitor_2000
+2026-11-15 16:08:21 end   gen F_S2 mon: 12 img, 105 s
+2026-11-15 16:08:21 start eval F_S2 mon -> W:\RGB2Thermal\P4\P6\runs\F_S2\eval\monitor_2000
+2026-11-15 16:08:29 end   eval F_S2 mon
+2026-11-15 16:08:30 start train F_S2 2000->3000 / 4000 (--lr 2e-4 --seed 2 --init-seed 2)
+2026-11-15 16:32:10 end   train F_S2 ->3000: 1.206 s/step, torch reserved 3,148 MiB, gpu used max 4,335 MiB, loss first/last50 0.1537/0.1540
+2026-11-15 16:32:10 start gen F_S2 mon step_3000.pt -> W:\RGB2Thermal\P4\P6\runs\F_S2\gen\monitor_3000
+2026-11-15 16:33:56 end   gen F_S2 mon: 12 img, 106 s
+2026-11-15 16:33:56 start eval F_S2 mon -> W:\RGB2Thermal\P4\P6\runs\F_S2\eval\monitor_3000
+2026-11-15 16:34:04 end   eval F_S2 mon
+2026-11-15 16:34:04 start train F_S2 3000->4000 / 4000 (--lr 2e-4 --seed 2 --init-seed 2)
+2026-11-15 16:57:55 end   train F_S2 ->4000: 1.208 s/step, torch reserved 3,148 MiB, gpu used max 4,335 MiB, loss first/last50 0.1537/0.1533
+2026-11-15 16:57:55 start gen F_S2 mon step_4000.pt -> W:\RGB2Thermal\P4\P6\runs\F_S2\gen\monitor_4000
+2026-11-15 16:59:40 end   gen F_S2 mon: 12 img, 105 s
+2026-11-15 16:59:40 start eval F_S2 mon -> W:\RGB2Thermal\P4\P6\runs\F_S2\eval\monitor_4000
+2026-11-15 16:59:48 end   eval F_S2 mon
+2026-11-15 16:59:48 start gen F_S2 sel step_4000.pt -> W:\RGB2Thermal\P4\P6\runs\F_S2\gen\select_4000
+2026-11-15 17:15:23 end   gen F_S2 sel: 30 img, 935 s
+2026-11-15 17:15:23 start eval F_S2 sel -> W:\RGB2Thermal\P4\P6\runs\F_S2\eval\select_4000
+2026-11-15 17:15:44 end   eval F_S2 sel
+2026-11-15 17:15:45 F_S2 best = step 4000 lora (val30 pearson 0.4746, hot_frac 0.5493)
+2026-11-15 17:15:45 === stage FV_N152 (F_s0 + VLM night cache per-image + dark init, night152; D15 secondary variant)
+2026-11-15 17:15:45 TEST_LOG row #21 (FV_N152)
+2026-11-15 17:15:45 start gen FV_N152 (F_s0 (E3b lora step 4000) + cache VLM night per-image (P5\vlm_cache\night_night152) + khởi tạo tối (DDIM100, CFG 3.5/1.5)) -> W:\RGB2Thermal\P4\P6\n152\FV_s0\pred
+2026-11-15 18:34:12 end   gen FV_N152: 152 img, 4,707 s
+2026-11-15 18:34:12 start eval FV_N152 full 256px -> W:\RGB2Thermal\P4\P6\n152\FV_s0\eval_full_256
+2026-11-15 18:36:43 end   eval FV_N152 full 256px
+2026-11-15 18:36:43 start eval FV_N152 full 480px -> W:\RGB2Thermal\P4\P6\n152\FV_s0\eval_full_480
+2026-11-15 18:42:34 end   eval FV_N152 full 480px
+2026-11-15 18:42:34 start eval FV_N152 clean 256px -> W:\RGB2Thermal\P4\P6\n152\FV_s0\eval_clean_256
+2026-11-15 18:44:15 end   eval FV_N152 clean 256px
+2026-11-15 18:44:15 start eval FV_N152 clean 480px -> W:\RGB2Thermal\P4\P6\n152\FV_s0\eval_clean_480
+2026-11-15 18:48:03 end   eval FV_N152 clean 480px
+2026-11-15 18:48:03 objects v2 + paired (FV_s0 vs F_s0/I1_s6000/ThermalGen/TherA_VLM4b_night_darkinit) started on CPU, IDLE, pid 22140
+2026-11-15 18:48:03 === stage E4 (rank 32 / alpha 32, 4000 steps)
+2026-11-15 18:48:03 start train E4 1000->2000 / 4000 (--lora-rank 32 --lora-alpha 32)
+2026-11-15 19:11:50 end   train E4 ->2000: 1.210 s/step, torch reserved 3,214 MiB, gpu used max 4,401 MiB, loss first/last50 0.1570/0.1506
+2026-11-15 19:11:50 start gen E4 mon step_2000.pt -> W:\RGB2Thermal\P4\P6\runs\E4\gen\monitor_2000
+2026-11-15 19:13:35 end   gen E4 mon: 12 img, 105 s
+2026-11-15 19:13:35 start eval E4 mon -> W:\RGB2Thermal\P4\P6\runs\E4\eval\monitor_2000
+2026-11-15 19:13:43 end   eval E4 mon
+2026-11-15 19:13:43 start train E4 2000->3000 / 4000 (--lora-rank 32 --lora-alpha 32)
+2026-11-15 19:37:25 end   train E4 ->3000: 1.208 s/step, torch reserved 3,216 MiB, gpu used max 4,403 MiB, loss first/last50 0.1570/0.1480
+2026-11-15 19:37:25 start gen E4 mon step_3000.pt -> W:\RGB2Thermal\P4\P6\runs\E4\gen\monitor_3000
+2026-11-15 19:39:10 end   gen E4 mon: 12 img, 106 s
+2026-11-15 19:39:10 start eval E4 mon -> W:\RGB2Thermal\P4\P6\runs\E4\eval\monitor_3000
+2026-11-15 19:39:18 end   eval E4 mon
+2026-11-15 19:39:19 deadline: E4 stays at step 3000 (no 500-step segment fits, 521 s left)
+2026-11-15 19:39:19 stage E4 not finished (deadline)
+2026-11-15 19:39:19 start pack
+2026-11-15 19:40:15 end   pack
+2026-11-15 19:40:21 P6 queue end (ok=True)
+2026-11-16 00:26:16 P6 queue begin | session P5b | stages E4,FS_N152,FVS_N152,FINAL | until 2026-11-16T09:00 (GPU work stops by 07:55) | gpu log W:\RGB2Thermal\P4\P6\logs\gpu_p6_20261116_002616.csv | browsers: chromex13 | pid 19024
+2026-11-16 00:26:16 === stage E4 (rank 32 / alpha 32, 4000 steps)
+2026-11-16 00:26:17 WARN browser running before train E4 (chromex13) - continuing (warn-only rule)
+2026-11-16 00:26:17 start train E4 3000->4000 / 4000 (--lora-rank 32 --lora-alpha 32)
+2026-11-16 00:51:03 end   train E4 ->4000: 1.212 s/step, torch reserved 3,216 MiB, gpu used max 4,403 MiB, loss first/last50 0.1570/0.1517
+2026-11-16 00:51:03 WARN browser running before gen E4 mon (chromex13) - continuing (warn-only rule)
+2026-11-16 00:51:03 start gen E4 mon step_4000.pt -> W:\RGB2Thermal\P4\P6\runs\E4\gen\monitor_4000
+2026-11-16 00:52:50 end   gen E4 mon: 12 img, 106 s
+2026-11-16 00:52:50 start eval E4 mon -> W:\RGB2Thermal\P4\P6\runs\E4\eval\monitor_4000
+2026-11-16 00:53:00 end   eval E4 mon
+2026-11-16 00:53:00 WARN browser running before gen E4 sel (chromex14) - continuing (warn-only rule)
+2026-11-16 00:53:00 start gen E4 sel step_4000.pt -> W:\RGB2Thermal\P4\P6\runs\E4\gen\select_4000
+2026-11-16 01:11:44 end   gen E4 sel: 30 img, 1,124 s
+2026-11-16 01:11:44 start eval E4 sel -> W:\RGB2Thermal\P4\P6\runs\E4\eval\select_4000
+2026-11-16 01:12:06 end   eval E4 sel
+2026-11-16 01:12:06 E4 best = step 4000 lora (val30 pearson 0.4757, hot_frac 0.5355)
+2026-11-16 01:12:07 === stage FS_N152 (F_s1, F_s2 lora@4000 + NIGHT + dark init, night152)
+2026-11-16 01:12:07 TEST_LOG row #23 (FS_N152)
+2026-11-16 01:12:07 WARN browser running before gen FS_N152 (chromex13) - continuing (warn-only rule)
+2026-11-16 01:12:07 start gen FS_N152 (F_s1 = F_S1 lora step 4000 + palette NIGHT + khởi tạo tối (DDIM100, CFG 3.5/1.5)) -> W:\RGB2Thermal\P4\P6\n152\F_s1\pred
+2026-11-16 02:30:29 end   gen FS_N152: 152 img, 4,702 s
+2026-11-16 02:30:29 start eval FS_N152 full 256px -> W:\RGB2Thermal\P4\P6\n152\F_s1\eval_full_256
+2026-11-16 02:33:02 end   eval FS_N152 full 256px
+2026-11-16 02:33:02 start eval FS_N152 full 480px -> W:\RGB2Thermal\P4\P6\n152\F_s1\eval_full_480
+2026-11-16 02:38:57 end   eval FS_N152 full 480px
+2026-11-16 02:38:57 start eval FS_N152 clean 256px -> W:\RGB2Thermal\P4\P6\n152\F_s1\eval_clean_256
+2026-11-16 02:40:39 end   eval FS_N152 clean 256px
+2026-11-16 02:40:39 start eval FS_N152 clean 480px -> W:\RGB2Thermal\P4\P6\n152\F_s1\eval_clean_480
+2026-11-16 02:44:30 end   eval FS_N152 clean 480px
+2026-11-16 02:44:30 objects v2 + paired (F_s1 vs B0_s6000/ThermalGen/TherA_VLM4b_night_darkinit/TherA_NIGHT_darkinit) started on CPU, IDLE, pid 15696
+2026-11-16 02:44:31 TEST_LOG row #24 (FS_N152)
+2026-11-16 02:44:31 WARN browser running before gen FS_N152 (chromex13) - continuing (warn-only rule)
+2026-11-16 02:44:31 start gen FS_N152 (F_s2 = F_S2 lora step 4000 + palette NIGHT + khởi tạo tối (DDIM100, CFG 3.5/1.5)) -> W:\RGB2Thermal\P4\P6\n152\F_s2\pred
+2026-11-16 04:02:42 end   gen FS_N152: 152 img, 4,691 s
+2026-11-16 04:02:42 start eval FS_N152 full 256px -> W:\RGB2Thermal\P4\P6\n152\F_s2\eval_full_256
+2026-11-16 04:05:14 end   eval FS_N152 full 256px
+2026-11-16 04:05:14 start eval FS_N152 full 480px -> W:\RGB2Thermal\P4\P6\n152\F_s2\eval_full_480
+2026-11-16 04:11:10 end   eval FS_N152 full 480px
+2026-11-16 04:11:10 start eval FS_N152 clean 256px -> W:\RGB2Thermal\P4\P6\n152\F_s2\eval_clean_256
+2026-11-16 04:12:52 end   eval FS_N152 clean 256px
+2026-11-16 04:12:52 start eval FS_N152 clean 480px -> W:\RGB2Thermal\P4\P6\n152\F_s2\eval_clean_480
+2026-11-16 04:16:43 end   eval FS_N152 clean 480px
+2026-11-16 04:16:43 objects v2 + paired (F_s2 vs B0_s6000/ThermalGen/TherA_VLM4b_night_darkinit/TherA_NIGHT_darkinit) started on CPU, IDLE, pid 22588
+2026-11-16 04:16:43 === stage FVS_N152 (FV_s1, FV_s2 = F_si + VLM night cache per-image + dark init, night152; D19 pre-registered)
+2026-11-16 04:16:43 TEST_LOG row #25 (FVS_N152)
+2026-11-16 04:16:43 WARN browser running before gen FVS_N152 (chromex13) - continuing (warn-only rule)
+2026-11-16 04:16:43 start gen FVS_N152 (FV_s1 = F_S1 lora step 4000 + cache VLM night per-image (P5\vlm_cache\night_night152) + khởi tạo tối (DDIM100, CFG 3.5/1.5)) -> W:\RGB2Thermal\P4\P6\n152\FV_s1\pred
+2026-11-16 05:35:04 end   gen FVS_N152: 152 img, 4,700 s
+2026-11-16 05:35:04 start eval FVS_N152 full 256px -> W:\RGB2Thermal\P4\P6\n152\FV_s1\eval_full_256
+2026-11-16 05:37:36 end   eval FVS_N152 full 256px
+2026-11-16 05:37:36 start eval FVS_N152 full 480px -> W:\RGB2Thermal\P4\P6\n152\FV_s1\eval_full_480
+2026-11-16 05:43:29 end   eval FVS_N152 full 480px
+2026-11-16 05:43:29 start eval FVS_N152 clean 256px -> W:\RGB2Thermal\P4\P6\n152\FV_s1\eval_clean_256
+2026-11-16 05:45:10 end   eval FVS_N152 clean 256px
+2026-11-16 05:45:10 start eval FVS_N152 clean 480px -> W:\RGB2Thermal\P4\P6\n152\FV_s1\eval_clean_480
+2026-11-16 05:49:02 end   eval FVS_N152 clean 480px
+2026-11-16 05:49:02 objects v2 + paired (FV_s1 vs F_s1/I1_s6000/ThermalGen/TherA_VLM4b_night_darkinit) started on CPU, IDLE, pid 28896
+2026-11-16 05:49:02 TEST_LOG row #26 (FVS_N152)
+2026-11-16 05:49:02 WARN browser running before gen FVS_N152 (chromex13) - continuing (warn-only rule)
+2026-11-16 05:49:02 start gen FVS_N152 (FV_s2 = F_S2 lora step 4000 + cache VLM night per-image (P5\vlm_cache\night_night152) + khởi tạo tối (DDIM100, CFG 3.5/1.5)) -> W:\RGB2Thermal\P4\P6\n152\FV_s2\pred
+2026-11-16 07:07:22 end   gen FVS_N152: 152 img, 4,700 s
+2026-11-16 07:07:22 start eval FVS_N152 full 256px -> W:\RGB2Thermal\P4\P6\n152\FV_s2\eval_full_256
+2026-11-16 07:09:54 end   eval FVS_N152 full 256px
+2026-11-16 07:09:54 start eval FVS_N152 full 480px -> W:\RGB2Thermal\P4\P6\n152\FV_s2\eval_full_480
+2026-11-16 07:15:48 end   eval FVS_N152 full 480px
+2026-11-16 07:15:48 start eval FVS_N152 clean 256px -> W:\RGB2Thermal\P4\P6\n152\FV_s2\eval_clean_256
+2026-11-16 07:17:29 end   eval FVS_N152 clean 256px
+2026-11-16 07:17:29 start eval FVS_N152 clean 480px -> W:\RGB2Thermal\P4\P6\n152\FV_s2\eval_clean_480
+2026-11-16 07:21:21 end   eval FVS_N152 clean 480px
+2026-11-16 07:21:21 objects v2 + paired (FV_s2 vs F_s2/I1_s6000/ThermalGen/TherA_VLM4b_night_darkinit) started on CPU, IDLE, pid 28616
+2026-11-16 07:21:21 === stage FINAL (final report; GPU stages are over)
+2026-11-16 07:21:21 TEST_LOG row #27 (FINAL)
+2026-11-16 07:21:21 start eval FINAL extra full 256px -> W:\RGB2Thermal\P4\P6\final\eval_extra_full_256
+2026-11-16 07:22:37 end   eval FINAL extra full 256px
+2026-11-16 07:22:37 start eval FINAL extra full 480px -> W:\RGB2Thermal\P4\P6\final\eval_extra_full_480
+2026-11-16 07:25:23 end   eval FINAL extra full 480px
+2026-11-16 07:25:23 start eval FINAL extra clean 256px -> W:\RGB2Thermal\P4\P6\final\eval_extra_clean_256
+2026-11-16 07:26:15 end   eval FINAL extra clean 256px
+2026-11-16 07:26:15 start eval FINAL extra clean 480px -> W:\RGB2Thermal\P4\P6\final\eval_extra_clean_480
+2026-11-16 07:28:05 end   eval FINAL extra clean 480px
+2026-11-16 07:28:05 start p6_final.py (CPU)
+2026-11-16 07:29:41 end   p6_final.py
+2026-11-16 07:29:41 start pack
+2026-11-16 07:30:42 end   pack
+2026-11-16 07:30:48 P6 queue end (ok=True)

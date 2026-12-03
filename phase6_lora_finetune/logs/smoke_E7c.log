@@ -1,0 +1,55 @@
+﻿
+===== 2026-11-12 01:43:17 W:\RGB2Thermal\P4\thera_pid_kit\thera_infer_lora.py --rgb-dir W:\RGB2Thermal\P4\P5\C1\val30_night\rgb_all --output-dir W:\RGB2Thermal\P4\P6\smoke\E7\c_val30 --lora W:\RGB2Thermal\P4\P6\smoke\E7\ckpt\step_0050.pt --reference-cache W:\RGB2Thermal\P4\TherA\weights\palettes\NIGHT.pt --seed 42 --e7 --names W:\RGB2Thermal\P4\P6\smoke\E7_c_names.txt
+W1112 01:43:21.640000 21416 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 00003N.png
+[infer] 00029N.png
+[infer] 00679N.png
+===== exit=0 2026-11-12 01:45:15

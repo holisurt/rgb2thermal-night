@@ -1,0 +1,1 @@
+{"rank": 16, "alpha": 16, "targets": ["to_q", "to_k", "to_v", "to_out.0"], "use_dora": false, "prediction_type": "epsilon", "zt_snr": false, "ema_decay": 0.999}

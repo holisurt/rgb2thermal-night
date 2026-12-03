@@ -1,0 +1,65 @@
+﻿
+===== 2026-11-12 01:31:05 W:\RGB2Thermal\P4\thera_pid_kit\thera_infer_lora.py --output-dir W:\RGB2Thermal\P4\P6\smoke\E5\gen_val12 --lora W:\RGB2Thermal\P4\P6\smoke\E5\ckpt\step_0050.pt --seed 42 --skip-existing --deadline 2026-11-12T08:24 --reference-cache W:\RGB2Thermal\P4\TherA\weights\palettes\NIGHT.pt --init-mean W:\RGB2Thermal\P4\P5\core_sanity\overfit\train_night_latent_mean.pt --rgb-dir W:\RGB2Thermal\P4\P6\val12\rgb_all --num-steps 50 --unet-fp16
+W1112 01:31:09.361000 33008 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 00003N.png
+[infer] 00708N.png
+[infer] 00759N.png
+[infer] 00839N.png
+[infer] 00913N.png
+[infer] 00966N.png
+[infer] 01042N.png
+[infer] 01093N.png
+[infer] 01172N.png
+[infer] 01248N.png
+[infer] 01299N.png
+[infer] 01375N.png
+===== exit=0 2026-11-12 01:32:53

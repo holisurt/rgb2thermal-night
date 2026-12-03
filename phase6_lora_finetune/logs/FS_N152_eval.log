@@ -1,0 +1,200 @@
+﻿
+===== 2026-11-16 02:30:29 W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py --gt W:\RGB2Thermal\P4\C1\msrs\ir_all --rgb W:\RGB2Thermal\P4\C1\msrs\rgb_all --manifest W:\RGB2Thermal\P4\C1\msrs\manifest_night152.json --size 256 --tol 2 --device cuda --out W:\RGB2Thermal\P4\P6\n152\F_s1\eval_full_256 --pred F_s1=W:\RGB2Thermal\P4\P6\n152\F_s1\pred --pred B0_s6000=W:\RGB2Thermal\P4\P6\n152\B0_s6000\pred --pair F_s1:B0_s6000 --pred I1_s6000=W:\RGB2Thermal\P4\P6\n152\I1_s6000\pred --pair F_s1:I1_s6000 --pred F_s0=W:\RGB2Thermal\P4\P6\n152\F_s0\pred --pair F_s1:F_s0 --pred ThermalGen=W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --pair F_s1:ThermalGen --pred TherA_NIGHT_darkinit=W:\RGB2Thermal\P4\P5\runs\thera_NIGHT_darkinit_night152_s42 --pair F_s1:TherA_NIGHT_darkinit --pred TherA_VLM4b_night_darkinit=W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_night152_s42 --pair F_s1:TherA_VLM4b_night_darkinit
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py:170: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  to_t = lambda x: torch.from_numpy(x).float().div(127.5).sub(1)[None, None].repeat(1, 3, 1, 1).to(a.device)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchmetrics\utilities\prints.py:43: UserWarning: Metric `Kernel Inception Distance` will save all extracted features in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+[diag2] image set n=152  (00008N .. 01372N)
+  F_s1               PSNR  23.25 SSIM 0.604 LPIPS 0.307 DISTS 0.233 mEF1 0.378 lost 0.349 KID 0.0211 | r 0.454 mEF1s 0.591 hot 0.580 leak 0.156
+  B0_s6000           PSNR  22.26 SSIM 0.603 LPIPS 0.310 DISTS 0.236 mEF1 0.378 lost 0.323 KID 0.0217 | r 0.473 mEF1s 0.584 hot 0.580 leak 0.153
+  I1_s6000           PSNR  22.63 SSIM 0.613 LPIPS 0.306 DISTS 0.229 mEF1 0.404 lost 0.298 KID 0.0166 | r 0.491 mEF1s 0.613 hot 0.599 leak 0.149
+  F_s0               PSNR  22.98 SSIM 0.601 LPIPS 0.308 DISTS 0.236 mEF1 0.373 lost 0.324 KID 0.0231 | r 0.466 mEF1s 0.594 hot 0.582 leak 0.154
+  ThermalGen         PSNR  25.80 SSIM 0.734 LPIPS 0.240 DISTS 0.195 mEF1 0.429 lost 0.415 KID 0.0107 | r 0.568 mEF1s 0.640 hot 0.585 leak 0.097
+  TherA_NIGHT_darkinit PSNR  21.38 SSIM 0.547 LPIPS 0.355 DISTS 0.258 mEF1 0.314 lost 0.252 KID 0.0480 | r 0.325 mEF1s 0.590 hot 0.447 leak 0.126
+  TherA_VLM4b_night_darkinit PSNR  23.57 SSIM 0.608 LPIPS 0.296 DISTS 0.225 mEF1 0.408 lost 0.204 KID 0.0171 | r 0.450 mEF1s 0.635 hot 0.578 leak 0.130
+  BL_RGBgray         PSNR  16.89 SSIM 0.462 LPIPS 0.459 DISTS 0.294 mEF1 0.239 lost 0.478 KID 0.0589 | r 0.103 mEF1s 0.418 hot 0.322 leak 0.353
+  BL_RGBgray_inv     PSNR   1.72 SSIM 0.089 LPIPS 0.825 DISTS 0.446 mEF1 0.239 lost 0.889 KID 0.1628 | r -0.103 mEF1s 0.418 hot 0.291 leak 0.196
+  BL_GTmean          PSNR  24.34 SSIM 0.688 LPIPS 0.617 DISTS 0.625 mEF1 0.010 lost 1.000 KID 0.6440 | r nan mEF1s 0.000 hot 0.000 leak nan
+[diag2] -> W:\RGB2Thermal\P4\P6\n152\F_s1\eval_full_256
+===== exit=0 2026-11-16 02:33:02
+
+===== 2026-11-16 02:33:02 W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py --gt W:\RGB2Thermal\P4\C1\msrs\ir_all --rgb W:\RGB2Thermal\P4\C1\msrs\rgb_all --manifest W:\RGB2Thermal\P4\C1\msrs\manifest_night152.json --size 480 --tol 4 --device cuda --out W:\RGB2Thermal\P4\P6\n152\F_s1\eval_full_480 --pred F_s1=W:\RGB2Thermal\P4\P6\n152\F_s1\pred --pred B0_s6000=W:\RGB2Thermal\P4\P6\n152\B0_s6000\pred --pair F_s1:B0_s6000 --pred I1_s6000=W:\RGB2Thermal\P4\P6\n152\I1_s6000\pred --pair F_s1:I1_s6000 --pred F_s0=W:\RGB2Thermal\P4\P6\n152\F_s0\pred --pair F_s1:F_s0 --pred ThermalGen=W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --pair F_s1:ThermalGen --pred TherA_NIGHT_darkinit=W:\RGB2Thermal\P4\P5\runs\thera_NIGHT_darkinit_night152_s42 --pair F_s1:TherA_NIGHT_darkinit --pred TherA_VLM4b_night_darkinit=W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_night152_s42 --pair F_s1:TherA_VLM4b_night_darkinit
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py:170: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  to_t = lambda x: torch.from_numpy(x).float().div(127.5).sub(1)[None, None].repeat(1, 3, 1, 1).to(a.device)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchmetrics\utilities\prints.py:43: UserWarning: Metric `Kernel Inception Distance` will save all extracted features in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+[diag2] image set n=152  (00008N .. 01372N)
+  F_s1               PSNR  23.16 SSIM 0.626 LPIPS 0.358 DISTS 0.238 mEF1 0.354 lost 0.367 KID 0.0220 | r 0.448 mEF1s 0.580 hot 0.497 leak 0.087
+  B0_s6000           PSNR  22.16 SSIM 0.621 LPIPS 0.354 DISTS 0.240 mEF1 0.357 lost 0.243 KID 0.0224 | r 0.467 mEF1s 0.572 hot 0.492 leak 0.087
+  I1_s6000           PSNR  22.52 SSIM 0.633 LPIPS 0.359 DISTS 0.234 mEF1 0.387 lost 0.276 KID 0.0178 | r 0.484 mEF1s 0.613 hot 0.500 leak 0.085
+  F_s0               PSNR  22.87 SSIM 0.621 LPIPS 0.356 DISTS 0.240 mEF1 0.351 lost 0.289 KID 0.0233 | r 0.459 mEF1s 0.587 hot 0.485 leak 0.087
+  ThermalGen         PSNR  25.72 SSIM 0.749 LPIPS 0.340 DISTS 0.215 mEF1 0.366 lost 0.585 KID 0.0190 | r 0.564 mEF1s 0.569 hot 0.507 leak 0.057
+  TherA_NIGHT_darkinit PSNR  21.24 SSIM 0.563 LPIPS 0.419 DISTS 0.261 mEF1 0.291 lost 0.191 KID 0.0475 | r 0.317 mEF1s 0.582 hot 0.391 leak 0.080
+  TherA_VLM4b_night_darkinit PSNR  23.43 SSIM 0.623 LPIPS 0.349 DISTS 0.230 mEF1 0.391 lost 0.178 KID 0.0174 | r 0.441 mEF1s 0.638 hot 0.495 leak 0.079
+  BL_RGBgray         PSNR  16.84 SSIM 0.506 LPIPS 0.505 DISTS 0.300 mEF1 0.213 lost 0.521 KID 0.0586 | r 0.101 mEF1s 0.383 hot 0.301 leak 0.204
+  BL_RGBgray_inv     PSNR   1.72 SSIM 0.103 LPIPS 0.881 DISTS 0.450 mEF1 0.213 lost 0.922 KID 0.1651 | r -0.101 mEF1s 0.383 hot 0.279 leak 0.122
+  BL_GTmean          PSNR  24.27 SSIM 0.710 LPIPS 0.606 DISTS 0.625 mEF1 0.012 lost 1.000 KID 0.6659 | r nan mEF1s 0.000 hot 0.000 leak nan
+[diag2] -> W:\RGB2Thermal\P4\P6\n152\F_s1\eval_full_480
+===== exit=0 2026-11-16 02:38:57
+
+===== 2026-11-16 02:38:57 W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py --gt W:\RGB2Thermal\P4\C1\msrs\ir_all --rgb W:\RGB2Thermal\P4\C1\msrs\rgb_all --manifest W:\RGB2Thermal\P4\C1\msrs\manifest_night152.json --size 256 --tol 2 --device cuda --out W:\RGB2Thermal\P4\P6\n152\F_s1\eval_clean_256 --pred F_s1=W:\RGB2Thermal\P4\P6\n152\F_s1\pred --pred B0_s6000=W:\RGB2Thermal\P4\P6\n152\B0_s6000\pred --pair F_s1:B0_s6000 --pred I1_s6000=W:\RGB2Thermal\P4\P6\n152\I1_s6000\pred --pair F_s1:I1_s6000 --pred F_s0=W:\RGB2Thermal\P4\P6\n152\F_s0\pred --pair F_s1:F_s0 --pred ThermalGen=W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --pair F_s1:ThermalGen --pred TherA_NIGHT_darkinit=W:\RGB2Thermal\P4\P5\runs\thera_NIGHT_darkinit_night152_s42 --pair F_s1:TherA_NIGHT_darkinit --pred TherA_VLM4b_night_darkinit=W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_night152_s42 --pair F_s1:TherA_VLM4b_night_darkinit --names-dir W:\RGB2Thermal\P4\P6\night152_clean\names
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py:170: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  to_t = lambda x: torch.from_numpy(x).float().div(127.5).sub(1)[None, None].repeat(1, 3, 1, 1).to(a.device)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchmetrics\utilities\prints.py:43: UserWarning: Metric `Kernel Inception Distance` will save all extracted features in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+[diag2] image set n=98  (00008N .. 01372N)
+  F_s1               PSNR  23.51 SSIM 0.615 LPIPS 0.303 DISTS 0.230 mEF1 0.373 lost 0.345 KID 0.0213 | r 0.465 mEF1s 0.583 hot 0.558 leak 0.161
+  B0_s6000           PSNR  22.39 SSIM 0.613 LPIPS 0.309 DISTS 0.236 mEF1 0.369 lost 0.319 KID 0.0220 | r 0.485 mEF1s 0.576 hot 0.558 leak 0.158
+  I1_s6000           PSNR  22.74 SSIM 0.619 LPIPS 0.305 DISTS 0.229 mEF1 0.402 lost 0.296 KID 0.0172 | r 0.505 mEF1s 0.608 hot 0.596 leak 0.151
+  F_s0               PSNR  23.19 SSIM 0.611 LPIPS 0.307 DISTS 0.235 mEF1 0.365 lost 0.318 KID 0.0234 | r 0.475 mEF1s 0.587 hot 0.560 leak 0.159
+  ThermalGen         PSNR  25.87 SSIM 0.728 LPIPS 0.247 DISTS 0.201 mEF1 0.394 lost 0.423 KID 0.0101 | r 0.546 mEF1s 0.621 hot 0.545 leak 0.106
+  TherA_NIGHT_darkinit PSNR  21.44 SSIM 0.555 LPIPS 0.357 DISTS 0.259 mEF1 0.305 lost 0.252 KID 0.0480 | r 0.322 mEF1s 0.579 hot 0.428 leak 0.127
+  TherA_VLM4b_night_darkinit PSNR  23.82 SSIM 0.619 LPIPS 0.293 DISTS 0.223 mEF1 0.401 lost 0.196 KID 0.0170 | r 0.466 mEF1s 0.628 hot 0.577 leak 0.132
+  BL_RGBgray         PSNR  16.82 SSIM 0.469 LPIPS 0.457 DISTS 0.292 mEF1 0.235 lost 0.472 KID 0.0609 | r 0.104 mEF1s 0.414 hot 0.302 leak 0.359
+  BL_RGBgray_inv     PSNR   1.70 SSIM 0.086 LPIPS 0.828 DISTS 0.447 mEF1 0.235 lost 0.890 KID 0.1537 | r -0.104 mEF1s 0.415 hot 0.286 leak 0.196
+  BL_GTmean          PSNR  24.57 SSIM 0.693 LPIPS 0.607 DISTS 0.622 mEF1 0.015 lost 1.000 KID 0.6329 | r nan mEF1s 0.000 hot 0.000 leak nan
+[diag2] -> W:\RGB2Thermal\P4\P6\n152\F_s1\eval_clean_256
+===== exit=0 2026-11-16 02:40:39
+
+===== 2026-11-16 02:40:39 W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py --gt W:\RGB2Thermal\P4\C1\msrs\ir_all --rgb W:\RGB2Thermal\P4\C1\msrs\rgb_all --manifest W:\RGB2Thermal\P4\C1\msrs\manifest_night152.json --size 480 --tol 4 --device cuda --out W:\RGB2Thermal\P4\P6\n152\F_s1\eval_clean_480 --pred F_s1=W:\RGB2Thermal\P4\P6\n152\F_s1\pred --pred B0_s6000=W:\RGB2Thermal\P4\P6\n152\B0_s6000\pred --pair F_s1:B0_s6000 --pred I1_s6000=W:\RGB2Thermal\P4\P6\n152\I1_s6000\pred --pair F_s1:I1_s6000 --pred F_s0=W:\RGB2Thermal\P4\P6\n152\F_s0\pred --pair F_s1:F_s0 --pred ThermalGen=W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --pair F_s1:ThermalGen --pred TherA_NIGHT_darkinit=W:\RGB2Thermal\P4\P5\runs\thera_NIGHT_darkinit_night152_s42 --pair F_s1:TherA_NIGHT_darkinit --pred TherA_VLM4b_night_darkinit=W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_night152_s42 --pair F_s1:TherA_VLM4b_night_darkinit --names-dir W:\RGB2Thermal\P4\P6\night152_clean\names
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py:170: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  to_t = lambda x: torch.from_numpy(x).float().div(127.5).sub(1)[None, None].repeat(1, 3, 1, 1).to(a.device)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchmetrics\utilities\prints.py:43: UserWarning: Metric `Kernel Inception Distance` will save all extracted features in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+[diag2] image set n=98  (00008N .. 01372N)
+  F_s1               PSNR  23.42 SSIM 0.638 LPIPS 0.351 DISTS 0.235 mEF1 0.351 lost 0.358 KID 0.0220 | r 0.459 mEF1s 0.577 hot 0.491 leak 0.089
+  B0_s6000           PSNR  22.29 SSIM 0.632 LPIPS 0.351 DISTS 0.240 mEF1 0.349 lost 0.248 KID 0.0226 | r 0.478 mEF1s 0.568 hot 0.472 leak 0.090
+  I1_s6000           PSNR  22.64 SSIM 0.640 LPIPS 0.356 DISTS 0.233 mEF1 0.386 lost 0.274 KID 0.0179 | r 0.498 mEF1s 0.611 hot 0.488 leak 0.086
+  F_s0               PSNR  23.09 SSIM 0.631 LPIPS 0.351 DISTS 0.238 mEF1 0.344 lost 0.288 KID 0.0237 | r 0.468 mEF1s 0.585 hot 0.472 leak 0.091
+  ThermalGen         PSNR  25.79 SSIM 0.747 LPIPS 0.342 DISTS 0.220 mEF1 0.333 lost 0.589 KID 0.0182 | r 0.542 mEF1s 0.560 hot 0.465 leak 0.062
+  TherA_NIGHT_darkinit PSNR  21.31 SSIM 0.574 LPIPS 0.419 DISTS 0.262 mEF1 0.283 lost 0.201 KID 0.0468 | r 0.315 mEF1s 0.572 hot 0.380 leak 0.082
+  TherA_VLM4b_night_darkinit PSNR  23.68 SSIM 0.636 LPIPS 0.343 DISTS 0.228 mEF1 0.387 lost 0.177 KID 0.0172 | r 0.457 mEF1s 0.634 hot 0.501 leak 0.081
+  BL_RGBgray         PSNR  16.77 SSIM 0.515 LPIPS 0.498 DISTS 0.297 mEF1 0.211 lost 0.513 KID 0.0615 | r 0.103 mEF1s 0.384 hot 0.281 leak 0.203
+  BL_RGBgray_inv     PSNR   1.69 SSIM 0.100 LPIPS 0.883 DISTS 0.451 mEF1 0.212 lost 0.922 KID 0.1543 | r -0.103 mEF1s 0.384 hot 0.283 leak 0.123
+  BL_GTmean          PSNR  24.50 SSIM 0.716 LPIPS 0.594 DISTS 0.623 mEF1 0.018 lost 1.000 KID 0.6538 | r nan mEF1s 0.000 hot 0.000 leak nan
+[diag2] -> W:\RGB2Thermal\P4\P6\n152\F_s1\eval_clean_480
+===== exit=0 2026-11-16 02:44:30
+
+===== 2026-11-16 04:02:42 W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py --gt W:\RGB2Thermal\P4\C1\msrs\ir_all --rgb W:\RGB2Thermal\P4\C1\msrs\rgb_all --manifest W:\RGB2Thermal\P4\C1\msrs\manifest_night152.json --size 256 --tol 2 --device cuda --out W:\RGB2Thermal\P4\P6\n152\F_s2\eval_full_256 --pred F_s2=W:\RGB2Thermal\P4\P6\n152\F_s2\pred --pred B0_s6000=W:\RGB2Thermal\P4\P6\n152\B0_s6000\pred --pair F_s2:B0_s6000 --pred I1_s6000=W:\RGB2Thermal\P4\P6\n152\I1_s6000\pred --pair F_s2:I1_s6000 --pred F_s0=W:\RGB2Thermal\P4\P6\n152\F_s0\pred --pair F_s2:F_s0 --pred ThermalGen=W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --pair F_s2:ThermalGen --pred TherA_NIGHT_darkinit=W:\RGB2Thermal\P4\P5\runs\thera_NIGHT_darkinit_night152_s42 --pair F_s2:TherA_NIGHT_darkinit --pred TherA_VLM4b_night_darkinit=W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_night152_s42 --pair F_s2:TherA_VLM4b_night_darkinit
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py:170: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  to_t = lambda x: torch.from_numpy(x).float().div(127.5).sub(1)[None, None].repeat(1, 3, 1, 1).to(a.device)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchmetrics\utilities\prints.py:43: UserWarning: Metric `Kernel Inception Distance` will save all extracted features in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+[diag2] image set n=152  (00008N .. 01372N)
+  F_s2               PSNR  23.04 SSIM 0.604 LPIPS 0.302 DISTS 0.231 mEF1 0.383 lost 0.334 KID 0.0188 | r 0.463 mEF1s 0.591 hot 0.577 leak 0.151
+  B0_s6000           PSNR  22.26 SSIM 0.603 LPIPS 0.310 DISTS 0.236 mEF1 0.378 lost 0.323 KID 0.0217 | r 0.473 mEF1s 0.584 hot 0.580 leak 0.153
+  I1_s6000           PSNR  22.63 SSIM 0.613 LPIPS 0.306 DISTS 0.229 mEF1 0.404 lost 0.298 KID 0.0166 | r 0.491 mEF1s 0.613 hot 0.599 leak 0.149
+  F_s0               PSNR  22.98 SSIM 0.601 LPIPS 0.308 DISTS 0.236 mEF1 0.373 lost 0.324 KID 0.0231 | r 0.466 mEF1s 0.594 hot 0.582 leak 0.154
+  ThermalGen         PSNR  25.80 SSIM 0.734 LPIPS 0.240 DISTS 0.195 mEF1 0.429 lost 0.415 KID 0.0107 | r 0.568 mEF1s 0.640 hot 0.585 leak 0.097
+  TherA_NIGHT_darkinit PSNR  21.38 SSIM 0.547 LPIPS 0.355 DISTS 0.258 mEF1 0.314 lost 0.252 KID 0.0480 | r 0.325 mEF1s 0.590 hot 0.447 leak 0.126
+  TherA_VLM4b_night_darkinit PSNR  23.57 SSIM 0.608 LPIPS 0.296 DISTS 0.225 mEF1 0.408 lost 0.204 KID 0.0171 | r 0.450 mEF1s 0.635 hot 0.578 leak 0.130
+  BL_RGBgray         PSNR  16.89 SSIM 0.462 LPIPS 0.459 DISTS 0.294 mEF1 0.239 lost 0.478 KID 0.0589 | r 0.103 mEF1s 0.418 hot 0.322 leak 0.353
+  BL_RGBgray_inv     PSNR   1.72 SSIM 0.089 LPIPS 0.825 DISTS 0.446 mEF1 0.239 lost 0.889 KID 0.1628 | r -0.103 mEF1s 0.418 hot 0.291 leak 0.196
+  BL_GTmean          PSNR  24.34 SSIM 0.688 LPIPS 0.617 DISTS 0.625 mEF1 0.010 lost 1.000 KID 0.6440 | r nan mEF1s 0.000 hot 0.000 leak nan
+[diag2] -> W:\RGB2Thermal\P4\P6\n152\F_s2\eval_full_256
+===== exit=0 2026-11-16 04:05:14
+
+===== 2026-11-16 04:05:14 W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py --gt W:\RGB2Thermal\P4\C1\msrs\ir_all --rgb W:\RGB2Thermal\P4\C1\msrs\rgb_all --manifest W:\RGB2Thermal\P4\C1\msrs\manifest_night152.json --size 480 --tol 4 --device cuda --out W:\RGB2Thermal\P4\P6\n152\F_s2\eval_full_480 --pred F_s2=W:\RGB2Thermal\P4\P6\n152\F_s2\pred --pred B0_s6000=W:\RGB2Thermal\P4\P6\n152\B0_s6000\pred --pair F_s2:B0_s6000 --pred I1_s6000=W:\RGB2Thermal\P4\P6\n152\I1_s6000\pred --pair F_s2:I1_s6000 --pred F_s0=W:\RGB2Thermal\P4\P6\n152\F_s0\pred --pair F_s2:F_s0 --pred ThermalGen=W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --pair F_s2:ThermalGen --pred TherA_NIGHT_darkinit=W:\RGB2Thermal\P4\P5\runs\thera_NIGHT_darkinit_night152_s42 --pair F_s2:TherA_NIGHT_darkinit --pred TherA_VLM4b_night_darkinit=W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_night152_s42 --pair F_s2:TherA_VLM4b_night_darkinit
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py:170: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  to_t = lambda x: torch.from_numpy(x).float().div(127.5).sub(1)[None, None].repeat(1, 3, 1, 1).to(a.device)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchmetrics\utilities\prints.py:43: UserWarning: Metric `Kernel Inception Distance` will save all extracted features in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+[diag2] image set n=152  (00008N .. 01372N)
+  F_s2               PSNR  22.94 SSIM 0.624 LPIPS 0.351 DISTS 0.236 mEF1 0.359 lost 0.313 KID 0.0193 | r 0.457 mEF1s 0.575 hot 0.482 leak 0.087
+  B0_s6000           PSNR  22.16 SSIM 0.621 LPIPS 0.354 DISTS 0.240 mEF1 0.357 lost 0.243 KID 0.0224 | r 0.467 mEF1s 0.572 hot 0.492 leak 0.087
+  I1_s6000           PSNR  22.52 SSIM 0.633 LPIPS 0.359 DISTS 0.234 mEF1 0.387 lost 0.276 KID 0.0178 | r 0.484 mEF1s 0.613 hot 0.500 leak 0.085
+  F_s0               PSNR  22.87 SSIM 0.621 LPIPS 0.356 DISTS 0.240 mEF1 0.351 lost 0.289 KID 0.0233 | r 0.459 mEF1s 0.587 hot 0.485 leak 0.087
+  ThermalGen         PSNR  25.72 SSIM 0.749 LPIPS 0.340 DISTS 0.215 mEF1 0.366 lost 0.585 KID 0.0190 | r 0.564 mEF1s 0.569 hot 0.507 leak 0.057
+  TherA_NIGHT_darkinit PSNR  21.24 SSIM 0.563 LPIPS 0.419 DISTS 0.261 mEF1 0.291 lost 0.191 KID 0.0475 | r 0.317 mEF1s 0.582 hot 0.391 leak 0.080
+  TherA_VLM4b_night_darkinit PSNR  23.43 SSIM 0.623 LPIPS 0.349 DISTS 0.230 mEF1 0.391 lost 0.178 KID 0.0174 | r 0.441 mEF1s 0.638 hot 0.495 leak 0.079
+  BL_RGBgray         PSNR  16.84 SSIM 0.506 LPIPS 0.505 DISTS 0.300 mEF1 0.213 lost 0.521 KID 0.0586 | r 0.101 mEF1s 0.383 hot 0.301 leak 0.204
+  BL_RGBgray_inv     PSNR   1.72 SSIM 0.103 LPIPS 0.881 DISTS 0.450 mEF1 0.213 lost 0.922 KID 0.1651 | r -0.101 mEF1s 0.383 hot 0.279 leak 0.122
+  BL_GTmean          PSNR  24.27 SSIM 0.710 LPIPS 0.606 DISTS 0.625 mEF1 0.012 lost 1.000 KID 0.6659 | r nan mEF1s 0.000 hot 0.000 leak nan
+[diag2] -> W:\RGB2Thermal\P4\P6\n152\F_s2\eval_full_480
+===== exit=0 2026-11-16 04:11:10
+
+===== 2026-11-16 04:11:10 W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py --gt W:\RGB2Thermal\P4\C1\msrs\ir_all --rgb W:\RGB2Thermal\P4\C1\msrs\rgb_all --manifest W:\RGB2Thermal\P4\C1\msrs\manifest_night152.json --size 256 --tol 2 --device cuda --out W:\RGB2Thermal\P4\P6\n152\F_s2\eval_clean_256 --pred F_s2=W:\RGB2Thermal\P4\P6\n152\F_s2\pred --pred B0_s6000=W:\RGB2Thermal\P4\P6\n152\B0_s6000\pred --pair F_s2:B0_s6000 --pred I1_s6000=W:\RGB2Thermal\P4\P6\n152\I1_s6000\pred --pair F_s2:I1_s6000 --pred F_s0=W:\RGB2Thermal\P4\P6\n152\F_s0\pred --pair F_s2:F_s0 --pred ThermalGen=W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --pair F_s2:ThermalGen --pred TherA_NIGHT_darkinit=W:\RGB2Thermal\P4\P5\runs\thera_NIGHT_darkinit_night152_s42 --pair F_s2:TherA_NIGHT_darkinit --pred TherA_VLM4b_night_darkinit=W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_night152_s42 --pair F_s2:TherA_VLM4b_night_darkinit --names-dir W:\RGB2Thermal\P4\P6\night152_clean\names
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py:170: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  to_t = lambda x: torch.from_numpy(x).float().div(127.5).sub(1)[None, None].repeat(1, 3, 1, 1).to(a.device)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchmetrics\utilities\prints.py:43: UserWarning: Metric `Kernel Inception Distance` will save all extracted features in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+[diag2] image set n=98  (00008N .. 01372N)
+  F_s2               PSNR  23.29 SSIM 0.616 LPIPS 0.298 DISTS 0.229 mEF1 0.377 lost 0.329 KID 0.0181 | r 0.473 mEF1s 0.582 hot 0.559 leak 0.154
+  B0_s6000           PSNR  22.39 SSIM 0.613 LPIPS 0.309 DISTS 0.236 mEF1 0.369 lost 0.319 KID 0.0220 | r 0.485 mEF1s 0.576 hot 0.558 leak 0.158
+  I1_s6000           PSNR  22.74 SSIM 0.619 LPIPS 0.305 DISTS 0.229 mEF1 0.402 lost 0.296 KID 0.0172 | r 0.505 mEF1s 0.608 hot 0.596 leak 0.151
+  F_s0               PSNR  23.19 SSIM 0.611 LPIPS 0.307 DISTS 0.235 mEF1 0.365 lost 0.318 KID 0.0234 | r 0.475 mEF1s 0.587 hot 0.560 leak 0.159
+  ThermalGen         PSNR  25.87 SSIM 0.728 LPIPS 0.247 DISTS 0.201 mEF1 0.394 lost 0.423 KID 0.0101 | r 0.546 mEF1s 0.621 hot 0.545 leak 0.106
+  TherA_NIGHT_darkinit PSNR  21.44 SSIM 0.555 LPIPS 0.357 DISTS 0.259 mEF1 0.305 lost 0.252 KID 0.0480 | r 0.322 mEF1s 0.579 hot 0.428 leak 0.127
+  TherA_VLM4b_night_darkinit PSNR  23.82 SSIM 0.619 LPIPS 0.293 DISTS 0.223 mEF1 0.401 lost 0.196 KID 0.0170 | r 0.466 mEF1s 0.628 hot 0.577 leak 0.132
+  BL_RGBgray         PSNR  16.82 SSIM 0.469 LPIPS 0.457 DISTS 0.292 mEF1 0.235 lost 0.472 KID 0.0609 | r 0.104 mEF1s 0.414 hot 0.302 leak 0.359
+  BL_RGBgray_inv     PSNR   1.70 SSIM 0.086 LPIPS 0.828 DISTS 0.447 mEF1 0.235 lost 0.890 KID 0.1537 | r -0.104 mEF1s 0.415 hot 0.286 leak 0.196
+  BL_GTmean          PSNR  24.57 SSIM 0.693 LPIPS 0.607 DISTS 0.622 mEF1 0.015 lost 1.000 KID 0.6329 | r nan mEF1s 0.000 hot 0.000 leak nan
+[diag2] -> W:\RGB2Thermal\P4\P6\n152\F_s2\eval_clean_256
+===== exit=0 2026-11-16 04:12:52
+
+===== 2026-11-16 04:12:52 W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py --gt W:\RGB2Thermal\P4\C1\msrs\ir_all --rgb W:\RGB2Thermal\P4\C1\msrs\rgb_all --manifest W:\RGB2Thermal\P4\C1\msrs\manifest_night152.json --size 480 --tol 4 --device cuda --out W:\RGB2Thermal\P4\P6\n152\F_s2\eval_clean_480 --pred F_s2=W:\RGB2Thermal\P4\P6\n152\F_s2\pred --pred B0_s6000=W:\RGB2Thermal\P4\P6\n152\B0_s6000\pred --pair F_s2:B0_s6000 --pred I1_s6000=W:\RGB2Thermal\P4\P6\n152\I1_s6000\pred --pair F_s2:I1_s6000 --pred F_s0=W:\RGB2Thermal\P4\P6\n152\F_s0\pred --pair F_s2:F_s0 --pred ThermalGen=W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --pair F_s2:ThermalGen --pred TherA_NIGHT_darkinit=W:\RGB2Thermal\P4\P5\runs\thera_NIGHT_darkinit_night152_s42 --pair F_s2:TherA_NIGHT_darkinit --pred TherA_VLM4b_night_darkinit=W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_night152_s42 --pair F_s2:TherA_VLM4b_night_darkinit --names-dir W:\RGB2Thermal\P4\P6\night152_clean\names
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py:170: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  to_t = lambda x: torch.from_numpy(x).float().div(127.5).sub(1)[None, None].repeat(1, 3, 1, 1).to(a.device)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchmetrics\utilities\prints.py:43: UserWarning: Metric `Kernel Inception Distance` will save all extracted features in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+[diag2] image set n=98  (00008N .. 01372N)
+  F_s2               PSNR  23.19 SSIM 0.636 LPIPS 0.345 DISTS 0.234 mEF1 0.353 lost 0.315 KID 0.0185 | r 0.467 mEF1s 0.569 hot 0.472 leak 0.088
+  B0_s6000           PSNR  22.29 SSIM 0.632 LPIPS 0.351 DISTS 0.240 mEF1 0.349 lost 0.248 KID 0.0226 | r 0.478 mEF1s 0.568 hot 0.472 leak 0.090
+  I1_s6000           PSNR  22.64 SSIM 0.640 LPIPS 0.356 DISTS 0.233 mEF1 0.386 lost 0.274 KID 0.0179 | r 0.498 mEF1s 0.611 hot 0.488 leak 0.086
+  F_s0               PSNR  23.09 SSIM 0.631 LPIPS 0.351 DISTS 0.238 mEF1 0.344 lost 0.288 KID 0.0237 | r 0.468 mEF1s 0.585 hot 0.472 leak 0.091
+  ThermalGen         PSNR  25.79 SSIM 0.747 LPIPS 0.342 DISTS 0.220 mEF1 0.333 lost 0.589 KID 0.0182 | r 0.542 mEF1s 0.560 hot 0.465 leak 0.062
+  TherA_NIGHT_darkinit PSNR  21.31 SSIM 0.574 LPIPS 0.419 DISTS 0.262 mEF1 0.283 lost 0.201 KID 0.0468 | r 0.315 mEF1s 0.572 hot 0.380 leak 0.082
+  TherA_VLM4b_night_darkinit PSNR  23.68 SSIM 0.636 LPIPS 0.343 DISTS 0.228 mEF1 0.387 lost 0.177 KID 0.0172 | r 0.457 mEF1s 0.634 hot 0.501 leak 0.081
+  BL_RGBgray         PSNR  16.77 SSIM 0.515 LPIPS 0.498 DISTS 0.297 mEF1 0.211 lost 0.513 KID 0.0615 | r 0.103 mEF1s 0.384 hot 0.281 leak 0.203
+  BL_RGBgray_inv     PSNR   1.69 SSIM 0.100 LPIPS 0.883 DISTS 0.451 mEF1 0.212 lost 0.922 KID 0.1543 | r -0.103 mEF1s 0.384 hot 0.283 leak 0.123
+  BL_GTmean          PSNR  24.50 SSIM 0.716 LPIPS 0.594 DISTS 0.623 mEF1 0.018 lost 1.000 KID 0.6538 | r nan mEF1s 0.000 hot 0.000 leak nan
+[diag2] -> W:\RGB2Thermal\P4\P6\n152\F_s2\eval_clean_480
+===== exit=0 2026-11-16 04:16:43

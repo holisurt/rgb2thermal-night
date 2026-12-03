@@ -1,0 +1,26 @@
+{
+ "rule": "val30 (DDIM100, CFG 3.5/1.5, protocol init): max pearson; |dpearson|<0.005 -> higher hot_frac",
+ "best_step": 4000,
+ "best_weights": "lora",
+ "pearson": 0.474588,
+ "hot_frac": 0.549258,
+ "candidates": [
+  {
+   "step": "4000",
+   "weights": "lora",
+   "n": "30",
+   "pearson": "0.474588",
+   "hot_frac": "0.549258",
+   "hot_precision": "0.616781",
+   "false_hot_per_img": "3.400000",
+   "dists": "0.226971",
+   "psnr": "23.192205",
+   "ssim": "0.614412",
+   "mean_int": "17.619517",
+   "kid": "0.015165",
+   "ref_TherA_NIGHT_darkinit_pearson": "0.340094",
+   "eval_dir": "W:\\RGB2Thermal\\P4\\P6\\runs\\F_S2\\eval\\select_4000",
+   "pred_dir": "W:\\RGB2Thermal\\P4\\P6\\runs\\F_S2\\gen\\select_4000"
+  }
+ ]
+}

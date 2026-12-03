@@ -1,0 +1,204 @@
+﻿
+===== 2026-11-15 07:43:33 W:\RGB2Thermal\P4\thera_pid_kit\thera_infer_lora.py --rgb-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night152 --output-dir W:\RGB2Thermal\P4\P6\n152\E7_s4000\pred --lora W:\RGB2Thermal\P4\P6\runs\E7\ckpt\step_4000.pt --num-steps 100 --seed 42 --skip-existing --deadline 2026-11-15T09:54 --reference-cache W:\RGB2Thermal\P4\TherA\weights\palettes\NIGHT.pt --e7
+W1115 07:43:37.494000 24608 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 00008N.png
+[infer] 00012N.png
+[infer] 00016N.png
+[infer] 00020N.png
+[infer] 00024N.png
+[infer] 00032N.png
+[infer] 00036N.png
+[infer] 00040N.png
+[infer] 00047N.png
+[infer] 00051N.png
+[infer] 00686N.png
+[infer] 00690N.png
+[infer] 00695N.png
+[infer] 00702N.png
+[infer] 00706N.png
+[infer] 00710N.png
+[infer] 00718N.png
+[infer] 00722N.png
+[infer] 00726N.png
+[infer] 00730N.png
+[infer] 00734N.png
+[infer] 00742N.png
+[infer] 00746N.png
+[infer] 00750N.png
+[infer] 00754N.png
+[infer] 00758N.png
+[infer] 00766N.png
+[infer] 00770N.png
+[infer] 00774N.png
+[infer] 00778N.png
+[infer] 00782N.png
+[infer] 00790N.png
+[infer] 00794N.png
+[infer] 00798N.png
+[infer] 00802N.png
+[infer] 00806N.png
+[infer] 00810N.png
+[infer] 00819N.png
+[infer] 00823N.png
+[infer] 00828N.png
+[infer] 00832N.png
+[infer] 00838N.png
+[infer] 00846N.png
+[infer] 00850N.png
+[infer] 00854N.png
+[infer] 00858N.png
+[infer] 00862N.png
+[infer] 00870N.png
+[infer] 00874N.png
+[infer] 00878N.png
+[infer] 00882N.png
+[infer] 00886N.png
+[infer] 00894N.png
+[infer] 00898N.png
+[infer] 00902N.png
+[infer] 00906N.png
+[infer] 00910N.png
+[infer] 00914N.png
+[infer] 00922N.png
+[infer] 00927N.png
+[infer] 00931N.png
+[infer] 00935N.png
+[infer] 00939N.png
+[infer] 00947N.png
+[infer] 00951N.png
+[infer] 00955N.png
+[infer] 00959N.png
+[infer] 00964N.png
+[infer] 00972N.png
+[infer] 00976N.png
+[infer] 00980N.png
+[infer] 00984N.png
+[infer] 00988N.png
+[infer] 00996N.png
+[infer] 01000N.png
+[infer] 01004N.png
+[infer] 01008N.png
+[infer] 01012N.png
+[infer] 01016N.png
+[infer] 01024N.png
+[infer] 01028N.png
+[infer] 01033N.png
+[infer] 01037N.png
+[infer] 01041N.png
+[infer] 01049N.png
+[infer] 01053N.png
+[infer] 01057N.png
+[infer] 01061N.png
+[infer] 01066N.png
+[infer] 01074N.png
+[infer] 01078N.png
+[infer] 01082N.png
+[infer] 01086N.png
+[infer] 01090N.png
+[infer] 01098N.png
+[infer] 01102N.png
+[infer] 01106N.png
+[infer] 01110N.png
+[infer] 01114N.png
+[infer] 01118N.png
+[infer] 01126N.png
+[infer] 01130N.png
+[infer] 01135N.png
+[infer] 01139N.png
+[infer] 01144N.png
+[infer] 01152N.png
+[infer] 01158N.png
+[infer] 01162N.png
+[infer] 01166N.png
+[infer] 01170N.png
+[infer] 01178N.png
+[infer] 01182N.png
+[infer] 01186N.png
+[infer] 01190N.png
+[infer] 01194N.png
+[infer] 01202N.png
+[infer] 01206N.png
+[infer] 01210N.png
+[infer] 01214N.png
+[infer] 01218N.png
+[infer] 01222N.png
+[infer] 01230N.png
+[infer] 01234N.png
+[infer] 01238N.png
+[infer] 01242N.png
+[infer] 01246N.png
+[infer] 01254N.png
+[infer] 01258N.png
+[infer] 01262N.png
+[infer] 01266N.png
+[infer] 01270N.png
+[infer] 01278N.png
+[infer] 01282N.png
+[infer] 01286N.png
+[infer] 01290N.png
+[infer] 01294N.png
+[infer] 01302N.png
+[infer] 01306N.png
+[infer] 01310N.png
+[infer] 01315N.png
+[infer] 01319N.png
+[infer] 01323N.png
+[infer] 01331N.png
+[infer] 01335N.png
+[infer] 01340N.png
+[infer] 01344N.png
+[infer] 01348N.png
+[infer] 01356N.png
+[infer] 01360N.png
+[infer] 01364N.png
+[infer] 01368N.png
+[infer] 01372N.png
+===== exit=0 2026-11-15 09:08:25

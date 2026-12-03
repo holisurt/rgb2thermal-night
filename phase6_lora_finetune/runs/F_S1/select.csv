@@ -1,0 +1,2 @@
+step,weights,n,pearson,hot_frac,hot_precision,false_hot_per_img,dists,psnr,ssim,mean_int,kid,ref_TherA_NIGHT_darkinit_pearson,eval_dir,pred_dir
+4000,lora,30,0.472835,0.579689,0.586512,3.333333,0.224771,23.489140,0.623164,18.340590,0.020036,0.340094,W:\RGB2Thermal\P4\P6\runs\F_S1\eval\select_4000,W:\RGB2Thermal\P4\P6\runs\F_S1\gen\select_4000

@@ -1,0 +1,12 @@
+{
+ "step": 30,
+ "steps_total": 4000,
+ "this_run_steps": 30,
+ "s_per_step_mean_this_run": 2.0495119966668427,
+ "s_per_step_mean_excl_first": 2.0113103448275864,
+ "alloc_peak_MiB": 2561.49169921875,
+ "reserved_peak_MiB": 2982.0,
+ "loss_mse_first50": 0.1503998,
+ "loss_mse_last50": 0.1503998,
+ "val_eps_mse": []
+}

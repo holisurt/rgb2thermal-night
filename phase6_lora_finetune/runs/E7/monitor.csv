@@ -1,0 +1,5 @@
+step,weights,n,pearson,hot_frac,hot_precision,false_hot_per_img,dists,psnr,ssim,mean_int,eval_dir,pred_dir
+1000,lora,12,0.335791,0.580921,0.352542,4.333333,0.332162,11.213154,0.273377,72.751198,W:\RGB2Thermal\P4\P6\runs\E7\eval\monitor_1000,W:\RGB2Thermal\P4\P6\runs\E7\gen\monitor_1000
+2000,lora,12,0.478910,0.642564,0.557484,4.333333,0.250801,17.685663,0.557680,34.474651,W:\RGB2Thermal\P4\P6\runs\E7\eval\monitor_2000,W:\RGB2Thermal\P4\P6\runs\E7\gen\monitor_2000
+3000,lora,12,0.522070,0.660060,0.578608,3.250000,0.254518,17.844584,0.528309,37.270107,W:\RGB2Thermal\P4\P6\runs\E7\eval\monitor_3000,W:\RGB2Thermal\P4\P6\runs\E7\gen\monitor_3000
+4000,lora,12,0.524028,0.619386,0.546501,3.750000,0.244555,18.856584,0.555192,34.706468,W:\RGB2Thermal\P4\P6\runs\E7\eval\monitor_4000,W:\RGB2Thermal\P4\P6\runs\E7\gen\monitor_4000

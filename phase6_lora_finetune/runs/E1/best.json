@@ -1,0 +1,43 @@
+{
+ "rule": "val30 (DDIM100, CFG 3.5/1.5, protocol init): max pearson; |dpearson|<0.005 -> higher hot_frac",
+ "best_step": 2000,
+ "best_weights": "lora",
+ "pearson": 0.473067,
+ "hot_frac": 0.559527,
+ "candidates": [
+  {
+   "step": "2000",
+   "weights": "lora",
+   "n": "30",
+   "pearson": "0.473067",
+   "hot_frac": "0.559527",
+   "hot_precision": "0.625207",
+   "false_hot_per_img": "3.166667",
+   "dists": "0.234448",
+   "psnr": "23.520389",
+   "ssim": "0.591834",
+   "mean_int": "16.489102",
+   "kid": "0.030519",
+   "ref_TherA_NIGHT_darkinit_pearson": "0.340094",
+   "eval_dir": "W:\\RGB2Thermal\\P4\\P6\\runs\\E1\\eval\\select_2000",
+   "pred_dir": "W:\\RGB2Thermal\\P4\\P6\\runs\\E1\\gen\\select_2000"
+  },
+  {
+   "step": "4000",
+   "weights": "lora",
+   "n": "30",
+   "pearson": "0.468846",
+   "hot_frac": "0.538462",
+   "hot_precision": "0.618001",
+   "false_hot_per_img": "3.433333",
+   "dists": "0.231621",
+   "psnr": "23.375333",
+   "ssim": "0.597765",
+   "mean_int": "16.894967",
+   "kid": "0.021971",
+   "ref_TherA_NIGHT_darkinit_pearson": "0.340094",
+   "eval_dir": "W:\\RGB2Thermal\\P4\\P6\\runs\\E1\\eval\\select_4000",
+   "pred_dir": "W:\\RGB2Thermal\\P4\\P6\\runs\\E1\\gen\\select_4000"
+  }
+ ]
+}

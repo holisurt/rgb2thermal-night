@@ -1,0 +1,87 @@
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+✓ VAE loaded
+
+[2/5] Loading scheduler...
+✓ Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+✓ New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+✓ UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+✓ TextAdapter loaded (4096→768)
+  ✓ FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+✓ Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[v2] created shared val noise W:\RGB2Thermal\P4\P6\val_noise_fixed.pt
+[v2] step 0 legacy val_eps_mse 0.15648
+[v2] step 0 val_loss 0.16792 (eps 0.16792) 46s
+[v2] train 517 pairs (W:\RGB2Thermal\P4\P5\C1\train_night), val 30, steps 0->200/4000, r16/a16 dora=False conv=False pred=epsilon ztsnr=False minsnr=None ip=0.0 offset=0.0 ema=0.999
+[v2] step 10/4000 loss 0.1959 lr 1.00e-05 gn 0.033 1.22s/step gpu 4335 reserved 3148 MiB
+[v2] step 20/4000 loss 0.2099 lr 2.00e-05 gn 0.032 1.24s/step gpu 4335 reserved 3148 MiB
+[v2] step 30/4000 loss 0.0472 lr 3.00e-05 gn 0.016 1.21s/step gpu 4335 reserved 3148 MiB
+[v2] step 40/4000 loss 0.1004 lr 4.00e-05 gn 0.026 1.21s/step gpu 4335 reserved 3148 MiB
+[v2] step 50/4000 loss 0.0141 lr 5.00e-05 gn 0.012 1.33s/step gpu 4335 reserved 3148 MiB
+[v2] step 60/4000 loss 0.1925 lr 6.00e-05 gn 0.033 1.22s/step gpu 4335 reserved 3148 MiB
+[v2] step 70/4000 loss 0.0884 lr 7.00e-05 gn 0.016 1.23s/step gpu 4335 reserved 3148 MiB
+[v2] step 80/4000 loss 0.3465 lr 8.00e-05 gn 0.033 1.23s/step gpu 4335 reserved 3148 MiB
+[v2] step 90/4000 loss 0.2661 lr 9.00e-05 gn 0.022 1.24s/step gpu 4335 reserved 3148 MiB
+[v2] step 100/4000 loss 0.2136 lr 1.00e-04 gn 0.024 1.21s/step gpu 4335 reserved 3148 MiB
+[v2] step 110/4000 loss 0.0665 lr 1.00e-04 gn 0.010 1.22s/step gpu 4335 reserved 3148 MiB
+[v2] step 120/4000 loss 0.2625 lr 1.00e-04 gn 0.030 1.22s/step gpu 4335 reserved 3148 MiB
+[v2] step 130/4000 loss 0.0935 lr 1.00e-04 gn 0.016 1.36s/step gpu 4335 reserved 3148 MiB
+[v2] step 140/4000 loss 0.1226 lr 1.00e-04 gn 0.026 1.20s/step gpu 4335 reserved 3148 MiB
+[v2] step 150/4000 loss 0.3030 lr 1.00e-04 gn 0.030 1.21s/step gpu 4335 reserved 3148 MiB
+[v2] step 160/4000 loss 0.1856 lr 9.99e-05 gn 0.022 1.25s/step gpu 4335 reserved 3148 MiB
+[v2] step 170/4000 loss 0.0270 lr 9.99e-05 gn 0.009 1.22s/step gpu 4335 reserved 3148 MiB
+[v2] step 180/4000 loss 0.2027 lr 9.99e-05 gn 0.020 1.33s/step gpu 4335 reserved 3148 MiB
+[v2] step 190/4000 loss 0.2071 lr 9.99e-05 gn 0.026 1.23s/step gpu 4335 reserved 3148 MiB
+[v2] step 200/4000 loss 0.2552 lr 9.98e-05 gn 0.030 1.23s/step gpu 4335 reserved 3148 MiB
+[v2] step 200 legacy val_eps_mse 0.14791
+[v2] step 200 val_loss 0.15974 (eps 0.15974) 46s
+{
+ "step": 200,
+ "steps_total": 4000,
+ "this_run_steps": 200,
+ "s_per_step_mean_this_run": 1.5436248020000494,
+ "s_per_step_mean_excl_first": 1.244748743718593,
+ "alloc_peak_MiB": 2686.91552734375,
+ "reserved_peak_MiB": 3148.0,
+ "gpu_used_max_MiB": 4335.0,
+ "loss_first50": 0.1572233,
+ "loss_last50": 0.17107674,
+ "clip_frac": 0.0
+}

@@ -1,0 +1,725 @@
+﻿
+===== 2026-11-13 02:50:00 W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py --out W:\RGB2Thermal\P4\P6\runs\E6 --ckpt-subdir ckpt --steps 4000 --stop-at 1000 --run-id E6 --idea per-image VLM cache (night prompt) instead of palette --cond-cache-dir W:\RGB2Thermal\P4\P6\vlm_cache\train_night
+W1113 02:50:10.727000 26920 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[v2] cond cache: 517/517 train stems have a cache
+[v2] step 0 legacy val_eps_mse nan
+W:\RGB2Thermal\P4\thera_pid_kit\thera_train_core.py:71: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  return torch.from_numpy(np.ascontiguousarray(a)).permute(2, 0, 1).float().div(127.5).sub(1)[None]
+[v2] step 0 val_loss 0.16739 (eps 0.16739) 47s
+[v2] train 517 pairs (W:\RGB2Thermal\P4\P5\C1\train_night), val 30, steps 0->1000/4000, r16/a16 dora=False conv=False pred=epsilon ztsnr=False minsnr=None ip=0.0 offset=0.0 ema=0.999
+W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py:362: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  fm = float(mse); raw_sum += fm; w_sum += float(loss); e_sum += float(emse); ti = int(t); ts.append(ti)
+[v2] step 10/4000 loss 0.1942 lr 1.00e-05 gn 0.031 1.20s/step gpu 4397 reserved 3210 MiB
+[v2] step 20/4000 loss 0.2097 lr 2.00e-05 gn 0.033 1.26s/step gpu 4429 reserved 3242 MiB
+[v2] step 30/4000 loss 0.0454 lr 3.00e-05 gn 0.018 1.21s/step gpu 4461 reserved 3274 MiB
+[v2] step 40/4000 loss 0.0998 lr 4.00e-05 gn 0.024 1.21s/step gpu 4489 reserved 3302 MiB
+[v2] step 50/4000 loss 0.0128 lr 5.00e-05 gn 0.005 1.28s/step gpu 4515 reserved 3328 MiB
+[v2] step 60/4000 loss 0.1917 lr 6.00e-05 gn 0.031 1.20s/step gpu 4537 reserved 3350 MiB
+[v2] step 70/4000 loss 0.0880 lr 7.00e-05 gn 0.015 1.23s/step gpu 4555 reserved 3368 MiB
+[v2] step 80/4000 loss 0.3456 lr 8.00e-05 gn 0.031 1.30s/step gpu 4581 reserved 3394 MiB
+[v2] step 90/4000 loss 0.2665 lr 9.00e-05 gn 0.022 1.24s/step gpu 4601 reserved 3414 MiB
+[v2] step 100/4000 loss 0.2133 lr 1.00e-04 gn 0.023 1.22s/step gpu 4621 reserved 3434 MiB
+[v2] step 110/4000 loss 0.0664 lr 1.00e-04 gn 0.010 1.17s/step gpu 4639 reserved 3452 MiB
+[v2] step 120/4000 loss 0.2624 lr 1.00e-04 gn 0.029 1.22s/step gpu 4657 reserved 3470 MiB
+[v2] step 130/4000 loss 0.0931 lr 1.00e-04 gn 0.015 1.34s/step gpu 4669 reserved 3482 MiB
+[v2] step 140/4000 loss 0.1228 lr 1.00e-04 gn 0.027 1.19s/step gpu 4689 reserved 3502 MiB
+[v2] step 150/4000 loss 0.3022 lr 1.00e-04 gn 0.028 1.26s/step gpu 4703 reserved 3516 MiB
+[v2] step 160/4000 loss 0.1852 lr 9.99e-05 gn 0.022 1.20s/step gpu 4713 reserved 3526 MiB
+[v2] step 170/4000 loss 0.0273 lr 9.99e-05 gn 0.010 1.23s/step gpu 4727 reserved 3540 MiB
+[v2] step 180/4000 loss 0.2026 lr 9.99e-05 gn 0.019 1.18s/step gpu 4739 reserved 3552 MiB
+[v2] step 190/4000 loss 0.2069 lr 9.99e-05 gn 0.026 1.21s/step gpu 4747 reserved 3560 MiB
+[v2] step 200/4000 loss 0.2548 lr 9.98e-05 gn 0.029 1.19s/step gpu 4751 reserved 3564 MiB
+[v2] step 210/4000 loss 0.1182 lr 9.98e-05 gn 0.023 1.31s/step gpu 4759 reserved 3572 MiB
+[v2] step 220/4000 loss 0.1619 lr 9.98e-05 gn 0.022 1.22s/step gpu 4767 reserved 3580 MiB
+[v2] step 230/4000 loss 0.2801 lr 9.97e-05 gn 0.030 1.18s/step gpu 4775 reserved 3588 MiB
+[v2] step 240/4000 loss 0.2032 lr 9.97e-05 gn 0.023 1.18s/step gpu 4781 reserved 3594 MiB
+[v2] step 250/4000 loss 0.2452 lr 9.96e-05 gn 0.019 1.20s/step gpu 4785 reserved 3598 MiB
+[v2] step 250 val_loss 0.15921 (eps 0.15921) 45s
+[v2] step 260/4000 loss 0.0290 lr 9.96e-05 gn 0.007 1.28s/step gpu 4787 reserved 3600 MiB
+[v2] step 270/4000 loss 0.1264 lr 9.95e-05 gn 0.020 1.20s/step gpu 4791 reserved 3604 MiB
+[v2] step 280/4000 loss 0.2633 lr 9.95e-05 gn 0.030 1.23s/step gpu 4795 reserved 3608 MiB
+[v2] step 290/4000 loss 0.2734 lr 9.94e-05 gn 0.029 1.29s/step gpu 4799 reserved 3612 MiB
+[v2] step 300/4000 loss 0.3380 lr 9.94e-05 gn 0.027 1.19s/step gpu 4809 reserved 3622 MiB
+[v2] step 310/4000 loss 0.0453 lr 9.93e-05 gn 0.010 1.21s/step gpu 4813 reserved 3626 MiB
+[v2] step 320/4000 loss 0.1539 lr 9.92e-05 gn 0.019 1.22s/step gpu 4813 reserved 3626 MiB
+[v2] step 330/4000 loss 0.2970 lr 9.92e-05 gn 0.028 1.20s/step gpu 4817 reserved 3630 MiB
+[v2] step 340/4000 loss 0.1358 lr 9.91e-05 gn 0.020 1.28s/step gpu 4819 reserved 3632 MiB
+[v2] step 350/4000 loss 0.1082 lr 9.90e-05 gn 0.019 1.21s/step gpu 4825 reserved 3638 MiB
+[v2] step 360/4000 loss 0.0433 lr 9.89e-05 gn 0.007 1.18s/step gpu 4829 reserved 3642 MiB
+[v2] step 370/4000 loss 0.1478 lr 9.88e-05 gn 0.020 1.22s/step gpu 4829 reserved 3642 MiB
+[v2] step 380/4000 loss 0.3063 lr 9.87e-05 gn 0.030 1.20s/step gpu 4833 reserved 3646 MiB
+[v2] step 390/4000 loss 0.1243 lr 9.87e-05 gn 0.018 1.22s/step gpu 4835 reserved 3648 MiB
+[v2] step 400/4000 loss 0.1887 lr 9.86e-05 gn 0.021 1.18s/step gpu 4837 reserved 3650 MiB
+[v2] step 410/4000 loss 0.1611 lr 9.85e-05 gn 0.026 1.22s/step gpu 4837 reserved 3650 MiB
+[v2] step 420/4000 loss 0.1014 lr 9.84e-05 gn 0.017 1.30s/step gpu 4841 reserved 3654 MiB
+[v2] step 430/4000 loss 0.3006 lr 9.83e-05 gn 0.020 1.21s/step gpu 4841 reserved 3654 MiB
+[v2] step 440/4000 loss 0.1448 lr 9.81e-05 gn 0.024 1.18s/step gpu 4841 reserved 3654 MiB
+[v2] step 450/4000 loss 0.1114 lr 9.80e-05 gn 0.021 1.22s/step gpu 4843 reserved 3656 MiB
+[v2] step 460/4000 loss 0.1858 lr 9.79e-05 gn 0.027 1.21s/step gpu 4845 reserved 3658 MiB
+[v2] step 470/4000 loss 0.2750 lr 9.78e-05 gn 0.037 1.19s/step gpu 4845 reserved 3658 MiB
+[v2] step 480/4000 loss 0.2541 lr 9.77e-05 gn 0.026 1.19s/step gpu 4847 reserved 3660 MiB
+[v2] step 490/4000 loss 0.2094 lr 9.76e-05 gn 0.021 1.20s/step gpu 4851 reserved 3664 MiB
+[v2] step 500/4000 loss 0.0626 lr 9.74e-05 gn 0.017 1.29s/step gpu 4851 reserved 3664 MiB
+[v2] step 500 legacy val_eps_mse nan
+[v2] step 500 val_loss 0.15858 (eps 0.15858) 45s
+[v2] step 510/4000 loss 0.2602 lr 9.73e-05 gn 0.025 1.22s/step gpu 4851 reserved 3664 MiB
+[v2] step 520/4000 loss 0.1050 lr 9.72e-05 gn 0.024 1.20s/step gpu 4851 reserved 3664 MiB
+[v2] step 530/4000 loss 0.3189 lr 9.70e-05 gn 0.032 1.21s/step gpu 4851 reserved 3664 MiB
+[v2] step 540/4000 loss 0.1760 lr 9.69e-05 gn 0.028 1.21s/step gpu 4855 reserved 3668 MiB
+[v2] step 550/4000 loss 0.0709 lr 9.68e-05 gn 0.013 1.22s/step gpu 4855 reserved 3668 MiB
+[v2] step 560/4000 loss 0.0537 lr 9.66e-05 gn 0.008 1.19s/step gpu 4857 reserved 3670 MiB
+[v2] step 570/4000 loss 0.0980 lr 9.65e-05 gn 0.022 1.18s/step gpu 4859 reserved 3672 MiB
+[v2] step 580/4000 loss 0.1090 lr 9.63e-05 gn 0.019 1.19s/step gpu 4859 reserved 3672 MiB
+[v2] step 590/4000 loss 0.2397 lr 9.62e-05 gn 0.020 1.18s/step gpu 4861 reserved 3674 MiB
+[v2] step 600/4000 loss 0.0755 lr 9.60e-05 gn 0.011 1.18s/step gpu 4861 reserved 3674 MiB
+[v2] step 610/4000 loss 0.3117 lr 9.59e-05 gn 0.029 1.21s/step gpu 4863 reserved 3676 MiB
+[v2] step 620/4000 loss 0.3569 lr 9.57e-05 gn 0.029 1.18s/step gpu 4863 reserved 3676 MiB
+[v2] step 630/4000 loss 0.1936 lr 9.55e-05 gn 0.022 1.21s/step gpu 4863 reserved 3676 MiB
+[v2] step 640/4000 loss 0.0449 lr 9.54e-05 gn 0.008 1.19s/step gpu 4863 reserved 3676 MiB
+[v2] step 650/4000 loss 0.2901 lr 9.52e-05 gn 0.032 1.18s/step gpu 4863 reserved 3676 MiB
+[v2] step 660/4000 loss 0.1248 lr 9.50e-05 gn 0.017 1.18s/step gpu 4863 reserved 3676 MiB
+[v2] step 670/4000 loss 0.0877 lr 9.48e-05 gn 0.019 1.19s/step gpu 4865 reserved 3678 MiB
+[v2] step 680/4000 loss 0.1522 lr 9.47e-05 gn 0.023 1.30s/step gpu 4865 reserved 3678 MiB
+[v2] step 690/4000 loss 0.2527 lr 9.45e-05 gn 0.031 1.23s/step gpu 4865 reserved 3678 MiB
+[v2] step 700/4000 loss 0.5098 lr 9.43e-05 gn 0.030 1.18s/step gpu 4865 reserved 3678 MiB
+[v2] step 710/4000 loss 0.2268 lr 9.41e-05 gn 0.021 1.20s/step gpu 4865 reserved 3678 MiB
+[v2] step 720/4000 loss 0.2307 lr 9.39e-05 gn 0.029 1.24s/step gpu 4865 reserved 3678 MiB
+[v2] step 730/4000 loss 0.3291 lr 9.37e-05 gn 0.036 1.20s/step gpu 4865 reserved 3678 MiB
+[v2] step 740/4000 loss 0.2885 lr 9.35e-05 gn 0.032 1.20s/step gpu 4865 reserved 3678 MiB
+[v2] step 750/4000 loss 0.1547 lr 9.33e-05 gn 0.024 1.18s/step gpu 4865 reserved 3678 MiB
+[v2] step 750 val_loss 0.15847 (eps 0.15847) 45s
+[v2] step 760/4000 loss 0.0574 lr 9.31e-05 gn 0.015 1.31s/step gpu 4865 reserved 3678 MiB
+[v2] step 770/4000 loss 0.2349 lr 9.29e-05 gn 0.017 1.21s/step gpu 4865 reserved 3678 MiB
+[v2] step 780/4000 loss 0.2074 lr 9.27e-05 gn 0.029 1.17s/step gpu 4865 reserved 3678 MiB
+[v2] step 790/4000 loss 0.1624 lr 9.25e-05 gn 0.020 1.21s/step gpu 4865 reserved 3678 MiB
+[v2] step 800/4000 loss 0.2427 lr 9.23e-05 gn 0.026 1.22s/step gpu 4865 reserved 3678 MiB
+[v2] step 810/4000 loss 0.1391 lr 9.21e-05 gn 0.022 1.30s/step gpu 4865 reserved 3678 MiB
+[v2] step 820/4000 loss 0.0973 lr 9.18e-05 gn 0.026 1.19s/step gpu 4865 reserved 3678 MiB
+[v2] step 830/4000 loss 0.1276 lr 9.16e-05 gn 0.021 1.18s/step gpu 4865 reserved 3678 MiB
+[v2] step 840/4000 loss 0.2460 lr 9.14e-05 gn 0.030 1.28s/step gpu 4865 reserved 3678 MiB
+[v2] step 850/4000 loss 0.1138 lr 9.12e-05 gn 0.019 1.17s/step gpu 4865 reserved 3678 MiB
+[v2] step 860/4000 loss 0.0238 lr 9.09e-05 gn 0.007 1.22s/step gpu 4865 reserved 3678 MiB
+[v2] step 870/4000 loss 0.0925 lr 9.07e-05 gn 0.014 1.19s/step gpu 4867 reserved 3680 MiB
+[v2] step 880/4000 loss 0.2016 lr 9.05e-05 gn 0.030 1.20s/step gpu 4867 reserved 3680 MiB
+[v2] step 890/4000 loss 0.0541 lr 9.02e-05 gn 0.012 1.28s/step gpu 4867 reserved 3680 MiB
+[v2] step 900/4000 loss 0.0311 lr 9.00e-05 gn 0.009 1.16s/step gpu 4867 reserved 3680 MiB
+[v2] step 910/4000 loss 0.1986 lr 8.98e-05 gn 0.023 1.21s/step gpu 4867 reserved 3680 MiB
+[v2] step 920/4000 loss 0.0955 lr 8.95e-05 gn 0.016 1.20s/step gpu 4867 reserved 3680 MiB
+[v2] step 930/4000 loss 0.1486 lr 8.93e-05 gn 0.027 1.20s/step gpu 4867 reserved 3680 MiB
+[v2] step 940/4000 loss 0.0432 lr 8.90e-05 gn 0.010 1.18s/step gpu 4867 reserved 3680 MiB
+[v2] step 950/4000 loss 0.0586 lr 8.88e-05 gn 0.018 1.20s/step gpu 4867 reserved 3680 MiB
+[v2] step 960/4000 loss 0.0206 lr 8.85e-05 gn 0.004 1.18s/step gpu 4867 reserved 3680 MiB
+[v2] step 970/4000 loss 0.2181 lr 8.82e-05 gn 0.026 1.28s/step gpu 4867 reserved 3680 MiB
+[v2] step 980/4000 loss 0.4597 lr 8.80e-05 gn 0.032 1.18s/step gpu 4867 reserved 3680 MiB
+[v2] step 990/4000 loss 0.2641 lr 8.77e-05 gn 0.024 1.19s/step gpu 4867 reserved 3680 MiB
+[v2] step 1000/4000 loss 0.0281 lr 8.75e-05 gn 0.009 1.19s/step gpu 4867 reserved 3680 MiB
+[v2] step 1000 legacy val_eps_mse nan
+[v2] step 1000 val_loss 0.15845 (eps 0.15845) 45s
+{
+ "step": 1000,
+ "steps_total": 4000,
+ "this_run_steps": 1000,
+ "s_per_step_mean_this_run": 1.3957683197000006,
+ "s_per_step_mean_excl_first": 1.214039039039039,
+ "alloc_peak_MiB": 3189.3115234375,
+ "reserved_peak_MiB": 3680.0,
+ "gpu_used_max_MiB": 4867.0,
+ "loss_first50": 0.15681808,
+ "loss_last50": 0.147726,
+ "clip_frac": 0.0
+}
+===== exit=0 2026-11-13 03:14:26
+
+===== 2026-11-13 03:16:22 W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py --out W:\RGB2Thermal\P4\P6\runs\E6 --ckpt-subdir ckpt --steps 4000 --stop-at 2000 --run-id E6 --idea per-image VLM cache (night prompt) instead of palette --cond-cache-dir W:\RGB2Thermal\P4\P6\vlm_cache\train_night
+W1113 03:16:26.276000 23136 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[v2] cond cache: 517/517 train stems have a cache
+[v2] resumed at step 1000
+[v2] train 517 pairs (W:\RGB2Thermal\P4\P5\C1\train_night), val 30, steps 1000->2000/4000, r16/a16 dora=False conv=False pred=epsilon ztsnr=False minsnr=None ip=0.0 offset=0.0 ema=0.999
+W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py:362: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  fm = float(mse); raw_sum += fm; w_sum += float(loss); e_sum += float(emse); ti = int(t); ts.append(ti)
+[v2] step 1010/4000 loss 0.3299 lr 8.72e-05 gn 0.032 1.22s/step gpu 4183 reserved 2996 MiB
+[v2] step 1020/4000 loss 0.2259 lr 8.69e-05 gn 0.024 1.22s/step gpu 4215 reserved 3028 MiB
+[v2] step 1030/4000 loss 0.0735 lr 8.66e-05 gn 0.013 1.22s/step gpu 4245 reserved 3058 MiB
+[v2] step 1040/4000 loss 0.1550 lr 8.64e-05 gn 0.027 1.21s/step gpu 4275 reserved 3088 MiB
+[v2] step 1050/4000 loss 0.0724 lr 8.61e-05 gn 0.015 1.31s/step gpu 4303 reserved 3116 MiB
+[v2] step 1060/4000 loss 0.0820 lr 8.58e-05 gn 0.018 1.21s/step gpu 4329 reserved 3142 MiB
+[v2] step 1070/4000 loss 0.1143 lr 8.55e-05 gn 0.023 1.21s/step gpu 4353 reserved 3166 MiB
+[v2] step 1080/4000 loss 0.0705 lr 8.52e-05 gn 0.020 1.32s/step gpu 4373 reserved 3186 MiB
+[v2] step 1090/4000 loss 0.1940 lr 8.50e-05 gn 0.025 1.21s/step gpu 4389 reserved 3202 MiB
+[v2] step 1100/4000 loss 0.0209 lr 8.47e-05 gn 0.010 1.21s/step gpu 4413 reserved 3226 MiB
+[v2] step 1110/4000 loss 0.1204 lr 8.44e-05 gn 0.022 1.16s/step gpu 4429 reserved 3242 MiB
+[v2] step 1120/4000 loss 0.2674 lr 8.41e-05 gn 0.029 1.22s/step gpu 4445 reserved 3258 MiB
+[v2] step 1130/4000 loss 0.2130 lr 8.38e-05 gn 0.030 1.30s/step gpu 4463 reserved 3276 MiB
+[v2] step 1140/4000 loss 0.0727 lr 8.35e-05 gn 0.017 1.25s/step gpu 4471 reserved 3284 MiB
+[v2] step 1150/4000 loss 0.1693 lr 8.32e-05 gn 0.023 1.17s/step gpu 4485 reserved 3298 MiB
+[v2] step 1160/4000 loss 0.1097 lr 8.29e-05 gn 0.017 1.31s/step gpu 4495 reserved 3308 MiB
+[v2] step 1170/4000 loss 0.0427 lr 8.26e-05 gn 0.011 1.19s/step gpu 4501 reserved 3314 MiB
+[v2] step 1180/4000 loss 0.1273 lr 8.23e-05 gn 0.021 1.21s/step gpu 4513 reserved 3326 MiB
+[v2] step 1190/4000 loss 0.1093 lr 8.20e-05 gn 0.021 1.18s/step gpu 4525 reserved 3338 MiB
+[v2] step 1200/4000 loss 0.2786 lr 8.17e-05 gn 0.031 1.18s/step gpu 4533 reserved 3346 MiB
+[v2] step 1210/4000 loss 0.0844 lr 8.13e-05 gn 0.018 1.26s/step gpu 4539 reserved 3352 MiB
+[v2] step 1220/4000 loss 0.0035 lr 8.10e-05 gn 0.002 1.19s/step gpu 4543 reserved 3356 MiB
+[v2] step 1230/4000 loss 0.1910 lr 8.07e-05 gn 0.021 1.17s/step gpu 4547 reserved 3360 MiB
+[v2] step 1240/4000 loss 0.1747 lr 8.04e-05 gn 0.021 1.19s/step gpu 4551 reserved 3364 MiB
+[v2] step 1250/4000 loss 0.0879 lr 8.01e-05 gn 0.017 1.18s/step gpu 4557 reserved 3370 MiB
+W:\RGB2Thermal\P4\thera_pid_kit\thera_train_core.py:71: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  return torch.from_numpy(np.ascontiguousarray(a)).permute(2, 0, 1).float().div(127.5).sub(1)[None]
+[v2] step 1250 val_loss 0.15823 (eps 0.15823) 45s
+[v2] step 1260/4000 loss 0.2199 lr 7.97e-05 gn 0.033 1.18s/step gpu 4781 reserved 3594 MiB
+[v2] step 1270/4000 loss 0.2129 lr 7.94e-05 gn 0.021 1.19s/step gpu 4785 reserved 3598 MiB
+[v2] step 1280/4000 loss 0.0565 lr 7.91e-05 gn 0.013 1.20s/step gpu 4793 reserved 3606 MiB
+[v2] step 1290/4000 loss 0.3117 lr 7.88e-05 gn 0.038 1.31s/step gpu 4799 reserved 3612 MiB
+[v2] step 1300/4000 loss 0.1524 lr 7.84e-05 gn 0.024 1.17s/step gpu 4805 reserved 3618 MiB
+[v2] step 1310/4000 loss 0.4371 lr 7.81e-05 gn 0.033 1.16s/step gpu 4809 reserved 3622 MiB
+[v2] step 1320/4000 loss 0.0433 lr 7.78e-05 gn 0.011 1.19s/step gpu 4811 reserved 3624 MiB
+[v2] step 1330/4000 loss 0.0798 lr 7.74e-05 gn 0.014 1.20s/step gpu 4815 reserved 3628 MiB
+[v2] step 1340/4000 loss 0.0450 lr 7.71e-05 gn 0.018 1.16s/step gpu 4819 reserved 3632 MiB
+[v2] step 1350/4000 loss 0.0413 lr 7.68e-05 gn 0.016 1.24s/step gpu 4825 reserved 3638 MiB
+[v2] step 1360/4000 loss 0.1104 lr 7.64e-05 gn 0.021 1.20s/step gpu 4827 reserved 3640 MiB
+[v2] step 1370/4000 loss 0.1595 lr 7.61e-05 gn 0.020 1.19s/step gpu 4829 reserved 3642 MiB
+[v2] step 1380/4000 loss 0.0926 lr 7.57e-05 gn 0.021 1.16s/step gpu 4833 reserved 3646 MiB
+[v2] step 1390/4000 loss 0.1770 lr 7.54e-05 gn 0.029 1.22s/step gpu 4835 reserved 3648 MiB
+[v2] step 1400/4000 loss 0.2446 lr 7.50e-05 gn 0.023 1.16s/step gpu 4837 reserved 3650 MiB
+[v2] step 1410/4000 loss 0.1866 lr 7.47e-05 gn 0.022 1.23s/step gpu 4837 reserved 3650 MiB
+[v2] step 1420/4000 loss 0.5073 lr 7.43e-05 gn 0.044 1.18s/step gpu 4839 reserved 3652 MiB
+[v2] step 1430/4000 loss 0.2834 lr 7.40e-05 gn 0.031 1.20s/step gpu 4841 reserved 3654 MiB
+[v2] step 1440/4000 loss 0.0936 lr 7.36e-05 gn 0.033 1.20s/step gpu 4843 reserved 3656 MiB
+[v2] step 1450/4000 loss 0.0304 lr 7.33e-05 gn 0.008 1.34s/step gpu 4843 reserved 3656 MiB
+[v2] step 1460/4000 loss 0.0594 lr 7.29e-05 gn 0.018 1.19s/step gpu 4843 reserved 3656 MiB
+[v2] step 1470/4000 loss 0.1289 lr 7.26e-05 gn 0.023 1.20s/step gpu 4843 reserved 3656 MiB
+[v2] step 1480/4000 loss 0.1040 lr 7.22e-05 gn 0.017 1.23s/step gpu 4843 reserved 3656 MiB
+[v2] step 1490/4000 loss 0.2249 lr 7.18e-05 gn 0.028 1.19s/step gpu 4843 reserved 3656 MiB
+[v2] step 1500/4000 loss 0.1090 lr 7.15e-05 gn 0.017 1.20s/step gpu 4845 reserved 3658 MiB
+[v2] step 1500 legacy val_eps_mse nan
+[v2] step 1500 val_loss 0.15805 (eps 0.15805) 45s
+[v2] step 1510/4000 loss 0.2807 lr 7.11e-05 gn 0.029 1.20s/step gpu 4845 reserved 3658 MiB
+[v2] step 1520/4000 loss 0.1654 lr 7.07e-05 gn 0.025 1.18s/step gpu 4847 reserved 3660 MiB
+[v2] step 1530/4000 loss 0.0887 lr 7.04e-05 gn 0.017 1.20s/step gpu 4849 reserved 3662 MiB
+[v2] step 1540/4000 loss 0.0309 lr 7.00e-05 gn 0.009 1.16s/step gpu 4849 reserved 3662 MiB
+[v2] step 1550/4000 loss 0.2611 lr 6.96e-05 gn 0.029 1.17s/step gpu 4853 reserved 3666 MiB
+[v2] step 1560/4000 loss 0.0080 lr 6.93e-05 gn 0.004 1.17s/step gpu 4853 reserved 3666 MiB
+[v2] step 1570/4000 loss 0.0675 lr 6.89e-05 gn 0.017 1.16s/step gpu 4853 reserved 3666 MiB
+[v2] step 1580/4000 loss 0.0542 lr 6.85e-05 gn 0.019 1.27s/step gpu 4857 reserved 3670 MiB
+[v2] step 1590/4000 loss 0.1736 lr 6.81e-05 gn 0.021 1.18s/step gpu 4857 reserved 3670 MiB
+[v2] step 1600/4000 loss 0.1392 lr 6.78e-05 gn 0.021 1.20s/step gpu 4857 reserved 3670 MiB
+[v2] step 1610/4000 loss 0.0211 lr 6.74e-05 gn 0.009 1.18s/step gpu 4857 reserved 3670 MiB
+[v2] step 1620/4000 loss 0.1242 lr 6.70e-05 gn 0.023 1.20s/step gpu 4857 reserved 3670 MiB
+[v2] step 1630/4000 loss 0.0642 lr 6.66e-05 gn 0.015 1.29s/step gpu 4857 reserved 3670 MiB
+[v2] step 1640/4000 loss 0.1107 lr 6.63e-05 gn 0.023 1.19s/step gpu 4857 reserved 3670 MiB
+[v2] step 1650/4000 loss 0.2265 lr 6.59e-05 gn 0.026 1.20s/step gpu 4859 reserved 3672 MiB
+[v2] step 1660/4000 loss 0.2588 lr 6.55e-05 gn 0.027 1.28s/step gpu 4859 reserved 3672 MiB
+[v2] step 1670/4000 loss 0.1415 lr 6.51e-05 gn 0.024 1.17s/step gpu 4859 reserved 3672 MiB
+[v2] step 1680/4000 loss 0.4122 lr 6.47e-05 gn 0.039 1.22s/step gpu 4861 reserved 3674 MiB
+[v2] step 1690/4000 loss 0.3123 lr 6.43e-05 gn 0.028 1.16s/step gpu 4861 reserved 3674 MiB
+[v2] step 1700/4000 loss 0.2476 lr 6.39e-05 gn 0.030 1.17s/step gpu 4861 reserved 3674 MiB
+[v2] step 1710/4000 loss 0.0290 lr 6.36e-05 gn 0.008 1.28s/step gpu 4861 reserved 3674 MiB
+[v2] step 1720/4000 loss 0.0857 lr 6.32e-05 gn 0.019 1.19s/step gpu 4861 reserved 3674 MiB
+[v2] step 1730/4000 loss 0.0402 lr 6.28e-05 gn 0.008 1.19s/step gpu 4861 reserved 3674 MiB
+[v2] step 1740/4000 loss 0.1215 lr 6.24e-05 gn 0.018 1.19s/step gpu 4861 reserved 3674 MiB
+[v2] step 1750/4000 loss 0.3135 lr 6.20e-05 gn 0.039 1.18s/step gpu 4861 reserved 3674 MiB
+[v2] step 1750 val_loss 0.15775 (eps 0.15775) 45s
+[v2] step 1760/4000 loss 0.1073 lr 6.16e-05 gn 0.015 1.17s/step gpu 4861 reserved 3674 MiB
+[v2] step 1770/4000 loss 0.1320 lr 6.12e-05 gn 0.017 1.19s/step gpu 4861 reserved 3674 MiB
+[v2] step 1780/4000 loss 0.2025 lr 6.08e-05 gn 0.024 1.16s/step gpu 4863 reserved 3676 MiB
+[v2] step 1790/4000 loss 0.0870 lr 6.04e-05 gn 0.016 1.20s/step gpu 4863 reserved 3676 MiB
+[v2] step 1800/4000 loss 0.0431 lr 6.00e-05 gn 0.011 1.19s/step gpu 4863 reserved 3676 MiB
+[v2] step 1810/4000 loss 0.2211 lr 5.96e-05 gn 0.025 1.18s/step gpu 4863 reserved 3676 MiB
+[v2] step 1820/4000 loss 0.1851 lr 5.93e-05 gn 0.023 1.19s/step gpu 4863 reserved 3676 MiB
+[v2] step 1830/4000 loss 0.1201 lr 5.89e-05 gn 0.021 1.21s/step gpu 4863 reserved 3676 MiB
+[v2] step 1840/4000 loss 0.1706 lr 5.85e-05 gn 0.035 1.17s/step gpu 4863 reserved 3676 MiB
+[v2] step 1850/4000 loss 0.1950 lr 5.81e-05 gn 0.025 1.22s/step gpu 4863 reserved 3676 MiB
+[v2] step 1860/4000 loss 0.1988 lr 5.77e-05 gn 0.033 1.18s/step gpu 4863 reserved 3676 MiB
+[v2] step 1870/4000 loss 0.1088 lr 5.73e-05 gn 0.018 1.18s/step gpu 4863 reserved 3676 MiB
+[v2] step 1880/4000 loss 0.0523 lr 5.69e-05 gn 0.014 1.18s/step gpu 4863 reserved 3676 MiB
+[v2] step 1890/4000 loss 0.3076 lr 5.65e-05 gn 0.031 1.22s/step gpu 4863 reserved 3676 MiB
+[v2] step 1900/4000 loss 0.2413 lr 5.61e-05 gn 0.024 1.22s/step gpu 4863 reserved 3676 MiB
+[v2] step 1910/4000 loss 0.0730 lr 5.57e-05 gn 0.013 1.19s/step gpu 4863 reserved 3676 MiB
+[v2] step 1920/4000 loss 0.1325 lr 5.53e-05 gn 0.020 1.18s/step gpu 4863 reserved 3676 MiB
+[v2] step 1930/4000 loss 0.1165 lr 5.49e-05 gn 0.021 1.21s/step gpu 4863 reserved 3676 MiB
+[v2] step 1940/4000 loss 0.1121 lr 5.45e-05 gn 0.021 1.18s/step gpu 4863 reserved 3676 MiB
+[v2] step 1950/4000 loss 0.0441 lr 5.41e-05 gn 0.009 1.29s/step gpu 4863 reserved 3676 MiB
+[v2] step 1960/4000 loss 0.0900 lr 5.37e-05 gn 0.015 1.19s/step gpu 4863 reserved 3676 MiB
+[v2] step 1970/4000 loss 0.1113 lr 5.33e-05 gn 0.023 1.18s/step gpu 4863 reserved 3676 MiB
+[v2] step 1980/4000 loss 0.1533 lr 5.29e-05 gn 0.027 1.29s/step gpu 4863 reserved 3676 MiB
+[v2] step 1990/4000 loss 0.1682 lr 5.25e-05 gn 0.024 1.20s/step gpu 4863 reserved 3676 MiB
+[v2] step 2000/4000 loss 0.3008 lr 5.21e-05 gn 0.036 1.17s/step gpu 4863 reserved 3676 MiB
+[v2] step 2000 legacy val_eps_mse nan
+[v2] step 2000 val_loss 0.15784 (eps 0.15784) 45s
+{
+ "step": 2000,
+ "steps_total": 4000,
+ "this_run_steps": 1000,
+ "s_per_step_mean_this_run": 1.3888499258999982,
+ "s_per_step_mean_excl_first": 1.2107318659329664,
+ "alloc_peak_MiB": 3189.3115234375,
+ "reserved_peak_MiB": 3676.0,
+ "gpu_used_max_MiB": 4867.0,
+ "loss_first50": 0.15681808,
+ "loss_last50": 0.15050065999999998,
+ "clip_frac": 0.0
+}
+===== exit=0 2026-11-13 03:39:41
+
+===== 2026-11-13 03:41:35 W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py --out W:\RGB2Thermal\P4\P6\runs\E6 --ckpt-subdir ckpt --steps 4000 --stop-at 3000 --run-id E6 --idea per-image VLM cache (night prompt) instead of palette --cond-cache-dir W:\RGB2Thermal\P4\P6\vlm_cache\train_night
+W1113 03:41:38.961000 31940 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[v2] cond cache: 517/517 train stems have a cache
+[v2] resumed at step 2000
+[v2] train 517 pairs (W:\RGB2Thermal\P4\P5\C1\train_night), val 30, steps 2000->3000/4000, r16/a16 dora=False conv=False pred=epsilon ztsnr=False minsnr=None ip=0.0 offset=0.0 ema=0.999
+W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py:362: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  fm = float(mse); raw_sum += fm; w_sum += float(loss); e_sum += float(emse); ti = int(t); ts.append(ti)
+[v2] step 2010/4000 loss 0.2036 lr 5.17e-05 gn 0.025 1.26s/step gpu 4185 reserved 2998 MiB
+[v2] step 2020/4000 loss 0.3153 lr 5.12e-05 gn 0.033 1.22s/step gpu 4215 reserved 3028 MiB
+[v2] step 2030/4000 loss 0.0570 lr 5.08e-05 gn 0.012 1.21s/step gpu 4247 reserved 3060 MiB
+[v2] step 2040/4000 loss 0.2246 lr 5.04e-05 gn 0.027 1.23s/step gpu 4279 reserved 3092 MiB
+[v2] step 2050/4000 loss 0.2368 lr 5.00e-05 gn 0.030 1.34s/step gpu 4307 reserved 3120 MiB
+[v2] step 2060/4000 loss 0.1286 lr 4.96e-05 gn 0.020 1.22s/step gpu 4329 reserved 3142 MiB
+[v2] step 2070/4000 loss 0.1831 lr 4.92e-05 gn 0.022 1.20s/step gpu 4353 reserved 3166 MiB
+[v2] step 2080/4000 loss 0.2777 lr 4.88e-05 gn 0.031 1.33s/step gpu 4377 reserved 3190 MiB
+[v2] step 2090/4000 loss 0.1439 lr 4.84e-05 gn 0.024 1.21s/step gpu 4393 reserved 3206 MiB
+[v2] step 2100/4000 loss 0.1810 lr 4.80e-05 gn 0.021 1.19s/step gpu 4409 reserved 3222 MiB
+[v2] step 2110/4000 loss 0.2557 lr 4.76e-05 gn 0.029 1.23s/step gpu 4425 reserved 3238 MiB
+[v2] step 2120/4000 loss 0.1924 lr 4.72e-05 gn 0.024 1.24s/step gpu 4445 reserved 3258 MiB
+[v2] step 2130/4000 loss 0.0940 lr 4.68e-05 gn 0.016 1.31s/step gpu 4465 reserved 3278 MiB
+[v2] step 2140/4000 loss 0.2158 lr 4.64e-05 gn 0.027 1.22s/step gpu 4475 reserved 3288 MiB
+[v2] step 2150/4000 loss 0.2620 lr 4.60e-05 gn 0.031 1.25s/step gpu 4485 reserved 3298 MiB
+[v2] step 2160/4000 loss 0.1021 lr 4.56e-05 gn 0.017 1.31s/step gpu 4497 reserved 3310 MiB
+[v2] step 2170/4000 loss 0.3724 lr 4.52e-05 gn 0.035 1.23s/step gpu 4505 reserved 3318 MiB
+[v2] step 2180/4000 loss 0.2106 lr 4.48e-05 gn 0.026 1.23s/step gpu 4511 reserved 3324 MiB
+[v2] step 2190/4000 loss 0.1023 lr 4.44e-05 gn 0.021 1.24s/step gpu 4525 reserved 3338 MiB
+[v2] step 2200/4000 loss 0.1762 lr 4.40e-05 gn 0.022 1.22s/step gpu 4537 reserved 3350 MiB
+[v2] step 2210/4000 loss 0.0881 lr 4.36e-05 gn 0.016 1.29s/step gpu 4543 reserved 3356 MiB
+[v2] step 2220/4000 loss 0.1752 lr 4.32e-05 gn 0.026 1.22s/step gpu 4551 reserved 3364 MiB
+[v2] step 2230/4000 loss 0.1967 lr 4.28e-05 gn 0.028 1.21s/step gpu 4559 reserved 3372 MiB
+[v2] step 2240/4000 loss 0.3028 lr 4.24e-05 gn 0.032 1.24s/step gpu 4565 reserved 3378 MiB
+[v2] step 2250/4000 loss 0.2157 lr 4.20e-05 gn 0.024 1.31s/step gpu 4569 reserved 3382 MiB
+W:\RGB2Thermal\P4\thera_pid_kit\thera_train_core.py:71: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  return torch.from_numpy(np.ascontiguousarray(a)).permute(2, 0, 1).float().div(127.5).sub(1)[None]
+[v2] step 2250 val_loss 0.15771 (eps 0.15771) 46s
+[v2] step 2260/4000 loss 0.2659 lr 4.16e-05 gn 0.030 1.21s/step gpu 4791 reserved 3604 MiB
+[v2] step 2270/4000 loss 0.2892 lr 4.12e-05 gn 0.031 1.23s/step gpu 4797 reserved 3610 MiB
+[v2] step 2280/4000 loss 0.4281 lr 4.08e-05 gn 0.038 1.17s/step gpu 4801 reserved 3614 MiB
+[v2] step 2290/4000 loss 0.1979 lr 4.04e-05 gn 0.027 1.30s/step gpu 4805 reserved 3618 MiB
+[v2] step 2300/4000 loss 0.4024 lr 4.00e-05 gn 0.033 1.16s/step gpu 4811 reserved 3624 MiB
+[v2] step 2310/4000 loss 0.1675 lr 3.96e-05 gn 0.021 1.21s/step gpu 4815 reserved 3628 MiB
+[v2] step 2320/4000 loss 0.0968 lr 3.93e-05 gn 0.017 1.20s/step gpu 4819 reserved 3632 MiB
+[v2] step 2330/4000 loss 0.0852 lr 3.89e-05 gn 0.015 1.19s/step gpu 4823 reserved 3636 MiB
+[v2] step 2340/4000 loss 0.1693 lr 3.85e-05 gn 0.028 1.20s/step gpu 4827 reserved 3640 MiB
+[v2] step 2350/4000 loss 0.0977 lr 3.81e-05 gn 0.021 1.19s/step gpu 4829 reserved 3642 MiB
+[v2] step 2360/4000 loss 0.0546 lr 3.77e-05 gn 0.022 1.20s/step gpu 4831 reserved 3644 MiB
+[v2] step 2370/4000 loss 0.0275 lr 3.73e-05 gn 0.010 1.25s/step gpu 4837 reserved 3650 MiB
+[v2] step 2380/4000 loss 0.1109 lr 3.69e-05 gn 0.020 1.18s/step gpu 4839 reserved 3652 MiB
+[v2] step 2390/4000 loss 0.1257 lr 3.65e-05 gn 0.022 1.20s/step gpu 4841 reserved 3654 MiB
+[v2] step 2400/4000 loss 0.4554 lr 3.61e-05 gn 0.034 1.22s/step gpu 4841 reserved 3654 MiB
+[v2] step 2410/4000 loss 0.3162 lr 3.57e-05 gn 0.030 1.18s/step gpu 4843 reserved 3656 MiB
+[v2] step 2420/4000 loss 0.1925 lr 3.54e-05 gn 0.022 1.20s/step gpu 4843 reserved 3656 MiB
+[v2] step 2430/4000 loss 0.1726 lr 3.50e-05 gn 0.022 1.22s/step gpu 4843 reserved 3656 MiB
+[v2] step 2440/4000 loss 0.1759 lr 3.46e-05 gn 0.025 1.21s/step gpu 4843 reserved 3656 MiB
+[v2] step 2450/4000 loss 0.1038 lr 3.42e-05 gn 0.019 1.31s/step gpu 4847 reserved 3660 MiB
+[v2] step 2460/4000 loss 0.1151 lr 3.38e-05 gn 0.015 1.20s/step gpu 4849 reserved 3662 MiB
+[v2] step 2470/4000 loss 0.1376 lr 3.34e-05 gn 0.025 1.18s/step gpu 4851 reserved 3664 MiB
+[v2] step 2480/4000 loss 0.0078 lr 3.31e-05 gn 0.003 1.20s/step gpu 4851 reserved 3664 MiB
+[v2] step 2490/4000 loss 0.0901 lr 3.27e-05 gn 0.016 1.21s/step gpu 4851 reserved 3664 MiB
+[v2] step 2500/4000 loss 0.0349 lr 3.23e-05 gn 0.013 1.20s/step gpu 4851 reserved 3664 MiB
+[v2] step 2500 legacy val_eps_mse nan
+[v2] step 2500 val_loss 0.15767 (eps 0.15767) 45s
+[v2] step 2510/4000 loss 0.0882 lr 3.19e-05 gn 0.018 1.23s/step gpu 4853 reserved 3666 MiB
+[v2] step 2520/4000 loss 0.0869 lr 3.16e-05 gn 0.015 1.22s/step gpu 4853 reserved 3666 MiB
+[v2] step 2530/4000 loss 0.1589 lr 3.12e-05 gn 0.026 1.20s/step gpu 4853 reserved 3666 MiB
+[v2] step 2540/4000 loss 0.2744 lr 3.08e-05 gn 0.027 1.23s/step gpu 4855 reserved 3668 MiB
+[v2] step 2550/4000 loss 0.1531 lr 3.04e-05 gn 0.025 1.24s/step gpu 4855 reserved 3668 MiB
+[v2] step 2560/4000 loss 0.0139 lr 3.01e-05 gn 0.005 1.21s/step gpu 4855 reserved 3668 MiB
+[v2] step 2570/4000 loss 0.1975 lr 2.97e-05 gn 0.031 1.22s/step gpu 4857 reserved 3670 MiB
+[v2] step 2580/4000 loss 0.3415 lr 2.93e-05 gn 0.036 1.30s/step gpu 4859 reserved 3672 MiB
+[v2] step 2590/4000 loss 0.3312 lr 2.90e-05 gn 0.036 1.19s/step gpu 4859 reserved 3672 MiB
+[v2] step 2600/4000 loss 0.2989 lr 2.86e-05 gn 0.031 1.20s/step gpu 4861 reserved 3674 MiB
+[v2] step 2610/4000 loss 0.1338 lr 2.82e-05 gn 0.019 1.17s/step gpu 4863 reserved 3676 MiB
+[v2] step 2620/4000 loss 0.2055 lr 2.79e-05 gn 0.030 1.19s/step gpu 4863 reserved 3676 MiB
+[v2] step 2630/4000 loss 0.0601 lr 2.75e-05 gn 0.013 1.31s/step gpu 4863 reserved 3676 MiB
+[v2] step 2640/4000 loss 0.1205 lr 2.72e-05 gn 0.017 1.18s/step gpu 4863 reserved 3676 MiB
+[v2] step 2650/4000 loss 0.0834 lr 2.68e-05 gn 0.018 1.19s/step gpu 4863 reserved 3676 MiB
+[v2] step 2660/4000 loss 0.0461 lr 2.64e-05 gn 0.009 1.30s/step gpu 4863 reserved 3676 MiB
+[v2] step 2670/4000 loss 0.1508 lr 2.61e-05 gn 0.023 1.20s/step gpu 4863 reserved 3676 MiB
+[v2] step 2680/4000 loss 0.0089 lr 2.57e-05 gn 0.005 1.19s/step gpu 4863 reserved 3676 MiB
+[v2] step 2690/4000 loss 0.3443 lr 2.54e-05 gn 0.033 1.18s/step gpu 4863 reserved 3676 MiB
+[v2] step 2700/4000 loss 0.2765 lr 2.50e-05 gn 0.024 1.21s/step gpu 4863 reserved 3676 MiB
+[v2] step 2710/4000 loss 0.0852 lr 2.47e-05 gn 0.020 1.29s/step gpu 4863 reserved 3676 MiB
+[v2] step 2720/4000 loss 0.1294 lr 2.43e-05 gn 0.024 1.18s/step gpu 4863 reserved 3676 MiB
+[v2] step 2730/4000 loss 0.2463 lr 2.40e-05 gn 0.028 1.18s/step gpu 4863 reserved 3676 MiB
+[v2] step 2740/4000 loss 0.0583 lr 2.37e-05 gn 0.013 1.23s/step gpu 4863 reserved 3676 MiB
+[v2] step 2750/4000 loss 0.1040 lr 2.33e-05 gn 0.016 1.19s/step gpu 4863 reserved 3676 MiB
+[v2] step 2750 val_loss 0.15756 (eps 0.15756) 45s
+[v2] step 2760/4000 loss 0.0577 lr 2.30e-05 gn 0.011 1.19s/step gpu 4863 reserved 3676 MiB
+[v2] step 2770/4000 loss 0.3383 lr 2.26e-05 gn 0.032 1.24s/step gpu 4863 reserved 3676 MiB
+[v2] step 2780/4000 loss 0.1362 lr 2.23e-05 gn 0.021 1.17s/step gpu 4863 reserved 3676 MiB
+[v2] step 2790/4000 loss 0.0712 lr 2.20e-05 gn 0.013 1.29s/step gpu 4863 reserved 3676 MiB
+[v2] step 2800/4000 loss 0.2255 lr 2.16e-05 gn 0.028 1.21s/step gpu 4863 reserved 3676 MiB
+[v2] step 2810/4000 loss 0.1477 lr 2.13e-05 gn 0.025 1.20s/step gpu 4863 reserved 3676 MiB
+[v2] step 2820/4000 loss 0.0871 lr 2.10e-05 gn 0.021 1.20s/step gpu 4863 reserved 3676 MiB
+[v2] step 2830/4000 loss 0.0621 lr 2.06e-05 gn 0.012 1.18s/step gpu 4863 reserved 3676 MiB
+[v2] step 2840/4000 loss 0.0057 lr 2.03e-05 gn 0.005 1.18s/step gpu 4863 reserved 3676 MiB
+[v2] step 2850/4000 loss 0.2714 lr 2.00e-05 gn 0.029 1.20s/step gpu 4863 reserved 3676 MiB
+[v2] step 2860/4000 loss 0.1385 lr 1.97e-05 gn 0.021 1.19s/step gpu 4863 reserved 3676 MiB
+[v2] step 2870/4000 loss 0.1000 lr 1.94e-05 gn 0.021 1.17s/step gpu 4863 reserved 3676 MiB
+[v2] step 2880/4000 loss 0.1112 lr 1.90e-05 gn 0.023 1.18s/step gpu 4863 reserved 3676 MiB
+[v2] step 2890/4000 loss 0.1671 lr 1.87e-05 gn 0.029 1.19s/step gpu 4863 reserved 3676 MiB
+[v2] step 2900/4000 loss 0.0974 lr 1.84e-05 gn 0.019 1.19s/step gpu 4863 reserved 3676 MiB
+[v2] step 2910/4000 loss 0.1856 lr 1.81e-05 gn 0.023 1.19s/step gpu 4863 reserved 3676 MiB
+[v2] step 2920/4000 loss 0.0743 lr 1.78e-05 gn 0.012 1.19s/step gpu 4863 reserved 3676 MiB
+[v2] step 2930/4000 loss 0.3707 lr 1.75e-05 gn 0.037 1.22s/step gpu 4863 reserved 3676 MiB
+[v2] step 2940/4000 loss 0.3111 lr 1.72e-05 gn 0.032 1.22s/step gpu 4863 reserved 3676 MiB
+[v2] step 2950/4000 loss 0.1169 lr 1.69e-05 gn 0.023 1.31s/step gpu 4863 reserved 3676 MiB
+[v2] step 2960/4000 loss 0.0322 lr 1.66e-05 gn 0.008 1.22s/step gpu 4863 reserved 3676 MiB
+[v2] step 2970/4000 loss 0.0259 lr 1.63e-05 gn 0.010 1.20s/step gpu 4863 reserved 3676 MiB
+[v2] step 2980/4000 loss 0.1883 lr 1.60e-05 gn 0.028 1.31s/step gpu 4863 reserved 3676 MiB
+[v2] step 2990/4000 loss 0.0977 lr 1.57e-05 gn 0.022 1.20s/step gpu 4863 reserved 3676 MiB
+[v2] step 3000/4000 loss 0.1213 lr 1.54e-05 gn 0.023 1.19s/step gpu 4863 reserved 3676 MiB
+[v2] step 3000 legacy val_eps_mse nan
+[v2] step 3000 val_loss 0.15759 (eps 0.15759) 45s
+{
+ "step": 3000,
+ "steps_total": 4000,
+ "this_run_steps": 1000,
+ "s_per_step_mean_this_run": 1.4033705926000002,
+ "s_per_step_mean_excl_first": 1.2141137045681896,
+ "alloc_peak_MiB": 3188.39306640625,
+ "reserved_peak_MiB": 3676.0,
+ "gpu_used_max_MiB": 4867.0,
+ "loss_first50": 0.15681808,
+ "loss_last50": 0.14799710000000002,
+ "clip_frac": 0.0
+}
+===== exit=0 2026-11-13 04:05:08
+
+===== 2026-11-13 04:07:01 W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py --out W:\RGB2Thermal\P4\P6\runs\E6 --ckpt-subdir ckpt --steps 4000 --stop-at 4000 --run-id E6 --idea per-image VLM cache (night prompt) instead of palette --cond-cache-dir W:\RGB2Thermal\P4\P6\vlm_cache\train_night
+W1113 04:07:04.896000 25392 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[v2] cond cache: 517/517 train stems have a cache
+[v2] resumed at step 3000
+[v2] train 517 pairs (W:\RGB2Thermal\P4\P5\C1\train_night), val 30, steps 3000->4000/4000, r16/a16 dora=False conv=False pred=epsilon ztsnr=False minsnr=None ip=0.0 offset=0.0 ema=0.999
+W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py:362: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  fm = float(mse); raw_sum += fm; w_sum += float(loss); e_sum += float(emse); ti = int(t); ts.append(ti)
+[v2] step 3010/4000 loss 0.2774 lr 1.51e-05 gn 0.038 1.24s/step gpu 4183 reserved 2996 MiB
+[v2] step 3020/4000 loss 0.1349 lr 1.48e-05 gn 0.023 1.23s/step gpu 4217 reserved 3030 MiB
+[v2] step 3030/4000 loss 0.0506 lr 1.45e-05 gn 0.017 1.26s/step gpu 4249 reserved 3062 MiB
+[v2] step 3040/4000 loss 0.1440 lr 1.42e-05 gn 0.025 1.22s/step gpu 4277 reserved 3090 MiB
+[v2] step 3050/4000 loss 0.0613 lr 1.40e-05 gn 0.011 1.34s/step gpu 4303 reserved 3116 MiB
+[v2] step 3060/4000 loss 0.3597 lr 1.37e-05 gn 0.037 1.22s/step gpu 4323 reserved 3136 MiB
+[v2] step 3070/4000 loss 0.1800 lr 1.34e-05 gn 0.031 1.21s/step gpu 4351 reserved 3164 MiB
+[v2] step 3080/4000 loss 0.0165 lr 1.31e-05 gn 0.007 1.35s/step gpu 4375 reserved 3188 MiB
+[v2] step 3090/4000 loss 0.1489 lr 1.29e-05 gn 0.024 1.20s/step gpu 4391 reserved 3204 MiB
+[v2] step 3100/4000 loss 0.1800 lr 1.26e-05 gn 0.026 1.21s/step gpu 4409 reserved 3222 MiB
+[v2] step 3110/4000 loss 0.0778 lr 1.23e-05 gn 0.022 1.23s/step gpu 4429 reserved 3242 MiB
+[v2] step 3120/4000 loss 0.3609 lr 1.21e-05 gn 0.037 1.25s/step gpu 4447 reserved 3260 MiB
+[v2] step 3130/4000 loss 0.1042 lr 1.18e-05 gn 0.026 1.32s/step gpu 4461 reserved 3274 MiB
+[v2] step 3140/4000 loss 0.0961 lr 1.16e-05 gn 0.016 1.21s/step gpu 4475 reserved 3288 MiB
+[v2] step 3150/4000 loss 0.3328 lr 1.13e-05 gn 0.031 1.21s/step gpu 4489 reserved 3302 MiB
+[v2] step 3160/4000 loss 0.1999 lr 1.10e-05 gn 0.022 1.31s/step gpu 4501 reserved 3314 MiB
+[v2] step 3170/4000 loss 0.4643 lr 1.08e-05 gn 0.038 1.17s/step gpu 4511 reserved 3324 MiB
+[v2] step 3180/4000 loss 0.0840 lr 1.05e-05 gn 0.014 1.20s/step gpu 4523 reserved 3336 MiB
+[v2] step 3190/4000 loss 0.3788 lr 1.03e-05 gn 0.029 1.23s/step gpu 4531 reserved 3344 MiB
+[v2] step 3200/4000 loss 0.1232 lr 1.01e-05 gn 0.023 1.20s/step gpu 4539 reserved 3352 MiB
+[v2] step 3210/4000 loss 0.1754 lr 9.81e-06 gn 0.029 1.29s/step gpu 4547 reserved 3360 MiB
+[v2] step 3220/4000 loss 0.2319 lr 9.57e-06 gn 0.024 1.20s/step gpu 4555 reserved 3368 MiB
+[v2] step 3230/4000 loss 0.1655 lr 9.34e-06 gn 0.023 1.22s/step gpu 4561 reserved 3374 MiB
+[v2] step 3240/4000 loss 0.4393 lr 9.10e-06 gn 0.039 1.19s/step gpu 4567 reserved 3380 MiB
+[v2] step 3250/4000 loss 0.2791 lr 8.87e-06 gn 0.023 1.19s/step gpu 4571 reserved 3384 MiB
+W:\RGB2Thermal\P4\thera_pid_kit\thera_train_core.py:71: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  return torch.from_numpy(np.ascontiguousarray(a)).permute(2, 0, 1).float().div(127.5).sub(1)[None]
+[v2] step 3250 val_loss 0.15761 (eps 0.15761) 46s
+[v2] step 3260/4000 loss 0.0980 lr 8.65e-06 gn 0.019 1.20s/step gpu 4795 reserved 3608 MiB
+[v2] step 3270/4000 loss 0.2821 lr 8.42e-06 gn 0.032 1.21s/step gpu 4799 reserved 3612 MiB
+[v2] step 3280/4000 loss 0.1875 lr 8.20e-06 gn 0.027 1.18s/step gpu 4805 reserved 3618 MiB
+[v2] step 3290/4000 loss 0.0895 lr 7.98e-06 gn 0.020 1.31s/step gpu 4809 reserved 3622 MiB
+[v2] step 3300/4000 loss 0.1024 lr 7.76e-06 gn 0.015 1.21s/step gpu 4815 reserved 3628 MiB
+[v2] step 3310/4000 loss 0.0545 lr 7.55e-06 gn 0.013 1.22s/step gpu 4817 reserved 3630 MiB
+[v2] step 3320/4000 loss 0.0658 lr 7.34e-06 gn 0.017 1.21s/step gpu 4819 reserved 3632 MiB
+[v2] step 3330/4000 loss 0.2080 lr 7.13e-06 gn 0.028 1.19s/step gpu 4821 reserved 3634 MiB
+[v2] step 3340/4000 loss 0.0442 lr 6.92e-06 gn 0.014 1.18s/step gpu 4825 reserved 3638 MiB
+[v2] step 3350/4000 loss 0.1484 lr 6.72e-06 gn 0.021 1.18s/step gpu 4825 reserved 3638 MiB
+[v2] step 3360/4000 loss 0.0707 lr 6.52e-06 gn 0.014 1.21s/step gpu 4829 reserved 3642 MiB
+[v2] step 3370/4000 loss 0.4334 lr 6.32e-06 gn 0.037 1.29s/step gpu 4833 reserved 3646 MiB
+[v2] step 3380/4000 loss 0.1168 lr 6.13e-06 gn 0.019 1.19s/step gpu 4835 reserved 3648 MiB
+[v2] step 3390/4000 loss 0.2784 lr 5.93e-06 gn 0.034 1.19s/step gpu 4837 reserved 3650 MiB
+[v2] step 3400/4000 loss 0.0573 lr 5.75e-06 gn 0.015 1.19s/step gpu 4839 reserved 3652 MiB
+[v2] step 3410/4000 loss 0.0545 lr 5.56e-06 gn 0.015 1.16s/step gpu 4839 reserved 3652 MiB
+[v2] step 3420/4000 loss 0.2093 lr 5.38e-06 gn 0.024 1.22s/step gpu 4839 reserved 3652 MiB
+[v2] step 3430/4000 loss 0.1257 lr 5.20e-06 gn 0.019 1.20s/step gpu 4845 reserved 3658 MiB
+[v2] step 3440/4000 loss 0.0961 lr 5.02e-06 gn 0.018 1.18s/step gpu 4847 reserved 3660 MiB
+[v2] step 3450/4000 loss 0.0446 lr 4.84e-06 gn 0.008 1.27s/step gpu 4847 reserved 3660 MiB
+[v2] step 3460/4000 loss 0.2057 lr 4.67e-06 gn 0.029 1.20s/step gpu 4847 reserved 3660 MiB
+[v2] step 3470/4000 loss 0.1576 lr 4.50e-06 gn 0.022 1.21s/step gpu 4847 reserved 3660 MiB
+[v2] step 3480/4000 loss 0.2535 lr 4.34e-06 gn 0.032 1.25s/step gpu 4851 reserved 3664 MiB
+[v2] step 3490/4000 loss 0.0901 lr 4.18e-06 gn 0.020 1.23s/step gpu 4851 reserved 3664 MiB
+[v2] step 3500/4000 loss 0.1084 lr 4.02e-06 gn 0.028 1.20s/step gpu 4851 reserved 3664 MiB
+[v2] step 3500 legacy val_eps_mse nan
+[v2] step 3500 val_loss 0.15754 (eps 0.15754) 45s
+[v2] step 3510/4000 loss 0.0438 lr 3.86e-06 gn 0.010 1.19s/step gpu 4853 reserved 3666 MiB
+[v2] step 3520/4000 loss 0.1322 lr 3.71e-06 gn 0.020 1.17s/step gpu 4855 reserved 3668 MiB
+[v2] step 3530/4000 loss 0.1444 lr 3.56e-06 gn 0.023 1.31s/step gpu 4855 reserved 3668 MiB
+[v2] step 3540/4000 loss 0.2114 lr 3.41e-06 gn 0.026 1.20s/step gpu 4855 reserved 3668 MiB
+[v2] step 3550/4000 loss 0.1056 lr 3.26e-06 gn 0.017 1.20s/step gpu 4857 reserved 3670 MiB
+[v2] step 3560/4000 loss 0.0801 lr 3.12e-06 gn 0.016 1.19s/step gpu 4857 reserved 3670 MiB
+[v2] step 3570/4000 loss 0.1106 lr 2.98e-06 gn 0.022 1.19s/step gpu 4857 reserved 3670 MiB
+[v2] step 3580/4000 loss 0.0552 lr 2.85e-06 gn 0.013 1.28s/step gpu 4857 reserved 3670 MiB
+[v2] step 3590/4000 loss 0.1208 lr 2.72e-06 gn 0.021 1.18s/step gpu 4857 reserved 3670 MiB
+[v2] step 3600/4000 loss 0.2693 lr 2.59e-06 gn 0.024 1.19s/step gpu 4859 reserved 3672 MiB
+[v2] step 3610/4000 loss 0.1507 lr 2.46e-06 gn 0.023 1.18s/step gpu 4861 reserved 3674 MiB
+[v2] step 3620/4000 loss 0.0087 lr 2.34e-06 gn 0.005 1.20s/step gpu 4861 reserved 3674 MiB
+[v2] step 3630/4000 loss 0.0303 lr 2.22e-06 gn 0.011 1.27s/step gpu 4861 reserved 3674 MiB
+[v2] step 3640/4000 loss 0.0755 lr 2.10e-06 gn 0.014 1.18s/step gpu 4861 reserved 3674 MiB
+[v2] step 3650/4000 loss 0.0248 lr 1.99e-06 gn 0.009 1.16s/step gpu 4863 reserved 3676 MiB
+[v2] step 3660/4000 loss 0.0800 lr 1.87e-06 gn 0.016 1.29s/step gpu 4863 reserved 3676 MiB
+[v2] step 3670/4000 loss 0.2286 lr 1.77e-06 gn 0.029 1.21s/step gpu 4863 reserved 3676 MiB
+[v2] step 3680/4000 loss 0.0238 lr 1.66e-06 gn 0.010 1.16s/step gpu 4863 reserved 3676 MiB
+[v2] step 3690/4000 loss 0.1842 lr 1.56e-06 gn 0.026 1.19s/step gpu 4863 reserved 3676 MiB
+[v2] step 3700/4000 loss 0.2278 lr 1.46e-06 gn 0.030 1.18s/step gpu 4863 reserved 3676 MiB
+[v2] step 3710/4000 loss 0.0559 lr 1.37e-06 gn 0.011 1.28s/step gpu 4865 reserved 3678 MiB
+[v2] step 3720/4000 loss 0.1091 lr 1.28e-06 gn 0.024 1.20s/step gpu 4865 reserved 3678 MiB
+[v2] step 3730/4000 loss 0.4623 lr 1.19e-06 gn 0.035 1.17s/step gpu 4865 reserved 3678 MiB
+[v2] step 3740/4000 loss 0.0796 lr 1.10e-06 gn 0.014 1.18s/step gpu 4865 reserved 3678 MiB
+[v2] step 3750/4000 loss 0.1641 lr 1.02e-06 gn 0.026 1.16s/step gpu 4865 reserved 3678 MiB
+[v2] step 3750 val_loss 0.15753 (eps 0.15753) 45s
+[v2] step 3760/4000 loss 0.0676 lr 9.39e-07 gn 0.013 1.17s/step gpu 4865 reserved 3678 MiB
+[v2] step 3770/4000 loss 0.2253 lr 8.63e-07 gn 0.040 1.20s/step gpu 4865 reserved 3678 MiB
+[v2] step 3780/4000 loss 0.0263 lr 7.90e-07 gn 0.007 1.19s/step gpu 4865 reserved 3678 MiB
+[v2] step 3790/4000 loss 0.0336 lr 7.20e-07 gn 0.008 1.19s/step gpu 4865 reserved 3678 MiB
+[v2] step 3800/4000 loss 0.1864 lr 6.54e-07 gn 0.029 1.18s/step gpu 4865 reserved 3678 MiB
+[v2] step 3810/4000 loss 0.0892 lr 5.91e-07 gn 0.019 1.22s/step gpu 4865 reserved 3678 MiB
+[v2] step 3820/4000 loss 0.4004 lr 5.31e-07 gn 0.041 1.35s/step gpu 4865 reserved 3678 MiB
+[v2] step 3830/4000 loss 0.0366 lr 4.74e-07 gn 0.011 1.18s/step gpu 4865 reserved 3678 MiB
+[v2] step 3840/4000 loss 0.1061 lr 4.20e-07 gn 0.019 1.18s/step gpu 4865 reserved 3678 MiB
+[v2] step 3850/4000 loss 0.2984 lr 3.69e-07 gn 0.036 1.20s/step gpu 4865 reserved 3678 MiB
+[v2] step 3860/4000 loss 0.0250 lr 3.22e-07 gn 0.016 1.17s/step gpu 4865 reserved 3678 MiB
+[v2] step 3870/4000 loss 0.2313 lr 2.78e-07 gn 0.033 1.20s/step gpu 4865 reserved 3678 MiB
+[v2] step 3880/4000 loss 0.0660 lr 2.37e-07 gn 0.015 1.19s/step gpu 4865 reserved 3678 MiB
+[v2] step 3890/4000 loss 0.1551 lr 2.00e-07 gn 0.022 1.18s/step gpu 4865 reserved 3678 MiB
+[v2] step 3900/4000 loss 0.1743 lr 1.65e-07 gn 0.023 1.31s/step gpu 4865 reserved 3678 MiB
+[v2] step 3910/4000 loss 0.0319 lr 1.34e-07 gn 0.009 1.19s/step gpu 4865 reserved 3678 MiB
+[v2] step 3920/4000 loss 0.2173 lr 1.06e-07 gn 0.029 1.20s/step gpu 4865 reserved 3678 MiB
+[v2] step 3930/4000 loss 0.1036 lr 8.18e-08 gn 0.022 1.17s/step gpu 4865 reserved 3678 MiB
+[v2] step 3940/4000 loss 0.1240 lr 6.04e-08 gn 0.022 1.17s/step gpu 4865 reserved 3678 MiB
+[v2] step 3950/4000 loss 0.1122 lr 4.22e-08 gn 0.019 1.30s/step gpu 4865 reserved 3678 MiB
+[v2] step 3960/4000 loss 0.1586 lr 2.73e-08 gn 0.025 1.20s/step gpu 4865 reserved 3678 MiB
+[v2] step 3970/4000 loss 0.0902 lr 1.56e-08 gn 0.015 1.18s/step gpu 4865 reserved 3678 MiB
+[v2] step 3980/4000 loss 0.0575 lr 7.15e-09 gn 0.013 1.30s/step gpu 4865 reserved 3678 MiB
+[v2] step 3990/4000 loss 0.2397 lr 1.96e-09 gn 0.027 1.18s/step gpu 4865 reserved 3678 MiB
+[v2] step 4000/4000 loss 0.1230 lr 1.62e-11 gn 0.022 1.20s/step gpu 4865 reserved 3678 MiB
+[v2] step 4000 legacy val_eps_mse nan
+[v2] step 4000 val_loss 0.15753 (eps 0.15753) 45s
+{
+ "step": 4000,
+ "steps_total": 4000,
+ "this_run_steps": 1000,
+ "s_per_step_mean_this_run": 1.3967737731000016,
+ "s_per_step_mean_excl_first": 1.214305076269067,
+ "alloc_peak_MiB": 3189.3115234375,
+ "reserved_peak_MiB": 3678.0,
+ "gpu_used_max_MiB": 4867.0,
+ "loss_first50": 0.15681808,
+ "loss_last50": 0.15169037999999999,
+ "clip_frac": 0.0
+}
+===== exit=0 2026-11-13 04:30:27

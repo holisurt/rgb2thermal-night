@@ -1,0 +1,92 @@
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+✓ VAE loaded
+
+[2/5] Loading scheduler...
+✓ Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+✓ New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+✓ UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+✓ TextAdapter loaded (4096→768)
+  ✓ FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+✓ Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[lora] train 517 pairs (W:\RGB2Thermal\P4\P5\C1\train_night), val 30, steps 0->200/4000, r16/a16, offset 0.0
+[lora] step 0 val_eps_mse 0.15648
+[lora] step 10/4000 mse 0.1959 lr 1.00e-05 1.24s/step alloc 2629 reserved 3136 MiB
+[lora] step 20/4000 mse 0.2099 lr 2.00e-05 1.23s/step alloc 2629 reserved 3136 MiB
+[lora] step 30/4000 mse 0.0472 lr 3.00e-05 1.33s/step alloc 2629 reserved 3136 MiB
+[lora] step 40/4000 mse 0.1003 lr 4.00e-05 1.23s/step alloc 2629 reserved 3136 MiB
+[lora] step 50/4000 mse 0.0140 lr 5.00e-05 1.21s/step alloc 2629 reserved 3136 MiB
+[lora] step 60/4000 mse 0.1924 lr 6.00e-05 1.19s/step alloc 2629 reserved 3136 MiB
+[lora] step 70/4000 mse 0.0884 lr 7.00e-05 1.23s/step alloc 2629 reserved 3136 MiB
+[lora] step 80/4000 mse 0.3464 lr 8.00e-05 1.21s/step alloc 2629 reserved 3136 MiB
+[lora] step 90/4000 mse 0.2661 lr 9.00e-05 1.20s/step alloc 2629 reserved 3136 MiB
+[lora] step 100/4000 mse 0.2137 lr 1.00e-04 1.28s/step alloc 2629 reserved 3136 MiB
+[lora] step 110/4000 mse 0.0665 lr 1.00e-04 1.21s/step alloc 2629 reserved 3136 MiB
+[lora] step 120/4000 mse 0.2626 lr 1.00e-04 1.21s/step alloc 2629 reserved 3136 MiB
+[lora] step 130/4000 mse 0.0935 lr 1.00e-04 1.23s/step alloc 2629 reserved 3136 MiB
+[lora] step 140/4000 mse 0.1227 lr 1.00e-04 1.20s/step alloc 2629 reserved 3136 MiB
+[lora] step 150/4000 mse 0.3029 lr 1.00e-04 1.22s/step alloc 2629 reserved 3136 MiB
+[lora] step 160/4000 mse 0.1856 lr 9.99e-05 1.26s/step alloc 2629 reserved 3136 MiB
+[lora] step 170/4000 mse 0.0270 lr 9.99e-05 1.20s/step alloc 2629 reserved 3136 MiB
+[lora] step 180/4000 mse 0.2028 lr 9.99e-05 1.23s/step alloc 2629 reserved 3136 MiB
+[lora] step 190/4000 mse 0.2070 lr 9.99e-05 1.20s/step alloc 2629 reserved 3136 MiB
+[lora] step 200/4000 mse 0.2553 lr 9.98e-05 1.23s/step alloc 2629 reserved 3136 MiB
+[lora] step 200 val_eps_mse 0.14790
+{
+ "step": 200,
+ "steps_total": 4000,
+ "this_run_steps": 200,
+ "s_per_step_mean_this_run": 1.3090971335000359,
+ "s_per_step_mean_excl_first": 1.242542713567839,
+ "alloc_peak_MiB": 2674.6171875,
+ "reserved_peak_MiB": 3136.0,
+ "loss_mse_first50": 0.15718422,
+ "loss_mse_last50": 0.17107498,
+ "val_eps_mse": [
+  [
+   0,
+   0.156485
+  ],
+  [
+   200,
+   0.147904
+  ]
+ ]
+}

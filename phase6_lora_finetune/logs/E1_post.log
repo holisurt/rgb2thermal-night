@@ -1,0 +1,28 @@
+﻿
+===== 2026-11-12 07:27:42 W:\RGB2Thermal\P4\thera_pid_kit\p6_post.py monitor --run W:\RGB2Thermal\P4\P6\runs\E1 --step 1000 --pred W:\RGB2Thermal\P4\P6\runs\E1\gen\monitor_1000 --eval W:\RGB2Thermal\P4\P6\runs\E1\eval\monitor_1000 --tag lora
+{"step": 1000, "weights": "lora", "n": 12, "pearson": "0.493791", "hot_frac": "0.595464", "hot_precision": "0.459527", "false_hot_per_img": "5.333333", "dists": "0.228559", "psnr": "21.604797", "ssim": "0.573272", "mean_int": "17.717598", "eval_dir": "W:\\RGB2Thermal\\P4\\P6\\runs\\E1\\eval\\monitor_1000", "pred_dir": "W:\\RGB2Thermal\\P4\\P6\\runs\\E1\\gen\\monitor_1000"}
+===== exit=0 2026-11-12 07:27:42
+
+===== 2026-11-12 07:54:54 W:\RGB2Thermal\P4\thera_pid_kit\p6_post.py monitor --run W:\RGB2Thermal\P4\P6\runs\E1 --step 2000 --pred W:\RGB2Thermal\P4\P6\runs\E1\gen\monitor_2000 --eval W:\RGB2Thermal\P4\P6\runs\E1\eval\monitor_2000 --tag lora
+{"step": 2000, "weights": "lora", "n": 12, "pearson": "0.527309", "hot_frac": "0.657528", "hot_precision": "0.690940", "false_hot_per_img": "2.500000", "dists": "0.227687", "psnr": "22.315334", "ssim": "0.581797", "mean_int": "18.868919", "eval_dir": "W:\\RGB2Thermal\\P4\\P6\\runs\\E1\\eval\\monitor_2000", "pred_dir": "W:\\RGB2Thermal\\P4\\P6\\runs\\E1\\gen\\monitor_2000"}
+===== exit=0 2026-11-12 07:54:54
+
+===== 2026-11-12 08:10:48 W:\RGB2Thermal\P4\thera_pid_kit\p6_post.py select --run W:\RGB2Thermal\P4\P6\runs\E1 --step 2000 --pred W:\RGB2Thermal\P4\P6\runs\E1\gen\select_2000 --eval W:\RGB2Thermal\P4\P6\runs\E1\eval\select_2000 --tag lora
+{"step": 2000, "weights": "lora", "n": 30, "pearson": "0.473067", "hot_frac": "0.559527", "hot_precision": "0.625207", "false_hot_per_img": "3.166667", "dists": "0.234448", "psnr": "23.520389", "ssim": "0.591834", "mean_int": "16.489102", "kid": "0.030519", "ref_TherA_NIGHT_darkinit_pearson": "0.340094", "eval_dir": "W:\\RGB2Thermal\\P4\\P6\\runs\\E1\\eval\\select_2000", "pred_dir": "W:\\RGB2Thermal\\P4\\P6\\runs\\E1\\gen\\select_2000"}
+===== exit=0 2026-11-12 08:10:49
+
+===== 2026-11-12 11:50:01 W:\RGB2Thermal\P4\thera_pid_kit\p6_post.py monitor --run W:\RGB2Thermal\P4\P6\runs\E1 --step 3000 --pred W:\RGB2Thermal\P4\P6\runs\E1\gen\monitor_3000 --eval W:\RGB2Thermal\P4\P6\runs\E1\eval\monitor_3000 --tag lora
+{"step": 3000, "weights": "lora", "n": 12, "pearson": "0.511433", "hot_frac": "0.562455", "hot_precision": "0.625845", "false_hot_per_img": "3.750000", "dists": "0.231007", "psnr": "21.370073", "ssim": "0.583442", "mean_int": "21.836182", "eval_dir": "W:\\RGB2Thermal\\P4\\P6\\runs\\E1\\eval\\monitor_3000", "pred_dir": "W:\\RGB2Thermal\\P4\\P6\\runs\\E1\\gen\\monitor_3000"}
+===== exit=0 2026-11-12 11:50:01
+
+===== 2026-11-12 12:17:11 W:\RGB2Thermal\P4\thera_pid_kit\p6_post.py monitor --run W:\RGB2Thermal\P4\P6\runs\E1 --step 4000 --pred W:\RGB2Thermal\P4\P6\runs\E1\gen\monitor_4000 --eval W:\RGB2Thermal\P4\P6\runs\E1\eval\monitor_4000 --tag lora
+{"step": 4000, "weights": "lora", "n": 12, "pearson": "0.511014", "hot_frac": "0.614125", "hot_precision": "0.695271", "false_hot_per_img": "2.750000", "dists": "0.230263", "psnr": "21.888501", "ssim": "0.584960", "mean_int": "19.551414", "eval_dir": "W:\\RGB2Thermal\\P4\\P6\\runs\\E1\\eval\\monitor_4000", "pred_dir": "W:\\RGB2Thermal\\P4\\P6\\runs\\E1\\gen\\monitor_4000"}
+===== exit=0 2026-11-12 12:17:11
+
+===== 2026-11-12 12:33:05 W:\RGB2Thermal\P4\thera_pid_kit\p6_post.py select --run W:\RGB2Thermal\P4\P6\runs\E1 --step 4000 --pred W:\RGB2Thermal\P4\P6\runs\E1\gen\select_4000 --eval W:\RGB2Thermal\P4\P6\runs\E1\eval\select_4000 --tag lora
+{"step": 4000, "weights": "lora", "n": 30, "pearson": "0.468846", "hot_frac": "0.538462", "hot_precision": "0.618001", "false_hot_per_img": "3.433333", "dists": "0.231621", "psnr": "23.375333", "ssim": "0.597765", "mean_int": "16.894967", "kid": "0.021971", "ref_TherA_NIGHT_darkinit_pearson": "0.340094", "eval_dir": "W:\\RGB2Thermal\\P4\\P6\\runs\\E1\\eval\\select_4000", "pred_dir": "W:\\RGB2Thermal\\P4\\P6\\runs\\E1\\gen\\select_4000"}
+===== exit=0 2026-11-12 12:33:05
+
+===== 2026-11-12 12:33:05 W:\RGB2Thermal\P4\thera_pid_kit\p6_post.py pick --run W:\RGB2Thermal\P4\P6\runs\E1
+{"rule": "val30 (DDIM100, CFG 3.5/1.5, protocol init): max pearson; |dpearson|<0.005 -> higher hot_frac", "best_step": 2000, "best_weights": "lora", "pearson": 0.473067, "hot_frac": 0.559527, "candidates": [{"step": "2000", "weights": "lora", "n": "30", "pearson": "0.473067", "hot_frac": "0.559527", "hot_precision": "0.625207", "false_hot_per_img": "3.166667", "dists": "0.234448", "psnr": "23.5203
+===== exit=0 2026-11-12 12:33:05

@@ -1,0 +1,90 @@
+﻿
+===== 2026-11-12 01:22:41 W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py --gt W:\RGB2Thermal\P4\P5\C1\val30_night\ir_all --rgb W:\RGB2Thermal\P4\P5\C1\val30_night\rgb_all --pred LoRA=W:\RGB2Thermal\P4\P6\smoke\E3b\gen_val12 --out W:\RGB2Thermal\P4\P6\smoke\E3b\eval_val12 --device cuda --names-dir W:\RGB2Thermal\P4\P6\val12\rgb_all --no-kid --no-baselines
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py:170: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  to_t = lambda x: torch.from_numpy(x).float().div(127.5).sub(1)[None, None].repeat(1, 3, 1, 1).to(a.device)
+[diag2] image set n=12  (00003N .. 01375N)
+  LoRA               PSNR  21.87 SSIM 0.546 LPIPS 0.325 DISTS 0.240 mEF1 0.325 lost 0.233 KID nan | r 0.326 mEF1s 0.564 hot 0.346 leak 0.146
+[diag2] -> W:\RGB2Thermal\P4\P6\smoke\E3b\eval_val12
+===== exit=0 2026-11-12 01:22:49
+
+===== 2026-11-13 07:13:56 W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py --gt W:\RGB2Thermal\P4\P5\C1\val30_night\ir_all --rgb W:\RGB2Thermal\P4\P5\C1\val30_night\rgb_all --pred LoRA=W:\RGB2Thermal\P4\P6\runs\E3b\gen\monitor_1000 --out W:\RGB2Thermal\P4\P6\runs\E3b\eval\monitor_1000 --device cuda --names-dir W:\RGB2Thermal\P4\P6\val12\rgb_all --no-kid --no-baselines
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py:170: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  to_t = lambda x: torch.from_numpy(x).float().div(127.5).sub(1)[None, None].repeat(1, 3, 1, 1).to(a.device)
+[diag2] image set n=12  (00003N .. 01375N)
+  LoRA               PSNR  21.51 SSIM 0.590 LPIPS 0.312 DISTS 0.229 mEF1 0.414 lost 0.356 KID nan | r 0.481 mEF1s 0.551 hot 0.569 leak 0.167
+[diag2] -> W:\RGB2Thermal\P4\P6\runs\E3b\eval\monitor_1000
+===== exit=0 2026-11-13 07:14:05
+
+===== 2026-11-13 07:39:32 W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py --gt W:\RGB2Thermal\P4\P5\C1\val30_night\ir_all --rgb W:\RGB2Thermal\P4\P5\C1\val30_night\rgb_all --pred LoRA=W:\RGB2Thermal\P4\P6\runs\E3b\gen\monitor_2000 --out W:\RGB2Thermal\P4\P6\runs\E3b\eval\monitor_2000 --device cuda --names-dir W:\RGB2Thermal\P4\P6\val12\rgb_all --no-kid --no-baselines
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py:170: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  to_t = lambda x: torch.from_numpy(x).float().div(127.5).sub(1)[None, None].repeat(1, 3, 1, 1).to(a.device)
+[diag2] image set n=12  (00003N .. 01375N)
+  LoRA               PSNR  22.20 SSIM 0.576 LPIPS 0.322 DISTS 0.234 mEF1 0.408 lost 0.415 KID nan | r 0.521 mEF1s 0.569 hot 0.696 leak 0.170
+[diag2] -> W:\RGB2Thermal\P4\P6\runs\E3b\eval\monitor_2000
+===== exit=0 2026-11-13 07:39:40
+
+===== 2026-11-13 08:05:07 W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py --gt W:\RGB2Thermal\P4\P5\C1\val30_night\ir_all --rgb W:\RGB2Thermal\P4\P5\C1\val30_night\rgb_all --pred LoRA=W:\RGB2Thermal\P4\P6\runs\E3b\gen\monitor_3000 --out W:\RGB2Thermal\P4\P6\runs\E3b\eval\monitor_3000 --device cuda --names-dir W:\RGB2Thermal\P4\P6\val12\rgb_all --no-kid --no-baselines
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py:170: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  to_t = lambda x: torch.from_numpy(x).float().div(127.5).sub(1)[None, None].repeat(1, 3, 1, 1).to(a.device)
+[diag2] image set n=12  (00003N .. 01375N)
+  LoRA               PSNR  21.27 SSIM 0.595 LPIPS 0.313 DISTS 0.229 mEF1 0.402 lost 0.356 KID nan | r 0.514 mEF1s 0.579 hot 0.607 leak 0.174
+[diag2] -> W:\RGB2Thermal\P4\P6\runs\E3b\eval\monitor_3000
+===== exit=0 2026-11-13 08:05:15
+
+===== 2026-11-13 08:30:49 W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py --gt W:\RGB2Thermal\P4\P5\C1\val30_night\ir_all --rgb W:\RGB2Thermal\P4\P5\C1\val30_night\rgb_all --pred LoRA=W:\RGB2Thermal\P4\P6\runs\E3b\gen\monitor_4000 --out W:\RGB2Thermal\P4\P6\runs\E3b\eval\monitor_4000 --device cuda --names-dir W:\RGB2Thermal\P4\P6\val12\rgb_all --no-kid --no-baselines
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py:170: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  to_t = lambda x: torch.from_numpy(x).float().div(127.5).sub(1)[None, None].repeat(1, 3, 1, 1).to(a.device)
+[diag2] image set n=12  (00003N .. 01375N)
+  LoRA               PSNR  21.88 SSIM 0.602 LPIPS 0.307 DISTS 0.228 mEF1 0.418 lost 0.349 KID nan | r 0.519 mEF1s 0.581 hot 0.634 leak 0.168
+[diag2] -> W:\RGB2Thermal\P4\P6\runs\E3b\eval\monitor_4000
+===== exit=0 2026-11-13 08:30:57
+
+===== 2026-11-13 08:46:28 W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py --gt W:\RGB2Thermal\P4\P5\C1\val30_night\ir_all --rgb W:\RGB2Thermal\P4\P5\C1\val30_night\rgb_all --pred LoRA=W:\RGB2Thermal\P4\P6\runs\E3b\gen\select_4000 --out W:\RGB2Thermal\P4\P6\runs\E3b\eval\select_4000 --device cuda --pred TherA_NIGHT_darkinit=W:\RGB2Thermal\P4\P5\runs\thera_NIGHT_darkinit_val30N_s42 --pair LoRA:TherA_NIGHT_darkinit
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py:170: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  to_t = lambda x: torch.from_numpy(x).float().div(127.5).sub(1)[None, None].repeat(1, 3, 1, 1).to(a.device)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchmetrics\utilities\prints.py:43: UserWarning: Metric `Kernel Inception Distance` will save all extracted features in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+[diag2] image set n=30  (00003N .. 01375N)
+  LoRA               PSNR  23.24 SSIM 0.615 LPIPS 0.299 DISTS 0.230 mEF1 0.370 lost 0.321 KID 0.0213 | r 0.483 mEF1s 0.597 hot 0.550 leak 0.160
+  TherA_NIGHT_darkinit PSNR  22.26 SSIM 0.583 LPIPS 0.333 DISTS 0.249 mEF1 0.317 lost 0.221 KID 0.0502 | r 0.340 mEF1s 0.593 hot 0.487 leak 0.127
+  BL_RGBgray         PSNR  17.47 SSIM 0.473 LPIPS 0.446 DISTS 0.283 mEF1 0.239 lost 0.470 KID 0.0581 | r 0.086 mEF1s 0.425 hot 0.357 leak 0.352
+  BL_RGBgray_inv     PSNR   1.61 SSIM 0.084 LPIPS 0.826 DISTS 0.444 mEF1 0.239 lost 0.891 KID 0.1739 | r -0.086 mEF1s 0.425 hot 0.300 leak 0.211
+  BL_GTmean          PSNR  24.28 SSIM 0.682 LPIPS 0.608 DISTS 0.630 mEF1 0.007 lost 1.000 KID 0.6499 | r nan mEF1s 0.000 hot 0.000 leak nan
+[diag2] -> W:\RGB2Thermal\P4\P6\runs\E3b\eval\select_4000
+===== exit=0 2026-11-13 08:46:50

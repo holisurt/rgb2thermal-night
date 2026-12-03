@@ -1,0 +1,25 @@
+2026-11-12 00:50:02 P6 queue begin | stages SMOKE,B0,E1 | until 2026-11-12T08:30 (GPU work stops by 08:24) | gpu log W:\RGB2Thermal\P4\P6\logs\gpu_p6_20261112_005002.csv | browsers: chromex19,msedgex7 | pid 15956
+2026-11-12 00:50:03 start E6 VLM extract (8 train_night images)
+2026-11-12 00:51:05 end   E6 VLM extract
+2026-11-12 00:51:05 start smoke train B0
+2026-11-12 00:55:29 WARN browser running before gen B0 mon (chromex19,msedgex7) - continuing (warn-only rule)
+2026-11-12 00:55:29 start gen B0 mon step_0050.pt -> W:\RGB2Thermal\P4\P6\smoke\B0\gen_val12
+2026-11-12 00:57:56 end   gen B0 mon: 12 img, 147 s
+2026-11-12 00:57:56 start eval B0 mon -> W:\RGB2Thermal\P4\P6\smoke\B0\eval_val12
+2026-11-12 00:58:07 end   eval B0 mon
+2026-11-12 00:58:07 end   smoke B0
+2026-11-12 00:58:07 start smoke train E1
+2026-11-12 01:02:03 WARN browser running before gen E1 mon (chromex19,msedgex7) - continuing (warn-only rule)
+2026-11-12 01:02:03 start gen E1 mon step_0050.pt -> W:\RGB2Thermal\P4\P6\smoke\E1\gen_val12
+2026-11-12 01:03:54 end   gen E1 mon: 12 img, 111 s
+2026-11-12 01:03:54 start eval E1 mon -> W:\RGB2Thermal\P4\P6\smoke\E1\eval_val12
+2026-11-12 01:04:02 end   eval E1 mon
+2026-11-12 01:04:03 end   smoke E1
+2026-11-12 01:04:03 start smoke train E2
+2026-11-12 01:09:15 WARN browser running before gen E2 mon (chromex19,msedgex7) - continuing (warn-only rule)
+2026-11-12 01:09:15 start gen E2 mon step_0050.pt -> W:\RGB2Thermal\P4\P6\smoke\E2\gen_val12
+2026-11-12 01:12:24 end   gen E2 mon: 12 img, 189 s
+2026-11-12 01:12:24 start eval E2 mon -> W:\RGB2Thermal\P4\P6\smoke\E2\eval_val12
+2026-11-12 01:12:32 end   eval E2 mon
+2026-11-12 01:12:33 end   smoke E2
+2026-11-12 01:12:33 start smoke train E3a

@@ -1,0 +1,13 @@
+{
+ "step": 4000,
+ "steps_total": 4000,
+ "this_run_steps": 1000,
+ "s_per_step_mean_this_run": 1.421520159300002,
+ "s_per_step_mean_excl_first": 1.2083318329582395,
+ "alloc_peak_MiB": 2686.91552734375,
+ "reserved_peak_MiB": 3148.0,
+ "gpu_used_max_MiB": 4335.0,
+ "loss_first50": 0.15373748,
+ "loss_last50": 0.15325878,
+ "clip_frac": 0.0
+}

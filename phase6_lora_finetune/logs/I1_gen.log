@@ -1,0 +1,82 @@
+﻿
+===== 2026-11-13 02:29:22 W:\RGB2Thermal\P4\thera_pid_kit\thera_infer_lora.py --rgb-dir W:\RGB2Thermal\P4\P5\C1\val30_night\rgb_all --output-dir W:\RGB2Thermal\P4\P6\inf\I1\pred --lora W:\RGB2Thermal\P4\P6\runs\B0\ckpt\step_6000.pt --cache-dir W:\RGB2Thermal\P4\P5\vlm_cache\night --init-mean W:\RGB2Thermal\P4\P5\core_sanity\overfit\train_night_latent_mean.pt --num-steps 100 --seed 42 --skip-existing --deadline 2026-11-13T09:54
+W1113 02:30:02.554000 8388 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 00003N.png
+[infer] 00029N.png
+[infer] 00679N.png
+[infer] 00708N.png
+[infer] 00733N.png
+[infer] 00759N.png
+[infer] 00784N.png
+[infer] 00809N.png
+[infer] 00839N.png
+[infer] 00863N.png
+[infer] 00888N.png
+[infer] 00913N.png
+[infer] 00940N.png
+[infer] 00966N.png
+[infer] 00991N.png
+[infer] 01015N.png
+[infer] 01042N.png
+[infer] 01068N.png
+[infer] 01093N.png
+[infer] 01119N.png
+[infer] 01146N.png
+[infer] 01172N.png
+[infer] 01197N.png
+[infer] 01223N.png
+[infer] 01248N.png
+[infer] 01273N.png
+[infer] 01299N.png
+[infer] 01324N.png
+[infer] 01350N.png
+[infer] 01375N.png
+===== exit=0 2026-11-13 02:45:48

@@ -1,0 +1,791 @@
+﻿
+===== 2026-11-12 00:51:05 W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py --out W:\RGB2Thermal\P4\P6\smoke\B0 --ckpt-subdir ckpt --steps 8000 --stop-at 50 --val-every 50 --run-id smoke_B0 --no-tb
+W1112 00:51:11.386000 30792 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+W:\RGB2Thermal\P4\thera_pid_kit\thera_train_core.py:71: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  return torch.from_numpy(np.ascontiguousarray(a)).permute(2, 0, 1).float().div(127.5).sub(1)[None]
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[v2] step 0 legacy val_eps_mse 0.15648
+[v2] step 0 val_loss 0.16792 (eps 0.16792) 62s
+[v2] train 517 pairs (W:\RGB2Thermal\P4\P5\C1\train_night), val 30, steps 0->50/8000, r16/a16 dora=False conv=False pred=epsilon ztsnr=False minsnr=None ip=0.0 offset=0.0 ema=0.999
+W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py:362: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  fm = float(mse); raw_sum += fm; w_sum += float(loss); e_sum += float(emse); ti = int(t); ts.append(ti)
+[v2] step 10/8000 loss 0.1959 lr 1.00e-05 gn 0.033 1.68s/step gpu 4335 reserved 3148 MiB
+[v2] step 20/8000 loss 0.2099 lr 2.00e-05 gn 0.032 1.57s/step gpu 4335 reserved 3148 MiB
+[v2] step 30/8000 loss 0.0472 lr 3.00e-05 gn 0.017 1.65s/step gpu 4335 reserved 3148 MiB
+[v2] step 40/8000 loss 0.1004 lr 4.00e-05 gn 0.025 1.60s/step gpu 4335 reserved 3148 MiB
+[v2] step 50/8000 loss 0.0141 lr 5.00e-05 gn 0.012 1.84s/step gpu 4335 reserved 3148 MiB
+[v2] step 50 legacy val_eps_mse 0.15275
+[v2] step 50 val_loss 0.16440 (eps 0.16440) 62s
+{
+ "step": 50,
+ "steps_total": 8000,
+ "this_run_steps": 50,
+ "s_per_step_mean_this_run": 3.261025433999894,
+ "s_per_step_mean_excl_first": 1.6762244897959184,
+ "alloc_peak_MiB": 2686.91552734375,
+ "reserved_peak_MiB": 3148.0,
+ "gpu_used_max_MiB": 4335.0,
+ "loss_first50": 0.15720668,
+ "loss_last50": 0.15720668,
+ "clip_frac": 0.0
+}
+===== exit=0 2026-11-12 00:55:29
+
+===== 2026-11-12 00:58:07 W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py --out W:\RGB2Thermal\P4\P6\smoke\E1 --ckpt-subdir ckpt --steps 4000 --stop-at 50 --val-every 50 --run-id smoke_E1 --no-tb --min-snr-gamma 5
+W1112 00:58:12.297000 31572 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+W:\RGB2Thermal\P4\thera_pid_kit\thera_train_core.py:71: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  return torch.from_numpy(np.ascontiguousarray(a)).permute(2, 0, 1).float().div(127.5).sub(1)[None]
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[v2] step 0 legacy val_eps_mse 0.15648
+[v2] step 0 val_loss 0.16792 (eps 0.16792) 61s
+[v2] train 517 pairs (W:\RGB2Thermal\P4\P5\C1\train_night), val 30, steps 0->50/4000, r16/a16 dora=False conv=False pred=epsilon ztsnr=False minsnr=5.0 ip=0.0 offset=0.0 ema=0.999
+W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py:362: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  fm = float(mse); raw_sum += fm; w_sum += float(loss); e_sum += float(emse); ti = int(t); ts.append(ti)
+[v2] step 10/4000 loss 0.1959 lr 1.00e-05 gn 0.025 1.63s/step gpu 4335 reserved 3148 MiB
+[v2] step 20/4000 loss 0.2099 lr 2.00e-05 gn 0.029 1.64s/step gpu 4335 reserved 3148 MiB
+[v2] step 30/4000 loss 0.0472 lr 3.00e-05 gn 0.017 1.66s/step gpu 4335 reserved 3148 MiB
+[v2] step 40/4000 loss 0.1004 lr 4.00e-05 gn 0.025 1.63s/step gpu 4335 reserved 3148 MiB
+[v2] step 50/4000 loss 0.0140 lr 5.00e-05 gn 0.012 1.74s/step gpu 4335 reserved 3148 MiB
+[v2] step 50 legacy val_eps_mse 0.15285
+[v2] step 50 val_loss 0.16450 (eps 0.16450) 48s
+{
+ "step": 50,
+ "steps_total": 4000,
+ "this_run_steps": 50,
+ "s_per_step_mean_this_run": 2.911464137999865,
+ "s_per_step_mean_excl_first": 1.6510408163265309,
+ "alloc_peak_MiB": 2686.916015625,
+ "reserved_peak_MiB": 3148.0,
+ "gpu_used_max_MiB": 4335.0,
+ "loss_first50": 0.15722782000000002,
+ "loss_last50": 0.15722782000000002,
+ "clip_frac": 0.0
+}
+===== exit=0 2026-11-12 01:02:03
+
+===== 2026-11-12 01:04:03 W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py --out W:\RGB2Thermal\P4\P6\smoke\E2 --ckpt-subdir ckpt --steps 4000 --stop-at 50 --val-every 50 --run-id smoke_E2 --no-tb --use-dora
+W1112 01:04:07.054000 6584 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+W:\RGB2Thermal\P4\thera_pid_kit\thera_train_core.py:71: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  return torch.from_numpy(np.ascontiguousarray(a)).permute(2, 0, 1).float().div(127.5).sub(1)[None]
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[v2] step 0 legacy val_eps_mse 0.15648
+[v2] step 0 val_loss 0.16792 (eps 0.16792) 81s
+[v2] train 517 pairs (W:\RGB2Thermal\P4\P5\C1\train_night), val 30, steps 0->50/4000, r16/a16 dora=True conv=False pred=epsilon ztsnr=False minsnr=None ip=0.0 offset=0.0 ema=0.999
+W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py:362: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  fm = float(mse); raw_sum += fm; w_sum += float(loss); e_sum += float(emse); ti = int(t); ts.append(ti)
+[v2] step 10/4000 loss 0.1958 lr 1.00e-05 gn 0.034 1.98s/step gpu 4347 reserved 3160 MiB
+[v2] step 20/4000 loss 0.2098 lr 2.00e-05 gn 0.033 2.09s/step gpu 4347 reserved 3160 MiB
+[v2] step 30/4000 loss 0.0472 lr 3.00e-05 gn 0.017 1.98s/step gpu 4347 reserved 3160 MiB
+[v2] step 40/4000 loss 0.1004 lr 4.00e-05 gn 0.025 1.96s/step gpu 4347 reserved 3160 MiB
+[v2] step 50/4000 loss 0.0140 lr 5.00e-05 gn 0.012 1.95s/step gpu 4347 reserved 3160 MiB
+[v2] step 50 legacy val_eps_mse 0.15273
+[v2] step 50 val_loss 0.16438 (eps 0.16438) 79s
+{
+ "step": 50,
+ "steps_total": 4000,
+ "this_run_steps": 50,
+ "s_per_step_mean_this_run": 4.015737460000091,
+ "s_per_step_mean_excl_first": 2.004244897959184,
+ "alloc_peak_MiB": 2688.18115234375,
+ "reserved_peak_MiB": 3160.0,
+ "gpu_used_max_MiB": 4347.0,
+ "loss_first50": 0.15717186,
+ "loss_last50": 0.15717186,
+ "clip_frac": 0.0
+}
+===== exit=0 2026-11-12 01:09:15
+
+===== 2026-11-12 01:12:33 W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py --out W:\RGB2Thermal\P4\P6\smoke\E3a --ckpt-subdir ckpt --steps 4000 --stop-at 50 --val-every 50 --run-id smoke_E3a --no-tb --lr 5e-5
+W1112 01:12:37.456000 27000 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+W:\RGB2Thermal\P4\thera_pid_kit\thera_train_core.py:71: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  return torch.from_numpy(np.ascontiguousarray(a)).permute(2, 0, 1).float().div(127.5).sub(1)[None]
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[v2] step 0 legacy val_eps_mse 0.15648
+[v2] step 0 val_loss 0.16792 (eps 0.16792) 48s
+[v2] train 517 pairs (W:\RGB2Thermal\P4\P5\C1\train_night), val 30, steps 0->50/4000, r16/a16 dora=False conv=False pred=epsilon ztsnr=False minsnr=None ip=0.0 offset=0.0 ema=0.999
+W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py:362: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  fm = float(mse); raw_sum += fm; w_sum += float(loss); e_sum += float(emse); ti = int(t); ts.append(ti)
+[v2] step 10/4000 loss 0.1960 lr 5.00e-06 gn 0.033 1.28s/step gpu 4335 reserved 3148 MiB
+[v2] step 20/4000 loss 0.2103 lr 1.00e-05 gn 0.032 1.33s/step gpu 4335 reserved 3148 MiB
+[v2] step 30/4000 loss 0.0476 lr 1.50e-05 gn 0.017 1.28s/step gpu 4335 reserved 3148 MiB
+[v2] step 40/4000 loss 0.1017 lr 2.00e-05 gn 0.026 1.30s/step gpu 4335 reserved 3148 MiB
+[v2] step 50/4000 loss 0.0145 lr 2.50e-05 gn 0.013 1.40s/step gpu 4335 reserved 3148 MiB
+[v2] step 50 legacy val_eps_mse 0.15452
+
+===== 2026-11-12 01:15:41 W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py --out W:\RGB2Thermal\P4\P6\smoke\E3a --ckpt-subdir ckpt --steps 4000 --stop-at 50 --val-every 50 --run-id smoke_E3a --no-tb --lr 5e-5
+W1112 01:15:44.759000 32808 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[v2] resumed at step 50
+[v2] train 517 pairs (W:\RGB2Thermal\P4\P5\C1\train_night), val 30, steps 50->50/4000, r16/a16 dora=False conv=False pred=epsilon ztsnr=False minsnr=None ip=0.0 offset=0.0 ema=0.999
+{
+ "step": 50,
+ "steps_total": 4000,
+ "this_run_steps": 0,
+ "s_per_step_mean_this_run": 0.0003034999972442165,
+ "s_per_step_mean_excl_first": 1.325795918367347,
+ "alloc_peak_MiB": 2385.04931640625,
+ "reserved_peak_MiB": 2842.0,
+ "gpu_used_max_MiB": 4335.0,
+ "loss_first50": 0.15789624,
+ "loss_last50": 0.15789624,
+ "clip_frac": 0.0
+}
+===== exit=0 2026-11-12 01:15:50
+
+===== 2026-11-12 01:17:45 W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py --out W:\RGB2Thermal\P4\P6\smoke\E3b --ckpt-subdir ckpt --steps 4000 --stop-at 50 --val-every 50 --run-id smoke_E3b --no-tb --lr 2e-4
+W1112 01:17:49.686000 11456 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+W:\RGB2Thermal\P4\thera_pid_kit\thera_train_core.py:71: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  return torch.from_numpy(np.ascontiguousarray(a)).permute(2, 0, 1).float().div(127.5).sub(1)[None]
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[v2] step 0 legacy val_eps_mse 0.15648
+[v2] step 0 val_loss 0.16792 (eps 0.16792) 46s
+[v2] train 517 pairs (W:\RGB2Thermal\P4\P5\C1\train_night), val 30, steps 0->50/4000, r16/a16 dora=False conv=False pred=epsilon ztsnr=False minsnr=None ip=0.0 offset=0.0 ema=0.999
+W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py:362: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  fm = float(mse); raw_sum += fm; w_sum += float(loss); e_sum += float(emse); ti = int(t); ts.append(ti)
+[v2] step 10/4000 loss 0.1957 lr 2.00e-05 gn 0.032 1.23s/step gpu 4335 reserved 3148 MiB
+[v2] step 20/4000 loss 0.2091 lr 4.00e-05 gn 0.031 1.21s/step gpu 4335 reserved 3148 MiB
+[v2] step 30/4000 loss 0.0464 lr 6.00e-05 gn 0.015 1.23s/step gpu 4335 reserved 3148 MiB
+[v2] step 40/4000 loss 0.0981 lr 8.00e-05 gn 0.022 1.19s/step gpu 4335 reserved 3148 MiB
+[v2] step 50/4000 loss 0.0135 lr 1.00e-04 gn 0.008 1.31s/step gpu 4335 reserved 3148 MiB
+[v2] step 50 legacy val_eps_mse 0.15085
+[v2] step 50 val_loss 0.16258 (eps 0.16258) 46s
+{
+ "step": 50,
+ "steps_total": 4000,
+ "this_run_steps": 50,
+ "s_per_step_mean_this_run": 2.411608475999965,
+ "s_per_step_mean_excl_first": 1.238204081632653,
+ "alloc_peak_MiB": 2686.91552734375,
+ "reserved_peak_MiB": 3148.0,
+ "gpu_used_max_MiB": 4335.0,
+ "loss_first50": 0.15602371999999998,
+ "loss_last50": 0.15602371999999998,
+ "clip_frac": 0.0
+}
+===== exit=0 2026-11-12 01:20:54
+
+===== 2026-11-12 01:22:50 W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py --out W:\RGB2Thermal\P4\P6\smoke\E4 --ckpt-subdir ckpt --steps 4000 --stop-at 50 --val-every 50 --run-id smoke_E4 --no-tb --lora-rank 32 --lora-alpha 32
+W1112 01:22:53.829000 26252 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+W:\RGB2Thermal\P4\thera_pid_kit\thera_train_core.py:71: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  return torch.from_numpy(np.ascontiguousarray(a)).permute(2, 0, 1).float().div(127.5).sub(1)[None]
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[v2] step 0 legacy val_eps_mse 0.15648
+[v2] step 0 val_loss 0.16792 (eps 0.16792) 46s
+[v2] train 517 pairs (W:\RGB2Thermal\P4\P5\C1\train_night), val 30, steps 0->50/4000, r32/a32 dora=False conv=False pred=epsilon ztsnr=False minsnr=None ip=0.0 offset=0.0 ema=0.999
+W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py:362: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  fm = float(mse); raw_sum += fm; w_sum += float(loss); e_sum += float(emse); ti = int(t); ts.append(ti)
+[v2] step 10/4000 loss 0.1959 lr 1.00e-05 gn 0.023 1.21s/step gpu 4401 reserved 3214 MiB
+[v2] step 20/4000 loss 0.2099 lr 2.00e-05 gn 0.023 1.20s/step gpu 4401 reserved 3214 MiB
+[v2] step 30/4000 loss 0.0472 lr 3.00e-05 gn 0.012 1.22s/step gpu 4401 reserved 3214 MiB
+[v2] step 40/4000 loss 0.1001 lr 4.00e-05 gn 0.019 1.23s/step gpu 4401 reserved 3214 MiB
+[v2] step 50/4000 loss 0.0139 lr 5.00e-05 gn 0.008 1.32s/step gpu 4401 reserved 3214 MiB
+[v2] step 50 legacy val_eps_mse 0.15217
+[v2] step 50 val_loss 0.16385 (eps 0.16385) 46s
+{
+ "step": 50,
+ "steps_total": 4000,
+ "this_run_steps": 50,
+ "s_per_step_mean_this_run": 2.4197075480001513,
+ "s_per_step_mean_excl_first": 1.2433265306122447,
+ "alloc_peak_MiB": 2747.73583984375,
+ "reserved_peak_MiB": 3214.0,
+ "gpu_used_max_MiB": 4401.0,
+ "loss_first50": 0.15708754,
+ "loss_last50": 0.15708754,
+ "clip_frac": 0.0
+}
+===== exit=0 2026-11-12 01:25:59
+
+===== 2026-11-12 01:27:55 W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py --out W:\RGB2Thermal\P4\P6\smoke\E5 --ckpt-subdir ckpt --steps 4000 --stop-at 50 --val-every 50 --run-id smoke_E5 --no-tb --input-perturbation 0.1
+W1112 01:27:59.553000 33376 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+W:\RGB2Thermal\P4\thera_pid_kit\thera_train_core.py:71: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  return torch.from_numpy(np.ascontiguousarray(a)).permute(2, 0, 1).float().div(127.5).sub(1)[None]
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[v2] step 0 legacy val_eps_mse 0.15648
+[v2] step 0 val_loss 0.16792 (eps 0.16792) 46s
+[v2] train 517 pairs (W:\RGB2Thermal\P4\P5\C1\train_night), val 30, steps 0->50/4000, r16/a16 dora=False conv=False pred=epsilon ztsnr=False minsnr=None ip=0.1 offset=0.0 ema=0.999
+W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py:362: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  fm = float(mse); raw_sum += fm; w_sum += float(loss); e_sum += float(emse); ti = int(t); ts.append(ti)
+[v2] step 10/4000 loss 0.2036 lr 1.00e-05 gn 0.034 1.25s/step gpu 4335 reserved 3148 MiB
+[v2] step 20/4000 loss 0.2165 lr 2.00e-05 gn 0.033 1.20s/step gpu 4335 reserved 3148 MiB
+[v2] step 30/4000 loss 0.0565 lr 3.00e-05 gn 0.016 1.25s/step gpu 4335 reserved 3148 MiB
+[v2] step 40/4000 loss 0.1089 lr 4.00e-05 gn 0.024 1.21s/step gpu 4335 reserved 3148 MiB
+[v2] step 50/4000 loss 0.0239 lr 5.00e-05 gn 0.011 1.30s/step gpu 4335 reserved 3148 MiB
+[v2] step 50 legacy val_eps_mse 0.15285
+[v2] step 50 val_loss 0.16449 (eps 0.16449) 46s
+{
+ "step": 50,
+ "steps_total": 4000,
+ "this_run_steps": 50,
+ "s_per_step_mean_this_run": 2.4220946139999433,
+ "s_per_step_mean_excl_first": 1.2407551020408163,
+ "alloc_peak_MiB": 2686.91552734375,
+ "reserved_peak_MiB": 3148.0,
+ "gpu_used_max_MiB": 4335.0,
+ "loss_first50": 0.1650319,
+ "loss_last50": 0.1650319,
+ "clip_frac": 0.0
+}
+===== exit=0 2026-11-12 01:31:05
+
+===== 2026-11-12 01:33:01 W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py --out W:\RGB2Thermal\P4\P6\smoke\E6 --ckpt-subdir ckpt --steps 4000 --stop-at 50 --val-every 50 --run-id smoke_E6 --no-tb --cond-cache-dir W:\RGB2Thermal\P4\P6\vlm_cache\train_night
+W1112 01:33:05.437000 16124 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[v2] cond cache: 8/517 train stems have a cache
+[v2] step 0 legacy val_eps_mse nan
+W:\RGB2Thermal\P4\thera_pid_kit\thera_train_core.py:71: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  return torch.from_numpy(np.ascontiguousarray(a)).permute(2, 0, 1).float().div(127.5).sub(1)[None]
+[v2] step 0 val_loss 0.16739 (eps 0.16739) 47s
+[v2] train 8 pairs (W:\RGB2Thermal\P4\P5\C1\train_night), val 30, steps 0->50/4000, r16/a16 dora=False conv=False pred=epsilon ztsnr=False minsnr=None ip=0.0 offset=0.0 ema=0.999
+W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py:362: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  fm = float(mse); raw_sum += fm; w_sum += float(loss); e_sum += float(emse); ti = int(t); ts.append(ti)
+[v2] step 10/4000 loss 0.1812 lr 1.00e-05 gn 0.030 1.22s/step gpu 4369 reserved 3182 MiB
+[v2] step 20/4000 loss 0.2144 lr 2.00e-05 gn 0.030 1.18s/step gpu 4371 reserved 3184 MiB
+[v2] step 30/4000 loss 0.0450 lr 3.00e-05 gn 0.021 1.18s/step gpu 4371 reserved 3184 MiB
+[v2] step 40/4000 loss 0.1064 lr 4.00e-05 gn 0.024 1.28s/step gpu 4371 reserved 3184 MiB
+[v2] step 50/4000 loss 0.0133 lr 5.00e-05 gn 0.006 1.34s/step gpu 4371 reserved 3184 MiB
+[v2] step 50 legacy val_eps_mse nan
+[v2] step 50 val_loss 0.16453 (eps 0.16453) 46s
+{
+ "step": 50,
+ "steps_total": 4000,
+ "this_run_steps": 50,
+ "s_per_step_mean_this_run": 2.163377424000064,
+ "s_per_step_mean_excl_first": 1.231,
+ "alloc_peak_MiB": 2721.81689453125,
+ "reserved_peak_MiB": 3184.0,
+ "gpu_used_max_MiB": 4371.0,
+ "loss_first50": 0.1538819,
+ "loss_last50": 0.1538819,
+ "clip_frac": 0.0
+}
+===== exit=0 2026-11-12 01:35:46
+
+===== 2026-11-12 01:37:43 W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py --out W:\RGB2Thermal\P4\P6\smoke\E7 --ckpt-subdir ckpt --steps 4000 --stop-at 50 --val-every 50 --run-id smoke_E7 --no-tb --zt-snr --prediction-type v_prediction --lora-conv
+W1112 01:37:47.349000 12316 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+W:\RGB2Thermal\P4\thera_pid_kit\thera_train_core.py:71: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  return torch.from_numpy(np.ascontiguousarray(a)).permute(2, 0, 1).float().div(127.5).sub(1)[None]
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[v2] step 0 val_loss 1.50319 (eps 0.34075) 56s
+[v2] train 517 pairs (W:\RGB2Thermal\P4\P5\C1\train_night), val 30, steps 0->50/4000, r16/a16 dora=False conv=True pred=v_prediction ztsnr=True minsnr=None ip=0.0 offset=0.0 ema=0.999
+W:\RGB2Thermal\P4\thera_pid_kit\train_thera_lora_v2.py:362: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  fm = float(mse); raw_sum += fm; w_sum += float(loss); e_sum += float(emse); ti = int(t); ts.append(ti)
+[v2] step 10/4000 loss 1.5208 lr 1.00e-05 gn 0.541 1.52s/step gpu 4459 reserved 3272 MiB
+[v2] step 20/4000 loss 1.2868 lr 2.00e-05 gn 0.713 1.48s/step gpu 4459 reserved 3272 MiB
+[v2] step 30/4000 loss 1.6811 lr 3.00e-05 gn 0.927 1.49s/step gpu 4459 reserved 3272 MiB
+[v2] step 40/4000 loss 1.5355 lr 4.00e-05 gn 1.067 1.62s/step gpu 4459 reserved 3272 MiB
+[v2] step 50/4000 loss 1.7987 lr 5.00e-05 gn 1.720 1.53s/step gpu 4459 reserved 3272 MiB
+[v2] step 50 val_loss 1.11080 (eps 0.25724) 56s
+{
+ "step": 50,
+ "steps_total": 4000,
+ "this_run_steps": 50,
+ "s_per_step_mean_this_run": 2.6755435540000327,
+ "s_per_step_mean_excl_first": 1.4989387755102042,
+ "alloc_peak_MiB": 2856.3046875,
+ "reserved_peak_MiB": 3272.0,
+ "gpu_used_max_MiB": 4459.0,
+ "loss_first50": 1.4277834200000001,
+ "loss_last50": 1.4277834200000001,
+ "clip_frac": 0.18
+}
+===== exit=0 2026-11-12 01:41:02

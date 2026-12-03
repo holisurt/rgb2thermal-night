@@ -1,0 +1,52 @@
+﻿
+===== 2026-11-12 00:58:07 W:\RGB2Thermal\P4\thera_pid_kit\p6_post.py monitor --run W:\RGB2Thermal\P4\P6\smoke\B0 --step 50 --pred W:\RGB2Thermal\P4\P6\smoke\B0\gen_val12 --eval W:\RGB2Thermal\P4\P6\smoke\B0\eval_val12 --tag smoke
+{"step": 50, "weights": "smoke", "n": 12, "pearson": "0.383887", "hot_frac": "0.555571", "hot_precision": "0.399961", "false_hot_per_img": "8.333333", "dists": "0.233403", "psnr": "21.475327", "ssim": "0.562874", "mean_int": "17.690079", "eval_dir": "W:\\RGB2Thermal\\P4\\P6\\smoke\\B0\\eval_val12", "pred_dir": "W:\\RGB2Thermal\\P4\\P6\\smoke\\B0\\gen_val12"}
+===== exit=0 2026-11-12 00:58:07
+
+===== 2026-11-12 01:04:02 W:\RGB2Thermal\P4\thera_pid_kit\p6_post.py monitor --run W:\RGB2Thermal\P4\P6\smoke\E1 --step 50 --pred W:\RGB2Thermal\P4\P6\smoke\E1\gen_val12 --eval W:\RGB2Thermal\P4\P6\smoke\E1\eval_val12 --tag smoke
+{"step": 50, "weights": "smoke", "n": 12, "pearson": "0.384645", "hot_frac": "0.554827", "hot_precision": "0.394115", "false_hot_per_img": "8.166667", "dists": "0.232795", "psnr": "21.481423", "ssim": "0.561732", "mean_int": "17.690052", "eval_dir": "W:\\RGB2Thermal\\P4\\P6\\smoke\\E1\\eval_val12", "pred_dir": "W:\\RGB2Thermal\\P4\\P6\\smoke\\E1\\gen_val12"}
+===== exit=0 2026-11-12 01:04:03
+
+===== 2026-11-12 01:12:32 W:\RGB2Thermal\P4\thera_pid_kit\p6_post.py monitor --run W:\RGB2Thermal\P4\P6\smoke\E2 --step 50 --pred W:\RGB2Thermal\P4\P6\smoke\E2\gen_val12 --eval W:\RGB2Thermal\P4\P6\smoke\E2\eval_val12 --tag smoke
+{"step": 50, "weights": "smoke", "n": 12, "pearson": "0.386629", "hot_frac": "0.560779", "hot_precision": "0.381619", "false_hot_per_img": "8.416667", "dists": "0.232648", "psnr": "21.555053", "ssim": "0.560583", "mean_int": "17.305964", "eval_dir": "W:\\RGB2Thermal\\P4\\P6\\smoke\\E2\\eval_val12", "pred_dir": "W:\\RGB2Thermal\\P4\\P6\\smoke\\E2\\gen_val12"}
+===== exit=0 2026-11-12 01:12:33
+
+===== 2026-11-12 01:17:45 W:\RGB2Thermal\P4\thera_pid_kit\p6_post.py monitor --run W:\RGB2Thermal\P4\P6\smoke\E3a --step 50 --pred W:\RGB2Thermal\P4\P6\smoke\E3a\gen_val12 --eval W:\RGB2Thermal\P4\P6\smoke\E3a\eval_val12 --tag smoke
+{"step": 50, "weights": "smoke", "n": 12, "pearson": "0.385657", "hot_frac": "0.530521", "hot_precision": "0.400371", "false_hot_per_img": "8.583333", "dists": "0.239330", "psnr": "21.157874", "ssim": "0.565110", "mean_int": "19.343306", "eval_dir": "W:\\RGB2Thermal\\P4\\P6\\smoke\\E3a\\eval_val12", "pred_dir": "W:\\RGB2Thermal\\P4\\P6\\smoke\\E3a\\gen_val12"}
+===== exit=0 2026-11-12 01:17:45
+
+===== 2026-11-12 01:22:49 W:\RGB2Thermal\P4\thera_pid_kit\p6_post.py monitor --run W:\RGB2Thermal\P4\P6\smoke\E3b --step 50 --pred W:\RGB2Thermal\P4\P6\smoke\E3b\gen_val12 --eval W:\RGB2Thermal\P4\P6\smoke\E3b\eval_val12 --tag smoke
+{"step": 50, "weights": "smoke", "n": 12, "pearson": "0.326275", "hot_frac": "0.345749", "hot_precision": "0.385954", "false_hot_per_img": "7.500000", "dists": "0.239596", "psnr": "21.872946", "ssim": "0.546239", "mean_int": "15.961873", "eval_dir": "W:\\RGB2Thermal\\P4\\P6\\smoke\\E3b\\eval_val12", "pred_dir": "W:\\RGB2Thermal\\P4\\P6\\smoke\\E3b\\gen_val12"}
+===== exit=0 2026-11-12 01:22:50
+
+===== 2026-11-12 01:27:55 W:\RGB2Thermal\P4\thera_pid_kit\p6_post.py monitor --run W:\RGB2Thermal\P4\P6\smoke\E4 --step 50 --pred W:\RGB2Thermal\P4\P6\smoke\E4\gen_val12 --eval W:\RGB2Thermal\P4\P6\smoke\E4\eval_val12 --tag smoke
+{"step": 50, "weights": "smoke", "n": 12, "pearson": "0.383620", "hot_frac": "0.455124", "hot_precision": "0.377685", "false_hot_per_img": "8.833333", "dists": "0.231396", "psnr": "21.696453", "ssim": "0.555872", "mean_int": "16.698097", "eval_dir": "W:\\RGB2Thermal\\P4\\P6\\smoke\\E4\\eval_val12", "pred_dir": "W:\\RGB2Thermal\\P4\\P6\\smoke\\E4\\gen_val12"}
+===== exit=0 2026-11-12 01:27:55
+
+===== 2026-11-12 01:33:01 W:\RGB2Thermal\P4\thera_pid_kit\p6_post.py monitor --run W:\RGB2Thermal\P4\P6\smoke\E5 --step 50 --pred W:\RGB2Thermal\P4\P6\smoke\E5\gen_val12 --eval W:\RGB2Thermal\P4\P6\smoke\E5\eval_val12 --tag smoke
+{"step": 50, "weights": "smoke", "n": 12, "pearson": "0.385093", "hot_frac": "0.560779", "hot_precision": "0.396424", "false_hot_per_img": "8.250000", "dists": "0.232665", "psnr": "21.509304", "ssim": "0.557031", "mean_int": "17.321252", "eval_dir": "W:\\RGB2Thermal\\P4\\P6\\smoke\\E5\\eval_val12", "pred_dir": "W:\\RGB2Thermal\\P4\\P6\\smoke\\E5\\gen_val12"}
+===== exit=0 2026-11-12 01:33:01
+
+===== 2026-11-12 01:37:43 W:\RGB2Thermal\P4\thera_pid_kit\p6_post.py monitor --run W:\RGB2Thermal\P4\P6\smoke\E6 --step 50 --pred W:\RGB2Thermal\P4\P6\smoke\E6\gen_val12 --eval W:\RGB2Thermal\P4\P6\smoke\E6\eval_val12 --tag smoke
+{"step": 50, "weights": "smoke", "n": 12, "pearson": "0.507813", "hot_frac": "0.577809", "hot_precision": "0.549187", "false_hot_per_img": "5.500000", "dists": "0.211794", "psnr": "23.032827", "ssim": "0.580330", "mean_int": "13.887479", "eval_dir": "W:\\RGB2Thermal\\P4\\P6\\smoke\\E6\\eval_val12", "pred_dir": "W:\\RGB2Thermal\\P4\\P6\\smoke\\E6\\gen_val12"}
+===== exit=0 2026-11-12 01:37:43
+
+===== 2026-11-12 01:43:17 W:\RGB2Thermal\P4\thera_pid_kit\p6_post.py monitor --run W:\RGB2Thermal\P4\P6\smoke\E7 --step 50 --pred W:\RGB2Thermal\P4\P6\smoke\E7\gen_val12 --eval W:\RGB2Thermal\P4\P6\smoke\E7\eval_val12 --tag smoke
+{"step": 50, "weights": "smoke", "n": 12, "pearson": "0.265491", "hot_frac": "0.456003", "hot_precision": "0.494790", "false_hot_per_img": "8.416667", "dists": "0.259397", "psnr": "19.779762", "ssim": "0.490094", "mean_int": "31.594353", "eval_dir": "W:\\RGB2Thermal\\P4\\P6\\smoke\\E7\\eval_val12", "pred_dir": "W:\\RGB2Thermal\\P4\\P6\\smoke\\E7\\gen_val12"}
+===== exit=0 2026-11-12 01:43:17
+
+===== 2026-11-12 01:45:15 W:\RGB2Thermal\P4\thera_pid_kit\p6_smoke_summary.py --smoke W:\RGB2Thermal\P4\P6\smoke --gpu-log W:\RGB2Thermal\P4\P6\logs\gpu_p6_20261112_011540.csv
+| cfg | s/step | train total peak MiB | gen total peak MiB | shared peak MiB | torch reserved | val loss 0 -> 50 | val12 pearson | hot_frac | DISTS | mean_int | s/img val12 | status |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| B0 | 1.676 | - | - | - | 3148 | 0.16792 -> 0.16440 | 0.3838 | 0.5555 | 0.2334 | 17.690 | 11.1 | PASS |
+| E1 | 1.651 | - | - | - | 3148 | 0.16792 -> 0.16450 | 0.3846 | 0.5548 | 0.2327 | 17.690 | 8.5 | PASS |
+| E2 | 2.004 | - | - | - | 3160 | 0.16792 -> 0.16438 | 0.3866 | 0.5607 | 0.2326 | 17.305 | 14.9 | PASS |
+| E3a | 1.326 | 1653 | 6952 | 78 | 2842 | 0.16792 | 0.3856 | 0.5305 | 0.2393 | 19.343 | 8.1 | PASS |
+| E3b | 1.238 | 4554 | 6966 | 78 | 3148 | 0.16792 -> 0.16258 | 0.3262 | 0.3457 | 0.2395 | 15.961 | 8.1 | PASS |
+| E4 | 1.243 | 4620 | 6972 | 78 | 3214 | 0.16792 -> 0.16385 | 0.3836 | 0.4551 | 0.2313 | 16.698 | 8.2 | PASS |
+| E5 | 1.241 | 4554 | 6966 | 78 | 3148 | 0.16792 -> 0.16449 | 0.3850 | 0.5607 | 0.2326 | 17.321 | 8.2 | PASS |
+| E6 | 1.231 | 4590 | 6966 | 78 | 3184 | 0.16739 -> 0.16453 | 0.5078 | 0.5778 | 0.2117 | 13.887 | 8.2 | PASS |
+| E7 | 1.499 | 4678 | 6982 | 78 | 3272 | 1.50319 -> 1.11081 | 0.2654 | 0.4560 | 0.2593 | 31.594 | 9.7 | PASS |
+
+6c (E7, 3 val30 images, fp32 DDIM100, standard init, rescale 0.7): **PASS** - 00003N.png mean 25.8 std 24.6 [1,235]; 00029N.png mean 27.9 std 13.6 [0,218]; 00679N.png mean 27.0 std 13.6 [0,227]
+===== exit=0 2026-11-12 01:45:15

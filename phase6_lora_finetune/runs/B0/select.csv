@@ -1,0 +1,6 @@
+step,weights,n,pearson,hot_frac,hot_precision,false_hot_per_img,dists,psnr,ssim,mean_int,kid,ref_TherA_NIGHT_darkinit_pearson,eval_dir,pred_dir
+2000,lora,30,0.470724,0.549462,0.615139,3.833333,0.238728,23.325057,0.571727,16.092222,0.034945,0.340094,W:\RGB2Thermal\P4\P6\runs\B0\eval\select_2000,W:\RGB2Thermal\P4\P6\runs\B0\gen\select_2000
+4000,lora,30,0.466697,0.519960,0.578516,3.700000,0.230812,22.704822,0.621388,19.908058,0.015447,0.340094,W:\RGB2Thermal\P4\P6\runs\B0\eval\select_4000,W:\RGB2Thermal\P4\P6\runs\B0\gen\select_4000
+6000,lora,30,0.480856,0.571481,0.640065,3.433333,0.233313,22.544392,0.609129,18.989611,0.017074,0.340094,W:\RGB2Thermal\P4\P6\runs\B0\eval\select_6000,W:\RGB2Thermal\P4\P6\runs\B0\gen\select_6000
+8000,lora,30,0.480930,0.550886,0.651899,3.166667,0.232751,22.661479,0.613551,19.276354,0.018248,0.340094,W:\RGB2Thermal\P4\P6\runs\B0\eval\select_8000,W:\RGB2Thermal\P4\P6\runs\B0\gen\select_8000
+8000,ema,30,0.482114,0.554934,0.651503,3.100000,0.232219,22.709980,0.614731,19.150179,0.018185,0.340094,W:\RGB2Thermal\P4\P6\runs\B0\eval\select_8000_ema,W:\RGB2Thermal\P4\P6\runs\B0\gen\select_8000_ema

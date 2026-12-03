@@ -1,0 +1,3374 @@
+{
+  "run_id": "phase3_20261001T173922Z",
+  "seed": 42,
+  "timestamp_utc": "2026-10-01T18:28:39.739651+00:00",
+  "generator_checkpoint_sha256": "fe205a8c2e62f941a54c27cb653512c42ac674d83b090ab4758fff96ebf27a53",
+  "thermalgen_config_sha256": "4430c2f98f07a24a62c618009fbbd0235c2110a6ff57d0d3159a32f174fda1ab",
+  "detector_checkpoint_sha256": "6313aa96c14175f4d1ebf75022e230fae19bf207ba4e751a712f7d5b9afac323",
+  "split_manifest_sha256": "0159eca01aa9e085c4ae9242f36673408ed9f58bf66f52c6978c3added903bd4",
+  "class_mapping_sha256": "ea638c4dded6c6f16f3794869cce0afc626e21cdb6c16fc9570ac73e9c4ca6ac",
+  "code_sha256": "e12797a82fc706ee0d65a1e953d62469fce14c02aa4e18a52ae04288a7538725",
+  "branch": "synthetic_thermal",
+  "mAP50": 0.1788148795088796,
+  "mAP50-95": 0.080413247312735,
+  "Precision": 0.26805924160738104,
+  "Recall": 0.17477061341994538,
+  "per_class_precision": [
+    0.17307692307692307,
+    0.5234375,
+    0.0,
+    0.37572254335260113
+  ],
+  "per_class_recall": [
+    0.09782608695652174,
+    0.34125636672325976,
+    0.0,
+    0.26
+  ],
+  "TP": [
+    9,
+    201,
+    0,
+    65
+  ],
+  "FP": [
+    43,
+    183,
+    0,
+    108
+  ],
+  "FN": [
+    83,
+    388,
+    1,
+    185
+  ],
+  "aggregation": "macro across all retained classes at the same real-VAL-selected threshold",
+  "threshold": 0.19524507224559784,
+  "per_class": {
+    "bicycle": {
+      "AP50": 0.073773020664331,
+      "AP50_95": 0.028765626738179832
+    },
+    "car": {
+      "AP50": 0.3894480788700632,
+      "AP50_95": 0.19491617748182447
+    },
+    "dog": {
+      "AP50": 0.0,
+      "AP50_95": 0.0
+    },
+    "person": {
+      "AP50": 0.2520384185011241,
+      "AP50_95": 0.09797118503093571
+    }
+  },
+  "seconds": 6.57034589999239,
+  "sample_count": 100,
+  "ap_speed_ms": {
+    "preprocess": 0.04641099978471175,
+    "inference": 0.9294299998146016,
+    "loss": 0.0005049999163020402,
+    "postprocess": 1.2441200000466779
+  },
+  "per_image": [
+    {
+      "sample_id": "FLIR_06866_PreviewData",
+      "GT_object_count": 6,
+      "TP": 1,
+      "FP": 1,
+      "FN": 5,
+      "mean_matched_confidence": 0.47040826082229614,
+      "mean_matched_IoU": 0.7207295283875685,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 2,
+          "iou": 0.7207295283875685,
+          "confidence": 0.47040826082229614,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_04946_PreviewData",
+      "GT_object_count": 10,
+      "TP": 3,
+      "FP": 2,
+      "FN": 7,
+      "mean_matched_confidence": 0.6912813782691956,
+      "mean_matched_IoU": 0.8229850104446338,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 8,
+          "iou": 0.9529122337240243,
+          "confidence": 0.9162931442260742,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 9,
+          "iou": 0.7401501215781788,
+          "confidence": 0.5809957385063171,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 6,
+          "iou": 0.7758926760316984,
+          "confidence": 0.5765552520751953,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_02620_PreviewData",
+      "GT_object_count": 13,
+      "TP": 3,
+      "FP": 2,
+      "FN": 10,
+      "mean_matched_confidence": 0.7532537778218588,
+      "mean_matched_IoU": 0.7910286140294075,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.958323851797737,
+          "confidence": 0.8942500948905945,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 1,
+          "iou": 0.8340789354127084,
+          "confidence": 0.8201844096183777,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 2,
+          "iou": 0.580683054877777,
+          "confidence": 0.545326828956604,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_03066_PreviewData",
+      "GT_object_count": 11,
+      "TP": 5,
+      "FP": 0,
+      "FN": 6,
+      "mean_matched_confidence": 0.5448339372873306,
+      "mean_matched_IoU": 0.7472579122424515,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 9,
+          "iou": 0.9180784117110508,
+          "confidence": 0.8505212664604187,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 0,
+          "iou": 0.9444083670940675,
+          "confidence": 0.7802791595458984,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 1,
+          "iou": 0.7079904067084922,
+          "confidence": 0.5418161153793335,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 3,
+          "gt_index": 3,
+          "iou": 0.5624360420266062,
+          "confidence": 0.3396271765232086,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 4,
+          "gt_index": 6,
+          "iou": 0.6033763336720411,
+          "confidence": 0.21192596852779388,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_03092_PreviewData",
+      "GT_object_count": 15,
+      "TP": 2,
+      "FP": 8,
+      "FN": 13,
+      "mean_matched_confidence": 0.5604576170444489,
+      "mean_matched_IoU": 0.761331671125053,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 13,
+          "iou": 0.8081117972708945,
+          "confidence": 0.6024197936058044,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 0,
+          "iou": 0.7145515449792114,
+          "confidence": 0.5184954404830933,
+          "class_id": 3,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_01932_PreviewData",
+      "GT_object_count": 4,
+      "TP": 3,
+      "FP": 1,
+      "FN": 1,
+      "mean_matched_confidence": 0.6629299223423004,
+      "mean_matched_IoU": 0.5898225330605534,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 2,
+          "iou": 0.6862028283095752,
+          "confidence": 0.8040061593055725,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 1,
+          "iou": 0.5660912434024191,
+          "confidence": 0.7696757316589355,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 0,
+          "iou": 0.5171735274696658,
+          "confidence": 0.4151078760623932,
+          "class_id": 3,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_01973_PreviewData",
+      "GT_object_count": 6,
+      "TP": 1,
+      "FP": 4,
+      "FN": 5,
+      "mean_matched_confidence": 0.34638822078704834,
+      "mean_matched_IoU": 0.6175809116943196,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 5,
+          "iou": 0.6175809116943196,
+          "confidence": 0.34638822078704834,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_02622_PreviewData",
+      "GT_object_count": 13,
+      "TP": 2,
+      "FP": 4,
+      "FN": 11,
+      "mean_matched_confidence": 0.9019477367401123,
+      "mean_matched_IoU": 0.9644361125520458,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.9715111039889486,
+          "confidence": 0.9149178266525269,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 1,
+          "iou": 0.9573611211151429,
+          "confidence": 0.8889776468276978,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_02621_PreviewData",
+      "GT_object_count": 10,
+      "TP": 3,
+      "FP": 0,
+      "FN": 7,
+      "mean_matched_confidence": 0.8003128170967102,
+      "mean_matched_IoU": 0.8056401968798029,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.9093090616078481,
+          "confidence": 0.8578033447265625,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 1,
+          "iou": 0.86992721531061,
+          "confidence": 0.7802208065986633,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 2,
+          "iou": 0.6376843137209506,
+          "confidence": 0.7629142999649048,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_04965_PreviewData",
+      "GT_object_count": 8,
+      "TP": 3,
+      "FP": 2,
+      "FN": 5,
+      "mean_matched_confidence": 0.6592658658822378,
+      "mean_matched_IoU": 0.7710936697020639,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 7,
+          "iou": 0.8711596986680658,
+          "confidence": 0.840137243270874,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 3,
+          "iou": 0.90986731118943,
+          "confidence": 0.7006080150604248,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 1,
+          "iou": 0.5322539992486961,
+          "confidence": 0.43705233931541443,
+          "class_id": 3,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_01971_PreviewData",
+      "GT_object_count": 5,
+      "TP": 3,
+      "FP": 4,
+      "FN": 2,
+      "mean_matched_confidence": 0.6434639692306519,
+      "mean_matched_IoU": 0.7525972515514848,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.8240563642061928,
+          "confidence": 0.7854771614074707,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 4,
+          "iou": 0.7408977784173214,
+          "confidence": 0.6727151870727539,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 3,
+          "iou": 0.6928376120309406,
+          "confidence": 0.47219955921173096,
+          "class_id": 0,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_04997_PreviewData",
+      "GT_object_count": 11,
+      "TP": 4,
+      "FP": 5,
+      "FN": 7,
+      "mean_matched_confidence": 0.6015557199716568,
+      "mean_matched_IoU": 0.7829253347978685,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 10,
+          "iou": 0.9038985017402501,
+          "confidence": 0.9038719534873962,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 3,
+          "iou": 0.7509935895280713,
+          "confidence": 0.6313737034797668,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 9,
+          "iou": 0.8097844191282336,
+          "confidence": 0.558359682559967,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 5,
+          "gt_index": 0,
+          "iou": 0.6670248287949191,
+          "confidence": 0.31261754035949707,
+          "class_id": 3,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_04917_PreviewData",
+      "GT_object_count": 2,
+      "TP": 1,
+      "FP": 2,
+      "FN": 1,
+      "mean_matched_confidence": 0.34557467699050903,
+      "mean_matched_IoU": 0.5916782158632321,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.5916782158632321,
+          "confidence": 0.34557467699050903,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_06286_PreviewData",
+      "GT_object_count": 3,
+      "TP": 3,
+      "FP": 2,
+      "FN": 0,
+      "mean_matched_confidence": 0.6405297915140787,
+      "mean_matched_IoU": 0.6898566828041931,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.668435583270696,
+          "confidence": 0.6827635765075684,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 2,
+          "iou": 0.835723312925105,
+          "confidence": 0.6232925057411194,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 3,
+          "gt_index": 1,
+          "iou": 0.5654111522167785,
+          "confidence": 0.6155332922935486,
+          "class_id": 3,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_03950_PreviewData",
+      "GT_object_count": 9,
+      "TP": 6,
+      "FP": 3,
+      "FN": 3,
+      "mean_matched_confidence": 0.5656307289997736,
+      "mean_matched_IoU": 0.7130385688062587,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 4,
+          "iou": 0.7341363499925836,
+          "confidence": 0.7655820250511169,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 7,
+          "iou": 0.6726805436486275,
+          "confidence": 0.6990696787834167,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 5,
+          "iou": 0.5446138740979988,
+          "confidence": 0.5921758413314819,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 3,
+          "gt_index": 3,
+          "iou": 0.8513456938066072,
+          "confidence": 0.5263059139251709,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 4,
+          "gt_index": 2,
+          "iou": 0.6678154712689962,
+          "confidence": 0.4878222942352295,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 5,
+          "gt_index": 1,
+          "iou": 0.8076394800227397,
+          "confidence": 0.32282862067222595,
+          "class_id": 3,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_02672_PreviewData",
+      "GT_object_count": 24,
+      "TP": 2,
+      "FP": 3,
+      "FN": 22,
+      "mean_matched_confidence": 0.41517922282218933,
+      "mean_matched_IoU": 0.5630695409827287,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 2,
+          "iou": 0.545049964124306,
+          "confidence": 0.5287503600120544,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 0,
+          "iou": 0.5810891178411514,
+          "confidence": 0.3016080856323242,
+          "class_id": 3,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_04994_PreviewData",
+      "GT_object_count": 12,
+      "TP": 3,
+      "FP": 3,
+      "FN": 9,
+      "mean_matched_confidence": 0.8522011637687683,
+      "mean_matched_IoU": 0.8152849105188852,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 3,
+          "iou": 0.9518873555681463,
+          "confidence": 0.9073811173439026,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 5,
+          "iou": 0.740506096940104,
+          "confidence": 0.8618904948234558,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 9,
+          "iou": 0.7534612790484049,
+          "confidence": 0.7873318791389465,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_01926_PreviewData",
+      "GT_object_count": 10,
+      "TP": 1,
+      "FP": 2,
+      "FN": 9,
+      "mean_matched_confidence": 0.603844940662384,
+      "mean_matched_IoU": 0.7852925369841559,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 2,
+          "iou": 0.7852925369841559,
+          "confidence": 0.603844940662384,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_02617_PreviewData",
+      "GT_object_count": 19,
+      "TP": 4,
+      "FP": 2,
+      "FN": 15,
+      "mean_matched_confidence": 0.5226795002818108,
+      "mean_matched_IoU": 0.7268748825673438,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 1,
+          "iou": 0.7741361782624679,
+          "confidence": 0.7727134227752686,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 3,
+          "iou": 0.6970465132889954,
+          "confidence": 0.5362781286239624,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 4,
+          "iou": 0.6489361706796117,
+          "confidence": 0.5181413888931274,
+          "class_id": 0,
+          "tp": true
+        },
+        {
+          "prediction_index": 4,
+          "gt_index": 2,
+          "iou": 0.7873806680382999,
+          "confidence": 0.26358506083488464,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_01943_PreviewData",
+      "GT_object_count": 9,
+      "TP": 2,
+      "FP": 6,
+      "FN": 7,
+      "mean_matched_confidence": 0.6454362571239471,
+      "mean_matched_IoU": 0.5717452180711035,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.6203299178978595,
+          "confidence": 0.662146270275116,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 3,
+          "iou": 0.5231605182443474,
+          "confidence": 0.6287262439727783,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_01967_PreviewData",
+      "GT_object_count": 7,
+      "TP": 2,
+      "FP": 5,
+      "FN": 5,
+      "mean_matched_confidence": 0.5453179404139519,
+      "mean_matched_IoU": 0.7397556489916184,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 3,
+          "iou": 0.8606699947007392,
+          "confidence": 0.8575892448425293,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 3,
+          "gt_index": 2,
+          "iou": 0.6188413032824976,
+          "confidence": 0.23304663598537445,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_01944_PreviewData",
+      "GT_object_count": 13,
+      "TP": 4,
+      "FP": 3,
+      "FN": 9,
+      "mean_matched_confidence": 0.48861113935709,
+      "mean_matched_IoU": 0.6288003501103134,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.8264937877464579,
+          "confidence": 0.60846346616745,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 4,
+          "iou": 0.5003427166627267,
+          "confidence": 0.5554616451263428,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 1,
+          "iou": 0.5457036769346807,
+          "confidence": 0.4782872796058655,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 5,
+          "gt_index": 6,
+          "iou": 0.6426612190973886,
+          "confidence": 0.3122321665287018,
+          "class_id": 3,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_01928_PreviewData",
+      "GT_object_count": 8,
+      "TP": 3,
+      "FP": 1,
+      "FN": 5,
+      "mean_matched_confidence": 0.5935334066549937,
+      "mean_matched_IoU": 0.7854481113331442,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 3,
+          "iou": 0.8553517350971936,
+          "confidence": 0.8926941752433777,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 1,
+          "iou": 0.7846302624477982,
+          "confidence": 0.5269177556037903,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 4,
+          "iou": 0.7163623364544407,
+          "confidence": 0.3609882891178131,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_04913_PreviewData",
+      "GT_object_count": 9,
+      "TP": 3,
+      "FP": 3,
+      "FN": 6,
+      "mean_matched_confidence": 0.4181852440039317,
+      "mean_matched_IoU": 0.7799253869724913,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 2,
+          "iou": 0.8899905394682344,
+          "confidence": 0.8372796177864075,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 3,
+          "gt_index": 0,
+          "iou": 0.8761543545686492,
+          "confidence": 0.2201559841632843,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 5,
+          "gt_index": 5,
+          "iou": 0.57363126688059,
+          "confidence": 0.19712013006210327,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_03032_PreviewData",
+      "GT_object_count": 17,
+      "TP": 6,
+      "FP": 5,
+      "FN": 11,
+      "mean_matched_confidence": 0.3776163583000501,
+      "mean_matched_IoU": 0.6955549254774462,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 1,
+          "iou": 0.7100156028845822,
+          "confidence": 0.6940317749977112,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 14,
+          "iou": 0.696941191910547,
+          "confidence": 0.4918689727783203,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 15,
+          "iou": 0.7275367150237059,
+          "confidence": 0.3379518985748291,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 3,
+          "gt_index": 0,
+          "iou": 0.6871113753083633,
+          "confidence": 0.3168463408946991,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 7,
+          "gt_index": 13,
+          "iou": 0.6073479532104106,
+          "confidence": 0.21724256873130798,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 9,
+          "gt_index": 3,
+          "iou": 0.7443767145270682,
+          "confidence": 0.20775659382343292,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_03948_PreviewData",
+      "GT_object_count": 9,
+      "TP": 3,
+      "FP": 2,
+      "FN": 6,
+      "mean_matched_confidence": 0.47589213649431866,
+      "mean_matched_IoU": 0.7171321515486059,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 3,
+          "iou": 0.7942994924493352,
+          "confidence": 0.6115877032279968,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 4,
+          "iou": 0.7575614000224363,
+          "confidence": 0.5050105452537537,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 3,
+          "gt_index": 1,
+          "iou": 0.599535562174046,
+          "confidence": 0.31107816100120544,
+          "class_id": 3,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_03039_PreviewData",
+      "GT_object_count": 16,
+      "TP": 3,
+      "FP": 1,
+      "FN": 13,
+      "mean_matched_confidence": 0.3786788433790207,
+      "mean_matched_IoU": 0.7464031198640338,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 15,
+          "iou": 0.7515835439236525,
+          "confidence": 0.6803626418113708,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 1,
+          "iou": 0.7276942592064068,
+          "confidence": 0.23780177533626556,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 14,
+          "iou": 0.7599315564620421,
+          "confidence": 0.21787211298942566,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_02698_PreviewData",
+      "GT_object_count": 5,
+      "TP": 3,
+      "FP": 6,
+      "FN": 2,
+      "mean_matched_confidence": 0.746498723824819,
+      "mean_matched_IoU": 0.8205912911308765,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 4,
+          "iou": 0.8869246489576869,
+          "confidence": 0.8176640868186951,
+          "class_id": 0,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 0,
+          "iou": 0.7538966661267152,
+          "confidence": 0.71605384349823,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 3,
+          "iou": 0.8209525583082276,
+          "confidence": 0.7057782411575317,
+          "class_id": 3,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_03029_PreviewData",
+      "GT_object_count": 19,
+      "TP": 5,
+      "FP": 5,
+      "FN": 14,
+      "mean_matched_confidence": 0.4267136037349701,
+      "mean_matched_IoU": 0.687639506389526,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 1,
+          "iou": 0.61669213157034,
+          "confidence": 0.7645577192306519,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 16,
+          "iou": 0.7936348928852924,
+          "confidence": 0.563083291053772,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 11,
+          "iou": 0.8821972746995668,
+          "confidence": 0.3762633502483368,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 6,
+          "gt_index": 3,
+          "iou": 0.5489909378679673,
+          "confidence": 0.23067370057106018,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 9,
+          "gt_index": 9,
+          "iou": 0.5966822949244633,
+          "confidence": 0.19898995757102966,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_05845_PreviewData",
+      "GT_object_count": 5,
+      "TP": 2,
+      "FP": 0,
+      "FN": 3,
+      "mean_matched_confidence": 0.7754657864570618,
+      "mean_matched_IoU": 0.6922417617977454,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 3,
+          "iou": 0.8140823356977035,
+          "confidence": 0.8382301330566406,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 1,
+          "iou": 0.5704011878977875,
+          "confidence": 0.7127014398574829,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_04932_PreviewData",
+      "GT_object_count": 11,
+      "TP": 6,
+      "FP": 5,
+      "FN": 5,
+      "mean_matched_confidence": 0.6678500324487686,
+      "mean_matched_IoU": 0.8219208274076576,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 8,
+          "iou": 0.7954611612158138,
+          "confidence": 0.8776320219039917,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 1,
+          "iou": 0.8969185073137877,
+          "confidence": 0.8407993316650391,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 2,
+          "iou": 0.8933616704163363,
+          "confidence": 0.7926087975502014,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 3,
+          "gt_index": 9,
+          "iou": 0.889202145784573,
+          "confidence": 0.7664536237716675,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 5,
+          "gt_index": 10,
+          "iou": 0.755679655407398,
+          "confidence": 0.45355919003486633,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 7,
+          "gt_index": 5,
+          "iou": 0.7009018243080367,
+          "confidence": 0.2760472297668457,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_04920_PreviewData",
+      "GT_object_count": 3,
+      "TP": 2,
+      "FP": 0,
+      "FN": 1,
+      "mean_matched_confidence": 0.7808877229690552,
+      "mean_matched_IoU": 0.7838509247518646,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.7744434166826372,
+          "confidence": 0.8016409873962402,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 1,
+          "iou": 0.7932584328210919,
+          "confidence": 0.7601344585418701,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_04963_PreviewData",
+      "GT_object_count": 7,
+      "TP": 3,
+      "FP": 2,
+      "FN": 4,
+      "mean_matched_confidence": 0.7469107508659363,
+      "mean_matched_IoU": 0.7645107907584442,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 6,
+          "iou": 0.799478112585913,
+          "confidence": 0.8509130477905273,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 3,
+          "iou": 0.7573689096051544,
+          "confidence": 0.8134558200836182,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 4,
+          "iou": 0.7366853500842653,
+          "confidence": 0.5763633847236633,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_02649_PreviewData",
+      "GT_object_count": 21,
+      "TP": 4,
+      "FP": 6,
+      "FN": 17,
+      "mean_matched_confidence": 0.3792668990790844,
+      "mean_matched_IoU": 0.6956922020939348,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 4,
+          "iou": 0.7943310551485999,
+          "confidence": 0.5673996806144714,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 0,
+          "iou": 0.7527575963849585,
+          "confidence": 0.38301074504852295,
+          "class_id": 0,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 8,
+          "iou": 0.5762790255698433,
+          "confidence": 0.35981476306915283,
+          "class_id": 0,
+          "tp": true
+        },
+        {
+          "prediction_index": 9,
+          "gt_index": 3,
+          "iou": 0.6594011312723373,
+          "confidence": 0.20684240758419037,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_02611_PreviewData",
+      "GT_object_count": 19,
+      "TP": 6,
+      "FP": 5,
+      "FN": 13,
+      "mean_matched_confidence": 0.5710513616601626,
+      "mean_matched_IoU": 0.72509544046084,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.9382840296777006,
+          "confidence": 0.9141805768013,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 1,
+          "iou": 0.7674892431995421,
+          "confidence": 0.8289889693260193,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 2,
+          "iou": 0.6553500630309672,
+          "confidence": 0.5629757046699524,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 3,
+          "gt_index": 4,
+          "iou": 0.7803648176453853,
+          "confidence": 0.5589098930358887,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 5,
+          "gt_index": 6,
+          "iou": 0.627698882068209,
+          "confidence": 0.32780173420906067,
+          "class_id": 0,
+          "tp": true
+        },
+        {
+          "prediction_index": 8,
+          "gt_index": 5,
+          "iou": 0.5813856071432365,
+          "confidence": 0.23345129191875458,
+          "class_id": 0,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_02689_PreviewData",
+      "GT_object_count": 10,
+      "TP": 1,
+      "FP": 0,
+      "FN": 9,
+      "mean_matched_confidence": 0.371194064617157,
+      "mean_matched_IoU": 0.7195356803884404,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 3,
+          "iou": 0.7195356803884404,
+          "confidence": 0.371194064617157,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_01969_PreviewData",
+      "GT_object_count": 5,
+      "TP": 1,
+      "FP": 2,
+      "FN": 4,
+      "mean_matched_confidence": 0.8779560327529907,
+      "mean_matched_IoU": 0.8015316128458349,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 2,
+          "iou": 0.8015316128458349,
+          "confidence": 0.8779560327529907,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_03951_PreviewData",
+      "GT_object_count": 8,
+      "TP": 5,
+      "FP": 4,
+      "FN": 3,
+      "mean_matched_confidence": 0.5717979669570923,
+      "mean_matched_IoU": 0.7193578069095958,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 3,
+          "iou": 0.9010869392353033,
+          "confidence": 0.8649386763572693,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 2,
+          "iou": 0.6548483178943595,
+          "confidence": 0.7969013452529907,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 0,
+          "iou": 0.5489017808189002,
+          "confidence": 0.6748605966567993,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 4,
+          "gt_index": 5,
+          "iou": 0.7573174714688548,
+          "confidence": 0.2899736166000366,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 6,
+          "gt_index": 6,
+          "iou": 0.7346345251305618,
+          "confidence": 0.23231559991836548,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_01999_PreviewData",
+      "GT_object_count": 10,
+      "TP": 4,
+      "FP": 3,
+      "FN": 6,
+      "mean_matched_confidence": 0.6058623641729355,
+      "mean_matched_IoU": 0.7647439214589646,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 1,
+          "iou": 0.7830986109851431,
+          "confidence": 0.8035380840301514,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 0,
+          "iou": 0.8269600648366392,
+          "confidence": 0.7510778307914734,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 4,
+          "iou": 0.806146310626799,
+          "confidence": 0.5930715203285217,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 5,
+          "gt_index": 7,
+          "iou": 0.6427706993872776,
+          "confidence": 0.27576202154159546,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_02636_PreviewData",
+      "GT_object_count": 14,
+      "TP": 3,
+      "FP": 5,
+      "FN": 11,
+      "mean_matched_confidence": 0.6450040439764658,
+      "mean_matched_IoU": 0.8096320918910065,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.9505494935270931,
+          "confidence": 0.898406445980072,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 3,
+          "iou": 0.7172866504680857,
+          "confidence": 0.6235172748565674,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 3,
+          "gt_index": 13,
+          "iou": 0.7610601316778406,
+          "confidence": 0.4130884110927582,
+          "class_id": 3,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_02638_PreviewData",
+      "GT_object_count": 8,
+      "TP": 1,
+      "FP": 1,
+      "FN": 7,
+      "mean_matched_confidence": 0.878128707408905,
+      "mean_matched_IoU": 0.9697137383398441,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.9697137383398441,
+          "confidence": 0.878128707408905,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_01933_PreviewData",
+      "GT_object_count": 2,
+      "TP": 1,
+      "FP": 2,
+      "FN": 1,
+      "mean_matched_confidence": 0.7273368835449219,
+      "mean_matched_IoU": 0.5065401377719565,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.5065401377719565,
+          "confidence": 0.7273368835449219,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_01924_PreviewData",
+      "GT_object_count": 7,
+      "TP": 2,
+      "FP": 3,
+      "FN": 5,
+      "mean_matched_confidence": 0.751740574836731,
+      "mean_matched_IoU": 0.9062996972185985,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 3,
+          "iou": 0.9060665753141216,
+          "confidence": 0.8868861198425293,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 2,
+          "iou": 0.9065328191230754,
+          "confidence": 0.6165950298309326,
+          "class_id": 3,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_06849_PreviewData",
+      "GT_object_count": 12,
+      "TP": 6,
+      "FP": 6,
+      "FN": 6,
+      "mean_matched_confidence": 0.508282795548439,
+      "mean_matched_IoU": 0.6827461135342464,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.6796247897863915,
+          "confidence": 0.6475675106048584,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 7,
+          "iou": 0.6721063104600439,
+          "confidence": 0.5758886337280273,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 3,
+          "gt_index": 5,
+          "iou": 0.8568619055517896,
+          "confidence": 0.5313972234725952,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 5,
+          "gt_index": 3,
+          "iou": 0.6684271691243636,
+          "confidence": 0.5126463770866394,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 6,
+          "gt_index": 10,
+          "iou": 0.5443948658549261,
+          "confidence": 0.4266889691352844,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 7,
+          "gt_index": 1,
+          "iou": 0.675061640427964,
+          "confidence": 0.35550805926322937,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_01981_PreviewData",
+      "GT_object_count": 10,
+      "TP": 4,
+      "FP": 10,
+      "FN": 6,
+      "mean_matched_confidence": 0.6072220355272293,
+      "mean_matched_IoU": 0.6768063096342714,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 2,
+          "iou": 0.5722200944606511,
+          "confidence": 0.7808904051780701,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 1,
+          "iou": 0.8097635121827512,
+          "confidence": 0.7753767967224121,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 6,
+          "iou": 0.7446652529093359,
+          "confidence": 0.607993483543396,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 10,
+          "gt_index": 9,
+          "iou": 0.580576378984347,
+          "confidence": 0.26462745666503906,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_03060_PreviewData",
+      "GT_object_count": 9,
+      "TP": 1,
+      "FP": 0,
+      "FN": 8,
+      "mean_matched_confidence": 0.8637139797210693,
+      "mean_matched_IoU": 0.781407169011409,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 2,
+          "iou": 0.781407169011409,
+          "confidence": 0.8637139797210693,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_03062_PreviewData",
+      "GT_object_count": 11,
+      "TP": 2,
+      "FP": 2,
+      "FN": 9,
+      "mean_matched_confidence": 0.8761436641216278,
+      "mean_matched_IoU": 0.903732743467752,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 2,
+          "iou": 0.9392030856881362,
+          "confidence": 0.8918853402137756,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 0,
+          "iou": 0.8682624012473679,
+          "confidence": 0.86040198802948,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_03987_PreviewData",
+      "GT_object_count": 12,
+      "TP": 2,
+      "FP": 5,
+      "FN": 10,
+      "mean_matched_confidence": 0.5687583088874817,
+      "mean_matched_IoU": 0.7322895105118874,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 11,
+          "iou": 0.7075088679239946,
+          "confidence": 0.7993087768554688,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 6,
+          "iou": 0.7570701530997802,
+          "confidence": 0.33820784091949463,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_03933_PreviewData",
+      "GT_object_count": 2,
+      "TP": 2,
+      "FP": 5,
+      "FN": 0,
+      "mean_matched_confidence": 0.8134958148002625,
+      "mean_matched_IoU": 0.8222154313162908,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 1,
+          "iou": 0.7781453362591619,
+          "confidence": 0.8412320613861084,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 0,
+          "iou": 0.8662855263734197,
+          "confidence": 0.7857595682144165,
+          "class_id": 3,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_03932_PreviewData",
+      "GT_object_count": 2,
+      "TP": 2,
+      "FP": 1,
+      "FN": 0,
+      "mean_matched_confidence": 0.8205414414405823,
+      "mean_matched_IoU": 0.7186740129343832,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 1,
+          "iou": 0.5584842389369085,
+          "confidence": 0.8252952694892883,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 0,
+          "iou": 0.8788637869318578,
+          "confidence": 0.8157876133918762,
+          "class_id": 3,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_04974_PreviewData",
+      "GT_object_count": 4,
+      "TP": 2,
+      "FP": 1,
+      "FN": 2,
+      "mean_matched_confidence": 0.4824218451976776,
+      "mean_matched_IoU": 0.5665159824547332,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 1,
+          "iou": 0.6175943509425021,
+          "confidence": 0.6277435421943665,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 0,
+          "iou": 0.5154376139669642,
+          "confidence": 0.33710014820098877,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_03083_PreviewData",
+      "GT_object_count": 11,
+      "TP": 0,
+      "FP": 2,
+      "FN": 11,
+      "mean_matched_confidence": null,
+      "mean_matched_IoU": null,
+      "matched_objects": []
+    },
+    {
+      "sample_id": "FLIR_03087_PreviewData",
+      "GT_object_count": 7,
+      "TP": 2,
+      "FP": 1,
+      "FN": 5,
+      "mean_matched_confidence": 0.6140468418598175,
+      "mean_matched_IoU": 0.7420975372026972,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 5,
+          "iou": 0.8391905154669662,
+          "confidence": 0.6362780928611755,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 6,
+          "iou": 0.6450045589384283,
+          "confidence": 0.5918155908584595,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_01989_PreviewData",
+      "GT_object_count": 9,
+      "TP": 4,
+      "FP": 6,
+      "FN": 5,
+      "mean_matched_confidence": 0.7532284110784531,
+      "mean_matched_IoU": 0.7736911329952914,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 1,
+          "iou": 0.7795001617173266,
+          "confidence": 0.8457981944084167,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 6,
+          "iou": 0.7222626951537894,
+          "confidence": 0.7662097811698914,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 2,
+          "iou": 0.8385584807904563,
+          "confidence": 0.7648792266845703,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 3,
+          "gt_index": 5,
+          "iou": 0.754443194319593,
+          "confidence": 0.6360264420509338,
+          "class_id": 3,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_04921_PreviewData",
+      "GT_object_count": 2,
+      "TP": 1,
+      "FP": 4,
+      "FN": 1,
+      "mean_matched_confidence": 0.8808350563049316,
+      "mean_matched_IoU": 0.8651634702019687,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.8651634702019687,
+          "confidence": 0.8808350563049316,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_02639_PreviewData",
+      "GT_object_count": 11,
+      "TP": 1,
+      "FP": 0,
+      "FN": 10,
+      "mean_matched_confidence": 0.8904882669448853,
+      "mean_matched_IoU": 0.9688720685911594,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.9688720685911594,
+          "confidence": 0.8904882669448853,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_03025_PreviewData",
+      "GT_object_count": 9,
+      "TP": 3,
+      "FP": 9,
+      "FN": 6,
+      "mean_matched_confidence": 0.5674889882405599,
+      "mean_matched_IoU": 0.7800491617145897,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 7,
+          "iou": 0.8277399002233758,
+          "confidence": 0.8501265048980713,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 3,
+          "iou": 0.7312498697536343,
+          "confidence": 0.6542864441871643,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 10,
+          "gt_index": 1,
+          "iou": 0.781157715166759,
+          "confidence": 0.1980540156364441,
+          "class_id": 3,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_03053_PreviewData",
+      "GT_object_count": 9,
+      "TP": 3,
+      "FP": 4,
+      "FN": 6,
+      "mean_matched_confidence": 0.6859051585197449,
+      "mean_matched_IoU": 0.8400284951445806,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 3,
+          "iou": 0.9686444921924063,
+          "confidence": 0.9193413257598877,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 1,
+          "iou": 0.6480826317847675,
+          "confidence": 0.6773220896720886,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 4,
+          "gt_index": 0,
+          "iou": 0.9033583614565678,
+          "confidence": 0.4610520601272583,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_04940_PreviewData",
+      "GT_object_count": 10,
+      "TP": 3,
+      "FP": 2,
+      "FN": 7,
+      "mean_matched_confidence": 0.5705055097738901,
+      "mean_matched_IoU": 0.7253755073086318,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 7,
+          "iou": 0.8253946648184939,
+          "confidence": 0.7095848917961121,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 5,
+          "iou": 0.6361421313450341,
+          "confidence": 0.5924224853515625,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 3,
+          "gt_index": 6,
+          "iou": 0.7145897257623675,
+          "confidence": 0.40950915217399597,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_03927_PreviewData",
+      "GT_object_count": 2,
+      "TP": 0,
+      "FP": 3,
+      "FN": 2,
+      "mean_matched_confidence": null,
+      "mean_matched_IoU": null,
+      "matched_objects": []
+    },
+    {
+      "sample_id": "FLIR_04971_PreviewData",
+      "GT_object_count": 4,
+      "TP": 3,
+      "FP": 2,
+      "FN": 1,
+      "mean_matched_confidence": 0.765419085820516,
+      "mean_matched_IoU": 0.7694584094536202,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 3,
+          "iou": 0.7732488596733357,
+          "confidence": 0.8237271308898926,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 2,
+          "iou": 0.9378693046718665,
+          "confidence": 0.7870075702667236,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 1,
+          "iou": 0.5972570640156586,
+          "confidence": 0.6855225563049316,
+          "class_id": 3,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_01950_PreviewData",
+      "GT_object_count": 7,
+      "TP": 1,
+      "FP": 0,
+      "FN": 6,
+      "mean_matched_confidence": 0.9036933183670044,
+      "mean_matched_IoU": 0.8594985675206616,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 1,
+          "iou": 0.8594985675206616,
+          "confidence": 0.9036933183670044,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_04945_PreviewData",
+      "GT_object_count": 9,
+      "TP": 2,
+      "FP": 2,
+      "FN": 7,
+      "mean_matched_confidence": 0.8064687252044678,
+      "mean_matched_IoU": 0.8891259846240602,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 2,
+          "iou": 0.9661463044791252,
+          "confidence": 0.9179149270057678,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 1,
+          "iou": 0.8121056647689952,
+          "confidence": 0.6950225234031677,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_04976_PreviewData",
+      "GT_object_count": 3,
+      "TP": 1,
+      "FP": 4,
+      "FN": 2,
+      "mean_matched_confidence": 0.6408946514129639,
+      "mean_matched_IoU": 0.6314422999457295,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 1,
+          "iou": 0.6314422999457295,
+          "confidence": 0.6408946514129639,
+          "class_id": 3,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_06865_PreviewData",
+      "GT_object_count": 4,
+      "TP": 1,
+      "FP": 1,
+      "FN": 3,
+      "mean_matched_confidence": 0.42575421929359436,
+      "mean_matched_IoU": 0.5759488896240751,
+      "matched_objects": [
+        {
+          "prediction_index": 1,
+          "gt_index": 2,
+          "iou": 0.5759488896240751,
+          "confidence": 0.42575421929359436,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_01941_PreviewData",
+      "GT_object_count": 9,
+      "TP": 2,
+      "FP": 5,
+      "FN": 7,
+      "mean_matched_confidence": 0.4630464017391205,
+      "mean_matched_IoU": 0.7647866226241806,
+      "matched_objects": [
+        {
+          "prediction_index": 1,
+          "gt_index": 2,
+          "iou": 0.7027585771318129,
+          "confidence": 0.4661458730697632,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 0,
+          "iou": 0.8268146681165485,
+          "confidence": 0.4599469304084778,
+          "class_id": 3,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_01965_PreviewData",
+      "GT_object_count": 7,
+      "TP": 1,
+      "FP": 1,
+      "FN": 6,
+      "mean_matched_confidence": 0.49322599172592163,
+      "mean_matched_IoU": 0.925705371515905,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 1,
+          "iou": 0.925705371515905,
+          "confidence": 0.49322599172592163,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_04984_PreviewData",
+      "GT_object_count": 12,
+      "TP": 7,
+      "FP": 4,
+      "FN": 5,
+      "mean_matched_confidence": 0.7890950994832175,
+      "mean_matched_IoU": 0.8222133999635055,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.9417004294790435,
+          "confidence": 0.9176521301269531,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 8,
+          "iou": 0.8433708135001818,
+          "confidence": 0.8616564273834229,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 3,
+          "iou": 0.7355078201134286,
+          "confidence": 0.8601945042610168,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 3,
+          "gt_index": 7,
+          "iou": 0.809115668965738,
+          "confidence": 0.8434367775917053,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 4,
+          "gt_index": 11,
+          "iou": 0.8593346365621072,
+          "confidence": 0.8425911068916321,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 5,
+          "gt_index": 4,
+          "iou": 0.7609145487334094,
+          "confidence": 0.7623516917228699,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 7,
+          "gt_index": 10,
+          "iou": 0.8055498823906289,
+          "confidence": 0.4357830584049225,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_01959_PreviewData",
+      "GT_object_count": 8,
+      "TP": 2,
+      "FP": 2,
+      "FN": 6,
+      "mean_matched_confidence": 0.5437037497758865,
+      "mean_matched_IoU": 0.6750822508389759,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.7235032462876341,
+          "confidence": 0.7705910801887512,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 6,
+          "iou": 0.6266612553903177,
+          "confidence": 0.31681641936302185,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_04989_PreviewData",
+      "GT_object_count": 13,
+      "TP": 8,
+      "FP": 9,
+      "FN": 5,
+      "mean_matched_confidence": 0.6218131724745035,
+      "mean_matched_IoU": 0.6539247754909747,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 11,
+          "iou": 0.8500947930372525,
+          "confidence": 0.871870219707489,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 0,
+          "iou": 0.5196053242629187,
+          "confidence": 0.8466082811355591,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 12,
+          "iou": 0.6787422755953318,
+          "confidence": 0.8049350380897522,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 3,
+          "gt_index": 5,
+          "iou": 0.8068820299397687,
+          "confidence": 0.7441478967666626,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 6,
+          "gt_index": 7,
+          "iou": 0.6584881435979819,
+          "confidence": 0.5305963754653931,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 7,
+          "gt_index": 10,
+          "iou": 0.5031070979596742,
+          "confidence": 0.5265001654624939,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 9,
+          "gt_index": 9,
+          "iou": 0.6014220978187939,
+          "confidence": 0.4190968871116638,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 16,
+          "gt_index": 6,
+          "iou": 0.6130564417160758,
+          "confidence": 0.23075051605701447,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_04916_PreviewData",
+      "GT_object_count": 2,
+      "TP": 1,
+      "FP": 0,
+      "FN": 1,
+      "mean_matched_confidence": 0.8784723281860352,
+      "mean_matched_IoU": 0.8335170385098741,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.8335170385098741,
+          "confidence": 0.8784723281860352,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_02663_PreviewData",
+      "GT_object_count": 16,
+      "TP": 0,
+      "FP": 1,
+      "FN": 16,
+      "mean_matched_confidence": null,
+      "mean_matched_IoU": null,
+      "matched_objects": []
+    },
+    {
+      "sample_id": "FLIR_02683_PreviewData",
+      "GT_object_count": 18,
+      "TP": 3,
+      "FP": 2,
+      "FN": 15,
+      "mean_matched_confidence": 0.4604420264561971,
+      "mean_matched_IoU": 0.6094529555498395,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.5734500623715969,
+          "confidence": 0.7317646741867065,
+          "class_id": 0,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 12,
+          "iou": 0.6712973460230747,
+          "confidence": 0.38336241245269775,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 11,
+          "iou": 0.5836114582548468,
+          "confidence": 0.266198992729187,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_01962_PreviewData",
+      "GT_object_count": 7,
+      "TP": 2,
+      "FP": 2,
+      "FN": 5,
+      "mean_matched_confidence": 0.40124399214982986,
+      "mean_matched_IoU": 0.744479717054394,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.8141466435147409,
+          "confidence": 0.5605909824371338,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 3,
+          "gt_index": 1,
+          "iou": 0.6748127905940471,
+          "confidence": 0.24189700186252594,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_06289_PreviewData",
+      "GT_object_count": 3,
+      "TP": 3,
+      "FP": 3,
+      "FN": 0,
+      "mean_matched_confidence": 0.586403359969457,
+      "mean_matched_IoU": 0.6767563737428048,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 1,
+          "iou": 0.6804347085157861,
+          "confidence": 0.7897383570671082,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 0,
+          "iou": 0.6601765232323195,
+          "confidence": 0.5115662217140198,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 3,
+          "gt_index": 2,
+          "iou": 0.6896578894803087,
+          "confidence": 0.45790550112724304,
+          "class_id": 3,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_04937_PreviewData",
+      "GT_object_count": 7,
+      "TP": 4,
+      "FP": 3,
+      "FN": 3,
+      "mean_matched_confidence": 0.4941788613796234,
+      "mean_matched_IoU": 0.6400118678258319,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 3,
+          "iou": 0.7687060481221853,
+          "confidence": 0.7023397088050842,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 1,
+          "iou": 0.6932663312659436,
+          "confidence": 0.4826129376888275,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 3,
+          "gt_index": 5,
+          "iou": 0.5492816046702589,
+          "confidence": 0.42714211344718933,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 4,
+          "gt_index": 6,
+          "iou": 0.5487934872449398,
+          "confidence": 0.3646206855773926,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_03031_PreviewData",
+      "GT_object_count": 16,
+      "TP": 4,
+      "FP": 4,
+      "FN": 12,
+      "mean_matched_confidence": 0.6351069137454033,
+      "mean_matched_IoU": 0.7598145006185137,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 13,
+          "iou": 0.8626681235853054,
+          "confidence": 0.8051234483718872,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 1,
+          "iou": 0.6718856122651274,
+          "confidence": 0.7296639084815979,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 12,
+          "iou": 0.7474881045443359,
+          "confidence": 0.6950527429580688,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 4,
+          "gt_index": 2,
+          "iou": 0.7572161620792863,
+          "confidence": 0.3105875551700592,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_04986_PreviewData",
+      "GT_object_count": 12,
+      "TP": 6,
+      "FP": 5,
+      "FN": 6,
+      "mean_matched_confidence": 0.676142637928327,
+      "mean_matched_IoU": 0.7765114838644348,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 11,
+          "iou": 0.9556252354417432,
+          "confidence": 0.8970306515693665,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 6,
+          "iou": 0.7202850790188399,
+          "confidence": 0.8738744854927063,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 3,
+          "iou": 0.7487174854170334,
+          "confidence": 0.8029993176460266,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 4,
+          "gt_index": 2,
+          "iou": 0.8644889246653363,
+          "confidence": 0.67742919921875,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 5,
+          "gt_index": 9,
+          "iou": 0.564633196030796,
+          "confidence": 0.4824276864528656,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 7,
+          "gt_index": 1,
+          "iou": 0.80531898261286,
+          "confidence": 0.3230944871902466,
+          "class_id": 3,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_04953_PreviewData",
+      "GT_object_count": 9,
+      "TP": 3,
+      "FP": 3,
+      "FN": 6,
+      "mean_matched_confidence": 0.8200652400652567,
+      "mean_matched_IoU": 0.8288116029394702,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 7,
+          "iou": 0.9159065757981539,
+          "confidence": 0.8950479030609131,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 3,
+          "iou": 0.7333236542262932,
+          "confidence": 0.7845255136489868,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 6,
+          "iou": 0.8372045787939632,
+          "confidence": 0.7806223034858704,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_02681_PreviewData",
+      "GT_object_count": 17,
+      "TP": 2,
+      "FP": 11,
+      "FN": 15,
+      "mean_matched_confidence": 0.2975161746144295,
+      "mean_matched_IoU": 0.6391008469200474,
+      "matched_objects": [
+        {
+          "prediction_index": 2,
+          "gt_index": 3,
+          "iou": 0.6466440637165711,
+          "confidence": 0.38973861932754517,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 11,
+          "gt_index": 2,
+          "iou": 0.6315576301235238,
+          "confidence": 0.20529372990131378,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_02651_PreviewData",
+      "GT_object_count": 14,
+      "TP": 4,
+      "FP": 10,
+      "FN": 10,
+      "mean_matched_confidence": 0.5968169271945953,
+      "mean_matched_IoU": 0.6018092937394361,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 7,
+          "iou": 0.6501493303268088,
+          "confidence": 0.743187665939331,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 6,
+          "iou": 0.6332765305780969,
+          "confidence": 0.6736205816268921,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 9,
+          "iou": 0.5764794445770105,
+          "confidence": 0.4876233637332916,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 3,
+          "gt_index": 0,
+          "iou": 0.5473318694758283,
+          "confidence": 0.4828360974788666,
+          "class_id": 0,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_01909_PreviewData",
+      "GT_object_count": 9,
+      "TP": 2,
+      "FP": 8,
+      "FN": 7,
+      "mean_matched_confidence": 0.5518235862255096,
+      "mean_matched_IoU": 0.7334807072925975,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 7,
+          "iou": 0.829252845156367,
+          "confidence": 0.848544716835022,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 7,
+          "gt_index": 0,
+          "iou": 0.6377085694288279,
+          "confidence": 0.2551024556159973,
+          "class_id": 3,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_06897_PreviewData",
+      "GT_object_count": 7,
+      "TP": 1,
+      "FP": 8,
+      "FN": 6,
+      "mean_matched_confidence": 0.6920449733734131,
+      "mean_matched_IoU": 0.951158684893285,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 1,
+          "iou": 0.951158684893285,
+          "confidence": 0.6920449733734131,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_01996_PreviewData",
+      "GT_object_count": 10,
+      "TP": 5,
+      "FP": 8,
+      "FN": 5,
+      "mean_matched_confidence": 0.4607248306274414,
+      "mean_matched_IoU": 0.6854869208296147,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 6,
+          "iou": 0.6180541970279743,
+          "confidence": 0.6563160419464111,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 5,
+          "iou": 0.5745263216734239,
+          "confidence": 0.5739158391952515,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 2,
+          "iou": 0.8071869733172725,
+          "confidence": 0.5411438941955566,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 7,
+          "gt_index": 7,
+          "iou": 0.8339432553973002,
+          "confidence": 0.31806862354278564,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 11,
+          "gt_index": 4,
+          "iou": 0.5937238567321028,
+          "confidence": 0.21417975425720215,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_01997_PreviewData",
+      "GT_object_count": 11,
+      "TP": 2,
+      "FP": 6,
+      "FN": 9,
+      "mean_matched_confidence": 0.4743422716856003,
+      "mean_matched_IoU": 0.5978920260676108,
+      "matched_objects": [
+        {
+          "prediction_index": 2,
+          "gt_index": 7,
+          "iou": 0.5736288299515266,
+          "confidence": 0.6118617653846741,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 6,
+          "gt_index": 2,
+          "iou": 0.6221552221836949,
+          "confidence": 0.3368227779865265,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_04904_PreviewData",
+      "GT_object_count": 8,
+      "TP": 2,
+      "FP": 1,
+      "FN": 6,
+      "mean_matched_confidence": 0.38607802987098694,
+      "mean_matched_IoU": 0.6675717174460063,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.6598236253775053,
+          "confidence": 0.4550361633300781,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 7,
+          "iou": 0.6753198095145073,
+          "confidence": 0.31711989641189575,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_01968_PreviewData",
+      "GT_object_count": 6,
+      "TP": 1,
+      "FP": 3,
+      "FN": 5,
+      "mean_matched_confidence": 0.8681197166442871,
+      "mean_matched_IoU": 0.8113657516698826,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.8113657516698826,
+          "confidence": 0.8681197166442871,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_03003_PreviewData",
+      "GT_object_count": 13,
+      "TP": 2,
+      "FP": 4,
+      "FN": 11,
+      "mean_matched_confidence": 0.6576558351516724,
+      "mean_matched_IoU": 0.7168795503802454,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 12,
+          "iou": 0.8197720079570314,
+          "confidence": 0.6691300868988037,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 11,
+          "iou": 0.6139870928034594,
+          "confidence": 0.646181583404541,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_03064_PreviewData",
+      "GT_object_count": 12,
+      "TP": 4,
+      "FP": 3,
+      "FN": 8,
+      "mean_matched_confidence": 0.657481636852026,
+      "mean_matched_IoU": 0.795846109720538,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 2,
+          "iou": 0.8436261990862545,
+          "confidence": 0.8647052049636841,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 0,
+          "iou": 0.8544995129484363,
+          "confidence": 0.8235694766044617,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 1,
+          "iou": 0.8007059941163756,
+          "confidence": 0.7242521047592163,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 5,
+          "gt_index": 3,
+          "iou": 0.6845527327310856,
+          "confidence": 0.21739976108074188,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_02646_PreviewData",
+      "GT_object_count": 14,
+      "TP": 1,
+      "FP": 2,
+      "FN": 13,
+      "mean_matched_confidence": 0.2670050859451294,
+      "mean_matched_IoU": 0.6329691887491722,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 4,
+          "iou": 0.6329691887491722,
+          "confidence": 0.2670050859451294,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_04981_PreviewData",
+      "GT_object_count": 17,
+      "TP": 8,
+      "FP": 4,
+      "FN": 9,
+      "mean_matched_confidence": 0.7171251587569714,
+      "mean_matched_IoU": 0.740788447673504,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 1,
+          "iou": 0.9452976509758556,
+          "confidence": 0.901343822479248,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 13,
+          "iou": 0.79475734168569,
+          "confidence": 0.8356939554214478,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 4,
+          "iou": 0.8507542442619533,
+          "confidence": 0.8213295936584473,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 3,
+          "gt_index": 8,
+          "iou": 0.7634460648586028,
+          "confidence": 0.7574270963668823,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 4,
+          "gt_index": 9,
+          "iou": 0.5764278557545548,
+          "confidence": 0.738423764705658,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 6,
+          "gt_index": 14,
+          "iou": 0.8170025200847415,
+          "confidence": 0.6089606285095215,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 7,
+          "gt_index": 5,
+          "iou": 0.6761552939437097,
+          "confidence": 0.5766278505325317,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 9,
+          "gt_index": 12,
+          "iou": 0.5024666098229242,
+          "confidence": 0.4971945583820343,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_04966_PreviewData",
+      "GT_object_count": 8,
+      "TP": 3,
+      "FP": 4,
+      "FN": 5,
+      "mean_matched_confidence": 0.6027177969614664,
+      "mean_matched_IoU": 0.7076029865997647,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.8668306702620946,
+          "confidence": 0.7850226759910583,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 6,
+          "iou": 0.5654697740682517,
+          "confidence": 0.553724467754364,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 5,
+          "iou": 0.6905085154689479,
+          "confidence": 0.46940624713897705,
+          "class_id": 3,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_01972_PreviewData",
+      "GT_object_count": 8,
+      "TP": 2,
+      "FP": 0,
+      "FN": 6,
+      "mean_matched_confidence": 0.6466023325920105,
+      "mean_matched_IoU": 0.6572809397211792,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.7845972032056351,
+          "confidence": 0.7973446846008301,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 5,
+          "iou": 0.5299646762367232,
+          "confidence": 0.4958599805831909,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_06857_PreviewData",
+      "GT_object_count": 1,
+      "TP": 1,
+      "FP": 0,
+      "FN": 0,
+      "mean_matched_confidence": 0.7849564552307129,
+      "mean_matched_IoU": 0.7287293334859944,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.7287293334859944,
+          "confidence": 0.7849564552307129,
+          "class_id": 3,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_06283_PreviewData",
+      "GT_object_count": 3,
+      "TP": 2,
+      "FP": 1,
+      "FN": 1,
+      "mean_matched_confidence": 0.6209863126277924,
+      "mean_matched_IoU": 0.7910512761795826,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 2,
+          "iou": 0.8635262359002099,
+          "confidence": 0.7299362421035767,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 1,
+          "iou": 0.7185763164589553,
+          "confidence": 0.5120363831520081,
+          "class_id": 3,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_03070_PreviewData",
+      "GT_object_count": 14,
+      "TP": 2,
+      "FP": 3,
+      "FN": 12,
+      "mean_matched_confidence": 0.8031991124153137,
+      "mean_matched_IoU": 0.7561006796818526,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 2,
+          "iou": 0.8217987462373995,
+          "confidence": 0.8222526907920837,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 4,
+          "iou": 0.6904026131263056,
+          "confidence": 0.7841455340385437,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_03049_PreviewData",
+      "GT_object_count": 13,
+      "TP": 4,
+      "FP": 12,
+      "FN": 9,
+      "mean_matched_confidence": 0.7662127763032913,
+      "mean_matched_IoU": 0.8086478829519893,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 6,
+          "iou": 0.9451024967701505,
+          "confidence": 0.9082547426223755,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 0,
+          "iou": 0.8174072826793486,
+          "confidence": 0.8621644377708435,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 4,
+          "gt_index": 3,
+          "iou": 0.7896292166421613,
+          "confidence": 0.6665188074111938,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 5,
+          "gt_index": 11,
+          "iou": 0.6824525357162966,
+          "confidence": 0.6279131174087524,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_04906_PreviewData",
+      "GT_object_count": 7,
+      "TP": 2,
+      "FP": 2,
+      "FN": 5,
+      "mean_matched_confidence": 0.4796651154756546,
+      "mean_matched_IoU": 0.5754725099134669,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 2,
+          "iou": 0.5065281987904091,
+          "confidence": 0.4811324179172516,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 0,
+          "iou": 0.6444168210365246,
+          "confidence": 0.4781978130340576,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_03990_PreviewData",
+      "GT_object_count": 6,
+      "TP": 2,
+      "FP": 1,
+      "FN": 4,
+      "mean_matched_confidence": 0.8191057443618774,
+      "mean_matched_IoU": 0.8290573982824309,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 5,
+          "iou": 0.9127521885340765,
+          "confidence": 0.8544542193412781,
+          "class_id": 1,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 2,
+          "iou": 0.7453626080307852,
+          "confidence": 0.7837572693824768,
+          "class_id": 1,
+          "tp": true
+        }
+      ]
+    },
+    {
+      "sample_id": "FLIR_03936_PreviewData",
+      "GT_object_count": 3,
+      "TP": 3,
+      "FP": 4,
+      "FN": 0,
+      "mean_matched_confidence": 0.6015546222527822,
+      "mean_matched_IoU": 0.6894612610811587,
+      "matched_objects": [
+        {
+          "prediction_index": 0,
+          "gt_index": 0,
+          "iou": 0.8255995664587158,
+          "confidence": 0.7610055208206177,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 1,
+          "gt_index": 1,
+          "iou": 0.7221619254558898,
+          "confidence": 0.7065668106079102,
+          "class_id": 3,
+          "tp": true
+        },
+        {
+          "prediction_index": 2,
+          "gt_index": 2,
+          "iou": 0.5206222913288705,
+          "confidence": 0.3370915353298187,
+          "class_id": 3,
+          "tp": true
+        }
+      ]
+    }
+  ],
+  "peak_vram_bytes": 187777536
+}

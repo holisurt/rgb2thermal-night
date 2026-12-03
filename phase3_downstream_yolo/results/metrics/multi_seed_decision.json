@@ -1,0 +1,15 @@
+{
+  "triggered": false,
+  "reasons": [],
+  "additional_seeds": [],
+  "rules": "Guide Sec24; qualitative materiality implemented as opposite >=.02 aggregate directions or opposing >=.05 per-class AP50:95",
+  "run_id": "phase3_20261001T173922Z",
+  "seed": 42,
+  "detector_checkpoint_sha256": "f858eb1ff4d608c27483b50184adcbfb99e5228cd53b1620971eb1aef72af6c3",
+  "split_manifest_sha256": "0159eca01aa9e085c4ae9242f36673408ed9f58bf66f52c6978c3added903bd4",
+  "class_mapping_sha256": "ea638c4dded6c6f16f3794869cce0afc626e21cdb6c16fc9570ac73e9c4ca6ac",
+  "analysis_code_sha256": "d5711e7c84cb7265ea3f548c1236de86c546b68b990c6cffe099e170a4256605",
+  "generator_checkpoint_sha256": "fe205a8c2e62f941a54c27cb653512c42ac674d83b090ab4758fff96ebf27a53",
+  "thermalgen_config_sha256": "4430c2f98f07a24a62c618009fbbd0235c2110a6ff57d0d3159a32f174fda1ab",
+  "timestamp_utc": "2026-10-01T19:34:41.702357+00:00"
+}

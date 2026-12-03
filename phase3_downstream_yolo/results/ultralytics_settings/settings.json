@@ -1,0 +1,21 @@
+{
+  "settings_version": "0.0.6",
+  "datasets_dir": "W:\\RGB2Thermal\\ThermalGen\\datasets",
+  "weights_dir": "W:\\RGB2Thermal\\ThermalGen\\results_phase3\\detector_checkpoints",
+  "runs_dir": "runs",
+  "uuid": "69a80864e06e73d68b0b356c0678cb9b1ff05a111b6702d5e9998e8866b93b6b",
+  "sync": false,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "hub": true,
+  "mlflow": true,
+  "neptune": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": true
+}

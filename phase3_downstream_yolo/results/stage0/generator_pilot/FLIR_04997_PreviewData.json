@@ -1,0 +1,43 @@
+{
+  "actual_nfe_model_calls": 20,
+  "annotation_path": "W:\\RGB2Thermal\\ThermalGen\\datasets_raw\\FLIR\\align\\Annotations\\FLIR_04997_PreviewData.xml",
+  "atol": 1e-06,
+  "cfg_scale": 4.0,
+  "code_sha256": "f3372416c0d92b1a215d76cc60bad86c5b905eb703b305e1130132a27f314144",
+  "count_semantics": "fixed_integration_intervals",
+  "dataset_index": 21,
+  "deterministic_rerun_equal": null,
+  "effective_condition_paths": 40,
+  "expected_nfe": 20,
+  "generator_checkpoint_sha256": "fe205a8c2e62f941a54c27cb653512c42ac674d83b090ab4758fff96ebf27a53",
+  "intensity_max": 0.9733039140701294,
+  "intensity_min": 0.012571007013320923,
+  "model": "ThermalGen-L/2",
+  "model_only_seconds": 1.1844434999948135,
+  "num_steps_passed_to_sampler": 21,
+  "prediction_file_sha256": "74408db968f2f4eb14b2c0a2071ac345657079e53f59950294b95cb3ee649c6d",
+  "prediction_relative_path": "W:/RGB2Thermal/ThermalGen/results_phase3/stage0/generator_pilot/FLIR_04997_PreviewData.png",
+  "prediction_size": [
+    256,
+    256
+  ],
+  "prediction_tensor_sha256": "febe6daa78df6bc1dba2538a7dfc81a726e52963ca5ac98500408ab454785d18",
+  "real_thermal_path": "W:\\RGB2Thermal\\ThermalGen\\datasets_raw\\FLIR\\align\\JPEGImages\\FLIR_04997_PreviewData.jpeg",
+  "requested_count": 20,
+  "resolution": [
+    256,
+    256
+  ],
+  "rgb_path": "W:\\RGB2Thermal\\ThermalGen\\datasets_raw\\FLIR\\align\\JPEGImages\\FLIR_04997_RGB.jpg",
+  "rgb_sha256": "1d7866e29e3b49cdb29061ee8b37b867b5d248329e27e95b4351e4ded75de762",
+  "rtol": 0.001,
+  "run_id": "phase3_20261001T173922Z",
+  "sample_id": "FLIR_04997_PreviewData",
+  "sample_seed": 53,
+  "seed": 53,
+  "solver": "euler",
+  "split_manifest_sha256": "0159eca01aa9e085c4ae9242f36673408ed9f58bf66f52c6978c3added903bd4",
+  "status": "PASS",
+  "synthetic_output_path": "W:\\RGB2Thermal\\ThermalGen\\results_phase3\\stage0\\generator_pilot\\FLIR_04997_PreviewData.png",
+  "thermalgen_config_sha256": "4430c2f98f07a24a62c618009fbbd0235c2110a6ff57d0d3159a32f174fda1ab"
+}

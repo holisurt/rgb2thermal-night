@@ -1,0 +1,28 @@
+{
+  "sample_ids": [
+    "FLIR_03265_PreviewData",
+    "FLIR_04442_PreviewData",
+    "FLIR_00240_PreviewData",
+    "FLIR_00395_PreviewData",
+    "FLIR_07290_PreviewData",
+    "FLIR_02509_PreviewData",
+    "FLIR_04692_PreviewData",
+    "FLIR_04984_PreviewData",
+    "FLIR_06294_PreviewData",
+    "FLIR_03932_PreviewData",
+    "FLIR_04985_PreviewData",
+    "FLIR_02630_PreviewData",
+    "FLIR_04911_PreviewData",
+    "FLIR_09898_PreviewData",
+    "FLIR_10089_PreviewData",
+    "FLIR_09726_PreviewData",
+    "FLIR_09538_PreviewData",
+    "FLIR_09563_PreviewData",
+    "FLIR_08934_PreviewData",
+    "FLIR_09969_PreviewData"
+  ],
+  "run_id": "phase3_20261001T173922Z",
+  "timestamp_utc": "2026-10-01T17:39:22.110360+00:00",
+  "code_sha256": "e6fdf214db07fd01292d672b8b9140d0b4e7c95b924151490c0f82f299feb8d6",
+  "seed": 42
+}

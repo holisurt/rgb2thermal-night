@@ -1,0 +1,9 @@
+names:
+- bicycle
+- car
+- dog
+- person
+path: W:\RGB2Thermal\ThermalGen\results_phase3\stage0\end_to_end_pilot\real_thermal
+test: images
+train: images
+val: images

@@ -1,0 +1,11 @@
+{
+  "path": "C:\\Users\\hhadu\\.cache\\huggingface\\hub\\models--xjh19972--ThermalGen-L-2\\snapshots\\a57367b490e6dd0eacbd415cd8594b601ca259fe\\model.safetensors",
+  "sha256": "fe205a8c2e62f941a54c27cb653512c42ac674d83b090ab4758fff96ebf27a53",
+  "bytes": 3206042112,
+  "load_status": "PASS_VERIFIED_PILOT_AND_FULL_GENERATION",
+  "load_evidence": ["stage0/generator_pilot.json", "manifests/phase3_flir_manifest.json"],
+  "run_id": "phase3_20261001T173922Z",
+  "timestamp_utc": "2026-10-01T17:39:22.110360+00:00",
+  "code_sha256": "e6fdf214db07fd01292d672b8b9140d0b4e7c95b924151490c0f82f299feb8d6",
+  "seed": 42
+}

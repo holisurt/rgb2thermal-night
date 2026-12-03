@@ -1,0 +1,9 @@
+path: W:\RGB2Thermal\ThermalGen\results_phase3\yolo_real
+train: images/train
+val: images/val
+test: images/test
+names:
+- bicycle
+- car
+- dog
+- person

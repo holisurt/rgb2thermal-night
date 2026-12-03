@@ -1,0 +1,60 @@
+{
+  "run_id": "phase3_20261001T173922Z",
+  "timestamp_utc": "2026-10-01T17:39:22.110360+00:00",
+  "code_sha256": "e6fdf214db07fd01292d672b8b9140d0b4e7c95b924151490c0f82f299feb8d6",
+  "seed": 42,
+  "dataset_name": "FLIR aligned",
+  "local_root": "W:\\RGB2Thermal\\ThermalGen\\datasets_raw\\FLIR\\align",
+  "variant_description": "Zhang et al. ICIP2020 aligned FLIR; local VOC XML variant, 4129/1013 source split",
+  "source": "https://arxiv.org/html/2009.12664v1",
+  "license_notes": "Existing project-local data reused for research; FLIR original terms apply; no redistribution.",
+  "rgb_count": 5142,
+  "thermal_count": 5142,
+  "paired_count": 5142,
+  "annotation_count": 5142,
+  "image_sizes": {
+    "(640, 512)": 10284
+  },
+  "thermal_bit_depths": {
+    "8": 5142
+  },
+  "image_modes": {
+    "rgb:RGB": 5142,
+    "thermal:L": 5142
+  },
+  "annotation_format": "VOC XML; zero-based continuous xyxy bounds",
+  "pairing_rule": "sample_ID.jpeg ↔ FLIR_frameID_RGB.jpg ↔ sample_ID.xml",
+  "documented_split": "4129 train / 1013 test (local test filename align_validation.txt)",
+  "split_counts": {
+    "train": 3696,
+    "val": 433,
+    "test": 1013
+  },
+  "duplicate_pixel_groups": 0,
+  "annotation_repairs": [
+    {
+      "sample_id": "FLIR_03093_PreviewData",
+      "class_name": "car",
+      "original_xyxy": [
+        0.0,
+        145.0,
+        641.0,
+        401.0
+      ],
+      "repaired_xyxy": [
+        0.0,
+        145.0,
+        640.0,
+        401.0
+      ],
+      "reason": "one-pixel source overflow; clip derived box to image bounds"
+    }
+  ],
+  "source_list_hashes": {
+    "align_train.txt": "2ef48925ec212c4b73963abd536ffd4b519a4e62e99ef48141a1f5a21c39224c",
+    "align_validation.txt": "a4bac88c509ee0598628d655650010572e6dfa2eb9a780fe28f49edf8c6da81c"
+  },
+  "integrity_status": "NUMERIC_CHECKS_PASS_VISUAL_ALIGNMENT_PENDING",
+  "near_duplicate_limitation": "Capture sequence metadata absent. Numeric 100-frame blocks are grouping proxies, not verified sequences.",
+  "thermalgen_prior_overlap": "Entire source test population was previously available for generator evaluation; 361 subset used in Phase 1. No unseen-domain claim."
+}

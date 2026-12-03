@@ -1,0 +1,65 @@
+{
+  "names": [
+    "bicycle",
+    "car",
+    "dog",
+    "person"
+  ],
+  "class_to_id": {
+    "bicycle": 0,
+    "car": 1,
+    "dog": 2,
+    "person": 3
+  },
+  "support": {
+    "train": {
+      "boxes": {
+        "car": 18282,
+        "person": 7717,
+        "bicycle": 2093,
+        "dog": 88
+      },
+      "images": {
+        "car": 3500,
+        "person": 2391,
+        "bicycle": 826,
+        "dog": 83
+      }
+    },
+    "val": {
+      "boxes": {
+        "car": 2326,
+        "person": 1270,
+        "bicycle": 473,
+        "dog": 7
+      },
+      "images": {
+        "car": 387,
+        "person": 373,
+        "bicycle": 131,
+        "dog": 7
+      }
+    },
+    "test": {
+      "boxes": {
+        "car": 4124,
+        "person": 4107,
+        "bicycle": 360,
+        "dog": 13
+      },
+      "images": {
+        "car": 971,
+        "person": 894,
+        "bicycle": 265,
+        "dog": 13
+      }
+    }
+  },
+  "excluded_classes": [],
+  "exclusion_rule": "No test positives: AP undefined; decided before training",
+  "run_id": "phase3_20261001T173922Z",
+  "timestamp_utc": "2026-10-01T17:39:22.110360+00:00",
+  "code_sha256": "e6fdf214db07fd01292d672b8b9140d0b4e7c95b924151490c0f82f299feb8d6",
+  "seed": 42,
+  "split_manifest_sha256": "0159eca01aa9e085c4ae9242f36673408ed9f58bf66f52c6978c3added903bd4"
+}

@@ -1,0 +1,57 @@
+{
+  "split_counts": {
+    "train": 3716,
+    "val": 413,
+    "test": 1013
+  },
+  "support": {
+    "train": {
+      "boxes": {
+        "car": 18282,
+        "person": 7717,
+        "bicycle": 2093,
+        "dog": 88
+      },
+      "images": {
+        "car": 3500,
+        "person": 2391,
+        "bicycle": 826,
+        "dog": 83
+      }
+    },
+    "val": {
+      "boxes": {
+        "car": 2326,
+        "person": 1270,
+        "bicycle": 473,
+        "dog": 7
+      },
+      "images": {
+        "car": 387,
+        "person": 373,
+        "bicycle": 131,
+        "dog": 7
+      }
+    },
+    "test": {
+      "boxes": {
+        "car": 4124,
+        "person": 4107,
+        "bicycle": 360,
+        "dog": 13
+      },
+      "images": {
+        "car": 971,
+        "person": 894,
+        "bicycle": 265,
+        "dog": 13
+      }
+    }
+  },
+  "split_manifest_sha256": "0159eca01aa9e085c4ae9242f36673408ed9f58bf66f52c6978c3added903bd4",
+  "class_mapping_sha256": "ea638c4dded6c6f16f3794869cce0afc626e21cdb6c16fc9570ac73e9c4ca6ac",
+  "code_sha256": "eefdb039f19fce921c62e255694e54a8711de3f724df6945191206e89b86c49b",
+  "run_id": "phase3_20261001T173922Z",
+  "detector_representation": "256x256 RGB with 3 identical intensity channels; tensor bilinear antialiased direct resize",
+  "annotation_geometry": "zero-based continuous xyxy scaled x=256/640, y=256/512; normalized YOLO xywh"
+}

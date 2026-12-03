@@ -1,0 +1,21 @@
+{
+  "model": "ThermalGen-L/2",
+  "hub_model_id": "xjh19972/ThermalGen-L-2",
+  "revision": "a57367b490e6dd0eacbd415cd8594b601ca259fe",
+  "checkpoint_sha256": "fe205a8c2e62f941a54c27cb653512c42ac674d83b090ab4758fff96ebf27a53",
+  "dataset_condition": "FLIR",
+  "dataset_index": 21,
+  "cfg_scale": 4.0,
+  "solver": "fixed_euler",
+  "sampling_method": "euler",
+  "sampler_num_steps": 21,
+  "expected_nfe": 20,
+  "resolution": [256, 256],
+  "deterministic": true,
+  "base_seed": 42,
+  "seed_policy": "42 + original test manifest index; pilot uses non-test val indices",
+  "generation_batch": 1,
+  "precision": "float32",
+  "preprocessing": "project FLIR direct tensor bilinear antialiased resize to 256x256, RGB normalization (x-0.5)/0.5",
+  "output": "single-channel intensity, clamp((prediction+1)/2,0,1), round to uint8 PNG"
+}

@@ -1,0 +1,18 @@
+{
+  "timestamp_utc": "2026-10-01T18:39:07.659448+00:00",
+  "status": "REGISTERED_BEFORE_TEST",
+  "analysis_code_sha256": "c4e32231cf04159055e63c56972bd242450b2fb7dfc6e4b0e7d361e636254330",
+  "primary_seed": 42,
+  "additional_seeds": [
+    123,
+    456
+  ],
+  "trigger_rules": [
+    "abs(delta mAP50-95)<0.02",
+    "AP50 and AP50-95 opposite directions, each absolute delta>=0.02",
+    "A retained class AP50-95 absolute delta>=0.05 opposes aggregate direction with absolute aggregate delta>=0.02"
+  ],
+  "qualitative_review_rule": "Final panels must be inspected for additional material conflict plausibly sensitive to detector seed; if found, run seeds123/456 and retain the same frozen synthetic set",
+  "failure_selection": "Up to10 per group, confidence-first GT matching, exact same-GT confidence/IoU deltas, lost/gained objects, seed42 stable-group shuffle, no replacement across groups",
+  "unit": "All AP/P/R values use0-1; gaps signed Synthetic-Real; absolute gap magnitude; retention percent; zero denominator N/A"
+}

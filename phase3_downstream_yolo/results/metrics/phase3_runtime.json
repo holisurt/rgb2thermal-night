@@ -1,0 +1,28 @@
+{
+  "run_id": "phase3_20261001T173922Z",
+  "timestamp_utc": "2026-10-01T19:37:08.182680+00:00",
+  "audit_seconds": 59.71412409999175,
+  "report_code_snapshot": "provenance/build_phase3_report.initial.py",
+  "presentation_correction": "Audit time populated from metrics/stage0_audit_runtime.json after initial rendering; initial executed renderer preserved",
+  "generator_pilot_seconds": 131.69667489999847,
+  "detector_pilot_seconds": 343.2850487000105,
+  "pilot_runtime_caveat": "Verified pilots briefly overlapped on the GPU; not uncontended latency benchmarks",
+  "full_training_seconds": {
+    "42": 2557.6609869999957
+  },
+  "full_generation_seconds": 1225.277633100006,
+  "full_generation_peak_vram_bytes": 3498827264,
+  "evaluation_seconds": {
+    "42": {
+      "real_thermal": 36.22923150000861,
+      "synthetic_thermal": 39.7832122999971
+    }
+  },
+  "analysis_seconds": 3.046069299991359,
+  "detector_checkpoint_audit_seconds": null,
+  "unmeasured_note": "Checkpoint search was time-boxed but wall time not instrumented",
+  "generator_checkpoint_sha256": "fe205a8c2e62f941a54c27cb653512c42ac674d83b090ab4758fff96ebf27a53",
+  "split_sha256": "0159eca01aa9e085c4ae9242f36673408ed9f58bf66f52c6978c3added903bd4",
+  "code_sha256": "b9f634840a881d145ae07205a25b015eebdd4b51cba3ae1864736b71f69740be",
+  "report_render_seconds": 22.568277599988505
+}

@@ -1,0 +1,24 @@
+{
+  "run_id": "phase3_20261001T173922Z",
+  "timestamp_utc": "2026-10-01T19:39:36Z",
+  "review_type": "AI-assisted deterministic panel inspection, not Phase2 owner human ratings",
+  "selection": "First and last saved panel in each of the five predeclared groups; 10 distinct panels inspected",
+  "sample_ids": ["FLIR_09126_PreviewData", "FLIR_09663_PreviewData", "FLIR_09858_PreviewData", "FLIR_08987_PreviewData", "FLIR_09688_PreviewData", "FLIR_08931_PreviewData", "FLIR_09225_PreviewData", "FLIR_09530_PreviewData", "FLIR_08904_PreviewData", "FLIR_10016_PreviewData"],
+  "observations": [
+    "Broad road/building/object layout is recognizable in inspected outputs, but some people and vehicles have weakened intensity separation and blurred boundaries",
+    "Synthetic branch can retain or gain isolated GT detections; these cases do not contradict the aggregate and per-class AP decline",
+    "Stable reference criterion concerns matched GT objects, not equality of all predictions; false positives can remain"
+  ],
+  "common_GT_objects": 1890,
+  "mean_common_GT_confidence_delta": -0.09368905281579053,
+  "median_common_GT_confidence_delta": -0.038047581911087036,
+  "mean_common_GT_IoU_delta": -0.10126959085672536,
+  "median_common_GT_IoU_delta": -0.09112229635296887,
+  "real_TP": 5900,
+  "synthetic_TP": 1989,
+  "lost_GT_detections": 4010,
+  "gained_GT_detections": 99,
+  "additional_seed_triggered": false,
+  "seed_decision_evidence": "Absolute aggregate AP50-95 gap0.16538 exceeds0.02; AP50/AP50-95 and all retained-class AP50-95 changes are negative. Reviewed gained/stable examples are isolated conditional successes, not a material opposing performance trend plausibly attributable to detector seed.",
+  "limits": "Descriptive, one detector seed, known-domain FLIR; no significance or physical-causality claim. Phase2 human hypotheses remain unresolved."
+}

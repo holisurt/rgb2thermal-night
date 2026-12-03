@@ -1,0 +1,22 @@
+{
+  "run_id": "phase3_20261001T173922Z",
+  "timestamp_utc": "2026-10-01T19:44:14.167526+00:00",
+  "status": "PASS",
+  "phase3_status": "COMPLETE",
+  "overall_baseline_status": "PENDING_PHASE2A_OWNER_HUMAN_CLOSURE",
+  "checks": [
+    "seed42:real_thermal:exact TEST, GT, checkpoint, threshold and recomputed P/R PASS",
+    "seed42:synthetic_thermal:exact TEST, GT, checkpoint, threshold and recomputed P/R PASS",
+    "Frozen Stage-0 config/code/runtime/prepared data PASS",
+    "Actual generator checkpoint and all1013 PNG hashes PASS",
+    "All retained native classes reported; exact paired populations PASS",
+    "Gap/retention arithmetic PASS",
+    "Required22-section report and outputs PASS",
+    "Overall baseline remains pending Phase2A owner human closure"
+  ],
+  "seeds": [
+    42
+  ],
+  "final_artifact_hashes_sha256": "51ae04b7dcf1adc5a20033fcd009fa936c17f1e348ff65c12e7abdb653165f24",
+  "code_sha256": "8b09e2891c6c2c71b2b05f80628b9ad0eae9216f274b1460898a2a9971f10775"
+}

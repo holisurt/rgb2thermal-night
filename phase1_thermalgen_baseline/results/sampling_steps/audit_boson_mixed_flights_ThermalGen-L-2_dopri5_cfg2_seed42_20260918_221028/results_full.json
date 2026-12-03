@@ -1,0 +1,453 @@
+{
+  "protocol": {
+    "experiment_mode": "audit",
+    "protocol_label": "adaptive-output-grid",
+    "author_reference_protocol": {
+      "solver": "dopri5",
+      "output_points": 50,
+      "atol": 1e-06,
+      "rtol": 0.001,
+      "note": "Released ThermalGen behavior; output_points are not actual integration steps."
+    },
+    "dataset": "boson",
+    "boson_protocol": "mixed_flights",
+    "model_id": "xjh19972/ThermalGen-L-2",
+    "cfg": 2.0,
+    "resolution": [
+      256,
+      256
+    ],
+    "seed": 42,
+    "paired_sample_seed_rule": "seed + sample_index",
+    "solver": "dopri5",
+    "requested_counts": [
+      50
+    ],
+    "atol": 1e-06,
+    "rtol": 0.001,
+    "manifest": {
+      "path": "results_sampling_steps/sample_manifests/boson_mixed_flights_9.json",
+      "sha256": "72bfde8e9b8c9a8b80c76c445830f54b38d2ada9801b16936a7dbd1203d599e1",
+      "logical_sha256": "8e65cb76a8eeddf1f0ef8da5b3d504b9ebe863e8861b088450184afaf3fe5145",
+      "status": "written",
+      "selection_method": "flight-stratified deterministic uniform-index subsampling",
+      "source_count": 26568,
+      "selected_count": 9,
+      "deterministic_regeneration_byte_identical": true
+    },
+    "timestamp": "20260918_221028"
+  },
+  "runtime": {
+    "git_commit": null,
+    "python": "3.10.11",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "torchmetrics": "1.9.0",
+    "torchdiffeq": "0.2.5",
+    "diffusers": "0.40.0",
+    "cuda_runtime": "12.8",
+    "cudnn": 91900,
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "gpu_total_mib": 8150.5625
+  },
+  "results": [
+    {
+      "count_semantics": "output_points",
+      "requested_count": 50,
+      "num_steps_passed_to_sampler": 50,
+      "nominal_integration_intervals": null,
+      "solver": "dopri5",
+      "adaptive_solver": true,
+      "atol": 1e-06,
+      "rtol": 0.001,
+      "cfg": 2.0,
+      "cfg_enabled": true,
+      "cfg_batch_multiplier": 2,
+      "samples": 9,
+      "seed": 42,
+      "actual_nfe_model_calls_mean": 54.666666666666664,
+      "actual_nfe_model_calls_min": 38,
+      "actual_nfe_model_calls_max": 74,
+      "effective_condition_paths_mean": 109.33333333333333,
+      "latency": {
+        "count": 9,
+        "mean_seconds": 3.74802197777899,
+        "std_seconds": 1.0359019543910502,
+        "median_seconds": 3.8291257999953814,
+        "min_seconds": 2.6154957999970065,
+        "max_seconds": 5.051184900003136
+      },
+      "model_memory_before": {
+        "allocated_mib": 3069.115234375,
+        "reserved_mib": 3158.0,
+        "peak_allocated_mib": 3069.115234375,
+        "peak_reserved_mib": 3158.0
+      },
+      "model_memory_profile": {
+        "allocated_mib": 3069.115234375,
+        "reserved_mib": 3628.0,
+        "peak_allocated_mib": 3314.21044921875,
+        "peak_reserved_mib": 3628.0
+      },
+      "metrics": {
+        "aggregate_psnr": 6.445107460021973,
+        "per_image_psnr_mean": 6.471993181440565,
+        "per_image_psnr_std": 0.5214854561156053,
+        "aggregate_ssim": 0.05960536003112793,
+        "per_image_ssim_mean": 0.05960535497352895,
+        "per_image_ssim_std": 0.0640148656612889,
+        "fid": 283.05877685546875,
+        "aggregate_lpips": 0.8370200395584106,
+        "per_image_lpips_mean": 0.8370199733310275,
+        "per_image_lpips_std": 0.11783675074035316
+      },
+      "per_image": [
+        {
+          "sampling_method": "dopri5",
+          "num_steps": 50,
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "nfe_model_calls": 38,
+          "input_batch_size": 1,
+          "ode_batch_size": 2,
+          "cfg_enabled": true,
+          "cfg_batch_multiplier": 2,
+          "effective_condition_paths": 76,
+          "sample_id": "boson_f1_source_00000",
+          "sample_seed": 42,
+          "model_only_seconds": 2.651259799997206,
+          "prediction_sha256": "4521c1bb5773520bca1380db815d0deb87d488ccc9f68d51355813a5fd9cc4f3",
+          "provenance": {
+            "global_sample_index": 0,
+            "flight": 1,
+            "flight_sample_index": 0,
+            "mapping_name": "thermalmappingBosonNight_0",
+            "source_map": "datasets_preprocess/STGL/maps/Boson/boson_region1_flight1_night_test.png",
+            "original_dataset_index": 0,
+            "query_coordinate": [
+              1006,
+              1756
+            ],
+            "database_coordinate": [
+              1006,
+              1756
+            ],
+            "rgb_source": "datasets_preprocess/STGL/maps/satellite/20201117_BingSatellite.png",
+            "thermal_source": "datasets_preprocess/STGL/maps/Boson/boson_region1_flight1_night_test.png",
+            "sample_id": "boson_f1_source_00000"
+          },
+          "psnr": 6.485651969909668,
+          "ssim": 0.08936644345521927,
+          "lpips": 0.8103736042976379
+        },
+        {
+          "sampling_method": "dopri5",
+          "num_steps": 50,
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "nfe_model_calls": 44,
+          "input_batch_size": 1,
+          "ode_batch_size": 2,
+          "cfg_enabled": true,
+          "cfg_batch_multiplier": 2,
+          "effective_condition_paths": 88,
+          "sample_id": "boson_f1_source_02544",
+          "sample_seed": 43,
+          "model_only_seconds": 3.0482798000011826,
+          "prediction_sha256": "4b2d1a510ead8c89e7090772fcda91e2d63e4de814c5babbb10472fa4c19f1f6",
+          "provenance": {
+            "global_sample_index": 1,
+            "flight": 1,
+            "flight_sample_index": 1,
+            "mapping_name": "thermalmappingBosonNight_0",
+            "source_map": "datasets_preprocess/STGL/maps/Boson/boson_region1_flight1_night_test.png",
+            "original_dataset_index": 2544,
+            "query_coordinate": [
+              1426,
+              1756
+            ],
+            "database_coordinate": [
+              1426,
+              1756
+            ],
+            "rgb_source": "datasets_preprocess/STGL/maps/satellite/20201117_BingSatellite.png",
+            "thermal_source": "datasets_preprocess/STGL/maps/Boson/boson_region1_flight1_night_test.png",
+            "sample_id": "boson_f1_source_02544"
+          },
+          "psnr": 6.787906646728516,
+          "ssim": 0.1207684576511383,
+          "lpips": 0.7499204277992249
+        },
+        {
+          "sampling_method": "dopri5",
+          "num_steps": 50,
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "nfe_model_calls": 74,
+          "input_batch_size": 1,
+          "ode_batch_size": 2,
+          "cfg_enabled": true,
+          "cfg_batch_multiplier": 2,
+          "effective_condition_paths": 148,
+          "sample_id": "boson_f1_source_05088",
+          "sample_seed": 44,
+          "model_only_seconds": 5.026109900005395,
+          "prediction_sha256": "8615d2264e94bdd0813a4ef610950c7c9495c67e3fc67ffb6381361bfb1cb5ac",
+          "provenance": {
+            "global_sample_index": 2,
+            "flight": 1,
+            "flight_sample_index": 2,
+            "mapping_name": "thermalmappingBosonNight_0",
+            "source_map": "datasets_preprocess/STGL/maps/Boson/boson_region1_flight1_night_test.png",
+            "original_dataset_index": 5088,
+            "query_coordinate": [
+              1846,
+              1756
+            ],
+            "database_coordinate": [
+              1846,
+              1756
+            ],
+            "rgb_source": "datasets_preprocess/STGL/maps/satellite/20201117_BingSatellite.png",
+            "thermal_source": "datasets_preprocess/STGL/maps/Boson/boson_region1_flight1_night_test.png",
+            "sample_id": "boson_f1_source_05088"
+          },
+          "psnr": 6.395108222961426,
+          "ssim": 0.07901270687580109,
+          "lpips": 0.6620528697967529
+        },
+        {
+          "sampling_method": "dopri5",
+          "num_steps": 50,
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "nfe_model_calls": 56,
+          "input_batch_size": 1,
+          "ode_batch_size": 2,
+          "cfg_enabled": true,
+          "cfg_batch_multiplier": 2,
+          "effective_condition_paths": 112,
+          "sample_id": "boson_f3_source_00000",
+          "sample_seed": 45,
+          "model_only_seconds": 3.8291257999953814,
+          "prediction_sha256": "2d38138655e784fa31fd33e563432d6fd1328358c1bc1f8309c5bf8b40ab978d",
+          "provenance": {
+            "global_sample_index": 3,
+            "flight": 3,
+            "flight_sample_index": 0,
+            "mapping_name": "thermalmappingBosonNight_2",
+            "source_map": "datasets_preprocess/STGL/maps/Boson/boson_region1_flight3_night_test.png",
+            "original_dataset_index": 0,
+            "query_coordinate": [
+              526,
+              1756
+            ],
+            "database_coordinate": [
+              526,
+              1756
+            ],
+            "rgb_source": "datasets_preprocess/STGL/maps/satellite/20201117_BingSatellite.png",
+            "thermal_source": "datasets_preprocess/STGL/maps/Boson/boson_region1_flight3_night_test.png",
+            "sample_id": "boson_f3_source_00000"
+          },
+          "psnr": 6.707919597625732,
+          "ssim": 0.023256411775946617,
+          "lpips": 0.8573302030563354
+        },
+        {
+          "sampling_method": "dopri5",
+          "num_steps": 50,
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "nfe_model_calls": 38,
+          "input_batch_size": 1,
+          "ode_batch_size": 2,
+          "cfg_enabled": true,
+          "cfg_batch_multiplier": 2,
+          "effective_condition_paths": 76,
+          "sample_id": "boson_f3_source_03886",
+          "sample_seed": 46,
+          "model_only_seconds": 2.6154957999970065,
+          "prediction_sha256": "02a2c09c73a9424daa79ee3dbfca3fdb81224db0da282ed9e82e01fbb5239f26",
+          "provenance": {
+            "global_sample_index": 4,
+            "flight": 3,
+            "flight_sample_index": 1,
+            "mapping_name": "thermalmappingBosonNight_2",
+            "source_map": "datasets_preprocess/STGL/maps/Boson/boson_region1_flight3_night_test.png",
+            "original_dataset_index": 3886,
+            "query_coordinate": [
+              1156,
+              4206
+            ],
+            "database_coordinate": [
+              1156,
+              4206
+            ],
+            "rgb_source": "datasets_preprocess/STGL/maps/satellite/20201117_BingSatellite.png",
+            "thermal_source": "datasets_preprocess/STGL/maps/Boson/boson_region1_flight3_night_test.png",
+            "sample_id": "boson_f3_source_03886"
+          },
+          "psnr": 5.934814929962158,
+          "ssim": 0.022392291575670242,
+          "lpips": 0.8451281785964966
+        },
+        {
+          "sampling_method": "dopri5",
+          "num_steps": 50,
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "nfe_model_calls": 74,
+          "input_batch_size": 1,
+          "ode_batch_size": 2,
+          "cfg_enabled": true,
+          "cfg_batch_multiplier": 2,
+          "effective_condition_paths": 148,
+          "sample_id": "boson_f3_source_07773",
+          "sample_seed": 47,
+          "model_only_seconds": 5.051184900003136,
+          "prediction_sha256": "eec4d90c04c685c066dab5b8139d24ffaf478bb4ecf52e14a0be690ca0bac554",
+          "provenance": {
+            "global_sample_index": 5,
+            "flight": 3,
+            "flight_sample_index": 2,
+            "mapping_name": "thermalmappingBosonNight_2",
+            "source_map": "datasets_preprocess/STGL/maps/Boson/boson_region1_flight3_night_test.png",
+            "original_dataset_index": 7773,
+            "query_coordinate": [
+              1786,
+              6691
+            ],
+            "database_coordinate": [
+              1786,
+              6691
+            ],
+            "rgb_source": "datasets_preprocess/STGL/maps/satellite/20201117_BingSatellite.png",
+            "thermal_source": "datasets_preprocess/STGL/maps/Boson/boson_region1_flight3_night_test.png",
+            "sample_id": "boson_f3_source_07773"
+          },
+          "psnr": 6.011592388153076,
+          "ssim": 0.013250661082565784,
+          "lpips": 0.9376815557479858
+        },
+        {
+          "sampling_method": "dopri5",
+          "num_steps": 50,
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "nfe_model_calls": 62,
+          "input_batch_size": 1,
+          "ode_batch_size": 2,
+          "cfg_enabled": true,
+          "cfg_batch_multiplier": 2,
+          "effective_condition_paths": 124,
+          "sample_id": "boson_f5_source_00000",
+          "sample_seed": 48,
+          "model_only_seconds": 4.213783200000762,
+          "prediction_sha256": "d0fd92ef22a24bf3ea2f88087c3d241d24c5dfb90f2b148fcf5e731df4d807c5",
+          "provenance": {
+            "global_sample_index": 6,
+            "flight": 5,
+            "flight_sample_index": 0,
+            "mapping_name": "thermalmappingBosonNight_4",
+            "source_map": "datasets_preprocess/STGL/maps/Boson/boson_region1_flight5_night_test.png",
+            "original_dataset_index": 0,
+            "query_coordinate": [
+              1296,
+              1656
+            ],
+            "database_coordinate": [
+              1296,
+              1656
+            ],
+            "rgb_source": "datasets_preprocess/STGL/maps/satellite/20201117_BingSatellite.png",
+            "thermal_source": "datasets_preprocess/STGL/maps/Boson/boson_region1_flight5_night_test.png",
+            "sample_id": "boson_f5_source_00000"
+          },
+          "psnr": 5.92861270904541,
+          "ssim": 0.0010879707988351583,
+          "lpips": 1.0058155059814453
+        },
+        {
+          "sampling_method": "dopri5",
+          "num_steps": 50,
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "nfe_model_calls": 68,
+          "input_batch_size": 1,
+          "ode_batch_size": 2,
+          "cfg_enabled": true,
+          "cfg_batch_multiplier": 2,
+          "effective_condition_paths": 136,
+          "sample_id": "boson_f5_source_02425",
+          "sample_seed": 49,
+          "model_only_seconds": 4.657074800008559,
+          "prediction_sha256": "20f0c84b98b0f4d43ed628ac8fb058583fc0e70bcaf263c768b6779b83ab4ada",
+          "provenance": {
+            "global_sample_index": 7,
+            "flight": 5,
+            "flight_sample_index": 1,
+            "mapping_name": "thermalmappingBosonNight_4",
+            "source_map": "datasets_preprocess/STGL/maps/Boson/boson_region1_flight5_night_test.png",
+            "original_dataset_index": 2425,
+            "query_coordinate": [
+              1681,
+              4141
+            ],
+            "database_coordinate": [
+              1681,
+              4141
+            ],
+            "rgb_source": "datasets_preprocess/STGL/maps/satellite/20201117_BingSatellite.png",
+            "thermal_source": "datasets_preprocess/STGL/maps/Boson/boson_region1_flight5_night_test.png",
+            "sample_id": "boson_f5_source_02425"
+          },
+          "psnr": 6.421751022338867,
+          "ssim": 0.000969373038969934,
+          "lpips": 0.9609479308128357
+        },
+        {
+          "sampling_method": "dopri5",
+          "num_steps": 50,
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "nfe_model_calls": 38,
+          "input_batch_size": 1,
+          "ode_batch_size": 2,
+          "cfg_enabled": true,
+          "cfg_batch_multiplier": 2,
+          "effective_condition_paths": 76,
+          "sample_id": "boson_f5_source_04850",
+          "sample_seed": 50,
+          "model_only_seconds": 2.6398838000022806,
+          "prediction_sha256": "c9c36ebe47c5d42969b6c03f097fd6ec092bcde76ef759b7e92c6b1388bc62ba",
+          "provenance": {
+            "global_sample_index": 8,
+            "flight": 5,
+            "flight_sample_index": 2,
+            "mapping_name": "thermalmappingBosonNight_4",
+            "source_map": "datasets_preprocess/STGL/maps/Boson/boson_region1_flight5_night_test.png",
+            "original_dataset_index": 4850,
+            "query_coordinate": [
+              2066,
+              6626
+            ],
+            "database_coordinate": [
+              2066,
+              6626
+            ],
+            "rgb_source": "datasets_preprocess/STGL/maps/satellite/20201117_BingSatellite.png",
+            "thermal_source": "datasets_preprocess/STGL/maps/Boson/boson_region1_flight5_night_test.png",
+            "sample_id": "boson_f5_source_04850"
+          },
+          "psnr": 7.574581146240234,
+          "ssim": 0.18634387850761414,
+          "lpips": 0.7039294838905334
+        }
+      ]
+    }
+  ],
+  "audit_comparisons": []
+}

@@ -1,0 +1,6517 @@
+{
+  "dataset": "boson",
+  "selection_method": "deterministic_uniform_index_subsampling",
+  "source_count": 7632,
+  "selected_count": 500,
+  "context": {
+    "database_name": "satellite_0",
+    "queries_name": "thermalmappingBosonNight_0",
+    "database_map": "datasets_preprocess/STGL/maps/satellite/20201117_BingSatellite.png",
+    "queries_map": "datasets_preprocess/STGL/maps/Boson/boson_region1_flight1_night_test.png",
+    "config_path": "datasets_preprocess/STGL/folder_config.yml",
+    "sample_width": 512,
+    "stride": 35
+  },
+  "records": [
+    {
+      "selection_position": 0,
+      "source_index": 0,
+      "sample_id": "boson_source_00000",
+      "query_coordinate_yx": [
+        1006,
+        1756
+      ],
+      "database_coordinate_yx": [
+        1006,
+        1756
+      ]
+    },
+    {
+      "selection_position": 1,
+      "source_index": 15,
+      "sample_id": "boson_source_00015",
+      "query_coordinate_yx": [
+        1006,
+        2281
+      ],
+      "database_coordinate_yx": [
+        1006,
+        2281
+      ]
+    },
+    {
+      "selection_position": 2,
+      "source_index": 30,
+      "sample_id": "boson_source_00030",
+      "query_coordinate_yx": [
+        1006,
+        2806
+      ],
+      "database_coordinate_yx": [
+        1006,
+        2806
+      ]
+    },
+    {
+      "selection_position": 3,
+      "source_index": 45,
+      "sample_id": "boson_source_00045",
+      "query_coordinate_yx": [
+        1006,
+        3331
+      ],
+      "database_coordinate_yx": [
+        1006,
+        3331
+      ]
+    },
+    {
+      "selection_position": 4,
+      "source_index": 61,
+      "sample_id": "boson_source_00061",
+      "query_coordinate_yx": [
+        1006,
+        3891
+      ],
+      "database_coordinate_yx": [
+        1006,
+        3891
+      ]
+    },
+    {
+      "selection_position": 5,
+      "source_index": 76,
+      "sample_id": "boson_source_00076",
+      "query_coordinate_yx": [
+        1006,
+        4416
+      ],
+      "database_coordinate_yx": [
+        1006,
+        4416
+      ]
+    },
+    {
+      "selection_position": 6,
+      "source_index": 91,
+      "sample_id": "boson_source_00091",
+      "query_coordinate_yx": [
+        1006,
+        4941
+      ],
+      "database_coordinate_yx": [
+        1006,
+        4941
+      ]
+    },
+    {
+      "selection_position": 7,
+      "source_index": 106,
+      "sample_id": "boson_source_00106",
+      "query_coordinate_yx": [
+        1006,
+        5466
+      ],
+      "database_coordinate_yx": [
+        1006,
+        5466
+      ]
+    },
+    {
+      "selection_position": 8,
+      "source_index": 122,
+      "sample_id": "boson_source_00122",
+      "query_coordinate_yx": [
+        1006,
+        6026
+      ],
+      "database_coordinate_yx": [
+        1006,
+        6026
+      ]
+    },
+    {
+      "selection_position": 9,
+      "source_index": 137,
+      "sample_id": "boson_source_00137",
+      "query_coordinate_yx": [
+        1006,
+        6551
+      ],
+      "database_coordinate_yx": [
+        1006,
+        6551
+      ]
+    },
+    {
+      "selection_position": 10,
+      "source_index": 152,
+      "sample_id": "boson_source_00152",
+      "query_coordinate_yx": [
+        1006,
+        7076
+      ],
+      "database_coordinate_yx": [
+        1006,
+        7076
+      ]
+    },
+    {
+      "selection_position": 11,
+      "source_index": 167,
+      "sample_id": "boson_source_00167",
+      "query_coordinate_yx": [
+        1006,
+        7601
+      ],
+      "database_coordinate_yx": [
+        1006,
+        7601
+      ]
+    },
+    {
+      "selection_position": 12,
+      "source_index": 183,
+      "sample_id": "boson_source_00183",
+      "query_coordinate_yx": [
+        1006,
+        8161
+      ],
+      "database_coordinate_yx": [
+        1006,
+        8161
+      ]
+    },
+    {
+      "selection_position": 13,
+      "source_index": 198,
+      "sample_id": "boson_source_00198",
+      "query_coordinate_yx": [
+        1006,
+        8686
+      ],
+      "database_coordinate_yx": [
+        1006,
+        8686
+      ]
+    },
+    {
+      "selection_position": 14,
+      "source_index": 213,
+      "sample_id": "boson_source_00213",
+      "query_coordinate_yx": [
+        1041,
+        1791
+      ],
+      "database_coordinate_yx": [
+        1041,
+        1791
+      ]
+    },
+    {
+      "selection_position": 15,
+      "source_index": 228,
+      "sample_id": "boson_source_00228",
+      "query_coordinate_yx": [
+        1041,
+        2316
+      ],
+      "database_coordinate_yx": [
+        1041,
+        2316
+      ]
+    },
+    {
+      "selection_position": 16,
+      "source_index": 244,
+      "sample_id": "boson_source_00244",
+      "query_coordinate_yx": [
+        1041,
+        2876
+      ],
+      "database_coordinate_yx": [
+        1041,
+        2876
+      ]
+    },
+    {
+      "selection_position": 17,
+      "source_index": 259,
+      "sample_id": "boson_source_00259",
+      "query_coordinate_yx": [
+        1041,
+        3401
+      ],
+      "database_coordinate_yx": [
+        1041,
+        3401
+      ]
+    },
+    {
+      "selection_position": 18,
+      "source_index": 274,
+      "sample_id": "boson_source_00274",
+      "query_coordinate_yx": [
+        1041,
+        3926
+      ],
+      "database_coordinate_yx": [
+        1041,
+        3926
+      ]
+    },
+    {
+      "selection_position": 19,
+      "source_index": 290,
+      "sample_id": "boson_source_00290",
+      "query_coordinate_yx": [
+        1041,
+        4486
+      ],
+      "database_coordinate_yx": [
+        1041,
+        4486
+      ]
+    },
+    {
+      "selection_position": 20,
+      "source_index": 305,
+      "sample_id": "boson_source_00305",
+      "query_coordinate_yx": [
+        1041,
+        5011
+      ],
+      "database_coordinate_yx": [
+        1041,
+        5011
+      ]
+    },
+    {
+      "selection_position": 21,
+      "source_index": 320,
+      "sample_id": "boson_source_00320",
+      "query_coordinate_yx": [
+        1041,
+        5536
+      ],
+      "database_coordinate_yx": [
+        1041,
+        5536
+      ]
+    },
+    {
+      "selection_position": 22,
+      "source_index": 335,
+      "sample_id": "boson_source_00335",
+      "query_coordinate_yx": [
+        1041,
+        6061
+      ],
+      "database_coordinate_yx": [
+        1041,
+        6061
+      ]
+    },
+    {
+      "selection_position": 23,
+      "source_index": 351,
+      "sample_id": "boson_source_00351",
+      "query_coordinate_yx": [
+        1041,
+        6621
+      ],
+      "database_coordinate_yx": [
+        1041,
+        6621
+      ]
+    },
+    {
+      "selection_position": 24,
+      "source_index": 366,
+      "sample_id": "boson_source_00366",
+      "query_coordinate_yx": [
+        1041,
+        7146
+      ],
+      "database_coordinate_yx": [
+        1041,
+        7146
+      ]
+    },
+    {
+      "selection_position": 25,
+      "source_index": 381,
+      "sample_id": "boson_source_00381",
+      "query_coordinate_yx": [
+        1041,
+        7671
+      ],
+      "database_coordinate_yx": [
+        1041,
+        7671
+      ]
+    },
+    {
+      "selection_position": 26,
+      "source_index": 396,
+      "sample_id": "boson_source_00396",
+      "query_coordinate_yx": [
+        1041,
+        8196
+      ],
+      "database_coordinate_yx": [
+        1041,
+        8196
+      ]
+    },
+    {
+      "selection_position": 27,
+      "source_index": 412,
+      "sample_id": "boson_source_00412",
+      "query_coordinate_yx": [
+        1041,
+        8756
+      ],
+      "database_coordinate_yx": [
+        1041,
+        8756
+      ]
+    },
+    {
+      "selection_position": 28,
+      "source_index": 427,
+      "sample_id": "boson_source_00427",
+      "query_coordinate_yx": [
+        1076,
+        1861
+      ],
+      "database_coordinate_yx": [
+        1076,
+        1861
+      ]
+    },
+    {
+      "selection_position": 29,
+      "source_index": 442,
+      "sample_id": "boson_source_00442",
+      "query_coordinate_yx": [
+        1076,
+        2386
+      ],
+      "database_coordinate_yx": [
+        1076,
+        2386
+      ]
+    },
+    {
+      "selection_position": 30,
+      "source_index": 457,
+      "sample_id": "boson_source_00457",
+      "query_coordinate_yx": [
+        1076,
+        2911
+      ],
+      "database_coordinate_yx": [
+        1076,
+        2911
+      ]
+    },
+    {
+      "selection_position": 31,
+      "source_index": 473,
+      "sample_id": "boson_source_00473",
+      "query_coordinate_yx": [
+        1076,
+        3471
+      ],
+      "database_coordinate_yx": [
+        1076,
+        3471
+      ]
+    },
+    {
+      "selection_position": 32,
+      "source_index": 488,
+      "sample_id": "boson_source_00488",
+      "query_coordinate_yx": [
+        1076,
+        3996
+      ],
+      "database_coordinate_yx": [
+        1076,
+        3996
+      ]
+    },
+    {
+      "selection_position": 33,
+      "source_index": 503,
+      "sample_id": "boson_source_00503",
+      "query_coordinate_yx": [
+        1076,
+        4521
+      ],
+      "database_coordinate_yx": [
+        1076,
+        4521
+      ]
+    },
+    {
+      "selection_position": 34,
+      "source_index": 518,
+      "sample_id": "boson_source_00518",
+      "query_coordinate_yx": [
+        1076,
+        5046
+      ],
+      "database_coordinate_yx": [
+        1076,
+        5046
+      ]
+    },
+    {
+      "selection_position": 35,
+      "source_index": 534,
+      "sample_id": "boson_source_00534",
+      "query_coordinate_yx": [
+        1076,
+        5606
+      ],
+      "database_coordinate_yx": [
+        1076,
+        5606
+      ]
+    },
+    {
+      "selection_position": 36,
+      "source_index": 549,
+      "sample_id": "boson_source_00549",
+      "query_coordinate_yx": [
+        1076,
+        6131
+      ],
+      "database_coordinate_yx": [
+        1076,
+        6131
+      ]
+    },
+    {
+      "selection_position": 37,
+      "source_index": 564,
+      "sample_id": "boson_source_00564",
+      "query_coordinate_yx": [
+        1076,
+        6656
+      ],
+      "database_coordinate_yx": [
+        1076,
+        6656
+      ]
+    },
+    {
+      "selection_position": 38,
+      "source_index": 580,
+      "sample_id": "boson_source_00580",
+      "query_coordinate_yx": [
+        1076,
+        7216
+      ],
+      "database_coordinate_yx": [
+        1076,
+        7216
+      ]
+    },
+    {
+      "selection_position": 39,
+      "source_index": 595,
+      "sample_id": "boson_source_00595",
+      "query_coordinate_yx": [
+        1076,
+        7741
+      ],
+      "database_coordinate_yx": [
+        1076,
+        7741
+      ]
+    },
+    {
+      "selection_position": 40,
+      "source_index": 610,
+      "sample_id": "boson_source_00610",
+      "query_coordinate_yx": [
+        1076,
+        8266
+      ],
+      "database_coordinate_yx": [
+        1076,
+        8266
+      ]
+    },
+    {
+      "selection_position": 41,
+      "source_index": 625,
+      "sample_id": "boson_source_00625",
+      "query_coordinate_yx": [
+        1076,
+        8791
+      ],
+      "database_coordinate_yx": [
+        1076,
+        8791
+      ]
+    },
+    {
+      "selection_position": 42,
+      "source_index": 641,
+      "sample_id": "boson_source_00641",
+      "query_coordinate_yx": [
+        1111,
+        1931
+      ],
+      "database_coordinate_yx": [
+        1111,
+        1931
+      ]
+    },
+    {
+      "selection_position": 43,
+      "source_index": 656,
+      "sample_id": "boson_source_00656",
+      "query_coordinate_yx": [
+        1111,
+        2456
+      ],
+      "database_coordinate_yx": [
+        1111,
+        2456
+      ]
+    },
+    {
+      "selection_position": 44,
+      "source_index": 671,
+      "sample_id": "boson_source_00671",
+      "query_coordinate_yx": [
+        1111,
+        2981
+      ],
+      "database_coordinate_yx": [
+        1111,
+        2981
+      ]
+    },
+    {
+      "selection_position": 45,
+      "source_index": 686,
+      "sample_id": "boson_source_00686",
+      "query_coordinate_yx": [
+        1111,
+        3506
+      ],
+      "database_coordinate_yx": [
+        1111,
+        3506
+      ]
+    },
+    {
+      "selection_position": 46,
+      "source_index": 702,
+      "sample_id": "boson_source_00702",
+      "query_coordinate_yx": [
+        1111,
+        4066
+      ],
+      "database_coordinate_yx": [
+        1111,
+        4066
+      ]
+    },
+    {
+      "selection_position": 47,
+      "source_index": 717,
+      "sample_id": "boson_source_00717",
+      "query_coordinate_yx": [
+        1111,
+        4591
+      ],
+      "database_coordinate_yx": [
+        1111,
+        4591
+      ]
+    },
+    {
+      "selection_position": 48,
+      "source_index": 732,
+      "sample_id": "boson_source_00732",
+      "query_coordinate_yx": [
+        1111,
+        5116
+      ],
+      "database_coordinate_yx": [
+        1111,
+        5116
+      ]
+    },
+    {
+      "selection_position": 49,
+      "source_index": 747,
+      "sample_id": "boson_source_00747",
+      "query_coordinate_yx": [
+        1111,
+        5641
+      ],
+      "database_coordinate_yx": [
+        1111,
+        5641
+      ]
+    },
+    {
+      "selection_position": 50,
+      "source_index": 763,
+      "sample_id": "boson_source_00763",
+      "query_coordinate_yx": [
+        1111,
+        6201
+      ],
+      "database_coordinate_yx": [
+        1111,
+        6201
+      ]
+    },
+    {
+      "selection_position": 51,
+      "source_index": 778,
+      "sample_id": "boson_source_00778",
+      "query_coordinate_yx": [
+        1111,
+        6726
+      ],
+      "database_coordinate_yx": [
+        1111,
+        6726
+      ]
+    },
+    {
+      "selection_position": 52,
+      "source_index": 793,
+      "sample_id": "boson_source_00793",
+      "query_coordinate_yx": [
+        1111,
+        7251
+      ],
+      "database_coordinate_yx": [
+        1111,
+        7251
+      ]
+    },
+    {
+      "selection_position": 53,
+      "source_index": 808,
+      "sample_id": "boson_source_00808",
+      "query_coordinate_yx": [
+        1111,
+        7776
+      ],
+      "database_coordinate_yx": [
+        1111,
+        7776
+      ]
+    },
+    {
+      "selection_position": 54,
+      "source_index": 824,
+      "sample_id": "boson_source_00824",
+      "query_coordinate_yx": [
+        1111,
+        8336
+      ],
+      "database_coordinate_yx": [
+        1111,
+        8336
+      ]
+    },
+    {
+      "selection_position": 55,
+      "source_index": 839,
+      "sample_id": "boson_source_00839",
+      "query_coordinate_yx": [
+        1111,
+        8861
+      ],
+      "database_coordinate_yx": [
+        1111,
+        8861
+      ]
+    },
+    {
+      "selection_position": 56,
+      "source_index": 854,
+      "sample_id": "boson_source_00854",
+      "query_coordinate_yx": [
+        1146,
+        1966
+      ],
+      "database_coordinate_yx": [
+        1146,
+        1966
+      ]
+    },
+    {
+      "selection_position": 57,
+      "source_index": 870,
+      "sample_id": "boson_source_00870",
+      "query_coordinate_yx": [
+        1146,
+        2526
+      ],
+      "database_coordinate_yx": [
+        1146,
+        2526
+      ]
+    },
+    {
+      "selection_position": 58,
+      "source_index": 885,
+      "sample_id": "boson_source_00885",
+      "query_coordinate_yx": [
+        1146,
+        3051
+      ],
+      "database_coordinate_yx": [
+        1146,
+        3051
+      ]
+    },
+    {
+      "selection_position": 59,
+      "source_index": 900,
+      "sample_id": "boson_source_00900",
+      "query_coordinate_yx": [
+        1146,
+        3576
+      ],
+      "database_coordinate_yx": [
+        1146,
+        3576
+      ]
+    },
+    {
+      "selection_position": 60,
+      "source_index": 915,
+      "sample_id": "boson_source_00915",
+      "query_coordinate_yx": [
+        1146,
+        4101
+      ],
+      "database_coordinate_yx": [
+        1146,
+        4101
+      ]
+    },
+    {
+      "selection_position": 61,
+      "source_index": 931,
+      "sample_id": "boson_source_00931",
+      "query_coordinate_yx": [
+        1146,
+        4661
+      ],
+      "database_coordinate_yx": [
+        1146,
+        4661
+      ]
+    },
+    {
+      "selection_position": 62,
+      "source_index": 946,
+      "sample_id": "boson_source_00946",
+      "query_coordinate_yx": [
+        1146,
+        5186
+      ],
+      "database_coordinate_yx": [
+        1146,
+        5186
+      ]
+    },
+    {
+      "selection_position": 63,
+      "source_index": 961,
+      "sample_id": "boson_source_00961",
+      "query_coordinate_yx": [
+        1146,
+        5711
+      ],
+      "database_coordinate_yx": [
+        1146,
+        5711
+      ]
+    },
+    {
+      "selection_position": 64,
+      "source_index": 976,
+      "sample_id": "boson_source_00976",
+      "query_coordinate_yx": [
+        1146,
+        6236
+      ],
+      "database_coordinate_yx": [
+        1146,
+        6236
+      ]
+    },
+    {
+      "selection_position": 65,
+      "source_index": 992,
+      "sample_id": "boson_source_00992",
+      "query_coordinate_yx": [
+        1146,
+        6796
+      ],
+      "database_coordinate_yx": [
+        1146,
+        6796
+      ]
+    },
+    {
+      "selection_position": 66,
+      "source_index": 1007,
+      "sample_id": "boson_source_01007",
+      "query_coordinate_yx": [
+        1146,
+        7321
+      ],
+      "database_coordinate_yx": [
+        1146,
+        7321
+      ]
+    },
+    {
+      "selection_position": 67,
+      "source_index": 1022,
+      "sample_id": "boson_source_01022",
+      "query_coordinate_yx": [
+        1146,
+        7846
+      ],
+      "database_coordinate_yx": [
+        1146,
+        7846
+      ]
+    },
+    {
+      "selection_position": 68,
+      "source_index": 1037,
+      "sample_id": "boson_source_01037",
+      "query_coordinate_yx": [
+        1146,
+        8371
+      ],
+      "database_coordinate_yx": [
+        1146,
+        8371
+      ]
+    },
+    {
+      "selection_position": 69,
+      "source_index": 1053,
+      "sample_id": "boson_source_01053",
+      "query_coordinate_yx": [
+        1146,
+        8931
+      ],
+      "database_coordinate_yx": [
+        1146,
+        8931
+      ]
+    },
+    {
+      "selection_position": 70,
+      "source_index": 1068,
+      "sample_id": "boson_source_01068",
+      "query_coordinate_yx": [
+        1181,
+        2036
+      ],
+      "database_coordinate_yx": [
+        1181,
+        2036
+      ]
+    },
+    {
+      "selection_position": 71,
+      "source_index": 1083,
+      "sample_id": "boson_source_01083",
+      "query_coordinate_yx": [
+        1181,
+        2561
+      ],
+      "database_coordinate_yx": [
+        1181,
+        2561
+      ]
+    },
+    {
+      "selection_position": 72,
+      "source_index": 1099,
+      "sample_id": "boson_source_01099",
+      "query_coordinate_yx": [
+        1181,
+        3121
+      ],
+      "database_coordinate_yx": [
+        1181,
+        3121
+      ]
+    },
+    {
+      "selection_position": 73,
+      "source_index": 1114,
+      "sample_id": "boson_source_01114",
+      "query_coordinate_yx": [
+        1181,
+        3646
+      ],
+      "database_coordinate_yx": [
+        1181,
+        3646
+      ]
+    },
+    {
+      "selection_position": 74,
+      "source_index": 1129,
+      "sample_id": "boson_source_01129",
+      "query_coordinate_yx": [
+        1181,
+        4171
+      ],
+      "database_coordinate_yx": [
+        1181,
+        4171
+      ]
+    },
+    {
+      "selection_position": 75,
+      "source_index": 1144,
+      "sample_id": "boson_source_01144",
+      "query_coordinate_yx": [
+        1181,
+        4696
+      ],
+      "database_coordinate_yx": [
+        1181,
+        4696
+      ]
+    },
+    {
+      "selection_position": 76,
+      "source_index": 1160,
+      "sample_id": "boson_source_01160",
+      "query_coordinate_yx": [
+        1181,
+        5256
+      ],
+      "database_coordinate_yx": [
+        1181,
+        5256
+      ]
+    },
+    {
+      "selection_position": 77,
+      "source_index": 1175,
+      "sample_id": "boson_source_01175",
+      "query_coordinate_yx": [
+        1181,
+        5781
+      ],
+      "database_coordinate_yx": [
+        1181,
+        5781
+      ]
+    },
+    {
+      "selection_position": 78,
+      "source_index": 1190,
+      "sample_id": "boson_source_01190",
+      "query_coordinate_yx": [
+        1181,
+        6306
+      ],
+      "database_coordinate_yx": [
+        1181,
+        6306
+      ]
+    },
+    {
+      "selection_position": 79,
+      "source_index": 1205,
+      "sample_id": "boson_source_01205",
+      "query_coordinate_yx": [
+        1181,
+        6831
+      ],
+      "database_coordinate_yx": [
+        1181,
+        6831
+      ]
+    },
+    {
+      "selection_position": 80,
+      "source_index": 1221,
+      "sample_id": "boson_source_01221",
+      "query_coordinate_yx": [
+        1181,
+        7391
+      ],
+      "database_coordinate_yx": [
+        1181,
+        7391
+      ]
+    },
+    {
+      "selection_position": 81,
+      "source_index": 1236,
+      "sample_id": "boson_source_01236",
+      "query_coordinate_yx": [
+        1181,
+        7916
+      ],
+      "database_coordinate_yx": [
+        1181,
+        7916
+      ]
+    },
+    {
+      "selection_position": 82,
+      "source_index": 1251,
+      "sample_id": "boson_source_01251",
+      "query_coordinate_yx": [
+        1181,
+        8441
+      ],
+      "database_coordinate_yx": [
+        1181,
+        8441
+      ]
+    },
+    {
+      "selection_position": 83,
+      "source_index": 1266,
+      "sample_id": "boson_source_01266",
+      "query_coordinate_yx": [
+        1181,
+        8966
+      ],
+      "database_coordinate_yx": [
+        1181,
+        8966
+      ]
+    },
+    {
+      "selection_position": 84,
+      "source_index": 1282,
+      "sample_id": "boson_source_01282",
+      "query_coordinate_yx": [
+        1216,
+        2106
+      ],
+      "database_coordinate_yx": [
+        1216,
+        2106
+      ]
+    },
+    {
+      "selection_position": 85,
+      "source_index": 1297,
+      "sample_id": "boson_source_01297",
+      "query_coordinate_yx": [
+        1216,
+        2631
+      ],
+      "database_coordinate_yx": [
+        1216,
+        2631
+      ]
+    },
+    {
+      "selection_position": 86,
+      "source_index": 1312,
+      "sample_id": "boson_source_01312",
+      "query_coordinate_yx": [
+        1216,
+        3156
+      ],
+      "database_coordinate_yx": [
+        1216,
+        3156
+      ]
+    },
+    {
+      "selection_position": 87,
+      "source_index": 1327,
+      "sample_id": "boson_source_01327",
+      "query_coordinate_yx": [
+        1216,
+        3681
+      ],
+      "database_coordinate_yx": [
+        1216,
+        3681
+      ]
+    },
+    {
+      "selection_position": 88,
+      "source_index": 1343,
+      "sample_id": "boson_source_01343",
+      "query_coordinate_yx": [
+        1216,
+        4241
+      ],
+      "database_coordinate_yx": [
+        1216,
+        4241
+      ]
+    },
+    {
+      "selection_position": 89,
+      "source_index": 1358,
+      "sample_id": "boson_source_01358",
+      "query_coordinate_yx": [
+        1216,
+        4766
+      ],
+      "database_coordinate_yx": [
+        1216,
+        4766
+      ]
+    },
+    {
+      "selection_position": 90,
+      "source_index": 1373,
+      "sample_id": "boson_source_01373",
+      "query_coordinate_yx": [
+        1216,
+        5291
+      ],
+      "database_coordinate_yx": [
+        1216,
+        5291
+      ]
+    },
+    {
+      "selection_position": 91,
+      "source_index": 1389,
+      "sample_id": "boson_source_01389",
+      "query_coordinate_yx": [
+        1216,
+        5851
+      ],
+      "database_coordinate_yx": [
+        1216,
+        5851
+      ]
+    },
+    {
+      "selection_position": 92,
+      "source_index": 1404,
+      "sample_id": "boson_source_01404",
+      "query_coordinate_yx": [
+        1216,
+        6376
+      ],
+      "database_coordinate_yx": [
+        1216,
+        6376
+      ]
+    },
+    {
+      "selection_position": 93,
+      "source_index": 1419,
+      "sample_id": "boson_source_01419",
+      "query_coordinate_yx": [
+        1216,
+        6901
+      ],
+      "database_coordinate_yx": [
+        1216,
+        6901
+      ]
+    },
+    {
+      "selection_position": 94,
+      "source_index": 1434,
+      "sample_id": "boson_source_01434",
+      "query_coordinate_yx": [
+        1216,
+        7426
+      ],
+      "database_coordinate_yx": [
+        1216,
+        7426
+      ]
+    },
+    {
+      "selection_position": 95,
+      "source_index": 1450,
+      "sample_id": "boson_source_01450",
+      "query_coordinate_yx": [
+        1216,
+        7986
+      ],
+      "database_coordinate_yx": [
+        1216,
+        7986
+      ]
+    },
+    {
+      "selection_position": 96,
+      "source_index": 1465,
+      "sample_id": "boson_source_01465",
+      "query_coordinate_yx": [
+        1216,
+        8511
+      ],
+      "database_coordinate_yx": [
+        1216,
+        8511
+      ]
+    },
+    {
+      "selection_position": 97,
+      "source_index": 1480,
+      "sample_id": "boson_source_01480",
+      "query_coordinate_yx": [
+        1216,
+        9036
+      ],
+      "database_coordinate_yx": [
+        1216,
+        9036
+      ]
+    },
+    {
+      "selection_position": 98,
+      "source_index": 1495,
+      "sample_id": "boson_source_01495",
+      "query_coordinate_yx": [
+        1251,
+        2141
+      ],
+      "database_coordinate_yx": [
+        1251,
+        2141
+      ]
+    },
+    {
+      "selection_position": 99,
+      "source_index": 1511,
+      "sample_id": "boson_source_01511",
+      "query_coordinate_yx": [
+        1251,
+        2701
+      ],
+      "database_coordinate_yx": [
+        1251,
+        2701
+      ]
+    },
+    {
+      "selection_position": 100,
+      "source_index": 1526,
+      "sample_id": "boson_source_01526",
+      "query_coordinate_yx": [
+        1251,
+        3226
+      ],
+      "database_coordinate_yx": [
+        1251,
+        3226
+      ]
+    },
+    {
+      "selection_position": 101,
+      "source_index": 1541,
+      "sample_id": "boson_source_01541",
+      "query_coordinate_yx": [
+        1251,
+        3751
+      ],
+      "database_coordinate_yx": [
+        1251,
+        3751
+      ]
+    },
+    {
+      "selection_position": 102,
+      "source_index": 1556,
+      "sample_id": "boson_source_01556",
+      "query_coordinate_yx": [
+        1251,
+        4276
+      ],
+      "database_coordinate_yx": [
+        1251,
+        4276
+      ]
+    },
+    {
+      "selection_position": 103,
+      "source_index": 1572,
+      "sample_id": "boson_source_01572",
+      "query_coordinate_yx": [
+        1251,
+        4836
+      ],
+      "database_coordinate_yx": [
+        1251,
+        4836
+      ]
+    },
+    {
+      "selection_position": 104,
+      "source_index": 1587,
+      "sample_id": "boson_source_01587",
+      "query_coordinate_yx": [
+        1251,
+        5361
+      ],
+      "database_coordinate_yx": [
+        1251,
+        5361
+      ]
+    },
+    {
+      "selection_position": 105,
+      "source_index": 1602,
+      "sample_id": "boson_source_01602",
+      "query_coordinate_yx": [
+        1251,
+        5886
+      ],
+      "database_coordinate_yx": [
+        1251,
+        5886
+      ]
+    },
+    {
+      "selection_position": 106,
+      "source_index": 1617,
+      "sample_id": "boson_source_01617",
+      "query_coordinate_yx": [
+        1251,
+        6411
+      ],
+      "database_coordinate_yx": [
+        1251,
+        6411
+      ]
+    },
+    {
+      "selection_position": 107,
+      "source_index": 1633,
+      "sample_id": "boson_source_01633",
+      "query_coordinate_yx": [
+        1251,
+        6971
+      ],
+      "database_coordinate_yx": [
+        1251,
+        6971
+      ]
+    },
+    {
+      "selection_position": 108,
+      "source_index": 1648,
+      "sample_id": "boson_source_01648",
+      "query_coordinate_yx": [
+        1251,
+        7496
+      ],
+      "database_coordinate_yx": [
+        1251,
+        7496
+      ]
+    },
+    {
+      "selection_position": 109,
+      "source_index": 1663,
+      "sample_id": "boson_source_01663",
+      "query_coordinate_yx": [
+        1251,
+        8021
+      ],
+      "database_coordinate_yx": [
+        1251,
+        8021
+      ]
+    },
+    {
+      "selection_position": 110,
+      "source_index": 1679,
+      "sample_id": "boson_source_01679",
+      "query_coordinate_yx": [
+        1251,
+        8581
+      ],
+      "database_coordinate_yx": [
+        1251,
+        8581
+      ]
+    },
+    {
+      "selection_position": 111,
+      "source_index": 1694,
+      "sample_id": "boson_source_01694",
+      "query_coordinate_yx": [
+        1251,
+        9106
+      ],
+      "database_coordinate_yx": [
+        1251,
+        9106
+      ]
+    },
+    {
+      "selection_position": 112,
+      "source_index": 1709,
+      "sample_id": "boson_source_01709",
+      "query_coordinate_yx": [
+        1286,
+        2211
+      ],
+      "database_coordinate_yx": [
+        1286,
+        2211
+      ]
+    },
+    {
+      "selection_position": 113,
+      "source_index": 1724,
+      "sample_id": "boson_source_01724",
+      "query_coordinate_yx": [
+        1286,
+        2736
+      ],
+      "database_coordinate_yx": [
+        1286,
+        2736
+      ]
+    },
+    {
+      "selection_position": 114,
+      "source_index": 1740,
+      "sample_id": "boson_source_01740",
+      "query_coordinate_yx": [
+        1286,
+        3296
+      ],
+      "database_coordinate_yx": [
+        1286,
+        3296
+      ]
+    },
+    {
+      "selection_position": 115,
+      "source_index": 1755,
+      "sample_id": "boson_source_01755",
+      "query_coordinate_yx": [
+        1286,
+        3821
+      ],
+      "database_coordinate_yx": [
+        1286,
+        3821
+      ]
+    },
+    {
+      "selection_position": 116,
+      "source_index": 1770,
+      "sample_id": "boson_source_01770",
+      "query_coordinate_yx": [
+        1286,
+        4346
+      ],
+      "database_coordinate_yx": [
+        1286,
+        4346
+      ]
+    },
+    {
+      "selection_position": 117,
+      "source_index": 1785,
+      "sample_id": "boson_source_01785",
+      "query_coordinate_yx": [
+        1286,
+        4871
+      ],
+      "database_coordinate_yx": [
+        1286,
+        4871
+      ]
+    },
+    {
+      "selection_position": 118,
+      "source_index": 1801,
+      "sample_id": "boson_source_01801",
+      "query_coordinate_yx": [
+        1286,
+        5431
+      ],
+      "database_coordinate_yx": [
+        1286,
+        5431
+      ]
+    },
+    {
+      "selection_position": 119,
+      "source_index": 1816,
+      "sample_id": "boson_source_01816",
+      "query_coordinate_yx": [
+        1286,
+        5956
+      ],
+      "database_coordinate_yx": [
+        1286,
+        5956
+      ]
+    },
+    {
+      "selection_position": 120,
+      "source_index": 1831,
+      "sample_id": "boson_source_01831",
+      "query_coordinate_yx": [
+        1286,
+        6481
+      ],
+      "database_coordinate_yx": [
+        1286,
+        6481
+      ]
+    },
+    {
+      "selection_position": 121,
+      "source_index": 1846,
+      "sample_id": "boson_source_01846",
+      "query_coordinate_yx": [
+        1286,
+        7006
+      ],
+      "database_coordinate_yx": [
+        1286,
+        7006
+      ]
+    },
+    {
+      "selection_position": 122,
+      "source_index": 1862,
+      "sample_id": "boson_source_01862",
+      "query_coordinate_yx": [
+        1286,
+        7566
+      ],
+      "database_coordinate_yx": [
+        1286,
+        7566
+      ]
+    },
+    {
+      "selection_position": 123,
+      "source_index": 1877,
+      "sample_id": "boson_source_01877",
+      "query_coordinate_yx": [
+        1286,
+        8091
+      ],
+      "database_coordinate_yx": [
+        1286,
+        8091
+      ]
+    },
+    {
+      "selection_position": 124,
+      "source_index": 1892,
+      "sample_id": "boson_source_01892",
+      "query_coordinate_yx": [
+        1286,
+        8616
+      ],
+      "database_coordinate_yx": [
+        1286,
+        8616
+      ]
+    },
+    {
+      "selection_position": 125,
+      "source_index": 1908,
+      "sample_id": "boson_source_01908",
+      "query_coordinate_yx": [
+        1321,
+        1756
+      ],
+      "database_coordinate_yx": [
+        1321,
+        1756
+      ]
+    },
+    {
+      "selection_position": 126,
+      "source_index": 1923,
+      "sample_id": "boson_source_01923",
+      "query_coordinate_yx": [
+        1321,
+        2281
+      ],
+      "database_coordinate_yx": [
+        1321,
+        2281
+      ]
+    },
+    {
+      "selection_position": 127,
+      "source_index": 1938,
+      "sample_id": "boson_source_01938",
+      "query_coordinate_yx": [
+        1321,
+        2806
+      ],
+      "database_coordinate_yx": [
+        1321,
+        2806
+      ]
+    },
+    {
+      "selection_position": 128,
+      "source_index": 1953,
+      "sample_id": "boson_source_01953",
+      "query_coordinate_yx": [
+        1321,
+        3331
+      ],
+      "database_coordinate_yx": [
+        1321,
+        3331
+      ]
+    },
+    {
+      "selection_position": 129,
+      "source_index": 1969,
+      "sample_id": "boson_source_01969",
+      "query_coordinate_yx": [
+        1321,
+        3891
+      ],
+      "database_coordinate_yx": [
+        1321,
+        3891
+      ]
+    },
+    {
+      "selection_position": 130,
+      "source_index": 1984,
+      "sample_id": "boson_source_01984",
+      "query_coordinate_yx": [
+        1321,
+        4416
+      ],
+      "database_coordinate_yx": [
+        1321,
+        4416
+      ]
+    },
+    {
+      "selection_position": 131,
+      "source_index": 1999,
+      "sample_id": "boson_source_01999",
+      "query_coordinate_yx": [
+        1321,
+        4941
+      ],
+      "database_coordinate_yx": [
+        1321,
+        4941
+      ]
+    },
+    {
+      "selection_position": 132,
+      "source_index": 2014,
+      "sample_id": "boson_source_02014",
+      "query_coordinate_yx": [
+        1321,
+        5466
+      ],
+      "database_coordinate_yx": [
+        1321,
+        5466
+      ]
+    },
+    {
+      "selection_position": 133,
+      "source_index": 2030,
+      "sample_id": "boson_source_02030",
+      "query_coordinate_yx": [
+        1321,
+        6026
+      ],
+      "database_coordinate_yx": [
+        1321,
+        6026
+      ]
+    },
+    {
+      "selection_position": 134,
+      "source_index": 2045,
+      "sample_id": "boson_source_02045",
+      "query_coordinate_yx": [
+        1321,
+        6551
+      ],
+      "database_coordinate_yx": [
+        1321,
+        6551
+      ]
+    },
+    {
+      "selection_position": 135,
+      "source_index": 2060,
+      "sample_id": "boson_source_02060",
+      "query_coordinate_yx": [
+        1321,
+        7076
+      ],
+      "database_coordinate_yx": [
+        1321,
+        7076
+      ]
+    },
+    {
+      "selection_position": 136,
+      "source_index": 2075,
+      "sample_id": "boson_source_02075",
+      "query_coordinate_yx": [
+        1321,
+        7601
+      ],
+      "database_coordinate_yx": [
+        1321,
+        7601
+      ]
+    },
+    {
+      "selection_position": 137,
+      "source_index": 2091,
+      "sample_id": "boson_source_02091",
+      "query_coordinate_yx": [
+        1321,
+        8161
+      ],
+      "database_coordinate_yx": [
+        1321,
+        8161
+      ]
+    },
+    {
+      "selection_position": 138,
+      "source_index": 2106,
+      "sample_id": "boson_source_02106",
+      "query_coordinate_yx": [
+        1321,
+        8686
+      ],
+      "database_coordinate_yx": [
+        1321,
+        8686
+      ]
+    },
+    {
+      "selection_position": 139,
+      "source_index": 2121,
+      "sample_id": "boson_source_02121",
+      "query_coordinate_yx": [
+        1356,
+        1791
+      ],
+      "database_coordinate_yx": [
+        1356,
+        1791
+      ]
+    },
+    {
+      "selection_position": 140,
+      "source_index": 2136,
+      "sample_id": "boson_source_02136",
+      "query_coordinate_yx": [
+        1356,
+        2316
+      ],
+      "database_coordinate_yx": [
+        1356,
+        2316
+      ]
+    },
+    {
+      "selection_position": 141,
+      "source_index": 2152,
+      "sample_id": "boson_source_02152",
+      "query_coordinate_yx": [
+        1356,
+        2876
+      ],
+      "database_coordinate_yx": [
+        1356,
+        2876
+      ]
+    },
+    {
+      "selection_position": 142,
+      "source_index": 2167,
+      "sample_id": "boson_source_02167",
+      "query_coordinate_yx": [
+        1356,
+        3401
+      ],
+      "database_coordinate_yx": [
+        1356,
+        3401
+      ]
+    },
+    {
+      "selection_position": 143,
+      "source_index": 2182,
+      "sample_id": "boson_source_02182",
+      "query_coordinate_yx": [
+        1356,
+        3926
+      ],
+      "database_coordinate_yx": [
+        1356,
+        3926
+      ]
+    },
+    {
+      "selection_position": 144,
+      "source_index": 2198,
+      "sample_id": "boson_source_02198",
+      "query_coordinate_yx": [
+        1356,
+        4486
+      ],
+      "database_coordinate_yx": [
+        1356,
+        4486
+      ]
+    },
+    {
+      "selection_position": 145,
+      "source_index": 2213,
+      "sample_id": "boson_source_02213",
+      "query_coordinate_yx": [
+        1356,
+        5011
+      ],
+      "database_coordinate_yx": [
+        1356,
+        5011
+      ]
+    },
+    {
+      "selection_position": 146,
+      "source_index": 2228,
+      "sample_id": "boson_source_02228",
+      "query_coordinate_yx": [
+        1356,
+        5536
+      ],
+      "database_coordinate_yx": [
+        1356,
+        5536
+      ]
+    },
+    {
+      "selection_position": 147,
+      "source_index": 2243,
+      "sample_id": "boson_source_02243",
+      "query_coordinate_yx": [
+        1356,
+        6061
+      ],
+      "database_coordinate_yx": [
+        1356,
+        6061
+      ]
+    },
+    {
+      "selection_position": 148,
+      "source_index": 2259,
+      "sample_id": "boson_source_02259",
+      "query_coordinate_yx": [
+        1356,
+        6621
+      ],
+      "database_coordinate_yx": [
+        1356,
+        6621
+      ]
+    },
+    {
+      "selection_position": 149,
+      "source_index": 2274,
+      "sample_id": "boson_source_02274",
+      "query_coordinate_yx": [
+        1356,
+        7146
+      ],
+      "database_coordinate_yx": [
+        1356,
+        7146
+      ]
+    },
+    {
+      "selection_position": 150,
+      "source_index": 2289,
+      "sample_id": "boson_source_02289",
+      "query_coordinate_yx": [
+        1356,
+        7671
+      ],
+      "database_coordinate_yx": [
+        1356,
+        7671
+      ]
+    },
+    {
+      "selection_position": 151,
+      "source_index": 2304,
+      "sample_id": "boson_source_02304",
+      "query_coordinate_yx": [
+        1356,
+        8196
+      ],
+      "database_coordinate_yx": [
+        1356,
+        8196
+      ]
+    },
+    {
+      "selection_position": 152,
+      "source_index": 2320,
+      "sample_id": "boson_source_02320",
+      "query_coordinate_yx": [
+        1356,
+        8756
+      ],
+      "database_coordinate_yx": [
+        1356,
+        8756
+      ]
+    },
+    {
+      "selection_position": 153,
+      "source_index": 2335,
+      "sample_id": "boson_source_02335",
+      "query_coordinate_yx": [
+        1391,
+        1861
+      ],
+      "database_coordinate_yx": [
+        1391,
+        1861
+      ]
+    },
+    {
+      "selection_position": 154,
+      "source_index": 2350,
+      "sample_id": "boson_source_02350",
+      "query_coordinate_yx": [
+        1391,
+        2386
+      ],
+      "database_coordinate_yx": [
+        1391,
+        2386
+      ]
+    },
+    {
+      "selection_position": 155,
+      "source_index": 2365,
+      "sample_id": "boson_source_02365",
+      "query_coordinate_yx": [
+        1391,
+        2911
+      ],
+      "database_coordinate_yx": [
+        1391,
+        2911
+      ]
+    },
+    {
+      "selection_position": 156,
+      "source_index": 2381,
+      "sample_id": "boson_source_02381",
+      "query_coordinate_yx": [
+        1391,
+        3471
+      ],
+      "database_coordinate_yx": [
+        1391,
+        3471
+      ]
+    },
+    {
+      "selection_position": 157,
+      "source_index": 2396,
+      "sample_id": "boson_source_02396",
+      "query_coordinate_yx": [
+        1391,
+        3996
+      ],
+      "database_coordinate_yx": [
+        1391,
+        3996
+      ]
+    },
+    {
+      "selection_position": 158,
+      "source_index": 2411,
+      "sample_id": "boson_source_02411",
+      "query_coordinate_yx": [
+        1391,
+        4521
+      ],
+      "database_coordinate_yx": [
+        1391,
+        4521
+      ]
+    },
+    {
+      "selection_position": 159,
+      "source_index": 2426,
+      "sample_id": "boson_source_02426",
+      "query_coordinate_yx": [
+        1391,
+        5046
+      ],
+      "database_coordinate_yx": [
+        1391,
+        5046
+      ]
+    },
+    {
+      "selection_position": 160,
+      "source_index": 2442,
+      "sample_id": "boson_source_02442",
+      "query_coordinate_yx": [
+        1391,
+        5606
+      ],
+      "database_coordinate_yx": [
+        1391,
+        5606
+      ]
+    },
+    {
+      "selection_position": 161,
+      "source_index": 2457,
+      "sample_id": "boson_source_02457",
+      "query_coordinate_yx": [
+        1391,
+        6131
+      ],
+      "database_coordinate_yx": [
+        1391,
+        6131
+      ]
+    },
+    {
+      "selection_position": 162,
+      "source_index": 2472,
+      "sample_id": "boson_source_02472",
+      "query_coordinate_yx": [
+        1391,
+        6656
+      ],
+      "database_coordinate_yx": [
+        1391,
+        6656
+      ]
+    },
+    {
+      "selection_position": 163,
+      "source_index": 2488,
+      "sample_id": "boson_source_02488",
+      "query_coordinate_yx": [
+        1391,
+        7216
+      ],
+      "database_coordinate_yx": [
+        1391,
+        7216
+      ]
+    },
+    {
+      "selection_position": 164,
+      "source_index": 2503,
+      "sample_id": "boson_source_02503",
+      "query_coordinate_yx": [
+        1391,
+        7741
+      ],
+      "database_coordinate_yx": [
+        1391,
+        7741
+      ]
+    },
+    {
+      "selection_position": 165,
+      "source_index": 2518,
+      "sample_id": "boson_source_02518",
+      "query_coordinate_yx": [
+        1391,
+        8266
+      ],
+      "database_coordinate_yx": [
+        1391,
+        8266
+      ]
+    },
+    {
+      "selection_position": 166,
+      "source_index": 2533,
+      "sample_id": "boson_source_02533",
+      "query_coordinate_yx": [
+        1391,
+        8791
+      ],
+      "database_coordinate_yx": [
+        1391,
+        8791
+      ]
+    },
+    {
+      "selection_position": 167,
+      "source_index": 2549,
+      "sample_id": "boson_source_02549",
+      "query_coordinate_yx": [
+        1426,
+        1931
+      ],
+      "database_coordinate_yx": [
+        1426,
+        1931
+      ]
+    },
+    {
+      "selection_position": 168,
+      "source_index": 2564,
+      "sample_id": "boson_source_02564",
+      "query_coordinate_yx": [
+        1426,
+        2456
+      ],
+      "database_coordinate_yx": [
+        1426,
+        2456
+      ]
+    },
+    {
+      "selection_position": 169,
+      "source_index": 2579,
+      "sample_id": "boson_source_02579",
+      "query_coordinate_yx": [
+        1426,
+        2981
+      ],
+      "database_coordinate_yx": [
+        1426,
+        2981
+      ]
+    },
+    {
+      "selection_position": 170,
+      "source_index": 2594,
+      "sample_id": "boson_source_02594",
+      "query_coordinate_yx": [
+        1426,
+        3506
+      ],
+      "database_coordinate_yx": [
+        1426,
+        3506
+      ]
+    },
+    {
+      "selection_position": 171,
+      "source_index": 2610,
+      "sample_id": "boson_source_02610",
+      "query_coordinate_yx": [
+        1426,
+        4066
+      ],
+      "database_coordinate_yx": [
+        1426,
+        4066
+      ]
+    },
+    {
+      "selection_position": 172,
+      "source_index": 2625,
+      "sample_id": "boson_source_02625",
+      "query_coordinate_yx": [
+        1426,
+        4591
+      ],
+      "database_coordinate_yx": [
+        1426,
+        4591
+      ]
+    },
+    {
+      "selection_position": 173,
+      "source_index": 2640,
+      "sample_id": "boson_source_02640",
+      "query_coordinate_yx": [
+        1426,
+        5116
+      ],
+      "database_coordinate_yx": [
+        1426,
+        5116
+      ]
+    },
+    {
+      "selection_position": 174,
+      "source_index": 2655,
+      "sample_id": "boson_source_02655",
+      "query_coordinate_yx": [
+        1426,
+        5641
+      ],
+      "database_coordinate_yx": [
+        1426,
+        5641
+      ]
+    },
+    {
+      "selection_position": 175,
+      "source_index": 2671,
+      "sample_id": "boson_source_02671",
+      "query_coordinate_yx": [
+        1426,
+        6201
+      ],
+      "database_coordinate_yx": [
+        1426,
+        6201
+      ]
+    },
+    {
+      "selection_position": 176,
+      "source_index": 2686,
+      "sample_id": "boson_source_02686",
+      "query_coordinate_yx": [
+        1426,
+        6726
+      ],
+      "database_coordinate_yx": [
+        1426,
+        6726
+      ]
+    },
+    {
+      "selection_position": 177,
+      "source_index": 2701,
+      "sample_id": "boson_source_02701",
+      "query_coordinate_yx": [
+        1426,
+        7251
+      ],
+      "database_coordinate_yx": [
+        1426,
+        7251
+      ]
+    },
+    {
+      "selection_position": 178,
+      "source_index": 2716,
+      "sample_id": "boson_source_02716",
+      "query_coordinate_yx": [
+        1426,
+        7776
+      ],
+      "database_coordinate_yx": [
+        1426,
+        7776
+      ]
+    },
+    {
+      "selection_position": 179,
+      "source_index": 2732,
+      "sample_id": "boson_source_02732",
+      "query_coordinate_yx": [
+        1426,
+        8336
+      ],
+      "database_coordinate_yx": [
+        1426,
+        8336
+      ]
+    },
+    {
+      "selection_position": 180,
+      "source_index": 2747,
+      "sample_id": "boson_source_02747",
+      "query_coordinate_yx": [
+        1426,
+        8861
+      ],
+      "database_coordinate_yx": [
+        1426,
+        8861
+      ]
+    },
+    {
+      "selection_position": 181,
+      "source_index": 2762,
+      "sample_id": "boson_source_02762",
+      "query_coordinate_yx": [
+        1461,
+        1966
+      ],
+      "database_coordinate_yx": [
+        1461,
+        1966
+      ]
+    },
+    {
+      "selection_position": 182,
+      "source_index": 2778,
+      "sample_id": "boson_source_02778",
+      "query_coordinate_yx": [
+        1461,
+        2526
+      ],
+      "database_coordinate_yx": [
+        1461,
+        2526
+      ]
+    },
+    {
+      "selection_position": 183,
+      "source_index": 2793,
+      "sample_id": "boson_source_02793",
+      "query_coordinate_yx": [
+        1461,
+        3051
+      ],
+      "database_coordinate_yx": [
+        1461,
+        3051
+      ]
+    },
+    {
+      "selection_position": 184,
+      "source_index": 2808,
+      "sample_id": "boson_source_02808",
+      "query_coordinate_yx": [
+        1461,
+        3576
+      ],
+      "database_coordinate_yx": [
+        1461,
+        3576
+      ]
+    },
+    {
+      "selection_position": 185,
+      "source_index": 2823,
+      "sample_id": "boson_source_02823",
+      "query_coordinate_yx": [
+        1461,
+        4101
+      ],
+      "database_coordinate_yx": [
+        1461,
+        4101
+      ]
+    },
+    {
+      "selection_position": 186,
+      "source_index": 2839,
+      "sample_id": "boson_source_02839",
+      "query_coordinate_yx": [
+        1461,
+        4661
+      ],
+      "database_coordinate_yx": [
+        1461,
+        4661
+      ]
+    },
+    {
+      "selection_position": 187,
+      "source_index": 2854,
+      "sample_id": "boson_source_02854",
+      "query_coordinate_yx": [
+        1461,
+        5186
+      ],
+      "database_coordinate_yx": [
+        1461,
+        5186
+      ]
+    },
+    {
+      "selection_position": 188,
+      "source_index": 2869,
+      "sample_id": "boson_source_02869",
+      "query_coordinate_yx": [
+        1461,
+        5711
+      ],
+      "database_coordinate_yx": [
+        1461,
+        5711
+      ]
+    },
+    {
+      "selection_position": 189,
+      "source_index": 2884,
+      "sample_id": "boson_source_02884",
+      "query_coordinate_yx": [
+        1461,
+        6236
+      ],
+      "database_coordinate_yx": [
+        1461,
+        6236
+      ]
+    },
+    {
+      "selection_position": 190,
+      "source_index": 2900,
+      "sample_id": "boson_source_02900",
+      "query_coordinate_yx": [
+        1461,
+        6796
+      ],
+      "database_coordinate_yx": [
+        1461,
+        6796
+      ]
+    },
+    {
+      "selection_position": 191,
+      "source_index": 2915,
+      "sample_id": "boson_source_02915",
+      "query_coordinate_yx": [
+        1461,
+        7321
+      ],
+      "database_coordinate_yx": [
+        1461,
+        7321
+      ]
+    },
+    {
+      "selection_position": 192,
+      "source_index": 2930,
+      "sample_id": "boson_source_02930",
+      "query_coordinate_yx": [
+        1461,
+        7846
+      ],
+      "database_coordinate_yx": [
+        1461,
+        7846
+      ]
+    },
+    {
+      "selection_position": 193,
+      "source_index": 2945,
+      "sample_id": "boson_source_02945",
+      "query_coordinate_yx": [
+        1461,
+        8371
+      ],
+      "database_coordinate_yx": [
+        1461,
+        8371
+      ]
+    },
+    {
+      "selection_position": 194,
+      "source_index": 2961,
+      "sample_id": "boson_source_02961",
+      "query_coordinate_yx": [
+        1461,
+        8931
+      ],
+      "database_coordinate_yx": [
+        1461,
+        8931
+      ]
+    },
+    {
+      "selection_position": 195,
+      "source_index": 2976,
+      "sample_id": "boson_source_02976",
+      "query_coordinate_yx": [
+        1496,
+        2036
+      ],
+      "database_coordinate_yx": [
+        1496,
+        2036
+      ]
+    },
+    {
+      "selection_position": 196,
+      "source_index": 2991,
+      "sample_id": "boson_source_02991",
+      "query_coordinate_yx": [
+        1496,
+        2561
+      ],
+      "database_coordinate_yx": [
+        1496,
+        2561
+      ]
+    },
+    {
+      "selection_position": 197,
+      "source_index": 3007,
+      "sample_id": "boson_source_03007",
+      "query_coordinate_yx": [
+        1496,
+        3121
+      ],
+      "database_coordinate_yx": [
+        1496,
+        3121
+      ]
+    },
+    {
+      "selection_position": 198,
+      "source_index": 3022,
+      "sample_id": "boson_source_03022",
+      "query_coordinate_yx": [
+        1496,
+        3646
+      ],
+      "database_coordinate_yx": [
+        1496,
+        3646
+      ]
+    },
+    {
+      "selection_position": 199,
+      "source_index": 3037,
+      "sample_id": "boson_source_03037",
+      "query_coordinate_yx": [
+        1496,
+        4171
+      ],
+      "database_coordinate_yx": [
+        1496,
+        4171
+      ]
+    },
+    {
+      "selection_position": 200,
+      "source_index": 3052,
+      "sample_id": "boson_source_03052",
+      "query_coordinate_yx": [
+        1496,
+        4696
+      ],
+      "database_coordinate_yx": [
+        1496,
+        4696
+      ]
+    },
+    {
+      "selection_position": 201,
+      "source_index": 3068,
+      "sample_id": "boson_source_03068",
+      "query_coordinate_yx": [
+        1496,
+        5256
+      ],
+      "database_coordinate_yx": [
+        1496,
+        5256
+      ]
+    },
+    {
+      "selection_position": 202,
+      "source_index": 3083,
+      "sample_id": "boson_source_03083",
+      "query_coordinate_yx": [
+        1496,
+        5781
+      ],
+      "database_coordinate_yx": [
+        1496,
+        5781
+      ]
+    },
+    {
+      "selection_position": 203,
+      "source_index": 3098,
+      "sample_id": "boson_source_03098",
+      "query_coordinate_yx": [
+        1496,
+        6306
+      ],
+      "database_coordinate_yx": [
+        1496,
+        6306
+      ]
+    },
+    {
+      "selection_position": 204,
+      "source_index": 3113,
+      "sample_id": "boson_source_03113",
+      "query_coordinate_yx": [
+        1496,
+        6831
+      ],
+      "database_coordinate_yx": [
+        1496,
+        6831
+      ]
+    },
+    {
+      "selection_position": 205,
+      "source_index": 3129,
+      "sample_id": "boson_source_03129",
+      "query_coordinate_yx": [
+        1496,
+        7391
+      ],
+      "database_coordinate_yx": [
+        1496,
+        7391
+      ]
+    },
+    {
+      "selection_position": 206,
+      "source_index": 3144,
+      "sample_id": "boson_source_03144",
+      "query_coordinate_yx": [
+        1496,
+        7916
+      ],
+      "database_coordinate_yx": [
+        1496,
+        7916
+      ]
+    },
+    {
+      "selection_position": 207,
+      "source_index": 3159,
+      "sample_id": "boson_source_03159",
+      "query_coordinate_yx": [
+        1496,
+        8441
+      ],
+      "database_coordinate_yx": [
+        1496,
+        8441
+      ]
+    },
+    {
+      "selection_position": 208,
+      "source_index": 3174,
+      "sample_id": "boson_source_03174",
+      "query_coordinate_yx": [
+        1496,
+        8966
+      ],
+      "database_coordinate_yx": [
+        1496,
+        8966
+      ]
+    },
+    {
+      "selection_position": 209,
+      "source_index": 3190,
+      "sample_id": "boson_source_03190",
+      "query_coordinate_yx": [
+        1531,
+        2106
+      ],
+      "database_coordinate_yx": [
+        1531,
+        2106
+      ]
+    },
+    {
+      "selection_position": 210,
+      "source_index": 3205,
+      "sample_id": "boson_source_03205",
+      "query_coordinate_yx": [
+        1531,
+        2631
+      ],
+      "database_coordinate_yx": [
+        1531,
+        2631
+      ]
+    },
+    {
+      "selection_position": 211,
+      "source_index": 3220,
+      "sample_id": "boson_source_03220",
+      "query_coordinate_yx": [
+        1531,
+        3156
+      ],
+      "database_coordinate_yx": [
+        1531,
+        3156
+      ]
+    },
+    {
+      "selection_position": 212,
+      "source_index": 3235,
+      "sample_id": "boson_source_03235",
+      "query_coordinate_yx": [
+        1531,
+        3681
+      ],
+      "database_coordinate_yx": [
+        1531,
+        3681
+      ]
+    },
+    {
+      "selection_position": 213,
+      "source_index": 3251,
+      "sample_id": "boson_source_03251",
+      "query_coordinate_yx": [
+        1531,
+        4241
+      ],
+      "database_coordinate_yx": [
+        1531,
+        4241
+      ]
+    },
+    {
+      "selection_position": 214,
+      "source_index": 3266,
+      "sample_id": "boson_source_03266",
+      "query_coordinate_yx": [
+        1531,
+        4766
+      ],
+      "database_coordinate_yx": [
+        1531,
+        4766
+      ]
+    },
+    {
+      "selection_position": 215,
+      "source_index": 3281,
+      "sample_id": "boson_source_03281",
+      "query_coordinate_yx": [
+        1531,
+        5291
+      ],
+      "database_coordinate_yx": [
+        1531,
+        5291
+      ]
+    },
+    {
+      "selection_position": 216,
+      "source_index": 3297,
+      "sample_id": "boson_source_03297",
+      "query_coordinate_yx": [
+        1531,
+        5851
+      ],
+      "database_coordinate_yx": [
+        1531,
+        5851
+      ]
+    },
+    {
+      "selection_position": 217,
+      "source_index": 3312,
+      "sample_id": "boson_source_03312",
+      "query_coordinate_yx": [
+        1531,
+        6376
+      ],
+      "database_coordinate_yx": [
+        1531,
+        6376
+      ]
+    },
+    {
+      "selection_position": 218,
+      "source_index": 3327,
+      "sample_id": "boson_source_03327",
+      "query_coordinate_yx": [
+        1531,
+        6901
+      ],
+      "database_coordinate_yx": [
+        1531,
+        6901
+      ]
+    },
+    {
+      "selection_position": 219,
+      "source_index": 3342,
+      "sample_id": "boson_source_03342",
+      "query_coordinate_yx": [
+        1531,
+        7426
+      ],
+      "database_coordinate_yx": [
+        1531,
+        7426
+      ]
+    },
+    {
+      "selection_position": 220,
+      "source_index": 3358,
+      "sample_id": "boson_source_03358",
+      "query_coordinate_yx": [
+        1531,
+        7986
+      ],
+      "database_coordinate_yx": [
+        1531,
+        7986
+      ]
+    },
+    {
+      "selection_position": 221,
+      "source_index": 3373,
+      "sample_id": "boson_source_03373",
+      "query_coordinate_yx": [
+        1531,
+        8511
+      ],
+      "database_coordinate_yx": [
+        1531,
+        8511
+      ]
+    },
+    {
+      "selection_position": 222,
+      "source_index": 3388,
+      "sample_id": "boson_source_03388",
+      "query_coordinate_yx": [
+        1531,
+        9036
+      ],
+      "database_coordinate_yx": [
+        1531,
+        9036
+      ]
+    },
+    {
+      "selection_position": 223,
+      "source_index": 3403,
+      "sample_id": "boson_source_03403",
+      "query_coordinate_yx": [
+        1566,
+        2141
+      ],
+      "database_coordinate_yx": [
+        1566,
+        2141
+      ]
+    },
+    {
+      "selection_position": 224,
+      "source_index": 3419,
+      "sample_id": "boson_source_03419",
+      "query_coordinate_yx": [
+        1566,
+        2701
+      ],
+      "database_coordinate_yx": [
+        1566,
+        2701
+      ]
+    },
+    {
+      "selection_position": 225,
+      "source_index": 3434,
+      "sample_id": "boson_source_03434",
+      "query_coordinate_yx": [
+        1566,
+        3226
+      ],
+      "database_coordinate_yx": [
+        1566,
+        3226
+      ]
+    },
+    {
+      "selection_position": 226,
+      "source_index": 3449,
+      "sample_id": "boson_source_03449",
+      "query_coordinate_yx": [
+        1566,
+        3751
+      ],
+      "database_coordinate_yx": [
+        1566,
+        3751
+      ]
+    },
+    {
+      "selection_position": 227,
+      "source_index": 3464,
+      "sample_id": "boson_source_03464",
+      "query_coordinate_yx": [
+        1566,
+        4276
+      ],
+      "database_coordinate_yx": [
+        1566,
+        4276
+      ]
+    },
+    {
+      "selection_position": 228,
+      "source_index": 3480,
+      "sample_id": "boson_source_03480",
+      "query_coordinate_yx": [
+        1566,
+        4836
+      ],
+      "database_coordinate_yx": [
+        1566,
+        4836
+      ]
+    },
+    {
+      "selection_position": 229,
+      "source_index": 3495,
+      "sample_id": "boson_source_03495",
+      "query_coordinate_yx": [
+        1566,
+        5361
+      ],
+      "database_coordinate_yx": [
+        1566,
+        5361
+      ]
+    },
+    {
+      "selection_position": 230,
+      "source_index": 3510,
+      "sample_id": "boson_source_03510",
+      "query_coordinate_yx": [
+        1566,
+        5886
+      ],
+      "database_coordinate_yx": [
+        1566,
+        5886
+      ]
+    },
+    {
+      "selection_position": 231,
+      "source_index": 3525,
+      "sample_id": "boson_source_03525",
+      "query_coordinate_yx": [
+        1566,
+        6411
+      ],
+      "database_coordinate_yx": [
+        1566,
+        6411
+      ]
+    },
+    {
+      "selection_position": 232,
+      "source_index": 3541,
+      "sample_id": "boson_source_03541",
+      "query_coordinate_yx": [
+        1566,
+        6971
+      ],
+      "database_coordinate_yx": [
+        1566,
+        6971
+      ]
+    },
+    {
+      "selection_position": 233,
+      "source_index": 3556,
+      "sample_id": "boson_source_03556",
+      "query_coordinate_yx": [
+        1566,
+        7496
+      ],
+      "database_coordinate_yx": [
+        1566,
+        7496
+      ]
+    },
+    {
+      "selection_position": 234,
+      "source_index": 3571,
+      "sample_id": "boson_source_03571",
+      "query_coordinate_yx": [
+        1566,
+        8021
+      ],
+      "database_coordinate_yx": [
+        1566,
+        8021
+      ]
+    },
+    {
+      "selection_position": 235,
+      "source_index": 3587,
+      "sample_id": "boson_source_03587",
+      "query_coordinate_yx": [
+        1566,
+        8581
+      ],
+      "database_coordinate_yx": [
+        1566,
+        8581
+      ]
+    },
+    {
+      "selection_position": 236,
+      "source_index": 3602,
+      "sample_id": "boson_source_03602",
+      "query_coordinate_yx": [
+        1566,
+        9106
+      ],
+      "database_coordinate_yx": [
+        1566,
+        9106
+      ]
+    },
+    {
+      "selection_position": 237,
+      "source_index": 3617,
+      "sample_id": "boson_source_03617",
+      "query_coordinate_yx": [
+        1601,
+        2211
+      ],
+      "database_coordinate_yx": [
+        1601,
+        2211
+      ]
+    },
+    {
+      "selection_position": 238,
+      "source_index": 3632,
+      "sample_id": "boson_source_03632",
+      "query_coordinate_yx": [
+        1601,
+        2736
+      ],
+      "database_coordinate_yx": [
+        1601,
+        2736
+      ]
+    },
+    {
+      "selection_position": 239,
+      "source_index": 3648,
+      "sample_id": "boson_source_03648",
+      "query_coordinate_yx": [
+        1601,
+        3296
+      ],
+      "database_coordinate_yx": [
+        1601,
+        3296
+      ]
+    },
+    {
+      "selection_position": 240,
+      "source_index": 3663,
+      "sample_id": "boson_source_03663",
+      "query_coordinate_yx": [
+        1601,
+        3821
+      ],
+      "database_coordinate_yx": [
+        1601,
+        3821
+      ]
+    },
+    {
+      "selection_position": 241,
+      "source_index": 3678,
+      "sample_id": "boson_source_03678",
+      "query_coordinate_yx": [
+        1601,
+        4346
+      ],
+      "database_coordinate_yx": [
+        1601,
+        4346
+      ]
+    },
+    {
+      "selection_position": 242,
+      "source_index": 3693,
+      "sample_id": "boson_source_03693",
+      "query_coordinate_yx": [
+        1601,
+        4871
+      ],
+      "database_coordinate_yx": [
+        1601,
+        4871
+      ]
+    },
+    {
+      "selection_position": 243,
+      "source_index": 3709,
+      "sample_id": "boson_source_03709",
+      "query_coordinate_yx": [
+        1601,
+        5431
+      ],
+      "database_coordinate_yx": [
+        1601,
+        5431
+      ]
+    },
+    {
+      "selection_position": 244,
+      "source_index": 3724,
+      "sample_id": "boson_source_03724",
+      "query_coordinate_yx": [
+        1601,
+        5956
+      ],
+      "database_coordinate_yx": [
+        1601,
+        5956
+      ]
+    },
+    {
+      "selection_position": 245,
+      "source_index": 3739,
+      "sample_id": "boson_source_03739",
+      "query_coordinate_yx": [
+        1601,
+        6481
+      ],
+      "database_coordinate_yx": [
+        1601,
+        6481
+      ]
+    },
+    {
+      "selection_position": 246,
+      "source_index": 3754,
+      "sample_id": "boson_source_03754",
+      "query_coordinate_yx": [
+        1601,
+        7006
+      ],
+      "database_coordinate_yx": [
+        1601,
+        7006
+      ]
+    },
+    {
+      "selection_position": 247,
+      "source_index": 3770,
+      "sample_id": "boson_source_03770",
+      "query_coordinate_yx": [
+        1601,
+        7566
+      ],
+      "database_coordinate_yx": [
+        1601,
+        7566
+      ]
+    },
+    {
+      "selection_position": 248,
+      "source_index": 3785,
+      "sample_id": "boson_source_03785",
+      "query_coordinate_yx": [
+        1601,
+        8091
+      ],
+      "database_coordinate_yx": [
+        1601,
+        8091
+      ]
+    },
+    {
+      "selection_position": 249,
+      "source_index": 3800,
+      "sample_id": "boson_source_03800",
+      "query_coordinate_yx": [
+        1601,
+        8616
+      ],
+      "database_coordinate_yx": [
+        1601,
+        8616
+      ]
+    },
+    {
+      "selection_position": 250,
+      "source_index": 3816,
+      "sample_id": "boson_source_03816",
+      "query_coordinate_yx": [
+        1636,
+        1756
+      ],
+      "database_coordinate_yx": [
+        1636,
+        1756
+      ]
+    },
+    {
+      "selection_position": 251,
+      "source_index": 3831,
+      "sample_id": "boson_source_03831",
+      "query_coordinate_yx": [
+        1636,
+        2281
+      ],
+      "database_coordinate_yx": [
+        1636,
+        2281
+      ]
+    },
+    {
+      "selection_position": 252,
+      "source_index": 3846,
+      "sample_id": "boson_source_03846",
+      "query_coordinate_yx": [
+        1636,
+        2806
+      ],
+      "database_coordinate_yx": [
+        1636,
+        2806
+      ]
+    },
+    {
+      "selection_position": 253,
+      "source_index": 3861,
+      "sample_id": "boson_source_03861",
+      "query_coordinate_yx": [
+        1636,
+        3331
+      ],
+      "database_coordinate_yx": [
+        1636,
+        3331
+      ]
+    },
+    {
+      "selection_position": 254,
+      "source_index": 3877,
+      "sample_id": "boson_source_03877",
+      "query_coordinate_yx": [
+        1636,
+        3891
+      ],
+      "database_coordinate_yx": [
+        1636,
+        3891
+      ]
+    },
+    {
+      "selection_position": 255,
+      "source_index": 3892,
+      "sample_id": "boson_source_03892",
+      "query_coordinate_yx": [
+        1636,
+        4416
+      ],
+      "database_coordinate_yx": [
+        1636,
+        4416
+      ]
+    },
+    {
+      "selection_position": 256,
+      "source_index": 3907,
+      "sample_id": "boson_source_03907",
+      "query_coordinate_yx": [
+        1636,
+        4941
+      ],
+      "database_coordinate_yx": [
+        1636,
+        4941
+      ]
+    },
+    {
+      "selection_position": 257,
+      "source_index": 3922,
+      "sample_id": "boson_source_03922",
+      "query_coordinate_yx": [
+        1636,
+        5466
+      ],
+      "database_coordinate_yx": [
+        1636,
+        5466
+      ]
+    },
+    {
+      "selection_position": 258,
+      "source_index": 3938,
+      "sample_id": "boson_source_03938",
+      "query_coordinate_yx": [
+        1636,
+        6026
+      ],
+      "database_coordinate_yx": [
+        1636,
+        6026
+      ]
+    },
+    {
+      "selection_position": 259,
+      "source_index": 3953,
+      "sample_id": "boson_source_03953",
+      "query_coordinate_yx": [
+        1636,
+        6551
+      ],
+      "database_coordinate_yx": [
+        1636,
+        6551
+      ]
+    },
+    {
+      "selection_position": 260,
+      "source_index": 3968,
+      "sample_id": "boson_source_03968",
+      "query_coordinate_yx": [
+        1636,
+        7076
+      ],
+      "database_coordinate_yx": [
+        1636,
+        7076
+      ]
+    },
+    {
+      "selection_position": 261,
+      "source_index": 3983,
+      "sample_id": "boson_source_03983",
+      "query_coordinate_yx": [
+        1636,
+        7601
+      ],
+      "database_coordinate_yx": [
+        1636,
+        7601
+      ]
+    },
+    {
+      "selection_position": 262,
+      "source_index": 3999,
+      "sample_id": "boson_source_03999",
+      "query_coordinate_yx": [
+        1636,
+        8161
+      ],
+      "database_coordinate_yx": [
+        1636,
+        8161
+      ]
+    },
+    {
+      "selection_position": 263,
+      "source_index": 4014,
+      "sample_id": "boson_source_04014",
+      "query_coordinate_yx": [
+        1636,
+        8686
+      ],
+      "database_coordinate_yx": [
+        1636,
+        8686
+      ]
+    },
+    {
+      "selection_position": 264,
+      "source_index": 4029,
+      "sample_id": "boson_source_04029",
+      "query_coordinate_yx": [
+        1671,
+        1791
+      ],
+      "database_coordinate_yx": [
+        1671,
+        1791
+      ]
+    },
+    {
+      "selection_position": 265,
+      "source_index": 4044,
+      "sample_id": "boson_source_04044",
+      "query_coordinate_yx": [
+        1671,
+        2316
+      ],
+      "database_coordinate_yx": [
+        1671,
+        2316
+      ]
+    },
+    {
+      "selection_position": 266,
+      "source_index": 4060,
+      "sample_id": "boson_source_04060",
+      "query_coordinate_yx": [
+        1671,
+        2876
+      ],
+      "database_coordinate_yx": [
+        1671,
+        2876
+      ]
+    },
+    {
+      "selection_position": 267,
+      "source_index": 4075,
+      "sample_id": "boson_source_04075",
+      "query_coordinate_yx": [
+        1671,
+        3401
+      ],
+      "database_coordinate_yx": [
+        1671,
+        3401
+      ]
+    },
+    {
+      "selection_position": 268,
+      "source_index": 4090,
+      "sample_id": "boson_source_04090",
+      "query_coordinate_yx": [
+        1671,
+        3926
+      ],
+      "database_coordinate_yx": [
+        1671,
+        3926
+      ]
+    },
+    {
+      "selection_position": 269,
+      "source_index": 4106,
+      "sample_id": "boson_source_04106",
+      "query_coordinate_yx": [
+        1671,
+        4486
+      ],
+      "database_coordinate_yx": [
+        1671,
+        4486
+      ]
+    },
+    {
+      "selection_position": 270,
+      "source_index": 4121,
+      "sample_id": "boson_source_04121",
+      "query_coordinate_yx": [
+        1671,
+        5011
+      ],
+      "database_coordinate_yx": [
+        1671,
+        5011
+      ]
+    },
+    {
+      "selection_position": 271,
+      "source_index": 4136,
+      "sample_id": "boson_source_04136",
+      "query_coordinate_yx": [
+        1671,
+        5536
+      ],
+      "database_coordinate_yx": [
+        1671,
+        5536
+      ]
+    },
+    {
+      "selection_position": 272,
+      "source_index": 4151,
+      "sample_id": "boson_source_04151",
+      "query_coordinate_yx": [
+        1671,
+        6061
+      ],
+      "database_coordinate_yx": [
+        1671,
+        6061
+      ]
+    },
+    {
+      "selection_position": 273,
+      "source_index": 4167,
+      "sample_id": "boson_source_04167",
+      "query_coordinate_yx": [
+        1671,
+        6621
+      ],
+      "database_coordinate_yx": [
+        1671,
+        6621
+      ]
+    },
+    {
+      "selection_position": 274,
+      "source_index": 4182,
+      "sample_id": "boson_source_04182",
+      "query_coordinate_yx": [
+        1671,
+        7146
+      ],
+      "database_coordinate_yx": [
+        1671,
+        7146
+      ]
+    },
+    {
+      "selection_position": 275,
+      "source_index": 4197,
+      "sample_id": "boson_source_04197",
+      "query_coordinate_yx": [
+        1671,
+        7671
+      ],
+      "database_coordinate_yx": [
+        1671,
+        7671
+      ]
+    },
+    {
+      "selection_position": 276,
+      "source_index": 4212,
+      "sample_id": "boson_source_04212",
+      "query_coordinate_yx": [
+        1671,
+        8196
+      ],
+      "database_coordinate_yx": [
+        1671,
+        8196
+      ]
+    },
+    {
+      "selection_position": 277,
+      "source_index": 4228,
+      "sample_id": "boson_source_04228",
+      "query_coordinate_yx": [
+        1671,
+        8756
+      ],
+      "database_coordinate_yx": [
+        1671,
+        8756
+      ]
+    },
+    {
+      "selection_position": 278,
+      "source_index": 4243,
+      "sample_id": "boson_source_04243",
+      "query_coordinate_yx": [
+        1706,
+        1861
+      ],
+      "database_coordinate_yx": [
+        1706,
+        1861
+      ]
+    },
+    {
+      "selection_position": 279,
+      "source_index": 4258,
+      "sample_id": "boson_source_04258",
+      "query_coordinate_yx": [
+        1706,
+        2386
+      ],
+      "database_coordinate_yx": [
+        1706,
+        2386
+      ]
+    },
+    {
+      "selection_position": 280,
+      "source_index": 4273,
+      "sample_id": "boson_source_04273",
+      "query_coordinate_yx": [
+        1706,
+        2911
+      ],
+      "database_coordinate_yx": [
+        1706,
+        2911
+      ]
+    },
+    {
+      "selection_position": 281,
+      "source_index": 4289,
+      "sample_id": "boson_source_04289",
+      "query_coordinate_yx": [
+        1706,
+        3471
+      ],
+      "database_coordinate_yx": [
+        1706,
+        3471
+      ]
+    },
+    {
+      "selection_position": 282,
+      "source_index": 4304,
+      "sample_id": "boson_source_04304",
+      "query_coordinate_yx": [
+        1706,
+        3996
+      ],
+      "database_coordinate_yx": [
+        1706,
+        3996
+      ]
+    },
+    {
+      "selection_position": 283,
+      "source_index": 4319,
+      "sample_id": "boson_source_04319",
+      "query_coordinate_yx": [
+        1706,
+        4521
+      ],
+      "database_coordinate_yx": [
+        1706,
+        4521
+      ]
+    },
+    {
+      "selection_position": 284,
+      "source_index": 4334,
+      "sample_id": "boson_source_04334",
+      "query_coordinate_yx": [
+        1706,
+        5046
+      ],
+      "database_coordinate_yx": [
+        1706,
+        5046
+      ]
+    },
+    {
+      "selection_position": 285,
+      "source_index": 4350,
+      "sample_id": "boson_source_04350",
+      "query_coordinate_yx": [
+        1706,
+        5606
+      ],
+      "database_coordinate_yx": [
+        1706,
+        5606
+      ]
+    },
+    {
+      "selection_position": 286,
+      "source_index": 4365,
+      "sample_id": "boson_source_04365",
+      "query_coordinate_yx": [
+        1706,
+        6131
+      ],
+      "database_coordinate_yx": [
+        1706,
+        6131
+      ]
+    },
+    {
+      "selection_position": 287,
+      "source_index": 4380,
+      "sample_id": "boson_source_04380",
+      "query_coordinate_yx": [
+        1706,
+        6656
+      ],
+      "database_coordinate_yx": [
+        1706,
+        6656
+      ]
+    },
+    {
+      "selection_position": 288,
+      "source_index": 4396,
+      "sample_id": "boson_source_04396",
+      "query_coordinate_yx": [
+        1706,
+        7216
+      ],
+      "database_coordinate_yx": [
+        1706,
+        7216
+      ]
+    },
+    {
+      "selection_position": 289,
+      "source_index": 4411,
+      "sample_id": "boson_source_04411",
+      "query_coordinate_yx": [
+        1706,
+        7741
+      ],
+      "database_coordinate_yx": [
+        1706,
+        7741
+      ]
+    },
+    {
+      "selection_position": 290,
+      "source_index": 4426,
+      "sample_id": "boson_source_04426",
+      "query_coordinate_yx": [
+        1706,
+        8266
+      ],
+      "database_coordinate_yx": [
+        1706,
+        8266
+      ]
+    },
+    {
+      "selection_position": 291,
+      "source_index": 4441,
+      "sample_id": "boson_source_04441",
+      "query_coordinate_yx": [
+        1706,
+        8791
+      ],
+      "database_coordinate_yx": [
+        1706,
+        8791
+      ]
+    },
+    {
+      "selection_position": 292,
+      "source_index": 4457,
+      "sample_id": "boson_source_04457",
+      "query_coordinate_yx": [
+        1741,
+        1931
+      ],
+      "database_coordinate_yx": [
+        1741,
+        1931
+      ]
+    },
+    {
+      "selection_position": 293,
+      "source_index": 4472,
+      "sample_id": "boson_source_04472",
+      "query_coordinate_yx": [
+        1741,
+        2456
+      ],
+      "database_coordinate_yx": [
+        1741,
+        2456
+      ]
+    },
+    {
+      "selection_position": 294,
+      "source_index": 4487,
+      "sample_id": "boson_source_04487",
+      "query_coordinate_yx": [
+        1741,
+        2981
+      ],
+      "database_coordinate_yx": [
+        1741,
+        2981
+      ]
+    },
+    {
+      "selection_position": 295,
+      "source_index": 4502,
+      "sample_id": "boson_source_04502",
+      "query_coordinate_yx": [
+        1741,
+        3506
+      ],
+      "database_coordinate_yx": [
+        1741,
+        3506
+      ]
+    },
+    {
+      "selection_position": 296,
+      "source_index": 4518,
+      "sample_id": "boson_source_04518",
+      "query_coordinate_yx": [
+        1741,
+        4066
+      ],
+      "database_coordinate_yx": [
+        1741,
+        4066
+      ]
+    },
+    {
+      "selection_position": 297,
+      "source_index": 4533,
+      "sample_id": "boson_source_04533",
+      "query_coordinate_yx": [
+        1741,
+        4591
+      ],
+      "database_coordinate_yx": [
+        1741,
+        4591
+      ]
+    },
+    {
+      "selection_position": 298,
+      "source_index": 4548,
+      "sample_id": "boson_source_04548",
+      "query_coordinate_yx": [
+        1741,
+        5116
+      ],
+      "database_coordinate_yx": [
+        1741,
+        5116
+      ]
+    },
+    {
+      "selection_position": 299,
+      "source_index": 4563,
+      "sample_id": "boson_source_04563",
+      "query_coordinate_yx": [
+        1741,
+        5641
+      ],
+      "database_coordinate_yx": [
+        1741,
+        5641
+      ]
+    },
+    {
+      "selection_position": 300,
+      "source_index": 4579,
+      "sample_id": "boson_source_04579",
+      "query_coordinate_yx": [
+        1741,
+        6201
+      ],
+      "database_coordinate_yx": [
+        1741,
+        6201
+      ]
+    },
+    {
+      "selection_position": 301,
+      "source_index": 4594,
+      "sample_id": "boson_source_04594",
+      "query_coordinate_yx": [
+        1741,
+        6726
+      ],
+      "database_coordinate_yx": [
+        1741,
+        6726
+      ]
+    },
+    {
+      "selection_position": 302,
+      "source_index": 4609,
+      "sample_id": "boson_source_04609",
+      "query_coordinate_yx": [
+        1741,
+        7251
+      ],
+      "database_coordinate_yx": [
+        1741,
+        7251
+      ]
+    },
+    {
+      "selection_position": 303,
+      "source_index": 4624,
+      "sample_id": "boson_source_04624",
+      "query_coordinate_yx": [
+        1741,
+        7776
+      ],
+      "database_coordinate_yx": [
+        1741,
+        7776
+      ]
+    },
+    {
+      "selection_position": 304,
+      "source_index": 4640,
+      "sample_id": "boson_source_04640",
+      "query_coordinate_yx": [
+        1741,
+        8336
+      ],
+      "database_coordinate_yx": [
+        1741,
+        8336
+      ]
+    },
+    {
+      "selection_position": 305,
+      "source_index": 4655,
+      "sample_id": "boson_source_04655",
+      "query_coordinate_yx": [
+        1741,
+        8861
+      ],
+      "database_coordinate_yx": [
+        1741,
+        8861
+      ]
+    },
+    {
+      "selection_position": 306,
+      "source_index": 4670,
+      "sample_id": "boson_source_04670",
+      "query_coordinate_yx": [
+        1776,
+        1966
+      ],
+      "database_coordinate_yx": [
+        1776,
+        1966
+      ]
+    },
+    {
+      "selection_position": 307,
+      "source_index": 4686,
+      "sample_id": "boson_source_04686",
+      "query_coordinate_yx": [
+        1776,
+        2526
+      ],
+      "database_coordinate_yx": [
+        1776,
+        2526
+      ]
+    },
+    {
+      "selection_position": 308,
+      "source_index": 4701,
+      "sample_id": "boson_source_04701",
+      "query_coordinate_yx": [
+        1776,
+        3051
+      ],
+      "database_coordinate_yx": [
+        1776,
+        3051
+      ]
+    },
+    {
+      "selection_position": 309,
+      "source_index": 4716,
+      "sample_id": "boson_source_04716",
+      "query_coordinate_yx": [
+        1776,
+        3576
+      ],
+      "database_coordinate_yx": [
+        1776,
+        3576
+      ]
+    },
+    {
+      "selection_position": 310,
+      "source_index": 4731,
+      "sample_id": "boson_source_04731",
+      "query_coordinate_yx": [
+        1776,
+        4101
+      ],
+      "database_coordinate_yx": [
+        1776,
+        4101
+      ]
+    },
+    {
+      "selection_position": 311,
+      "source_index": 4747,
+      "sample_id": "boson_source_04747",
+      "query_coordinate_yx": [
+        1776,
+        4661
+      ],
+      "database_coordinate_yx": [
+        1776,
+        4661
+      ]
+    },
+    {
+      "selection_position": 312,
+      "source_index": 4762,
+      "sample_id": "boson_source_04762",
+      "query_coordinate_yx": [
+        1776,
+        5186
+      ],
+      "database_coordinate_yx": [
+        1776,
+        5186
+      ]
+    },
+    {
+      "selection_position": 313,
+      "source_index": 4777,
+      "sample_id": "boson_source_04777",
+      "query_coordinate_yx": [
+        1776,
+        5711
+      ],
+      "database_coordinate_yx": [
+        1776,
+        5711
+      ]
+    },
+    {
+      "selection_position": 314,
+      "source_index": 4792,
+      "sample_id": "boson_source_04792",
+      "query_coordinate_yx": [
+        1776,
+        6236
+      ],
+      "database_coordinate_yx": [
+        1776,
+        6236
+      ]
+    },
+    {
+      "selection_position": 315,
+      "source_index": 4808,
+      "sample_id": "boson_source_04808",
+      "query_coordinate_yx": [
+        1776,
+        6796
+      ],
+      "database_coordinate_yx": [
+        1776,
+        6796
+      ]
+    },
+    {
+      "selection_position": 316,
+      "source_index": 4823,
+      "sample_id": "boson_source_04823",
+      "query_coordinate_yx": [
+        1776,
+        7321
+      ],
+      "database_coordinate_yx": [
+        1776,
+        7321
+      ]
+    },
+    {
+      "selection_position": 317,
+      "source_index": 4838,
+      "sample_id": "boson_source_04838",
+      "query_coordinate_yx": [
+        1776,
+        7846
+      ],
+      "database_coordinate_yx": [
+        1776,
+        7846
+      ]
+    },
+    {
+      "selection_position": 318,
+      "source_index": 4853,
+      "sample_id": "boson_source_04853",
+      "query_coordinate_yx": [
+        1776,
+        8371
+      ],
+      "database_coordinate_yx": [
+        1776,
+        8371
+      ]
+    },
+    {
+      "selection_position": 319,
+      "source_index": 4869,
+      "sample_id": "boson_source_04869",
+      "query_coordinate_yx": [
+        1776,
+        8931
+      ],
+      "database_coordinate_yx": [
+        1776,
+        8931
+      ]
+    },
+    {
+      "selection_position": 320,
+      "source_index": 4884,
+      "sample_id": "boson_source_04884",
+      "query_coordinate_yx": [
+        1811,
+        2036
+      ],
+      "database_coordinate_yx": [
+        1811,
+        2036
+      ]
+    },
+    {
+      "selection_position": 321,
+      "source_index": 4899,
+      "sample_id": "boson_source_04899",
+      "query_coordinate_yx": [
+        1811,
+        2561
+      ],
+      "database_coordinate_yx": [
+        1811,
+        2561
+      ]
+    },
+    {
+      "selection_position": 322,
+      "source_index": 4915,
+      "sample_id": "boson_source_04915",
+      "query_coordinate_yx": [
+        1811,
+        3121
+      ],
+      "database_coordinate_yx": [
+        1811,
+        3121
+      ]
+    },
+    {
+      "selection_position": 323,
+      "source_index": 4930,
+      "sample_id": "boson_source_04930",
+      "query_coordinate_yx": [
+        1811,
+        3646
+      ],
+      "database_coordinate_yx": [
+        1811,
+        3646
+      ]
+    },
+    {
+      "selection_position": 324,
+      "source_index": 4945,
+      "sample_id": "boson_source_04945",
+      "query_coordinate_yx": [
+        1811,
+        4171
+      ],
+      "database_coordinate_yx": [
+        1811,
+        4171
+      ]
+    },
+    {
+      "selection_position": 325,
+      "source_index": 4960,
+      "sample_id": "boson_source_04960",
+      "query_coordinate_yx": [
+        1811,
+        4696
+      ],
+      "database_coordinate_yx": [
+        1811,
+        4696
+      ]
+    },
+    {
+      "selection_position": 326,
+      "source_index": 4976,
+      "sample_id": "boson_source_04976",
+      "query_coordinate_yx": [
+        1811,
+        5256
+      ],
+      "database_coordinate_yx": [
+        1811,
+        5256
+      ]
+    },
+    {
+      "selection_position": 327,
+      "source_index": 4991,
+      "sample_id": "boson_source_04991",
+      "query_coordinate_yx": [
+        1811,
+        5781
+      ],
+      "database_coordinate_yx": [
+        1811,
+        5781
+      ]
+    },
+    {
+      "selection_position": 328,
+      "source_index": 5006,
+      "sample_id": "boson_source_05006",
+      "query_coordinate_yx": [
+        1811,
+        6306
+      ],
+      "database_coordinate_yx": [
+        1811,
+        6306
+      ]
+    },
+    {
+      "selection_position": 329,
+      "source_index": 5021,
+      "sample_id": "boson_source_05021",
+      "query_coordinate_yx": [
+        1811,
+        6831
+      ],
+      "database_coordinate_yx": [
+        1811,
+        6831
+      ]
+    },
+    {
+      "selection_position": 330,
+      "source_index": 5037,
+      "sample_id": "boson_source_05037",
+      "query_coordinate_yx": [
+        1811,
+        7391
+      ],
+      "database_coordinate_yx": [
+        1811,
+        7391
+      ]
+    },
+    {
+      "selection_position": 331,
+      "source_index": 5052,
+      "sample_id": "boson_source_05052",
+      "query_coordinate_yx": [
+        1811,
+        7916
+      ],
+      "database_coordinate_yx": [
+        1811,
+        7916
+      ]
+    },
+    {
+      "selection_position": 332,
+      "source_index": 5067,
+      "sample_id": "boson_source_05067",
+      "query_coordinate_yx": [
+        1811,
+        8441
+      ],
+      "database_coordinate_yx": [
+        1811,
+        8441
+      ]
+    },
+    {
+      "selection_position": 333,
+      "source_index": 5082,
+      "sample_id": "boson_source_05082",
+      "query_coordinate_yx": [
+        1811,
+        8966
+      ],
+      "database_coordinate_yx": [
+        1811,
+        8966
+      ]
+    },
+    {
+      "selection_position": 334,
+      "source_index": 5098,
+      "sample_id": "boson_source_05098",
+      "query_coordinate_yx": [
+        1846,
+        2106
+      ],
+      "database_coordinate_yx": [
+        1846,
+        2106
+      ]
+    },
+    {
+      "selection_position": 335,
+      "source_index": 5113,
+      "sample_id": "boson_source_05113",
+      "query_coordinate_yx": [
+        1846,
+        2631
+      ],
+      "database_coordinate_yx": [
+        1846,
+        2631
+      ]
+    },
+    {
+      "selection_position": 336,
+      "source_index": 5128,
+      "sample_id": "boson_source_05128",
+      "query_coordinate_yx": [
+        1846,
+        3156
+      ],
+      "database_coordinate_yx": [
+        1846,
+        3156
+      ]
+    },
+    {
+      "selection_position": 337,
+      "source_index": 5143,
+      "sample_id": "boson_source_05143",
+      "query_coordinate_yx": [
+        1846,
+        3681
+      ],
+      "database_coordinate_yx": [
+        1846,
+        3681
+      ]
+    },
+    {
+      "selection_position": 338,
+      "source_index": 5159,
+      "sample_id": "boson_source_05159",
+      "query_coordinate_yx": [
+        1846,
+        4241
+      ],
+      "database_coordinate_yx": [
+        1846,
+        4241
+      ]
+    },
+    {
+      "selection_position": 339,
+      "source_index": 5174,
+      "sample_id": "boson_source_05174",
+      "query_coordinate_yx": [
+        1846,
+        4766
+      ],
+      "database_coordinate_yx": [
+        1846,
+        4766
+      ]
+    },
+    {
+      "selection_position": 340,
+      "source_index": 5189,
+      "sample_id": "boson_source_05189",
+      "query_coordinate_yx": [
+        1846,
+        5291
+      ],
+      "database_coordinate_yx": [
+        1846,
+        5291
+      ]
+    },
+    {
+      "selection_position": 341,
+      "source_index": 5205,
+      "sample_id": "boson_source_05205",
+      "query_coordinate_yx": [
+        1846,
+        5851
+      ],
+      "database_coordinate_yx": [
+        1846,
+        5851
+      ]
+    },
+    {
+      "selection_position": 342,
+      "source_index": 5220,
+      "sample_id": "boson_source_05220",
+      "query_coordinate_yx": [
+        1846,
+        6376
+      ],
+      "database_coordinate_yx": [
+        1846,
+        6376
+      ]
+    },
+    {
+      "selection_position": 343,
+      "source_index": 5235,
+      "sample_id": "boson_source_05235",
+      "query_coordinate_yx": [
+        1846,
+        6901
+      ],
+      "database_coordinate_yx": [
+        1846,
+        6901
+      ]
+    },
+    {
+      "selection_position": 344,
+      "source_index": 5250,
+      "sample_id": "boson_source_05250",
+      "query_coordinate_yx": [
+        1846,
+        7426
+      ],
+      "database_coordinate_yx": [
+        1846,
+        7426
+      ]
+    },
+    {
+      "selection_position": 345,
+      "source_index": 5266,
+      "sample_id": "boson_source_05266",
+      "query_coordinate_yx": [
+        1846,
+        7986
+      ],
+      "database_coordinate_yx": [
+        1846,
+        7986
+      ]
+    },
+    {
+      "selection_position": 346,
+      "source_index": 5281,
+      "sample_id": "boson_source_05281",
+      "query_coordinate_yx": [
+        1846,
+        8511
+      ],
+      "database_coordinate_yx": [
+        1846,
+        8511
+      ]
+    },
+    {
+      "selection_position": 347,
+      "source_index": 5296,
+      "sample_id": "boson_source_05296",
+      "query_coordinate_yx": [
+        1846,
+        9036
+      ],
+      "database_coordinate_yx": [
+        1846,
+        9036
+      ]
+    },
+    {
+      "selection_position": 348,
+      "source_index": 5311,
+      "sample_id": "boson_source_05311",
+      "query_coordinate_yx": [
+        1881,
+        2141
+      ],
+      "database_coordinate_yx": [
+        1881,
+        2141
+      ]
+    },
+    {
+      "selection_position": 349,
+      "source_index": 5327,
+      "sample_id": "boson_source_05327",
+      "query_coordinate_yx": [
+        1881,
+        2701
+      ],
+      "database_coordinate_yx": [
+        1881,
+        2701
+      ]
+    },
+    {
+      "selection_position": 350,
+      "source_index": 5342,
+      "sample_id": "boson_source_05342",
+      "query_coordinate_yx": [
+        1881,
+        3226
+      ],
+      "database_coordinate_yx": [
+        1881,
+        3226
+      ]
+    },
+    {
+      "selection_position": 351,
+      "source_index": 5357,
+      "sample_id": "boson_source_05357",
+      "query_coordinate_yx": [
+        1881,
+        3751
+      ],
+      "database_coordinate_yx": [
+        1881,
+        3751
+      ]
+    },
+    {
+      "selection_position": 352,
+      "source_index": 5372,
+      "sample_id": "boson_source_05372",
+      "query_coordinate_yx": [
+        1881,
+        4276
+      ],
+      "database_coordinate_yx": [
+        1881,
+        4276
+      ]
+    },
+    {
+      "selection_position": 353,
+      "source_index": 5388,
+      "sample_id": "boson_source_05388",
+      "query_coordinate_yx": [
+        1881,
+        4836
+      ],
+      "database_coordinate_yx": [
+        1881,
+        4836
+      ]
+    },
+    {
+      "selection_position": 354,
+      "source_index": 5403,
+      "sample_id": "boson_source_05403",
+      "query_coordinate_yx": [
+        1881,
+        5361
+      ],
+      "database_coordinate_yx": [
+        1881,
+        5361
+      ]
+    },
+    {
+      "selection_position": 355,
+      "source_index": 5418,
+      "sample_id": "boson_source_05418",
+      "query_coordinate_yx": [
+        1881,
+        5886
+      ],
+      "database_coordinate_yx": [
+        1881,
+        5886
+      ]
+    },
+    {
+      "selection_position": 356,
+      "source_index": 5433,
+      "sample_id": "boson_source_05433",
+      "query_coordinate_yx": [
+        1881,
+        6411
+      ],
+      "database_coordinate_yx": [
+        1881,
+        6411
+      ]
+    },
+    {
+      "selection_position": 357,
+      "source_index": 5449,
+      "sample_id": "boson_source_05449",
+      "query_coordinate_yx": [
+        1881,
+        6971
+      ],
+      "database_coordinate_yx": [
+        1881,
+        6971
+      ]
+    },
+    {
+      "selection_position": 358,
+      "source_index": 5464,
+      "sample_id": "boson_source_05464",
+      "query_coordinate_yx": [
+        1881,
+        7496
+      ],
+      "database_coordinate_yx": [
+        1881,
+        7496
+      ]
+    },
+    {
+      "selection_position": 359,
+      "source_index": 5479,
+      "sample_id": "boson_source_05479",
+      "query_coordinate_yx": [
+        1881,
+        8021
+      ],
+      "database_coordinate_yx": [
+        1881,
+        8021
+      ]
+    },
+    {
+      "selection_position": 360,
+      "source_index": 5495,
+      "sample_id": "boson_source_05495",
+      "query_coordinate_yx": [
+        1881,
+        8581
+      ],
+      "database_coordinate_yx": [
+        1881,
+        8581
+      ]
+    },
+    {
+      "selection_position": 361,
+      "source_index": 5510,
+      "sample_id": "boson_source_05510",
+      "query_coordinate_yx": [
+        1881,
+        9106
+      ],
+      "database_coordinate_yx": [
+        1881,
+        9106
+      ]
+    },
+    {
+      "selection_position": 362,
+      "source_index": 5525,
+      "sample_id": "boson_source_05525",
+      "query_coordinate_yx": [
+        1916,
+        2211
+      ],
+      "database_coordinate_yx": [
+        1916,
+        2211
+      ]
+    },
+    {
+      "selection_position": 363,
+      "source_index": 5540,
+      "sample_id": "boson_source_05540",
+      "query_coordinate_yx": [
+        1916,
+        2736
+      ],
+      "database_coordinate_yx": [
+        1916,
+        2736
+      ]
+    },
+    {
+      "selection_position": 364,
+      "source_index": 5556,
+      "sample_id": "boson_source_05556",
+      "query_coordinate_yx": [
+        1916,
+        3296
+      ],
+      "database_coordinate_yx": [
+        1916,
+        3296
+      ]
+    },
+    {
+      "selection_position": 365,
+      "source_index": 5571,
+      "sample_id": "boson_source_05571",
+      "query_coordinate_yx": [
+        1916,
+        3821
+      ],
+      "database_coordinate_yx": [
+        1916,
+        3821
+      ]
+    },
+    {
+      "selection_position": 366,
+      "source_index": 5586,
+      "sample_id": "boson_source_05586",
+      "query_coordinate_yx": [
+        1916,
+        4346
+      ],
+      "database_coordinate_yx": [
+        1916,
+        4346
+      ]
+    },
+    {
+      "selection_position": 367,
+      "source_index": 5601,
+      "sample_id": "boson_source_05601",
+      "query_coordinate_yx": [
+        1916,
+        4871
+      ],
+      "database_coordinate_yx": [
+        1916,
+        4871
+      ]
+    },
+    {
+      "selection_position": 368,
+      "source_index": 5617,
+      "sample_id": "boson_source_05617",
+      "query_coordinate_yx": [
+        1916,
+        5431
+      ],
+      "database_coordinate_yx": [
+        1916,
+        5431
+      ]
+    },
+    {
+      "selection_position": 369,
+      "source_index": 5632,
+      "sample_id": "boson_source_05632",
+      "query_coordinate_yx": [
+        1916,
+        5956
+      ],
+      "database_coordinate_yx": [
+        1916,
+        5956
+      ]
+    },
+    {
+      "selection_position": 370,
+      "source_index": 5647,
+      "sample_id": "boson_source_05647",
+      "query_coordinate_yx": [
+        1916,
+        6481
+      ],
+      "database_coordinate_yx": [
+        1916,
+        6481
+      ]
+    },
+    {
+      "selection_position": 371,
+      "source_index": 5662,
+      "sample_id": "boson_source_05662",
+      "query_coordinate_yx": [
+        1916,
+        7006
+      ],
+      "database_coordinate_yx": [
+        1916,
+        7006
+      ]
+    },
+    {
+      "selection_position": 372,
+      "source_index": 5678,
+      "sample_id": "boson_source_05678",
+      "query_coordinate_yx": [
+        1916,
+        7566
+      ],
+      "database_coordinate_yx": [
+        1916,
+        7566
+      ]
+    },
+    {
+      "selection_position": 373,
+      "source_index": 5693,
+      "sample_id": "boson_source_05693",
+      "query_coordinate_yx": [
+        1916,
+        8091
+      ],
+      "database_coordinate_yx": [
+        1916,
+        8091
+      ]
+    },
+    {
+      "selection_position": 374,
+      "source_index": 5708,
+      "sample_id": "boson_source_05708",
+      "query_coordinate_yx": [
+        1916,
+        8616
+      ],
+      "database_coordinate_yx": [
+        1916,
+        8616
+      ]
+    },
+    {
+      "selection_position": 375,
+      "source_index": 5724,
+      "sample_id": "boson_source_05724",
+      "query_coordinate_yx": [
+        1951,
+        1756
+      ],
+      "database_coordinate_yx": [
+        1951,
+        1756
+      ]
+    },
+    {
+      "selection_position": 376,
+      "source_index": 5739,
+      "sample_id": "boson_source_05739",
+      "query_coordinate_yx": [
+        1951,
+        2281
+      ],
+      "database_coordinate_yx": [
+        1951,
+        2281
+      ]
+    },
+    {
+      "selection_position": 377,
+      "source_index": 5754,
+      "sample_id": "boson_source_05754",
+      "query_coordinate_yx": [
+        1951,
+        2806
+      ],
+      "database_coordinate_yx": [
+        1951,
+        2806
+      ]
+    },
+    {
+      "selection_position": 378,
+      "source_index": 5769,
+      "sample_id": "boson_source_05769",
+      "query_coordinate_yx": [
+        1951,
+        3331
+      ],
+      "database_coordinate_yx": [
+        1951,
+        3331
+      ]
+    },
+    {
+      "selection_position": 379,
+      "source_index": 5785,
+      "sample_id": "boson_source_05785",
+      "query_coordinate_yx": [
+        1951,
+        3891
+      ],
+      "database_coordinate_yx": [
+        1951,
+        3891
+      ]
+    },
+    {
+      "selection_position": 380,
+      "source_index": 5800,
+      "sample_id": "boson_source_05800",
+      "query_coordinate_yx": [
+        1951,
+        4416
+      ],
+      "database_coordinate_yx": [
+        1951,
+        4416
+      ]
+    },
+    {
+      "selection_position": 381,
+      "source_index": 5815,
+      "sample_id": "boson_source_05815",
+      "query_coordinate_yx": [
+        1951,
+        4941
+      ],
+      "database_coordinate_yx": [
+        1951,
+        4941
+      ]
+    },
+    {
+      "selection_position": 382,
+      "source_index": 5830,
+      "sample_id": "boson_source_05830",
+      "query_coordinate_yx": [
+        1951,
+        5466
+      ],
+      "database_coordinate_yx": [
+        1951,
+        5466
+      ]
+    },
+    {
+      "selection_position": 383,
+      "source_index": 5846,
+      "sample_id": "boson_source_05846",
+      "query_coordinate_yx": [
+        1951,
+        6026
+      ],
+      "database_coordinate_yx": [
+        1951,
+        6026
+      ]
+    },
+    {
+      "selection_position": 384,
+      "source_index": 5861,
+      "sample_id": "boson_source_05861",
+      "query_coordinate_yx": [
+        1951,
+        6551
+      ],
+      "database_coordinate_yx": [
+        1951,
+        6551
+      ]
+    },
+    {
+      "selection_position": 385,
+      "source_index": 5876,
+      "sample_id": "boson_source_05876",
+      "query_coordinate_yx": [
+        1951,
+        7076
+      ],
+      "database_coordinate_yx": [
+        1951,
+        7076
+      ]
+    },
+    {
+      "selection_position": 386,
+      "source_index": 5891,
+      "sample_id": "boson_source_05891",
+      "query_coordinate_yx": [
+        1951,
+        7601
+      ],
+      "database_coordinate_yx": [
+        1951,
+        7601
+      ]
+    },
+    {
+      "selection_position": 387,
+      "source_index": 5907,
+      "sample_id": "boson_source_05907",
+      "query_coordinate_yx": [
+        1951,
+        8161
+      ],
+      "database_coordinate_yx": [
+        1951,
+        8161
+      ]
+    },
+    {
+      "selection_position": 388,
+      "source_index": 5922,
+      "sample_id": "boson_source_05922",
+      "query_coordinate_yx": [
+        1951,
+        8686
+      ],
+      "database_coordinate_yx": [
+        1951,
+        8686
+      ]
+    },
+    {
+      "selection_position": 389,
+      "source_index": 5937,
+      "sample_id": "boson_source_05937",
+      "query_coordinate_yx": [
+        1986,
+        1791
+      ],
+      "database_coordinate_yx": [
+        1986,
+        1791
+      ]
+    },
+    {
+      "selection_position": 390,
+      "source_index": 5952,
+      "sample_id": "boson_source_05952",
+      "query_coordinate_yx": [
+        1986,
+        2316
+      ],
+      "database_coordinate_yx": [
+        1986,
+        2316
+      ]
+    },
+    {
+      "selection_position": 391,
+      "source_index": 5968,
+      "sample_id": "boson_source_05968",
+      "query_coordinate_yx": [
+        1986,
+        2876
+      ],
+      "database_coordinate_yx": [
+        1986,
+        2876
+      ]
+    },
+    {
+      "selection_position": 392,
+      "source_index": 5983,
+      "sample_id": "boson_source_05983",
+      "query_coordinate_yx": [
+        1986,
+        3401
+      ],
+      "database_coordinate_yx": [
+        1986,
+        3401
+      ]
+    },
+    {
+      "selection_position": 393,
+      "source_index": 5998,
+      "sample_id": "boson_source_05998",
+      "query_coordinate_yx": [
+        1986,
+        3926
+      ],
+      "database_coordinate_yx": [
+        1986,
+        3926
+      ]
+    },
+    {
+      "selection_position": 394,
+      "source_index": 6014,
+      "sample_id": "boson_source_06014",
+      "query_coordinate_yx": [
+        1986,
+        4486
+      ],
+      "database_coordinate_yx": [
+        1986,
+        4486
+      ]
+    },
+    {
+      "selection_position": 395,
+      "source_index": 6029,
+      "sample_id": "boson_source_06029",
+      "query_coordinate_yx": [
+        1986,
+        5011
+      ],
+      "database_coordinate_yx": [
+        1986,
+        5011
+      ]
+    },
+    {
+      "selection_position": 396,
+      "source_index": 6044,
+      "sample_id": "boson_source_06044",
+      "query_coordinate_yx": [
+        1986,
+        5536
+      ],
+      "database_coordinate_yx": [
+        1986,
+        5536
+      ]
+    },
+    {
+      "selection_position": 397,
+      "source_index": 6059,
+      "sample_id": "boson_source_06059",
+      "query_coordinate_yx": [
+        1986,
+        6061
+      ],
+      "database_coordinate_yx": [
+        1986,
+        6061
+      ]
+    },
+    {
+      "selection_position": 398,
+      "source_index": 6075,
+      "sample_id": "boson_source_06075",
+      "query_coordinate_yx": [
+        1986,
+        6621
+      ],
+      "database_coordinate_yx": [
+        1986,
+        6621
+      ]
+    },
+    {
+      "selection_position": 399,
+      "source_index": 6090,
+      "sample_id": "boson_source_06090",
+      "query_coordinate_yx": [
+        1986,
+        7146
+      ],
+      "database_coordinate_yx": [
+        1986,
+        7146
+      ]
+    },
+    {
+      "selection_position": 400,
+      "source_index": 6105,
+      "sample_id": "boson_source_06105",
+      "query_coordinate_yx": [
+        1986,
+        7671
+      ],
+      "database_coordinate_yx": [
+        1986,
+        7671
+      ]
+    },
+    {
+      "selection_position": 401,
+      "source_index": 6120,
+      "sample_id": "boson_source_06120",
+      "query_coordinate_yx": [
+        1986,
+        8196
+      ],
+      "database_coordinate_yx": [
+        1986,
+        8196
+      ]
+    },
+    {
+      "selection_position": 402,
+      "source_index": 6136,
+      "sample_id": "boson_source_06136",
+      "query_coordinate_yx": [
+        1986,
+        8756
+      ],
+      "database_coordinate_yx": [
+        1986,
+        8756
+      ]
+    },
+    {
+      "selection_position": 403,
+      "source_index": 6151,
+      "sample_id": "boson_source_06151",
+      "query_coordinate_yx": [
+        2021,
+        1861
+      ],
+      "database_coordinate_yx": [
+        2021,
+        1861
+      ]
+    },
+    {
+      "selection_position": 404,
+      "source_index": 6166,
+      "sample_id": "boson_source_06166",
+      "query_coordinate_yx": [
+        2021,
+        2386
+      ],
+      "database_coordinate_yx": [
+        2021,
+        2386
+      ]
+    },
+    {
+      "selection_position": 405,
+      "source_index": 6181,
+      "sample_id": "boson_source_06181",
+      "query_coordinate_yx": [
+        2021,
+        2911
+      ],
+      "database_coordinate_yx": [
+        2021,
+        2911
+      ]
+    },
+    {
+      "selection_position": 406,
+      "source_index": 6197,
+      "sample_id": "boson_source_06197",
+      "query_coordinate_yx": [
+        2021,
+        3471
+      ],
+      "database_coordinate_yx": [
+        2021,
+        3471
+      ]
+    },
+    {
+      "selection_position": 407,
+      "source_index": 6212,
+      "sample_id": "boson_source_06212",
+      "query_coordinate_yx": [
+        2021,
+        3996
+      ],
+      "database_coordinate_yx": [
+        2021,
+        3996
+      ]
+    },
+    {
+      "selection_position": 408,
+      "source_index": 6227,
+      "sample_id": "boson_source_06227",
+      "query_coordinate_yx": [
+        2021,
+        4521
+      ],
+      "database_coordinate_yx": [
+        2021,
+        4521
+      ]
+    },
+    {
+      "selection_position": 409,
+      "source_index": 6242,
+      "sample_id": "boson_source_06242",
+      "query_coordinate_yx": [
+        2021,
+        5046
+      ],
+      "database_coordinate_yx": [
+        2021,
+        5046
+      ]
+    },
+    {
+      "selection_position": 410,
+      "source_index": 6258,
+      "sample_id": "boson_source_06258",
+      "query_coordinate_yx": [
+        2021,
+        5606
+      ],
+      "database_coordinate_yx": [
+        2021,
+        5606
+      ]
+    },
+    {
+      "selection_position": 411,
+      "source_index": 6273,
+      "sample_id": "boson_source_06273",
+      "query_coordinate_yx": [
+        2021,
+        6131
+      ],
+      "database_coordinate_yx": [
+        2021,
+        6131
+      ]
+    },
+    {
+      "selection_position": 412,
+      "source_index": 6288,
+      "sample_id": "boson_source_06288",
+      "query_coordinate_yx": [
+        2021,
+        6656
+      ],
+      "database_coordinate_yx": [
+        2021,
+        6656
+      ]
+    },
+    {
+      "selection_position": 413,
+      "source_index": 6304,
+      "sample_id": "boson_source_06304",
+      "query_coordinate_yx": [
+        2021,
+        7216
+      ],
+      "database_coordinate_yx": [
+        2021,
+        7216
+      ]
+    },
+    {
+      "selection_position": 414,
+      "source_index": 6319,
+      "sample_id": "boson_source_06319",
+      "query_coordinate_yx": [
+        2021,
+        7741
+      ],
+      "database_coordinate_yx": [
+        2021,
+        7741
+      ]
+    },
+    {
+      "selection_position": 415,
+      "source_index": 6334,
+      "sample_id": "boson_source_06334",
+      "query_coordinate_yx": [
+        2021,
+        8266
+      ],
+      "database_coordinate_yx": [
+        2021,
+        8266
+      ]
+    },
+    {
+      "selection_position": 416,
+      "source_index": 6349,
+      "sample_id": "boson_source_06349",
+      "query_coordinate_yx": [
+        2021,
+        8791
+      ],
+      "database_coordinate_yx": [
+        2021,
+        8791
+      ]
+    },
+    {
+      "selection_position": 417,
+      "source_index": 6365,
+      "sample_id": "boson_source_06365",
+      "query_coordinate_yx": [
+        2056,
+        1931
+      ],
+      "database_coordinate_yx": [
+        2056,
+        1931
+      ]
+    },
+    {
+      "selection_position": 418,
+      "source_index": 6380,
+      "sample_id": "boson_source_06380",
+      "query_coordinate_yx": [
+        2056,
+        2456
+      ],
+      "database_coordinate_yx": [
+        2056,
+        2456
+      ]
+    },
+    {
+      "selection_position": 419,
+      "source_index": 6395,
+      "sample_id": "boson_source_06395",
+      "query_coordinate_yx": [
+        2056,
+        2981
+      ],
+      "database_coordinate_yx": [
+        2056,
+        2981
+      ]
+    },
+    {
+      "selection_position": 420,
+      "source_index": 6410,
+      "sample_id": "boson_source_06410",
+      "query_coordinate_yx": [
+        2056,
+        3506
+      ],
+      "database_coordinate_yx": [
+        2056,
+        3506
+      ]
+    },
+    {
+      "selection_position": 421,
+      "source_index": 6426,
+      "sample_id": "boson_source_06426",
+      "query_coordinate_yx": [
+        2056,
+        4066
+      ],
+      "database_coordinate_yx": [
+        2056,
+        4066
+      ]
+    },
+    {
+      "selection_position": 422,
+      "source_index": 6441,
+      "sample_id": "boson_source_06441",
+      "query_coordinate_yx": [
+        2056,
+        4591
+      ],
+      "database_coordinate_yx": [
+        2056,
+        4591
+      ]
+    },
+    {
+      "selection_position": 423,
+      "source_index": 6456,
+      "sample_id": "boson_source_06456",
+      "query_coordinate_yx": [
+        2056,
+        5116
+      ],
+      "database_coordinate_yx": [
+        2056,
+        5116
+      ]
+    },
+    {
+      "selection_position": 424,
+      "source_index": 6471,
+      "sample_id": "boson_source_06471",
+      "query_coordinate_yx": [
+        2056,
+        5641
+      ],
+      "database_coordinate_yx": [
+        2056,
+        5641
+      ]
+    },
+    {
+      "selection_position": 425,
+      "source_index": 6487,
+      "sample_id": "boson_source_06487",
+      "query_coordinate_yx": [
+        2056,
+        6201
+      ],
+      "database_coordinate_yx": [
+        2056,
+        6201
+      ]
+    },
+    {
+      "selection_position": 426,
+      "source_index": 6502,
+      "sample_id": "boson_source_06502",
+      "query_coordinate_yx": [
+        2056,
+        6726
+      ],
+      "database_coordinate_yx": [
+        2056,
+        6726
+      ]
+    },
+    {
+      "selection_position": 427,
+      "source_index": 6517,
+      "sample_id": "boson_source_06517",
+      "query_coordinate_yx": [
+        2056,
+        7251
+      ],
+      "database_coordinate_yx": [
+        2056,
+        7251
+      ]
+    },
+    {
+      "selection_position": 428,
+      "source_index": 6532,
+      "sample_id": "boson_source_06532",
+      "query_coordinate_yx": [
+        2056,
+        7776
+      ],
+      "database_coordinate_yx": [
+        2056,
+        7776
+      ]
+    },
+    {
+      "selection_position": 429,
+      "source_index": 6548,
+      "sample_id": "boson_source_06548",
+      "query_coordinate_yx": [
+        2056,
+        8336
+      ],
+      "database_coordinate_yx": [
+        2056,
+        8336
+      ]
+    },
+    {
+      "selection_position": 430,
+      "source_index": 6563,
+      "sample_id": "boson_source_06563",
+      "query_coordinate_yx": [
+        2056,
+        8861
+      ],
+      "database_coordinate_yx": [
+        2056,
+        8861
+      ]
+    },
+    {
+      "selection_position": 431,
+      "source_index": 6578,
+      "sample_id": "boson_source_06578",
+      "query_coordinate_yx": [
+        2091,
+        1966
+      ],
+      "database_coordinate_yx": [
+        2091,
+        1966
+      ]
+    },
+    {
+      "selection_position": 432,
+      "source_index": 6594,
+      "sample_id": "boson_source_06594",
+      "query_coordinate_yx": [
+        2091,
+        2526
+      ],
+      "database_coordinate_yx": [
+        2091,
+        2526
+      ]
+    },
+    {
+      "selection_position": 433,
+      "source_index": 6609,
+      "sample_id": "boson_source_06609",
+      "query_coordinate_yx": [
+        2091,
+        3051
+      ],
+      "database_coordinate_yx": [
+        2091,
+        3051
+      ]
+    },
+    {
+      "selection_position": 434,
+      "source_index": 6624,
+      "sample_id": "boson_source_06624",
+      "query_coordinate_yx": [
+        2091,
+        3576
+      ],
+      "database_coordinate_yx": [
+        2091,
+        3576
+      ]
+    },
+    {
+      "selection_position": 435,
+      "source_index": 6639,
+      "sample_id": "boson_source_06639",
+      "query_coordinate_yx": [
+        2091,
+        4101
+      ],
+      "database_coordinate_yx": [
+        2091,
+        4101
+      ]
+    },
+    {
+      "selection_position": 436,
+      "source_index": 6655,
+      "sample_id": "boson_source_06655",
+      "query_coordinate_yx": [
+        2091,
+        4661
+      ],
+      "database_coordinate_yx": [
+        2091,
+        4661
+      ]
+    },
+    {
+      "selection_position": 437,
+      "source_index": 6670,
+      "sample_id": "boson_source_06670",
+      "query_coordinate_yx": [
+        2091,
+        5186
+      ],
+      "database_coordinate_yx": [
+        2091,
+        5186
+      ]
+    },
+    {
+      "selection_position": 438,
+      "source_index": 6685,
+      "sample_id": "boson_source_06685",
+      "query_coordinate_yx": [
+        2091,
+        5711
+      ],
+      "database_coordinate_yx": [
+        2091,
+        5711
+      ]
+    },
+    {
+      "selection_position": 439,
+      "source_index": 6700,
+      "sample_id": "boson_source_06700",
+      "query_coordinate_yx": [
+        2091,
+        6236
+      ],
+      "database_coordinate_yx": [
+        2091,
+        6236
+      ]
+    },
+    {
+      "selection_position": 440,
+      "source_index": 6716,
+      "sample_id": "boson_source_06716",
+      "query_coordinate_yx": [
+        2091,
+        6796
+      ],
+      "database_coordinate_yx": [
+        2091,
+        6796
+      ]
+    },
+    {
+      "selection_position": 441,
+      "source_index": 6731,
+      "sample_id": "boson_source_06731",
+      "query_coordinate_yx": [
+        2091,
+        7321
+      ],
+      "database_coordinate_yx": [
+        2091,
+        7321
+      ]
+    },
+    {
+      "selection_position": 442,
+      "source_index": 6746,
+      "sample_id": "boson_source_06746",
+      "query_coordinate_yx": [
+        2091,
+        7846
+      ],
+      "database_coordinate_yx": [
+        2091,
+        7846
+      ]
+    },
+    {
+      "selection_position": 443,
+      "source_index": 6761,
+      "sample_id": "boson_source_06761",
+      "query_coordinate_yx": [
+        2091,
+        8371
+      ],
+      "database_coordinate_yx": [
+        2091,
+        8371
+      ]
+    },
+    {
+      "selection_position": 444,
+      "source_index": 6777,
+      "sample_id": "boson_source_06777",
+      "query_coordinate_yx": [
+        2091,
+        8931
+      ],
+      "database_coordinate_yx": [
+        2091,
+        8931
+      ]
+    },
+    {
+      "selection_position": 445,
+      "source_index": 6792,
+      "sample_id": "boson_source_06792",
+      "query_coordinate_yx": [
+        2126,
+        2036
+      ],
+      "database_coordinate_yx": [
+        2126,
+        2036
+      ]
+    },
+    {
+      "selection_position": 446,
+      "source_index": 6807,
+      "sample_id": "boson_source_06807",
+      "query_coordinate_yx": [
+        2126,
+        2561
+      ],
+      "database_coordinate_yx": [
+        2126,
+        2561
+      ]
+    },
+    {
+      "selection_position": 447,
+      "source_index": 6823,
+      "sample_id": "boson_source_06823",
+      "query_coordinate_yx": [
+        2126,
+        3121
+      ],
+      "database_coordinate_yx": [
+        2126,
+        3121
+      ]
+    },
+    {
+      "selection_position": 448,
+      "source_index": 6838,
+      "sample_id": "boson_source_06838",
+      "query_coordinate_yx": [
+        2126,
+        3646
+      ],
+      "database_coordinate_yx": [
+        2126,
+        3646
+      ]
+    },
+    {
+      "selection_position": 449,
+      "source_index": 6853,
+      "sample_id": "boson_source_06853",
+      "query_coordinate_yx": [
+        2126,
+        4171
+      ],
+      "database_coordinate_yx": [
+        2126,
+        4171
+      ]
+    },
+    {
+      "selection_position": 450,
+      "source_index": 6868,
+      "sample_id": "boson_source_06868",
+      "query_coordinate_yx": [
+        2126,
+        4696
+      ],
+      "database_coordinate_yx": [
+        2126,
+        4696
+      ]
+    },
+    {
+      "selection_position": 451,
+      "source_index": 6884,
+      "sample_id": "boson_source_06884",
+      "query_coordinate_yx": [
+        2126,
+        5256
+      ],
+      "database_coordinate_yx": [
+        2126,
+        5256
+      ]
+    },
+    {
+      "selection_position": 452,
+      "source_index": 6899,
+      "sample_id": "boson_source_06899",
+      "query_coordinate_yx": [
+        2126,
+        5781
+      ],
+      "database_coordinate_yx": [
+        2126,
+        5781
+      ]
+    },
+    {
+      "selection_position": 453,
+      "source_index": 6914,
+      "sample_id": "boson_source_06914",
+      "query_coordinate_yx": [
+        2126,
+        6306
+      ],
+      "database_coordinate_yx": [
+        2126,
+        6306
+      ]
+    },
+    {
+      "selection_position": 454,
+      "source_index": 6929,
+      "sample_id": "boson_source_06929",
+      "query_coordinate_yx": [
+        2126,
+        6831
+      ],
+      "database_coordinate_yx": [
+        2126,
+        6831
+      ]
+    },
+    {
+      "selection_position": 455,
+      "source_index": 6945,
+      "sample_id": "boson_source_06945",
+      "query_coordinate_yx": [
+        2126,
+        7391
+      ],
+      "database_coordinate_yx": [
+        2126,
+        7391
+      ]
+    },
+    {
+      "selection_position": 456,
+      "source_index": 6960,
+      "sample_id": "boson_source_06960",
+      "query_coordinate_yx": [
+        2126,
+        7916
+      ],
+      "database_coordinate_yx": [
+        2126,
+        7916
+      ]
+    },
+    {
+      "selection_position": 457,
+      "source_index": 6975,
+      "sample_id": "boson_source_06975",
+      "query_coordinate_yx": [
+        2126,
+        8441
+      ],
+      "database_coordinate_yx": [
+        2126,
+        8441
+      ]
+    },
+    {
+      "selection_position": 458,
+      "source_index": 6990,
+      "sample_id": "boson_source_06990",
+      "query_coordinate_yx": [
+        2126,
+        8966
+      ],
+      "database_coordinate_yx": [
+        2126,
+        8966
+      ]
+    },
+    {
+      "selection_position": 459,
+      "source_index": 7006,
+      "sample_id": "boson_source_07006",
+      "query_coordinate_yx": [
+        2161,
+        2106
+      ],
+      "database_coordinate_yx": [
+        2161,
+        2106
+      ]
+    },
+    {
+      "selection_position": 460,
+      "source_index": 7021,
+      "sample_id": "boson_source_07021",
+      "query_coordinate_yx": [
+        2161,
+        2631
+      ],
+      "database_coordinate_yx": [
+        2161,
+        2631
+      ]
+    },
+    {
+      "selection_position": 461,
+      "source_index": 7036,
+      "sample_id": "boson_source_07036",
+      "query_coordinate_yx": [
+        2161,
+        3156
+      ],
+      "database_coordinate_yx": [
+        2161,
+        3156
+      ]
+    },
+    {
+      "selection_position": 462,
+      "source_index": 7051,
+      "sample_id": "boson_source_07051",
+      "query_coordinate_yx": [
+        2161,
+        3681
+      ],
+      "database_coordinate_yx": [
+        2161,
+        3681
+      ]
+    },
+    {
+      "selection_position": 463,
+      "source_index": 7067,
+      "sample_id": "boson_source_07067",
+      "query_coordinate_yx": [
+        2161,
+        4241
+      ],
+      "database_coordinate_yx": [
+        2161,
+        4241
+      ]
+    },
+    {
+      "selection_position": 464,
+      "source_index": 7082,
+      "sample_id": "boson_source_07082",
+      "query_coordinate_yx": [
+        2161,
+        4766
+      ],
+      "database_coordinate_yx": [
+        2161,
+        4766
+      ]
+    },
+    {
+      "selection_position": 465,
+      "source_index": 7097,
+      "sample_id": "boson_source_07097",
+      "query_coordinate_yx": [
+        2161,
+        5291
+      ],
+      "database_coordinate_yx": [
+        2161,
+        5291
+      ]
+    },
+    {
+      "selection_position": 466,
+      "source_index": 7113,
+      "sample_id": "boson_source_07113",
+      "query_coordinate_yx": [
+        2161,
+        5851
+      ],
+      "database_coordinate_yx": [
+        2161,
+        5851
+      ]
+    },
+    {
+      "selection_position": 467,
+      "source_index": 7128,
+      "sample_id": "boson_source_07128",
+      "query_coordinate_yx": [
+        2161,
+        6376
+      ],
+      "database_coordinate_yx": [
+        2161,
+        6376
+      ]
+    },
+    {
+      "selection_position": 468,
+      "source_index": 7143,
+      "sample_id": "boson_source_07143",
+      "query_coordinate_yx": [
+        2161,
+        6901
+      ],
+      "database_coordinate_yx": [
+        2161,
+        6901
+      ]
+    },
+    {
+      "selection_position": 469,
+      "source_index": 7158,
+      "sample_id": "boson_source_07158",
+      "query_coordinate_yx": [
+        2161,
+        7426
+      ],
+      "database_coordinate_yx": [
+        2161,
+        7426
+      ]
+    },
+    {
+      "selection_position": 470,
+      "source_index": 7174,
+      "sample_id": "boson_source_07174",
+      "query_coordinate_yx": [
+        2161,
+        7986
+      ],
+      "database_coordinate_yx": [
+        2161,
+        7986
+      ]
+    },
+    {
+      "selection_position": 471,
+      "source_index": 7189,
+      "sample_id": "boson_source_07189",
+      "query_coordinate_yx": [
+        2161,
+        8511
+      ],
+      "database_coordinate_yx": [
+        2161,
+        8511
+      ]
+    },
+    {
+      "selection_position": 472,
+      "source_index": 7204,
+      "sample_id": "boson_source_07204",
+      "query_coordinate_yx": [
+        2161,
+        9036
+      ],
+      "database_coordinate_yx": [
+        2161,
+        9036
+      ]
+    },
+    {
+      "selection_position": 473,
+      "source_index": 7219,
+      "sample_id": "boson_source_07219",
+      "query_coordinate_yx": [
+        2196,
+        2141
+      ],
+      "database_coordinate_yx": [
+        2196,
+        2141
+      ]
+    },
+    {
+      "selection_position": 474,
+      "source_index": 7235,
+      "sample_id": "boson_source_07235",
+      "query_coordinate_yx": [
+        2196,
+        2701
+      ],
+      "database_coordinate_yx": [
+        2196,
+        2701
+      ]
+    },
+    {
+      "selection_position": 475,
+      "source_index": 7250,
+      "sample_id": "boson_source_07250",
+      "query_coordinate_yx": [
+        2196,
+        3226
+      ],
+      "database_coordinate_yx": [
+        2196,
+        3226
+      ]
+    },
+    {
+      "selection_position": 476,
+      "source_index": 7265,
+      "sample_id": "boson_source_07265",
+      "query_coordinate_yx": [
+        2196,
+        3751
+      ],
+      "database_coordinate_yx": [
+        2196,
+        3751
+      ]
+    },
+    {
+      "selection_position": 477,
+      "source_index": 7280,
+      "sample_id": "boson_source_07280",
+      "query_coordinate_yx": [
+        2196,
+        4276
+      ],
+      "database_coordinate_yx": [
+        2196,
+        4276
+      ]
+    },
+    {
+      "selection_position": 478,
+      "source_index": 7296,
+      "sample_id": "boson_source_07296",
+      "query_coordinate_yx": [
+        2196,
+        4836
+      ],
+      "database_coordinate_yx": [
+        2196,
+        4836
+      ]
+    },
+    {
+      "selection_position": 479,
+      "source_index": 7311,
+      "sample_id": "boson_source_07311",
+      "query_coordinate_yx": [
+        2196,
+        5361
+      ],
+      "database_coordinate_yx": [
+        2196,
+        5361
+      ]
+    },
+    {
+      "selection_position": 480,
+      "source_index": 7326,
+      "sample_id": "boson_source_07326",
+      "query_coordinate_yx": [
+        2196,
+        5886
+      ],
+      "database_coordinate_yx": [
+        2196,
+        5886
+      ]
+    },
+    {
+      "selection_position": 481,
+      "source_index": 7341,
+      "sample_id": "boson_source_07341",
+      "query_coordinate_yx": [
+        2196,
+        6411
+      ],
+      "database_coordinate_yx": [
+        2196,
+        6411
+      ]
+    },
+    {
+      "selection_position": 482,
+      "source_index": 7357,
+      "sample_id": "boson_source_07357",
+      "query_coordinate_yx": [
+        2196,
+        6971
+      ],
+      "database_coordinate_yx": [
+        2196,
+        6971
+      ]
+    },
+    {
+      "selection_position": 483,
+      "source_index": 7372,
+      "sample_id": "boson_source_07372",
+      "query_coordinate_yx": [
+        2196,
+        7496
+      ],
+      "database_coordinate_yx": [
+        2196,
+        7496
+      ]
+    },
+    {
+      "selection_position": 484,
+      "source_index": 7387,
+      "sample_id": "boson_source_07387",
+      "query_coordinate_yx": [
+        2196,
+        8021
+      ],
+      "database_coordinate_yx": [
+        2196,
+        8021
+      ]
+    },
+    {
+      "selection_position": 485,
+      "source_index": 7403,
+      "sample_id": "boson_source_07403",
+      "query_coordinate_yx": [
+        2196,
+        8581
+      ],
+      "database_coordinate_yx": [
+        2196,
+        8581
+      ]
+    },
+    {
+      "selection_position": 486,
+      "source_index": 7418,
+      "sample_id": "boson_source_07418",
+      "query_coordinate_yx": [
+        2196,
+        9106
+      ],
+      "database_coordinate_yx": [
+        2196,
+        9106
+      ]
+    },
+    {
+      "selection_position": 487,
+      "source_index": 7433,
+      "sample_id": "boson_source_07433",
+      "query_coordinate_yx": [
+        2231,
+        2211
+      ],
+      "database_coordinate_yx": [
+        2231,
+        2211
+      ]
+    },
+    {
+      "selection_position": 488,
+      "source_index": 7448,
+      "sample_id": "boson_source_07448",
+      "query_coordinate_yx": [
+        2231,
+        2736
+      ],
+      "database_coordinate_yx": [
+        2231,
+        2736
+      ]
+    },
+    {
+      "selection_position": 489,
+      "source_index": 7464,
+      "sample_id": "boson_source_07464",
+      "query_coordinate_yx": [
+        2231,
+        3296
+      ],
+      "database_coordinate_yx": [
+        2231,
+        3296
+      ]
+    },
+    {
+      "selection_position": 490,
+      "source_index": 7479,
+      "sample_id": "boson_source_07479",
+      "query_coordinate_yx": [
+        2231,
+        3821
+      ],
+      "database_coordinate_yx": [
+        2231,
+        3821
+      ]
+    },
+    {
+      "selection_position": 491,
+      "source_index": 7494,
+      "sample_id": "boson_source_07494",
+      "query_coordinate_yx": [
+        2231,
+        4346
+      ],
+      "database_coordinate_yx": [
+        2231,
+        4346
+      ]
+    },
+    {
+      "selection_position": 492,
+      "source_index": 7509,
+      "sample_id": "boson_source_07509",
+      "query_coordinate_yx": [
+        2231,
+        4871
+      ],
+      "database_coordinate_yx": [
+        2231,
+        4871
+      ]
+    },
+    {
+      "selection_position": 493,
+      "source_index": 7525,
+      "sample_id": "boson_source_07525",
+      "query_coordinate_yx": [
+        2231,
+        5431
+      ],
+      "database_coordinate_yx": [
+        2231,
+        5431
+      ]
+    },
+    {
+      "selection_position": 494,
+      "source_index": 7540,
+      "sample_id": "boson_source_07540",
+      "query_coordinate_yx": [
+        2231,
+        5956
+      ],
+      "database_coordinate_yx": [
+        2231,
+        5956
+      ]
+    },
+    {
+      "selection_position": 495,
+      "source_index": 7555,
+      "sample_id": "boson_source_07555",
+      "query_coordinate_yx": [
+        2231,
+        6481
+      ],
+      "database_coordinate_yx": [
+        2231,
+        6481
+      ]
+    },
+    {
+      "selection_position": 496,
+      "source_index": 7570,
+      "sample_id": "boson_source_07570",
+      "query_coordinate_yx": [
+        2231,
+        7006
+      ],
+      "database_coordinate_yx": [
+        2231,
+        7006
+      ]
+    },
+    {
+      "selection_position": 497,
+      "source_index": 7586,
+      "sample_id": "boson_source_07586",
+      "query_coordinate_yx": [
+        2231,
+        7566
+      ],
+      "database_coordinate_yx": [
+        2231,
+        7566
+      ]
+    },
+    {
+      "selection_position": 498,
+      "source_index": 7601,
+      "sample_id": "boson_source_07601",
+      "query_coordinate_yx": [
+        2231,
+        8091
+      ],
+      "database_coordinate_yx": [
+        2231,
+        8091
+      ]
+    },
+    {
+      "selection_position": 499,
+      "source_index": 7616,
+      "sample_id": "boson_source_07616",
+      "query_coordinate_yx": [
+        2231,
+        8616
+      ],
+      "database_coordinate_yx": [
+        2231,
+        8616
+      ]
+    }
+  ]
+}

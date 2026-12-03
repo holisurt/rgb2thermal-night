@@ -1,0 +1,97 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20260919142153
+Username: DESKTOP-SHH2DHF\DuyenHung
+RunAs User: DESKTOP-SHH2DHF\DuyenHung
+Configuration Name: 
+Machine: DESKTOP-SHH2DHF (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\hhadu\AppData\Local\Programs\Antigravity IDE\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Process ID: 1568
+PSVersion: 5.1.26100.9444
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9444
+BuildVersion: 10.0.26100.9444
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Phase 1.3 Stage B
+Existing seed: 42 (reused from Stage A)
+New seeds: 123, 456
+MSRS shortlist: 20, 30, 50
+FLIR shortlist: 20, 30, 50
+Boson mixed shortlist: 20, 30
+Virtual environment: W:\RGB2Thermal\ThermalGen\.venv
+
+
+============================================================
+MSRS - Euler 20/30/50 - seed 123
+Started: 2026-09-19 14:21:54
+============================================================
+
+Completed: MSRS - Euler 20/30/50 - seed 123
+Time: 2026-09-19 14:58:00
+
+============================================================
+FLIR - Euler 20/30/50 - seed 123
+Started: 2026-09-19 14:58:00
+============================================================
+
+Completed: FLIR - Euler 20/30/50 - seed 123
+Time: 2026-09-19 15:33:57
+
+============================================================
+Boson mixed Flights 1/3/5 - Euler 20/30 - seed 123
+Started: 2026-09-19 15:33:57
+============================================================
+
+Completed: Boson mixed Flights 1/3/5 - Euler 20/30 - seed 123
+Time: 2026-09-19 16:34:40
+
+============================================================
+MSRS - Euler 20/30/50 - seed 456
+Started: 2026-09-19 16:34:40
+============================================================
+
+Completed: MSRS - Euler 20/30/50 - seed 456
+Time: 2026-09-19 17:10:48
+
+============================================================
+FLIR - Euler 20/30/50 - seed 456
+Started: 2026-09-19 17:10:48
+============================================================
+
+Completed: FLIR - Euler 20/30/50 - seed 456
+Time: 2026-09-19 17:46:47
+
+============================================================
+Boson mixed Flights 1/3/5 - Euler 20/30 - seed 456
+Started: 2026-09-19 17:46:47
+============================================================
+
+Completed: Boson mixed Flights 1/3/5 - Euler 20/30 - seed 456
+Time: 2026-09-19 18:47:07
+
+============================================================
+PHASE 1.3 STAGE B RUNS FINISHED
+============================================================
+
+LastWriteTime        FullName
+-------------        --------
+9/19/2026 2:57:59 PM W:\RGB2Thermal\ThermalGen\results_sampling_steps\sweep_msrs_ThermalGen-L-2_euler_cfg2_seed123_20260919_142208\results_summary.csv
+9/19/2026 3:33:56 PM W:\RGB2Thermal\ThermalGen\results_sampling_steps\sweep_flir_ThermalGen-L-2_euler_cfg4_seed123_20260919_145813\results_summary.csv
+9/19/2026 4:34:39 PM W:\RGB2Thermal\ThermalGen\results_sampling_steps\sweep_boson_mixed_flights_ThermalGen-L-2_euler_cfg2_seed123_20260919_153428\results_summary.csv
+9/19/2026 5:10:47 PM W:\RGB2Thermal\ThermalGen\results_sampling_steps\sweep_msrs_ThermalGen-L-2_euler_cfg2_seed456_20260919_163455\results_summary.csv
+9/19/2026 5:46:46 PM W:\RGB2Thermal\ThermalGen\results_sampling_steps\sweep_flir_ThermalGen-L-2_euler_cfg4_seed456_20260919_171101\results_summary.csv
+9/19/2026 6:47:06 PM W:\RGB2Thermal\ThermalGen\results_sampling_steps\sweep_boson_mixed_flights_ThermalGen-L-2_euler_cfg2_seed456_20260919_174718\results_summary.csv
+
+
+
+Six Stage-B result tables were created.
+Transcript: .\results_sampling_steps\phase_1_3_stage_b_20260919_142153.log
+Return to Codex and say: Stage B finished
+**********************
+Windows PowerShell transcript end
+End time: 20260919184707
+**********************

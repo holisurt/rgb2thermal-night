@@ -1,0 +1,292 @@
+{
+  "protocol": {
+    "experiment_mode": "audit",
+    "protocol_label": "fixed-compute-budget",
+    "author_reference_protocol": {
+      "solver": "dopri5",
+      "output_points": 50,
+      "atol": 1e-06,
+      "rtol": 0.001,
+      "note": "Released ThermalGen behavior; output_points are not actual integration steps."
+    },
+    "dataset": "msrs",
+    "model_id": "xjh19972/ThermalGen-L-2",
+    "cfg": 2.0,
+    "resolution": [
+      256,
+      256
+    ],
+    "seed": 42,
+    "paired_sample_seed_rule": "seed + sample_index",
+    "solver": "euler",
+    "requested_counts": [
+      20,
+      50
+    ],
+    "atol": 1e-06,
+    "rtol": 0.001,
+    "manifest": {
+      "path": "results_sampling_steps/sample_manifests/msrs_2.txt",
+      "sha256": "29c5508727845c4b618a165582a5f6f645153c981d1ab5fce93136712f87ea74",
+      "status": "reused",
+      "selection_method": "deterministic_uniform_index_subsampling",
+      "source_count": 361,
+      "selected_count": 2
+    },
+    "timestamp": "20260917_225249"
+  },
+  "runtime": {
+    "git_commit": null,
+    "python": "3.10.21",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "torchmetrics": "1.9.0",
+    "torchdiffeq": "0.2.5",
+    "diffusers": "0.40.0",
+    "cuda_runtime": "12.8",
+    "cudnn": 91900,
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "gpu_total_mib": 8150.5625
+  },
+  "results": [
+    {
+      "count_semantics": "fixed_integration_intervals",
+      "requested_count": 20,
+      "num_steps_passed_to_sampler": 21,
+      "nominal_integration_intervals": 20,
+      "solver": "euler",
+      "adaptive_solver": false,
+      "atol": 1e-06,
+      "rtol": 0.001,
+      "cfg": 2.0,
+      "cfg_enabled": true,
+      "cfg_batch_multiplier": 2,
+      "samples": 2,
+      "seed": 42,
+      "actual_nfe_model_calls_mean": 20.0,
+      "actual_nfe_model_calls_min": 20,
+      "actual_nfe_model_calls_max": 20,
+      "effective_condition_paths_mean": 40.0,
+      "latency": {
+        "count": 2,
+        "mean_seconds": 1.3650763500008907,
+        "std_seconds": 0.006037489832737795,
+        "median_seconds": 1.3650763500008907,
+        "min_seconds": 1.360807199998817,
+        "max_seconds": 1.3693455000029644
+      },
+      "model_memory_before": {
+        "allocated_mib": 3069.115234375,
+        "reserved_mib": 3158.0,
+        "peak_allocated_mib": 3069.115234375,
+        "peak_reserved_mib": 3158.0
+      },
+      "model_memory_profile": {
+        "allocated_mib": 3069.115234375,
+        "reserved_mib": 3630.0,
+        "peak_allocated_mib": 3312.86669921875,
+        "peak_reserved_mib": 3630.0
+      },
+      "metrics": {
+        "aggregate_psnr": 23.48681640625,
+        "per_image_psnr_mean": 24.470420837402344,
+        "per_image_psnr_std": 4.291296357739413,
+        "aggregate_ssim": 0.7294790744781494,
+        "per_image_ssim_mean": 0.729479044675827,
+        "per_image_ssim_std": 0.16783503065080815,
+        "fid": 262.7658386230469,
+        "aggregate_lpips": 0.23245364427566528,
+        "per_image_lpips_mean": 0.23245365172624588,
+        "per_image_lpips_std": 0.1235711354024998
+      },
+      "per_image": [
+        {
+          "sampling_method": "euler",
+          "num_steps": 21,
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "nfe_model_calls": 20,
+          "input_batch_size": 1,
+          "ode_batch_size": 2,
+          "cfg_enabled": true,
+          "cfg_batch_multiplier": 2,
+          "effective_condition_paths": 40,
+          "sample_id": "00004N.png",
+          "sample_seed": 42,
+          "model_only_seconds": 1.3693455000029644,
+          "prediction_sha256": "1bc237ce44666774b3084d92e8968a3afa67d145eff22614501ec8b85b50065f",
+          "provenance": {
+            "selection_position": 0,
+            "source_index": 0,
+            "sample_id": "00004N.png",
+            "rgb_path": "datasets_raw/MSRS/test/vi/00004N.png",
+            "thermal_path": "datasets_raw/MSRS/test/ir/00004N.png"
+          },
+          "psnr": 27.504825592041016,
+          "ssim": 0.8481563329696655,
+          "lpips": 0.14507566392421722
+        },
+        {
+          "sampling_method": "euler",
+          "num_steps": 21,
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "nfe_model_calls": 20,
+          "input_batch_size": 1,
+          "ode_batch_size": 2,
+          "cfg_enabled": true,
+          "cfg_batch_multiplier": 2,
+          "effective_condition_paths": 40,
+          "sample_id": "00854N.png",
+          "sample_seed": 43,
+          "model_only_seconds": 1.360807199998817,
+          "prediction_sha256": "2e7e23c805120c0056b79815bd71841ea6130330472088bbcff3d8d79a45d184",
+          "provenance": {
+            "selection_position": 1,
+            "source_index": 180,
+            "sample_id": "00854N.png",
+            "rgb_path": "datasets_raw/MSRS/test/vi/00854N.png",
+            "thermal_path": "datasets_raw/MSRS/test/ir/00854N.png"
+          },
+          "psnr": 21.436016082763672,
+          "ssim": 0.6108017563819885,
+          "lpips": 0.31983163952827454
+        }
+      ]
+    },
+    {
+      "count_semantics": "fixed_integration_intervals",
+      "requested_count": 50,
+      "num_steps_passed_to_sampler": 51,
+      "nominal_integration_intervals": 50,
+      "solver": "euler",
+      "adaptive_solver": false,
+      "atol": 1e-06,
+      "rtol": 0.001,
+      "cfg": 2.0,
+      "cfg_enabled": true,
+      "cfg_batch_multiplier": 2,
+      "samples": 2,
+      "seed": 42,
+      "actual_nfe_model_calls_mean": 50.0,
+      "actual_nfe_model_calls_min": 50,
+      "actual_nfe_model_calls_max": 50,
+      "effective_condition_paths_mean": 100.0,
+      "latency": {
+        "count": 2,
+        "mean_seconds": 3.312447100001009,
+        "std_seconds": 0.04904690623751945,
+        "median_seconds": 3.312447100001009,
+        "min_seconds": 3.277765700004238,
+        "max_seconds": 3.3471284999977797
+      },
+      "model_memory_before": {
+        "allocated_mib": 3069.115234375,
+        "reserved_mib": 3158.0,
+        "peak_allocated_mib": 3069.115234375,
+        "peak_reserved_mib": 3158.0
+      },
+      "model_memory_profile": {
+        "allocated_mib": 3069.115234375,
+        "reserved_mib": 3628.0,
+        "peak_allocated_mib": 3314.21044921875,
+        "peak_reserved_mib": 3628.0
+      },
+      "metrics": {
+        "aggregate_psnr": 23.307018280029297,
+        "per_image_psnr_mean": 24.33399486541748,
+        "per_image_psnr_std": 4.392053625313921,
+        "aggregate_ssim": 0.7253659963607788,
+        "per_image_ssim_mean": 0.7253660261631012,
+        "per_image_ssim_std": 0.17079542529021335,
+        "fid": 274.3360595703125,
+        "aggregate_lpips": 0.23371830582618713,
+        "per_image_lpips_mean": 0.23371831327676773,
+        "per_image_lpips_std": 0.12200807737862478
+      },
+      "per_image": [
+        {
+          "sampling_method": "euler",
+          "num_steps": 51,
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "nfe_model_calls": 50,
+          "input_batch_size": 1,
+          "ode_batch_size": 2,
+          "cfg_enabled": true,
+          "cfg_batch_multiplier": 2,
+          "effective_condition_paths": 100,
+          "sample_id": "00004N.png",
+          "sample_seed": 42,
+          "model_only_seconds": 3.277765700004238,
+          "prediction_sha256": "572e6f564828eee1fe978364fed8c0006cd9ccf78b0c6c0261f0f7c4687ddb3f",
+          "provenance": {
+            "selection_position": 0,
+            "source_index": 0,
+            "sample_id": "00004N.png",
+            "rgb_path": "datasets_raw/MSRS/test/vi/00004N.png",
+            "thermal_path": "datasets_raw/MSRS/test/ir/00004N.png"
+          },
+          "psnr": 27.439645767211914,
+          "ssim": 0.8461366295814514,
+          "lpips": 0.14744557440280914
+        },
+        {
+          "sampling_method": "euler",
+          "num_steps": 51,
+          "atol": 1e-06,
+          "rtol": 0.001,
+          "nfe_model_calls": 50,
+          "input_batch_size": 1,
+          "ode_batch_size": 2,
+          "cfg_enabled": true,
+          "cfg_batch_multiplier": 2,
+          "effective_condition_paths": 100,
+          "sample_id": "00854N.png",
+          "sample_seed": 43,
+          "model_only_seconds": 3.3471284999977797,
+          "prediction_sha256": "13d018d37728e1b44470a43bef23d2c7920f7488401c72945e8570213b31d9ae",
+          "provenance": {
+            "selection_position": 1,
+            "source_index": 180,
+            "sample_id": "00854N.png",
+            "rgb_path": "datasets_raw/MSRS/test/vi/00854N.png",
+            "thermal_path": "datasets_raw/MSRS/test/ir/00854N.png"
+          },
+          "psnr": 21.228343963623047,
+          "ssim": 0.604595422744751,
+          "lpips": 0.3199910521507263
+        }
+      ]
+    }
+  ],
+  "audit_comparisons": [
+    {
+      "reference_count": 20,
+      "candidate_count": 50,
+      "all_predictions_bitwise_identical": false,
+      "mean_absolute_delta": 0.001687021169345826,
+      "max_absolute_delta": 0.04379868507385254,
+      "per_image": [
+        {
+          "sample_id": "00004N.png",
+          "identical": false,
+          "mean_absolute_delta": 0.0009822518331930041,
+          "max_absolute_delta": 0.028817474842071533,
+          "rmse": 0.0014877369006391897,
+          "prediction_psnr_db": 56.549477299235626
+        },
+        {
+          "sample_id": "00854N.png",
+          "identical": false,
+          "mean_absolute_delta": 0.0023917905054986477,
+          "max_absolute_delta": 0.04379868507385254,
+          "rmse": 0.004021408597893758,
+          "prediction_psnr_db": 47.912435957512955
+        }
+      ]
+    }
+  ]
+}

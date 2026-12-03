@@ -1,0 +1,2 @@
+dataset,cfg_label,cfg_scale,samples,seed,mean_fid,paper_fid,diff_fid,rel_diff_fid_pct,mean_psnr,std_psnr,median_psnr,mean_ssim,std_ssim,median_ssim,mean_lpips,std_lpips,median_lpips,time_per_img
+msrs,2.0,2.0,361,123,49.995025634765625,,,,24.19579315185547,3.335632084443237,25.798309326171875,0.7598336935043335,0.08397649391932835,0.7636175155639648,0.2074648141860962,0.06648700334567881,0.19978216290473938,3.686675961328015

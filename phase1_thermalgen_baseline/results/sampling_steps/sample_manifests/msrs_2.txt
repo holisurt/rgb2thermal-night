@@ -1,0 +1,7 @@
+# dataset=msrs
+# selection_method=deterministic_uniform_index_subsampling
+# source_count=361
+# selected_count=2
+selection_position	source_index	sample_id	rgb_path	thermal_path
+0	0	00004N.png	datasets_raw/MSRS/test/vi/00004N.png	datasets_raw/MSRS/test/ir/00004N.png
+1	180	00854N.png	datasets_raw/MSRS/test/vi/00854N.png	datasets_raw/MSRS/test/ir/00854N.png

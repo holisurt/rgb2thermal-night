@@ -1,0 +1,99 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20260919023755
+Username: DESKTOP-SHH2DHF\DuyenHung
+RunAs User: DESKTOP-SHH2DHF\DuyenHung
+Configuration Name: 
+Machine: DESKTOP-SHH2DHF (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\hhadu\AppData\Local\Programs\Antigravity IDE\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Process ID: 1568
+PSVersion: 5.1.26100.9444
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9444
+BuildVersion: 10.0.26100.9444
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Virtual environment: W:\RGB2Thermal\ThermalGen\.venv
+
+
+
+
+
+============================================================
+MSRS — Dopri5-50 author anchor
+Started: 2026-09-19 02:37:58
+============================================================
+
+Completed: MSRS — Dopri5-50 author anchor
+Time: 2026-09-19 02:53:59
+
+============================================================
+MSRS — Euler 20/30/50/75/100
+Started: 2026-09-19 02:53:59
+============================================================
+
+Completed: MSRS — Euler 20/30/50/75/100
+Time: 2026-09-19 04:29:28
+
+============================================================
+FLIR — Dopri5-50 author anchor
+Started: 2026-09-19 04:29:28
+============================================================
+
+Completed: FLIR — Dopri5-50 author anchor
+Time: 2026-09-19 04:47:50
+
+============================================================
+FLIR — Euler 20/30/50/75/100
+Started: 2026-09-19 04:47:50
+============================================================
+
+Completed: FLIR — Euler 20/30/50/75/100
+Time: 2026-09-19 06:23:21
+
+============================================================
+Boson mixed Flights 1/3/5 — Dopri5-50 author anchor
+Started: 2026-09-19 06:23:21
+============================================================
+
+Completed: Boson mixed Flights 1/3/5 — Dopri5-50 author anchor
+Time: 2026-09-19 07:24:18
+
+============================================================
+Boson mixed Flights 1/3/5 — Euler 20/30/50/75/100
+Started: 2026-09-19 07:24:18
+============================================================
+
+Completed: Boson mixed Flights 1/3/5 — Euler 20/30/50/75/100
+Time: 2026-09-19 12:40:44
+
+============================================================
+PHASE 1.3 STAGE A FINISHED
+============================================================
+Source
+------
+W:\RGB2Thermal\ThermalGen\.venv/Scripts\python.exe
+
+
+
+LastWriteTime         FullName
+-------------         --------
+9/19/2026 2:53:58 AM  W:\RGB2Thermal\ThermalGen\results_sampling_steps\sweep_msrs_ThermalGen-L-2_dopri5_cfg2_seed42_20260919_023816\results_summary.csv
+9/19/2026 4:29:27 AM  W:\RGB2Thermal\ThermalGen\results_sampling_steps\sweep_msrs_ThermalGen-L-2_euler_cfg2_seed42_20260919_025414\results_summary.csv
+9/19/2026 4:47:49 AM  W:\RGB2Thermal\ThermalGen\results_sampling_steps\sweep_flir_ThermalGen-L-2_dopri5_cfg4_seed42_20260919_042941\results_summary.csv
+9/19/2026 6:23:20 AM  W:\RGB2Thermal\ThermalGen\results_sampling_steps\sweep_flir_ThermalGen-L-2_euler_cfg4_seed42_20260919_044803\results_summary.csv
+9/19/2026 7:24:17 AM  W:\RGB2Thermal\ThermalGen\results_sampling_steps\sweep_boson_mixed_flights_ThermalGen-L-2_dopri5_cfg2_seed42_20260919_062352\results_summary.csv
+9/19/2026 12:40:43 PM W:\RGB2Thermal\ThermalGen\results_sampling_steps\sweep_boson_mixed_flights_ThermalGen-L-2_euler_cfg2_seed42_20260919_072448\results_summary.csv
+
+
+
+Six Stage-A result tables were created.
+Transcript: .\results_sampling_steps\phase_1_3_stage_a_20260919_023755.log
+Return to Codex and say: Stage A finished
+**********************
+Windows PowerShell transcript end
+End time: 20260919124044
+**********************

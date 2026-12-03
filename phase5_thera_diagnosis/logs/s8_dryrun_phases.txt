@@ -1,0 +1,26 @@
+﻿2026-10-29 09:28:33 S8 begin dry=True | waiting for 'W:\RGB2Thermal\P4\P5\_dryrun_s8\logs\weekend_phases.txt' to contain 'end   S7 package' (poll 10 min) | browsers: msedgex7
+2026-10-29 09:28:33 weekend S7 marker found
+2026-10-29 09:28:33 best LoRA = S1_night_r16_o0 step_0050 (W:\RGB2Thermal\P4\P5\_dryrun_s8\lora\lora_S1_night_r16_o0\step_0050.pt) from weekend_status.overall_best (S1)
+2026-10-29 09:28:33 WARN browser running before LoRA S1_night_r16_o0 step_0050 palette NIGHT darkinit val30 (msedgex7) - continuing (warn-only rule)
+2026-10-29 09:28:33 start infer LoRA S1_night_r16_o0 step_0050 palette NIGHT darkinit val30 (val30, 3 img)
+2026-10-29 09:30:41 end   infer LoRA S1_night_r16_o0 step_0050 palette NIGHT darkinit val30: 3/3, 34.3 s/img, torch peak 5378 MiB
+2026-10-29 09:30:41 WARN browser running before LoRA S1_night_r16_o0 step_0050 VLM4b night darkinit val30 (msedgex7) - continuing (warn-only rule)
+2026-10-29 09:30:41 start infer LoRA S1_night_r16_o0 step_0050 VLM4b night darkinit val30 (val30, 3 img)
+2026-10-29 09:32:42 end   infer LoRA S1_night_r16_o0 step_0050 VLM4b night darkinit val30: 3/3, 34.0 s/img, torch peak 5380 MiB
+2026-10-29 09:32:42 WARN browser running before eval W:\RGB2Thermal\P4\P5\_dryrun_s8\results\val30_s8 (msedgex7) - continuing (warn-only rule)
+2026-10-29 09:32:42 start eval -> W:\RGB2Thermal\P4\P5\_dryrun_s8\results\val30_s8
+2026-10-29 09:33:04 end   eval -> W:\RGB2Thermal\P4\P5\_dryrun_s8\results\val30_s8
+2026-10-29 09:33:04 decision: pearson +0.145 [+0.071,+0.294], hot_frac +0.071 [+0.000,+0.214] -> go=True
+2026-10-29 09:33:04 WARN browser running before LoRA S1_night_r16_o0 step_0050 palette NIGHT darkinit night152 (msedgex7) - continuing (warn-only rule)
+2026-10-29 09:33:04 start infer LoRA S1_night_r16_o0 step_0050 palette NIGHT darkinit night152 (night152, 3 img)
+2026-10-29 09:35:05 end   infer LoRA S1_night_r16_o0 step_0050 palette NIGHT darkinit night152: 3/3, 33.8 s/img, torch peak 5378 MiB
+2026-10-29 09:35:05 WARN browser running before LoRA S1_night_r16_o0 step_0050 VLM4b night darkinit night152 (msedgex7) - continuing (warn-only rule)
+2026-10-29 09:35:05 start infer LoRA S1_night_r16_o0 step_0050 VLM4b night darkinit night152 (night152, 3 img)
+2026-10-29 09:37:07 end   infer LoRA S1_night_r16_o0 step_0050 VLM4b night darkinit night152: 3/3, 34.4 s/img, torch peak 5380 MiB
+2026-10-29 09:37:07 WARN browser running before eval W:\RGB2Thermal\P4\P5\_dryrun_s8\results\night152_s8 (msedgex7) - continuing (warn-only rule)
+2026-10-29 09:37:07 start eval -> W:\RGB2Thermal\P4\P5\_dryrun_s8\results\night152_s8
+2026-10-29 09:37:29 end   eval -> W:\RGB2Thermal\P4\P5\_dryrun_s8\results\night152_s8
+2026-10-29 09:37:29 (dry-run) test touch not logged: night152 = report - S8: best LoRA S1_night_r16_o0 step_0050 + VLM4b night cache + dark init (val30 rule passed, decision_s8.json); eval vs ThermalGen, NIGHT dk, VLM4b night dk (1c), LoRA dk (S4)
+2026-10-29 09:37:29 start package
+2026-10-29 09:37:30 end   package -> W:\RGB2Thermal\P4\P5\_dryrun_s8\handoff_P5_S8_dry.zip
+2026-10-29 09:37:30 S8 DONE

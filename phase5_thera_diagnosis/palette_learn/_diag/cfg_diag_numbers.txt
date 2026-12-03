@@ -1,0 +1,7 @@
+﻿GT mean_int 15.4
+NIGHT 3.5/1.5  mean_int   78.8  pearson +0.021
+NIGHT 0/0      mean_int   79.6  pearson +0.057
+NIGHT 1/0      mean_int   85.3  pearson -0.002
+s2000 3.5/1.5  mean_int  205.4  pearson -0.017
+s2000 0/0      mean_int  109.1  pearson +0.015
+s2000 1/0      mean_int  148.7  pearson -0.054

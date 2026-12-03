@@ -1,0 +1,24 @@
+{
+ "out": "W:\\RGB2Thermal\\P4\\P5\\darkinit\\zbar_train_night_n10.pt",
+ "channel_mean": [
+  -0.7489376664161682,
+  -1.7318397760391235,
+  0.6680693030357361,
+  0.8203330039978027
+ ],
+ "n": 10,
+ "n_pool": 517,
+ "source": "W:\\RGB2Thermal\\P4\\P5\\C1\\train_night\\ir_all",
+ "names": [
+  "00005N.png",
+  "00715N.png",
+  "00796N.png",
+  "00880N.png",
+  "00962N.png",
+  "01046N.png",
+  "01127N.png",
+  "01211N.png",
+  "01292N.png",
+  "01374N.png"
+ ]
+}

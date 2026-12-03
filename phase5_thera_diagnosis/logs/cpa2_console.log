@@ -1,0 +1,43 @@
+2026-10-29 00:09:28 cpa2 begin stage=all | gpu log W:\RGB2Thermal\P4\P5\logs\gpu_cpa2_20261029_000928.csv | browsers: msedgex7
+2026-10-29 00:09:28 start zbar n10
+2026-10-29 00:09:44 end   zbar n10: -0.7489376664161682, -1.7318397760391235, 0.6680693030357361, 0.8203330039978027
+2026-10-29 00:09:44 start zbar all (recheck)
+2026-10-29 00:10:17 end   zbar all: -0.7266435027122498, -1.6502012014389038, 0.6329659223556519, 0.7675891518592834
+2026-10-29 00:10:17 WARN browser running before 1a TherA NIGHT darkinit night152 (msedgex7) - continuing (warn-only rule)
+2026-10-29 00:10:17 start 1a TherA NIGHT darkinit night152
+2026-10-29 01:24:33 end   1a TherA NIGHT darkinit night152: 152/152, 29.26 s/img, torch peak 5367 MiB
+2026-10-29 01:24:33 WARN browser running before eval 1a (msedgex7) - continuing (warn-only rule)
+2026-10-29 01:24:33 start eval 1a night152
+2026-10-29 01:26:21 end   eval 1a
+2026-10-29 01:26:21 start 1d fusion F0/F2/F4 (CPU, background process)
+2026-10-29 01:26:21 WARN browser running before 1b TherA_VLM4b_night_darkinit val30 (msedgex7) - continuing (warn-only rule)
+2026-10-29 01:26:21 start 1b TherA_VLM4b_night_darkinit val30
+2026-10-29 01:41:23 end   1b TherA_VLM4b_night_darkinit val30: 30/30, 29.71 s/img, torch peak 5369 MiB
+2026-10-29 01:41:23 WARN browser running before 1b TherA_VLM4b_orig_darkinit val30 (msedgex7) - continuing (warn-only rule)
+2026-10-29 01:41:23 start 1b TherA_VLM4b_orig_darkinit val30
+2026-10-29 01:56:26 end   1b TherA_VLM4b_orig_darkinit val30: 30/30, 29.62 s/img, torch peak 5368 MiB
+2026-10-29 01:56:26 WARN browser running before 1b TherA_RAINY_darkinit val30 (msedgex7) - continuing (warn-only rule)
+2026-10-29 01:56:26 start 1b TherA_RAINY_darkinit val30
+2026-10-29 02:11:13 end   1b TherA_RAINY_darkinit val30: 30/30, 29.25 s/img, torch peak 5367 MiB
+2026-10-29 02:11:13 WARN browser running before 1b TherA_NIGHT_darkinit_n10 val30 (msedgex7) - continuing (warn-only rule)
+2026-10-29 02:11:13 start 1b TherA_NIGHT_darkinit_n10 val30
+2026-10-29 02:25:59 end   1b TherA_NIGHT_darkinit_n10 val30: 30/30, 29.24 s/img, torch peak 5367 MiB
+2026-10-29 02:25:59 WARN browser running before eval 1b (msedgex7) - continuing (warn-only rule)
+2026-10-29 02:25:59 start eval 1b val30
+2026-10-29 02:26:43 end   eval 1b
+2026-10-29 02:26:43 1c decision: pearson +0.096 [+0.058,+0.143] hot_frac +0.062 [+0.002,+0.121] -> run_night152=True
+2026-10-29 02:26:43 WARN browser running before 1c extract (msedgex7) - continuing (warn-only rule)
+2026-10-29 02:26:43 start 1c extract night-prompt caches night152
+2026-10-29 02:28:28 end   1c extract: 152 caches
+2026-10-29 02:28:28 WARN browser running before 1c TherA VLM4b night darkinit night152 (msedgex7) - continuing (warn-only rule)
+2026-10-29 02:28:28 start 1c TherA VLM4b night darkinit night152
+2026-10-29 03:43:23 end   1c TherA VLM4b night darkinit night152: 152/152, 29.34 s/img, torch peak 5369 MiB
+2026-10-29 03:43:23 WARN browser running before eval 1c (msedgex7) - continuing (warn-only rule)
+2026-10-29 03:43:23 start eval 1c night152
+2026-10-29 03:44:57 end   eval 1c
+2026-10-29 03:44:57 start zbar train_day
+2026-10-29 03:45:32 end   zbar train_day
+2026-10-29 03:45:32 start zbar FLIR train
+2026-10-29 03:49:14 end   zbar FLIR train
+2026-10-29 03:49:14 cpa2 DONE stage=all
+2026-10-29 03:49:14 cpa2 end

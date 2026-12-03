@@ -1,0 +1,40 @@
+﻿
+===== 2026-10-28 16:10:41 "W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe" "W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py" --gt "W:\RGB2Thermal\P4\P5\C1\val30_night\ir_all" --rgb "W:\RGB2Thermal\P4\P5\C1\val30_night\rgb_all" --pred "TherA_NIGHT=W:\RGB2Thermal\P4\P5\runs\thera_NIGHT_val30N_s42" --pred "TherA_CLOUDY=W:\RGB2Thermal\P4\P5\runs\thera_CLOUDY_val30N_s42" --pred "TherA_RAINY=W:\RGB2Thermal\P4\P5\runs\thera_RAINY_val30N_s42" --pred "TherA_SUNNY=W:\RGB2Thermal\P4\P5\runs\thera_SUNNY_val30N_s42" --skip-incomplete --device cuda --out "W:\RGB2Thermal\P4\P5\results\val30_p1"
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py:155: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  to_t = lambda x: torch.from_numpy(x).float().div(127.5).sub(1)[None, None].repeat(1, 3, 1, 1).to(a.device)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchmetrics\utilities\prints.py:43: UserWarning: Metric `Kernel Inception Distance` will save all extracted features in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+[diag2] image set n=30  (00003N .. 01375N)
+  TherA_NIGHT        PSNR  10.84 SSIM 0.236 LPIPS 0.581 DISTS 0.357 mEF1 0.254 lost 0.439 KID 0.1042 | r 0.062 mEF1s 0.553 hot 0.383 leak 0.147
+  TherA_CLOUDY       PSNR  10.14 SSIM 0.214 LPIPS 0.612 DISTS 0.377 mEF1 0.245 lost 0.523 KID 0.1119 | r 0.008 mEF1s 0.522 hot 0.341 leak 0.141
+  TherA_RAINY        PSNR  11.70 SSIM 0.252 LPIPS 0.603 DISTS 0.373 mEF1 0.275 lost 0.685 KID 0.0738 | r 0.186 mEF1s 0.476 hot 0.436 leak 0.141
+  TherA_SUNNY        PSNR   7.65 SSIM 0.190 LPIPS 0.656 DISTS 0.400 mEF1 0.251 lost 0.572 KID 0.1108 | r 0.029 mEF1s 0.505 hot 0.342 leak 0.176
+  BL_RGBgray         PSNR  17.47 SSIM 0.473 LPIPS 0.446 DISTS 0.283 mEF1 0.239 lost 0.470 KID 0.0581 | r 0.086 mEF1s 0.425 hot 0.357 leak 0.352
+  BL_RGBgray_inv     PSNR   1.61 SSIM 0.084 LPIPS 0.826 DISTS 0.444 mEF1 0.239 lost 0.891 KID 0.1739 | r -0.086 mEF1s 0.425 hot 0.300 leak 0.211
+  BL_GTmean          PSNR  24.28 SSIM 0.682 LPIPS 0.608 DISTS 0.630 mEF1 0.007 lost 1.000 KID 0.6499 | r nan mEF1s 0.000 hot 0.000 leak nan
+[diag2] -> W:\RGB2Thermal\P4\P5\results\val30_p1
+===== exit=0 2026-10-28 16:11:09
+
+===== 2026-10-28 16:11:09 "W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe" "W:\RGB2Thermal\P4\thera_pid_kit\palette_table_p5.py" --summary "W:\RGB2Thermal\P4\P5\results\val30_p1\summary.json" --out "W:\RGB2Thermal\P4\P5\results\val30_p1\palette_table.md"
+# Palette probe (n=30, 256 px, GT `W:\RGB2Thermal\P4\P5\C1\val30_night\ir_all`)
+
+GT reference: mean_int 18.78 · road_ratio 0.197 · hot blobs 246 in 30/30 images
+
+road_ratio = mean(bottom 28% rows)/p99 of the image; hot_frac NaN-images (no GT blob) dropped. mean [95% CI].
+
+| model | mean_int | pearson | road_ratio | hot_frac | mef1_stretch | c_leak | hot_z_med |
+|---|---|---|---|---|---|---|---|
+| TherA_CLOUDY | 80.765 [75.805,84.926] | 0.008 [-0.054,0.070] | 0.501 [0.442,0.560] | 0.341 [0.260,0.427] | 0.522 [0.490,0.555] | 0.141 [0.125,0.159] | 0.077 [0.004,0.152] |
+| TherA_NIGHT | 75.076 [68.695,80.812] | 0.062 [-0.009,0.129] | 0.632 [0.552,0.707] | 0.383 [0.297,0.466] | 0.553 [0.517,0.587] | 0.147 [0.128,0.168] | 0.145 [0.059,0.231] |
+| TherA_RAINY | 79.373 [74.390,84.264] | 0.186 [0.112,0.262] | 0.483 [0.416,0.550] | 0.436 [0.352,0.518] | 0.476 [0.439,0.510] | 0.141 [0.117,0.168] | 0.160 [0.073,0.243] |
+| TherA_SUNNY | 109.295 [97.310,121.493] | 0.029 [-0.046,0.103] | 0.634 [0.544,0.720] | 0.342 [0.257,0.432] | 0.505 [0.470,0.538] | 0.176 [0.156,0.197] | 0.056 [-0.046,0.161] |
+| BL_GTmean | 19.000 [19.000,19.000] | nan [nan,nan] | 1.000 [1.000,1.000] | 0.000 [0.000,0.000] | 0.000 [0.000,0.000] | nan [nan,nan] | 0.000 [0.000,0.000] |
+| BL_RGBgray | 27.716 [24.264,31.465] | 0.086 [0.035,0.134] | 0.253 [0.208,0.302] | 0.357 [0.274,0.436] | 0.425 [0.400,0.450] | 0.352 [0.322,0.384] | 0.081 [-0.039,0.201] |
+| BL_RGBgray_inv | 227.284 [223.535,230.736] | -0.086 [-0.134,-0.035] | 0.874 [0.849,0.896] | 0.300 [0.230,0.375] | 0.425 [0.400,0.450] | 0.211 [0.165,0.263] | -0.081 [-0.201,0.039] |
+===== exit=0 2026-10-28 16:11:09

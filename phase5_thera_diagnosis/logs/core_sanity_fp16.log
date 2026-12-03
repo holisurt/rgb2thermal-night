@@ -1,0 +1,278 @@
+﻿python.exe : W1028 18:25:02.757000 10656 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] 
+NOTE: Redirects are currently not supported in Windows or MacOs.
+At line:1 char:547
++ ... ython.exe"; & $PY core_sanity.py --dtype fp16 --out W:\RGB2Thermal\P4 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1028 18:25:02....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to 
+inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to 
+inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+W:\RGB2Thermal\P4\thera_pid_kit\thera_train_core.py:71: UserWarning: The given NumPy array is not writable, and 
+PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. 
+You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of 
+warning will be suppressed for the rest of this program. (Triggered internally at 
+C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  return torch.from_numpy(np.ascontiguousarray(a)).permute(2, 0, 1).float().div(127.5).sub(1)[None]
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+✓ VAE loaded
+
+[2/5] Loading scheduler...
+✓ Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+✓ New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+✓ UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+✓ TextAdapter loaded (4096→768)
+  ✓ FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+✓ Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+{
+ "dtype": "fp16",
+ "1_scheduler": {
+  "inference_DDIM": {
+   "prediction_type": "epsilon",
+   "beta_schedule": "scaled_linear",
+   "beta_start": 0.00085,
+   "beta_end": 0.012,
+   "num_train_timesteps": 1000,
+   "steps_offset": 1,
+   "clip_sample": false,
+   "set_alpha_to_one": false,
+   "timestep_spacing": "leading",
+   "thresholding": false,
+   "rescale_betas_zero_snr": false
+  },
+  "core_DDPM": {
+   "prediction_type": "epsilon",
+   "beta_schedule": "scaled_linear",
+   "beta_start": 0.00085,
+   "beta_end": 0.012,
+   "num_train_timesteps": 1000,
+   "steps_offset": 1,
+   "clip_sample": false,
+   "set_alpha_to_one": false,
+   "timestep_spacing": "leading",
+   "thresholding": false,
+   "rescale_betas_zero_snr": false
+  },
+  "alphas_cumprod_max_abs_diff": 0.0,
+  "ddim_timesteps_100_first_last": [
+   991,
+   1
+  ],
+  "core_train_t_range": [
+   0,
+   999
+  ],
+  "note": "weights/scheduler.pt is an LR-scheduler state (LambdaLR), not a noise scheduler"
+ },
+ "2_roundtrip": {
+  "scaling_factor": 0.18215,
+  "images": [
+   {
+    "name": "00005N",
+    "input_range": [
+     -1.0,
+     0.8901960849761963
+    ],
+    "tir_3ch_identical": true,
+    "gt_mean_int": 14.5641450881958,
+    "rec_sample_mean_int": 12.99755859375,
+    "rec_sample_psnr": 38.23463112785011,
+    "rec_mode_mean_int": 12.997942924499512,
+    "rec_mode_psnr": 38.23499722491783,
+    "z_tir_std": 1.186557650566101,
+    "z_tir_mean": -0.2572668194770813,
+    "z_rgb_std": 1.1300536394119263,
+    "latent_hw": [
+     60,
+     60
+    ]
+   },
+   {
+    "name": "00880N",
+    "input_range": [
+     -1.0,
+     1.0
+    ],
+    "tir_3ch_identical": true,
+    "gt_mean_int": 17.004140853881836,
+    "rec_sample_mean_int": 15.481802940368652,
+    "rec_sample_psnr": 34.05209582796274,
+    "rec_mode_mean_int": 15.481831550598145,
+    "rec_mode_psnr": 34.0519737383092,
+    "z_tir_std": 1.0766040086746216,
+    "z_tir_mean": -0.3363267183303833,
+    "z_rgb_std": 1.3003098964691162,
+    "latent_hw": [
+     60,
+     60
+    ]
+   },
+   {
+    "name": "01127N",
+    "input_range": [
+     -1.0,
+     0.16078436374664307
+    ],
+    "tir_3ch_identical": true,
+    "gt_mean_int": 26.657608032226562,
+    "rec_sample_mean_int": 25.631893157958984,
+    "rec_sample_psnr": 38.10268451506617,
+    "rec_mode_mean_int": 25.631580352783203,
+    "rec_mode_psnr": 38.1026404845208,
+    "z_tir_std": 1.0459991693496704,
+    "z_tir_mean": -0.1724969893693924,
+    "z_rgb_std": 1.1256312131881714,
+    "latent_hw": [
+     60,
+     60
+    ]
+   },
+   {
+    "name": "01374N",
+    "input_range": [
+     -1.0,
+     0.3176470994949341
+    ],
+    "tir_3ch_identical": true,
+    "gt_mean_int": 16.087982177734375,
+    "rec_sample_mean_int": 14.72825813293457,
+    "rec_sample_psnr": 38.983535652391545,
+    "rec_mode_mean_int": 14.7282075881958,
+    "rec_mode_psnr": 38.9834257749339,
+    "z_tir_std": 1.1888878345489502,
+    "z_tir_mean": -0.25872790813446045,
+    "z_rgb_std": 1.3179372549057007,
+    "latent_hw": [
+     60,
+     60
+    ]
+   }
+  ]
+ },
+ "2_tokens": {
+  "autocast_fp16_vs_bf16_rel_diff": 0.0033598914742469788,
+  "token_norm_mean": 13.232074737548828
+ },
+ "5_val_eps_by_t": {
+  "NIGHT": {
+   "100": 0.47000621954600014,
+   "300": 0.20743569384018581,
+   "500": 0.07856589555740356,
+   "700": 0.0223400741815567,
+   "900": 0.00407466321097066,
+   "mean": 0.15648450926722338
+  },
+  "2b_s0500": {
+   "100": 0.4584387669960658,
+   "300": 0.1991427570581436,
+   "500": 0.07499124457438787,
+   "700": 0.021097013726830482,
+   "900": 0.003948105049009124,
+   "mean": 0.15152357748088738
+  },
+  "2b_s2000": {
+   "100": 0.45591247379779815,
+   "300": 0.19712419311205545,
+   "500": 0.07419130007425943,
+   "700": 0.020955022238194943,
+   "900": 0.0038755424475918213,
+   "mean": 0.15041170633397996
+  }
+ },
+ "5_paired_by_t": {
+  "2b_s0500-NIGHT": {
+   "100": [
+    -0.011567452549934387,
+    -0.01338345376153787,
+    -0.009922355413436891
+   ],
+   "300": [
+    -0.008292936782042185,
+    -0.009400411260624726,
+    -0.007327465489506722
+   ],
+   "500": [
+    -0.003574650983015696,
+    -0.004211340807378292,
+    -0.0030485652759671216
+   ],
+   "700": [
+    -0.0012430604547262192,
+    -0.001681371557836731,
+    -0.0009367872231329481
+   ],
+   "900": [
+    -0.0001265581619615356,
+    -0.00019212953183644763,
+    -5.942875558199982e-05
+   ]
+  },
+  "2b_s2000-NIGHT": {
+   "100": [
+    -0.014093745748202007,
+    -0.016017560809850694,
+    -0.012393627266089122
+   ],
+   "300": [
+    -0.01031150072813034,
+    -0.011532209652165571,
+    -0.009226260520517827
+   ],
+   "500": [
+    -0.004374595483144125,
+    -0.005140617645035187,
+    -0.003739222188790641
+   ],
+   "700": [
+    -0.0013850519433617591,
+    -0.0017402595390255252,
+    -0.001122734920742611
+   ],
+   "900": [
+    -0.0001991207633788387,
+    -0.00027354554525421313,
+    -0.00012454474189629167
+   ]
+  }
+ }
+}

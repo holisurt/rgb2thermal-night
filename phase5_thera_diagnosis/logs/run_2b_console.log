@@ -1,0 +1,28 @@
+﻿2026-10-28 16:13:48 2b begin stage=all | gpu log W:\RGB2Thermal\P4\P5\logs\gpu_2b_20261028_161348.csv | browsers: none
+2026-10-28 16:13:48 start smoke (50 steps)
+2026-10-28 16:15:04 end   smoke: dedicated max 3674 MiB, torch reserved 3,076 / alloc 2,665 MiB, 0.87 s/step, loss 0.1392->0.1531, gate PASS
+2026-10-28 16:15:04 start train ->500
+2026-10-28 16:22:52 end   train ->500
+2026-10-28 16:22:52 start thera val30 with step_0500.pt
+2026-10-28 16:40:59 end   thera s0500: 30/30
+2026-10-28 16:40:59 start eval val30_2b (after s0500)
+2026-10-28 16:41:21 end   eval
+2026-10-28 16:41:21 start train ->1000
+2026-10-28 16:49:03 end   train ->1000
+2026-10-28 16:49:03 start thera val30 with step_1000.pt
+2026-10-28 17:07:05 end   thera s1000: 30/30
+2026-10-28 17:07:05 start eval val30_2b (after s1000)
+2026-10-28 17:07:30 end   eval
+2026-10-28 17:07:30 start train ->1500
+2026-10-28 17:15:09 end   train ->1500
+2026-10-28 17:15:09 start thera val30 with step_1500.pt
+2026-10-28 17:33:12 end   thera s1500: 30/30
+2026-10-28 17:33:12 start eval val30_2b (after s1500)
+2026-10-28 17:33:40 end   eval
+2026-10-28 17:33:40 start train ->2000
+2026-10-28 17:41:19 end   train ->2000
+2026-10-28 17:41:19 start thera val30 with step_2000.pt
+2026-10-28 17:56:05 end   thera s2000: 30/30
+2026-10-28 17:56:05 start eval val30_2b (after s2000)
+2026-10-28 17:56:36 end   eval
+2026-10-28 17:56:36 2b end

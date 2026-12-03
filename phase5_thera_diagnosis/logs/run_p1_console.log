@@ -1,0 +1,14 @@
+﻿2026-10-28 14:57:43 P1 batch begin stage=all | palettes: NIGHT,CLOUDY,RAINY,SUNNY | gpu log W:\RGB2Thermal\P4\P5\logs\gpu_p1_20261028_145742.csv | browsers: none | 1601 MiB
+2026-10-28 14:57:43 start evalcheck (diag_eval_v2 on OLD night30 outputs, cuda; evaluator verification only)
+2026-10-28 14:58:17 end   evalcheck
+2026-10-28 14:58:17 start thera_NIGHT (TherA DDIM100 cfg-text 3.5 cfg-image 1.5 seed 42 per-image-seed) | browsers: none
+2026-10-28 15:16:35 end   thera_NIGHT: 30/30 png | mean 36.17 s/img, peak 5,372 MiB | browsers: none
+2026-10-28 15:16:35 start thera_CLOUDY (TherA DDIM100 cfg-text 3.5 cfg-image 1.5 seed 42 per-image-seed) | browsers: none
+2026-10-28 15:34:42 end   thera_CLOUDY: 30/30 png | mean 35.71 s/img, peak 5,372 MiB | browsers: none
+2026-10-28 15:34:42 start thera_RAINY (TherA DDIM100 cfg-text 3.5 cfg-image 1.5 seed 42 per-image-seed) | browsers: none
+2026-10-28 15:52:42 end   thera_RAINY: 30/30 png | mean 35.69 s/img, peak 5,372 MiB | browsers: none
+2026-10-28 15:52:42 start thera_SUNNY (TherA DDIM100 cfg-text 3.5 cfg-image 1.5 seed 42 per-image-seed) | browsers: none
+2026-10-28 16:10:41 end   thera_SUNNY: 30/30 png | mean 35.66 s/img, peak 5,372 MiB | browsers: none
+2026-10-28 16:10:41 start eval val30 (diag_eval_v2 256 px)
+2026-10-28 16:11:09 end   eval val30
+2026-10-28 16:11:09 P1 batch end

@@ -1,0 +1,190 @@
+﻿
+===== 2026-10-29 02:26:43 F:\RGB2Thermal_P5\vlm_venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\extract_vlm_cache.py --images W:\RGB2Thermal\P4\C1\msrs\rgb_night152 --out W:\RGB2Thermal\P4\P5\vlm_cache\night_night152 --prompt How would this RGB scene appear in long-wave thermal infrared spectrum at night? Nighttime thermal scene: asphalt and walls have cooled, sky is cold, people and running vehicles are the hottest objects
+W1029 02:27:13.157000 18052 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+You are using a model of type llava to instantiate a model of type llava_llama. This is not supported for all configurations of models and can yield errors.
+F:\RGB2Thermal_P5\vlm_venv\Lib\site-packages\huggingface_hub\file_download.py:1150: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+W1029 02:27:14.850000 18052 Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+Loading frozen LLaVA from: F:\RGB2Thermal_P5\weights\llava-v1.5-7b
+  + LoRA weights from: W:\RGB2Thermal\P4\TherA\weights\TherA_VLM
+System.Management.Automation.RemoteException
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|ΓûêΓûêΓûêΓûêΓûê     | 1/2 [00:08<00:08,  8.03s/it]
+Loading checkpoint shards: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 2/2 [00:11<00:00,  5.20s/it]
+Loading checkpoint shards: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 2/2 [00:11<00:00,  5.63s/it]
+Loading LoRA adapter...
+Loading mm_projector weights...
+Γ£ô LLaVA model loaded and frozen
+[2c] 00008N.png L=627
+[2c] 00012N.png L=627
+[2c] 00016N.png L=627
+[2c] 00020N.png L=627
+[2c] 00024N.png L=627
+[2c] 00032N.png L=627
+[2c] 00036N.png L=627
+[2c] 00040N.png L=627
+[2c] 00047N.png L=627
+[2c] 00051N.png L=627
+[2c] 00686N.png L=627
+[2c] 00690N.png L=627
+[2c] 00695N.png L=627
+[2c] 00702N.png L=627
+[2c] 00706N.png L=627
+[2c] 00710N.png L=627
+[2c] 00718N.png L=627
+[2c] 00722N.png L=627
+[2c] 00726N.png L=627
+[2c] 00730N.png L=627
+[2c] 00734N.png L=627
+[2c] 00742N.png L=627
+[2c] 00746N.png L=627
+[2c] 00750N.png L=627
+[2c] 00754N.png L=627
+[2c] 00758N.png L=627
+[2c] 00766N.png L=627
+[2c] 00770N.png L=627
+[2c] 00774N.png L=627
+[2c] 00778N.png L=627
+[2c] 00782N.png L=627
+[2c] 00790N.png L=627
+[2c] 00794N.png L=627
+[2c] 00798N.png L=627
+[2c] 00802N.png L=627
+[2c] 00806N.png L=627
+[2c] 00810N.png L=627
+[2c] 00819N.png L=627
+[2c] 00823N.png L=627
+[2c] 00828N.png L=627
+[2c] 00832N.png L=627
+[2c] 00838N.png L=627
+[2c] 00846N.png L=627
+[2c] 00850N.png L=627
+[2c] 00854N.png L=627
+[2c] 00858N.png L=627
+[2c] 00862N.png L=627
+[2c] 00870N.png L=627
+[2c] 00874N.png L=627
+[2c] 00878N.png L=627
+[2c] 00882N.png L=627
+[2c] 00886N.png L=627
+[2c] 00894N.png L=627
+[2c] 00898N.png L=627
+[2c] 00902N.png L=627
+[2c] 00906N.png L=627
+[2c] 00910N.png L=627
+[2c] 00914N.png L=627
+[2c] 00922N.png L=627
+[2c] 00927N.png L=627
+[2c] 00931N.png L=627
+[2c] 00935N.png L=627
+[2c] 00939N.png L=627
+[2c] 00947N.png L=627
+[2c] 00951N.png L=627
+[2c] 00955N.png L=627
+[2c] 00959N.png L=627
+[2c] 00964N.png L=627
+[2c] 00972N.png L=627
+[2c] 00976N.png L=627
+[2c] 00980N.png L=627
+[2c] 00984N.png L=627
+[2c] 00988N.png L=627
+[2c] 00996N.png L=627
+[2c] 01000N.png L=627
+[2c] 01004N.png L=627
+[2c] 01008N.png L=627
+[2c] 01012N.png L=627
+[2c] 01016N.png L=627
+[2c] 01024N.png L=627
+[2c] 01028N.png L=627
+[2c] 01033N.png L=627
+[2c] 01037N.png L=627
+[2c] 01041N.png L=627
+[2c] 01049N.png L=627
+[2c] 01053N.png L=627
+[2c] 01057N.png L=627
+[2c] 01061N.png L=627
+[2c] 01066N.png L=627
+[2c] 01074N.png L=627
+[2c] 01078N.png L=627
+[2c] 01082N.png L=627
+[2c] 01086N.png L=627
+[2c] 01090N.png L=627
+[2c] 01098N.png L=627
+[2c] 01102N.png L=627
+[2c] 01106N.png L=627
+[2c] 01110N.png L=627
+[2c] 01114N.png L=627
+[2c] 01118N.png L=627
+[2c] 01126N.png L=627
+[2c] 01130N.png L=627
+[2c] 01135N.png L=627
+[2c] 01139N.png L=627
+[2c] 01144N.png L=627
+[2c] 01152N.png L=627
+[2c] 01158N.png L=627
+[2c] 01162N.png L=627
+[2c] 01166N.png L=627
+[2c] 01170N.png L=627
+[2c] 01178N.png L=627
+[2c] 01182N.png L=627
+[2c] 01186N.png L=627
+[2c] 01190N.png L=627
+[2c] 01194N.png L=627
+[2c] 01202N.png L=627
+[2c] 01206N.png L=627
+[2c] 01210N.png L=627
+[2c] 01214N.png L=627
+[2c] 01218N.png L=627
+[2c] 01222N.png L=627
+[2c] 01230N.png L=627
+[2c] 01234N.png L=627
+[2c] 01238N.png L=627
+[2c] 01242N.png L=627
+[2c] 01246N.png L=627
+[2c] 01254N.png L=627
+[2c] 01258N.png L=627
+[2c] 01262N.png L=627
+[2c] 01266N.png L=627
+[2c] 01270N.png L=627
+[2c] 01278N.png L=627
+[2c] 01282N.png L=627
+[2c] 01286N.png L=627
+[2c] 01290N.png L=627
+[2c] 01294N.png L=627
+[2c] 01302N.png L=627
+[2c] 01306N.png L=627
+[2c] 01310N.png L=627
+[2c] 01315N.png L=627
+[2c] 01319N.png L=627
+[2c] 01323N.png L=627
+[2c] 01331N.png L=627
+[2c] 01335N.png L=627
+[2c] 01340N.png L=627
+[2c] 01344N.png L=627
+[2c] 01348N.png L=627
+[2c] 01356N.png L=627
+[2c] 01360N.png L=627
+[2c] 01364N.png L=627
+[2c] 01368N.png L=627
+[2c] 01372N.png L=627
+{
+ "prompt": "How would this RGB scene appear in long-wave thermal infrared spectrum at night? Nighttime thermal scene: asphalt and walls have cooled, sky is cold, people and running vehicles are the hottest objects",
+ "base": "F:\\RGB2Thermal_P5\\weights\\llava-v1.5-7b",
+ "lora": "W:\\RGB2Thermal\\P4\\TherA\\weights\\TherA_VLM",
+ "quant": "4-bit NF4 double-quant, fp16 compute",
+ "skip_modules": [
+  "mm_projector",
+  "lm_head"
+ ],
+ "load_s": 21.463950999997905,
+ "peak_alloc_MiB": 5676.51953125,
+ "peak_reserved_MiB": 6096.0,
+ "L_values": [
+  627
+ ],
+ "night_palette_L": 596,
+ "cos_text_tail15_vs_NIGHT_mean": 0.29139030018919393,
+ "cos_image_tokens_vs_NIGHT_note": "NIGHT comes from an unknown reference image -> image tokens not comparable",
+ "merge_lora": false
+}
+===== exit=0 2026-10-29 02:28:28

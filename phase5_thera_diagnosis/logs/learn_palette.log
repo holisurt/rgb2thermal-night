@@ -1,0 +1,604 @@
+﻿
+===== 2026-10-28 16:15:04 "W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe" "W:\RGB2Thermal\P4\thera_pid_kit\learn_palette.py" --out "W:\RGB2Thermal\P4\P5\palette_learn" --steps 2000 --stop-at 500
+W1028 16:15:07.841000 11936 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+W:\RGB2Thermal\P4\thera_pid_kit\thera_train_core.py:71: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  return torch.from_numpy(np.ascontiguousarray(a)).permute(2, 0, 1).float().div(127.5).sub(1)[None]
+W:\RGB2Thermal\P4\thera_pid_kit\learn_palette.py:97: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  mse_sum += float(mse)
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+✓ VAE loaded
+
+[2/5] Loading scheduler...
+✓ Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+✓ New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+✓ UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+✓ TextAdapter loaded (4096→768)
+  ✓ FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+✓ Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[2b] train 517 pairs (W:\RGB2Thermal\P4\P5\C1\train_night), val 30, steps 0->500/2000
+[2b] step 0 val_eps_mse 0.15648
+[2b] step 10/2000 mse 0.1957 0.83s/step alloc 2626 reserved 3076 MiB
+[2b] step 20/2000 mse 0.2128 0.86s/step alloc 2626 reserved 3076 MiB
+[2b] step 30/2000 mse 0.0475 0.87s/step alloc 2626 reserved 3076 MiB
+[2b] step 40/2000 mse 0.1018 0.87s/step alloc 2626 reserved 3076 MiB
+[2b] step 50/2000 mse 0.0137 0.87s/step alloc 2626 reserved 3076 MiB
+[2b] step 60/2000 mse 0.1992 0.94s/step alloc 2626 reserved 3076 MiB
+[2b] step 70/2000 mse 0.0931 0.89s/step alloc 2626 reserved 3076 MiB
+[2b] step 80/2000 mse 0.3531 0.85s/step alloc 2626 reserved 3076 MiB
+[2b] step 90/2000 mse 0.2757 0.83s/step alloc 2626 reserved 3076 MiB
+[2b] step 100/2000 mse 0.2252 0.83s/step alloc 2626 reserved 3076 MiB
+[2b] step 110/2000 mse 0.0709 0.86s/step alloc 2626 reserved 3076 MiB
+[2b] step 120/2000 mse 0.2782 0.87s/step alloc 2626 reserved 3076 MiB
+[2b] step 130/2000 mse 0.1014 0.85s/step alloc 2626 reserved 3076 MiB
+[2b] step 140/2000 mse 0.1329 0.85s/step alloc 2626 reserved 3076 MiB
+[2b] step 150/2000 mse 0.3026 0.84s/step alloc 2626 reserved 3076 MiB
+[2b] step 160/2000 mse 0.1974 0.93s/step alloc 2626 reserved 3076 MiB
+[2b] step 170/2000 mse 0.0284 0.83s/step alloc 2626 reserved 3076 MiB
+[2b] step 180/2000 mse 0.2109 0.85s/step alloc 2626 reserved 3076 MiB
+[2b] step 190/2000 mse 0.2109 0.87s/step alloc 2626 reserved 3076 MiB
+[2b] step 200/2000 mse 0.2620 0.82s/step alloc 2626 reserved 3076 MiB
+[2b] step 210/2000 mse 0.1225 0.83s/step alloc 2626 reserved 3076 MiB
+[2b] step 220/2000 mse 0.1663 0.83s/step alloc 2626 reserved 3076 MiB
+[2b] step 230/2000 mse 0.2845 0.86s/step alloc 2626 reserved 3076 MiB
+[2b] step 240/2000 mse 0.2130 0.83s/step alloc 2626 reserved 3076 MiB
+[2b] step 250/2000 mse 0.2504 0.83s/step alloc 2626 reserved 3076 MiB
+[2b] step 250 val_eps_mse 0.15252
+[2b] step 260/2000 mse 0.0283 0.84s/step alloc 2665 reserved 3076 MiB
+[2b] step 270/2000 mse 0.1306 0.87s/step alloc 2665 reserved 3076 MiB
+[2b] step 280/2000 mse 0.2777 0.82s/step alloc 2665 reserved 3076 MiB
+[2b] step 290/2000 mse 0.2793 0.84s/step alloc 2665 reserved 3076 MiB
+[2b] step 300/2000 mse 0.3463 0.83s/step alloc 2665 reserved 3076 MiB
+[2b] step 310/2000 mse 0.0488 0.83s/step alloc 2665 reserved 3076 MiB
+[2b] step 320/2000 mse 0.1560 0.84s/step alloc 2665 reserved 3076 MiB
+[2b] step 330/2000 mse 0.3162 0.82s/step alloc 2665 reserved 3076 MiB
+[2b] step 340/2000 mse 0.1366 0.84s/step alloc 2665 reserved 3076 MiB
+[2b] step 350/2000 mse 0.1106 0.99s/step alloc 2665 reserved 3076 MiB
+[2b] step 360/2000 mse 0.0439 0.93s/step alloc 2665 reserved 3076 MiB
+[2b] step 370/2000 mse 0.1542 0.87s/step alloc 2665 reserved 3076 MiB
+[2b] step 380/2000 mse 0.3047 0.83s/step alloc 2665 reserved 3076 MiB
+[2b] step 390/2000 mse 0.1270 0.84s/step alloc 2665 reserved 3076 MiB
+[2b] step 400/2000 mse 0.1957 0.85s/step alloc 2665 reserved 3076 MiB
+[2b] step 410/2000 mse 0.1715 0.85s/step alloc 2665 reserved 3076 MiB
+[2b] step 420/2000 mse 0.1108 0.85s/step alloc 2665 reserved 3076 MiB
+[2b] step 430/2000 mse 0.3067 0.84s/step alloc 2665 reserved 3076 MiB
+[2b] step 440/2000 mse 0.1454 0.87s/step alloc 2665 reserved 3076 MiB
+[2b] step 450/2000 mse 0.1167 0.88s/step alloc 2665 reserved 3076 MiB
+[2b] step 460/2000 mse 0.1932 0.85s/step alloc 2665 reserved 3076 MiB
+[2b] step 470/2000 mse 0.2761 0.84s/step alloc 2665 reserved 3076 MiB
+[2b] step 480/2000 mse 0.2611 0.84s/step alloc 2665 reserved 3076 MiB
+[2b] step 490/2000 mse 0.2132 0.86s/step alloc 2665 reserved 3076 MiB
+[2b] step 500/2000 mse 0.0676 0.84s/step alloc 2665 reserved 3076 MiB
+[2b] step 500 val_eps_mse 0.15152
+{
+ "step": 500,
+ "steps_total": 2000,
+ "this_run_steps": 500,
+ "s_per_step_mean_this_run": 0.8975395280000011,
+ "s_per_step_mean_excl_first": 0.8550901803607216,
+ "alloc_peak_MiB": 2665.01416015625,
+ "reserved_peak_MiB": 3076.0,
+ "loss_mse_first10": 0.1392387,
+ "loss_mse_last10": 0.0963044,
+ "val_eps_mse": [
+  [
+   0,
+   0.156485
+  ],
+  [
+   250,
+   0.152525
+  ],
+  [
+   500,
+   0.151523
+  ]
+ ],
+ "drift_last": 4.91956
+}
+===== exit=0 2026-10-28 16:22:52
+
+===== 2026-10-28 16:41:21 "W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe" "W:\RGB2Thermal\P4\thera_pid_kit\learn_palette.py" --out "W:\RGB2Thermal\P4\P5\palette_learn" --steps 2000 --stop-at 1000
+W1028 16:41:25.139000 4228 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+W:\RGB2Thermal\P4\thera_pid_kit\learn_palette.py:97: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  mse_sum += float(mse)
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+✓ VAE loaded
+
+[2/5] Loading scheduler...
+✓ Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+✓ New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+✓ UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+✓ TextAdapter loaded (4096→768)
+  ✓ FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+✓ Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[2b] resumed at step 500
+[2b] train 517 pairs (W:\RGB2Thermal\P4\P5\C1\train_night), val 30, steps 500->1000/2000
+[2b] step 510/2000 mse 0.2720 0.85s/step alloc 2513 reserved 2890 MiB
+[2b] step 520/2000 mse 0.1084 0.88s/step alloc 2513 reserved 2890 MiB
+[2b] step 530/2000 mse 0.3272 0.85s/step alloc 2513 reserved 2890 MiB
+[2b] step 540/2000 mse 0.1768 0.88s/step alloc 2513 reserved 2890 MiB
+[2b] step 550/2000 mse 0.0722 0.85s/step alloc 2513 reserved 2890 MiB
+[2b] step 560/2000 mse 0.0561 0.87s/step alloc 2513 reserved 2890 MiB
+[2b] step 570/2000 mse 0.1007 0.86s/step alloc 2513 reserved 2890 MiB
+[2b] step 580/2000 mse 0.1177 0.85s/step alloc 2513 reserved 2890 MiB
+[2b] step 590/2000 mse 0.2377 0.87s/step alloc 2513 reserved 2890 MiB
+[2b] step 600/2000 mse 0.0776 0.86s/step alloc 2513 reserved 2890 MiB
+[2b] step 610/2000 mse 0.3220 0.86s/step alloc 2513 reserved 2890 MiB
+[2b] step 620/2000 mse 0.3663 0.84s/step alloc 2513 reserved 2890 MiB
+[2b] step 630/2000 mse 0.1933 0.85s/step alloc 2513 reserved 2890 MiB
+[2b] step 640/2000 mse 0.0454 0.83s/step alloc 2513 reserved 2890 MiB
+[2b] step 650/2000 mse 0.2929 0.84s/step alloc 2513 reserved 2890 MiB
+[2b] step 660/2000 mse 0.1304 0.95s/step alloc 2513 reserved 2890 MiB
+[2b] step 670/2000 mse 0.0904 0.94s/step alloc 2513 reserved 2890 MiB
+[2b] step 680/2000 mse 0.1582 0.85s/step alloc 2513 reserved 2890 MiB
+[2b] step 690/2000 mse 0.2623 0.86s/step alloc 2513 reserved 2890 MiB
+[2b] step 700/2000 mse 0.5133 0.87s/step alloc 2513 reserved 2890 MiB
+[2b] step 710/2000 mse 0.2286 0.87s/step alloc 2513 reserved 2890 MiB
+[2b] step 720/2000 mse 0.2320 0.84s/step alloc 2513 reserved 2890 MiB
+[2b] step 730/2000 mse 0.3480 0.85s/step alloc 2513 reserved 2890 MiB
+[2b] step 740/2000 mse 0.2993 0.87s/step alloc 2513 reserved 2890 MiB
+[2b] step 750/2000 mse 0.1581 0.88s/step alloc 2513 reserved 2890 MiB
+W:\RGB2Thermal\P4\thera_pid_kit\thera_train_core.py:71: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  return torch.from_numpy(np.ascontiguousarray(a)).permute(2, 0, 1).float().div(127.5).sub(1)[None]
+[2b] step 750 val_eps_mse 0.15104
+[2b] step 760/2000 mse 0.0607 0.85s/step alloc 2665 reserved 3076 MiB
+[2b] step 770/2000 mse 0.2352 0.82s/step alloc 2665 reserved 3076 MiB
+[2b] step 780/2000 mse 0.2118 0.86s/step alloc 2665 reserved 3076 MiB
+[2b] step 790/2000 mse 0.1677 0.84s/step alloc 2665 reserved 3076 MiB
+[2b] step 800/2000 mse 0.2528 0.83s/step alloc 2665 reserved 3076 MiB
+[2b] step 810/2000 mse 0.1419 0.83s/step alloc 2665 reserved 3076 MiB
+[2b] step 820/2000 mse 0.0974 0.84s/step alloc 2665 reserved 3076 MiB
+[2b] step 830/2000 mse 0.1333 0.85s/step alloc 2665 reserved 3076 MiB
+[2b] step 840/2000 mse 0.2553 0.83s/step alloc 2665 reserved 3076 MiB
+[2b] step 850/2000 mse 0.1219 0.86s/step alloc 2665 reserved 3076 MiB
+[2b] step 860/2000 mse 0.0259 0.94s/step alloc 2665 reserved 3076 MiB
+[2b] step 870/2000 mse 0.1000 0.96s/step alloc 2665 reserved 3076 MiB
+[2b] step 880/2000 mse 0.2195 0.84s/step alloc 2665 reserved 3076 MiB
+[2b] step 890/2000 mse 0.0587 0.84s/step alloc 2665 reserved 3076 MiB
+[2b] step 900/2000 mse 0.0323 0.83s/step alloc 2665 reserved 3076 MiB
+[2b] step 910/2000 mse 0.2031 0.85s/step alloc 2665 reserved 3076 MiB
+[2b] step 920/2000 mse 0.0987 0.86s/step alloc 2665 reserved 3076 MiB
+[2b] step 930/2000 mse 0.1520 0.83s/step alloc 2665 reserved 3076 MiB
+[2b] step 940/2000 mse 0.0448 0.84s/step alloc 2665 reserved 3076 MiB
+[2b] step 950/2000 mse 0.0616 1.18s/step alloc 2665 reserved 3076 MiB
+[2b] step 960/2000 mse 0.0207 0.85s/step alloc 2665 reserved 3076 MiB
+[2b] step 970/2000 mse 0.2167 0.86s/step alloc 2665 reserved 3076 MiB
+[2b] step 980/2000 mse 0.4665 0.82s/step alloc 2665 reserved 3076 MiB
+[2b] step 990/2000 mse 0.2668 0.87s/step alloc 2665 reserved 3076 MiB
+[2b] step 1000/2000 mse 0.0304 0.84s/step alloc 2665 reserved 3076 MiB
+[2b] step 1000 val_eps_mse 0.15093
+{
+ "step": 1000,
+ "steps_total": 2000,
+ "this_run_steps": 500,
+ "s_per_step_mean_this_run": 0.9055608395999989,
+ "s_per_step_mean_excl_first": 0.8591331331331331,
+ "alloc_peak_MiB": 2664.83447265625,
+ "reserved_peak_MiB": 3076.0,
+ "loss_mse_first10": 0.1392387,
+ "loss_mse_last10": 0.0763152,
+ "val_eps_mse": [
+  [
+   0,
+   0.156485
+  ],
+  [
+   250,
+   0.152525
+  ],
+  [
+   500,
+   0.151523
+  ],
+  [
+   750,
+   0.151045
+  ],
+  [
+   1000,
+   0.150932
+  ]
+ ],
+ "drift_last": 5.244046
+}
+===== exit=0 2026-10-28 16:49:03
+
+===== 2026-10-28 17:07:30 "W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe" "W:\RGB2Thermal\P4\thera_pid_kit\learn_palette.py" --out "W:\RGB2Thermal\P4\P5\palette_learn" --steps 2000 --stop-at 1500
+W1028 17:07:34.010000 31576 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+W:\RGB2Thermal\P4\thera_pid_kit\learn_palette.py:97: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  mse_sum += float(mse)
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+✓ VAE loaded
+
+[2/5] Loading scheduler...
+✓ Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+✓ New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+✓ UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+✓ TextAdapter loaded (4096→768)
+  ✓ FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+✓ Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[2b] resumed at step 1000
+[2b] train 517 pairs (W:\RGB2Thermal\P4\P5\C1\train_night), val 30, steps 1000->1500/2000
+[2b] step 1010/2000 mse 0.3414 0.84s/step alloc 2513 reserved 2890 MiB
+[2b] step 1020/2000 mse 0.2339 0.85s/step alloc 2513 reserved 2890 MiB
+[2b] step 1030/2000 mse 0.0778 0.84s/step alloc 2513 reserved 2890 MiB
+[2b] step 1040/2000 mse 0.1561 0.87s/step alloc 2513 reserved 2890 MiB
+[2b] step 1050/2000 mse 0.0759 0.88s/step alloc 2513 reserved 2890 MiB
+[2b] step 1060/2000 mse 0.0856 0.96s/step alloc 2513 reserved 2890 MiB
+[2b] step 1070/2000 mse 0.1171 0.86s/step alloc 2513 reserved 2890 MiB
+[2b] step 1080/2000 mse 0.0675 0.85s/step alloc 2513 reserved 2890 MiB
+[2b] step 1090/2000 mse 0.2008 0.86s/step alloc 2513 reserved 2890 MiB
+[2b] step 1100/2000 mse 0.0222 0.87s/step alloc 2513 reserved 2890 MiB
+[2b] step 1110/2000 mse 0.1261 0.83s/step alloc 2513 reserved 2890 MiB
+[2b] step 1120/2000 mse 0.2687 0.87s/step alloc 2513 reserved 2890 MiB
+[2b] step 1130/2000 mse 0.2205 0.84s/step alloc 2513 reserved 2890 MiB
+[2b] step 1140/2000 mse 0.0774 0.84s/step alloc 2513 reserved 2890 MiB
+[2b] step 1150/2000 mse 0.1650 0.85s/step alloc 2513 reserved 2890 MiB
+[2b] step 1160/2000 mse 0.1116 0.94s/step alloc 2513 reserved 2890 MiB
+[2b] step 1170/2000 mse 0.0451 0.85s/step alloc 2513 reserved 2890 MiB
+[2b] step 1180/2000 mse 0.1358 0.83s/step alloc 2513 reserved 2890 MiB
+[2b] step 1190/2000 mse 0.1150 0.85s/step alloc 2513 reserved 2890 MiB
+[2b] step 1200/2000 mse 0.2852 0.85s/step alloc 2513 reserved 2890 MiB
+[2b] step 1210/2000 mse 0.0892 0.83s/step alloc 2513 reserved 2890 MiB
+[2b] step 1220/2000 mse 0.0037 0.84s/step alloc 2513 reserved 2890 MiB
+[2b] step 1230/2000 mse 0.1961 0.85s/step alloc 2513 reserved 2890 MiB
+[2b] step 1240/2000 mse 0.1800 0.85s/step alloc 2513 reserved 2890 MiB
+[2b] step 1250/2000 mse 0.0944 0.84s/step alloc 2513 reserved 2890 MiB
+W:\RGB2Thermal\P4\thera_pid_kit\thera_train_core.py:71: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  return torch.from_numpy(np.ascontiguousarray(a)).permute(2, 0, 1).float().div(127.5).sub(1)[None]
+[2b] step 1250 val_eps_mse 0.15077
+[2b] step 1260/2000 mse 0.2268 0.83s/step alloc 2665 reserved 3076 MiB
+[2b] step 1270/2000 mse 0.2166 0.83s/step alloc 2665 reserved 3076 MiB
+[2b] step 1280/2000 mse 0.0616 0.86s/step alloc 2665 reserved 3076 MiB
+[2b] step 1290/2000 mse 0.3237 0.85s/step alloc 2665 reserved 3076 MiB
+[2b] step 1300/2000 mse 0.1634 0.84s/step alloc 2665 reserved 3076 MiB
+[2b] step 1310/2000 mse 0.4463 0.84s/step alloc 2665 reserved 3076 MiB
+[2b] step 1320/2000 mse 0.0457 0.83s/step alloc 2665 reserved 3076 MiB
+[2b] step 1330/2000 mse 0.0827 0.85s/step alloc 2665 reserved 3076 MiB
+[2b] step 1340/2000 mse 0.0481 0.82s/step alloc 2665 reserved 3076 MiB
+[2b] step 1350/2000 mse 0.0453 0.94s/step alloc 2665 reserved 3076 MiB
+[2b] step 1360/2000 mse 0.1156 0.94s/step alloc 2665 reserved 3076 MiB
+[2b] step 1370/2000 mse 0.1633 0.85s/step alloc 2665 reserved 3076 MiB
+[2b] step 1380/2000 mse 0.0920 0.84s/step alloc 2665 reserved 3076 MiB
+[2b] step 1390/2000 mse 0.1819 0.87s/step alloc 2665 reserved 3076 MiB
+[2b] step 1400/2000 mse 0.2542 0.83s/step alloc 2665 reserved 3076 MiB
+[2b] step 1410/2000 mse 0.1913 0.85s/step alloc 2665 reserved 3076 MiB
+[2b] step 1420/2000 mse 0.5191 0.83s/step alloc 2665 reserved 3076 MiB
+[2b] step 1430/2000 mse 0.2935 0.84s/step alloc 2665 reserved 3076 MiB
+[2b] step 1440/2000 mse 0.0992 0.87s/step alloc 2665 reserved 3076 MiB
+[2b] step 1450/2000 mse 0.0321 0.82s/step alloc 2665 reserved 3076 MiB
+[2b] step 1460/2000 mse 0.0600 0.85s/step alloc 2665 reserved 3076 MiB
+[2b] step 1470/2000 mse 0.1378 0.87s/step alloc 2665 reserved 3076 MiB
+[2b] step 1480/2000 mse 0.1065 0.86s/step alloc 2665 reserved 3076 MiB
+[2b] step 1490/2000 mse 0.2318 0.85s/step alloc 2665 reserved 3076 MiB
+[2b] step 1500/2000 mse 0.1104 0.82s/step alloc 2665 reserved 3076 MiB
+[2b] step 1500 val_eps_mse 0.15069
+{
+ "step": 1500,
+ "steps_total": 2000,
+ "this_run_steps": 500,
+ "s_per_step_mean_this_run": 0.901223043599999,
+ "s_per_step_mean_excl_first": 0.8590613742494996,
+ "alloc_peak_MiB": 2664.83447265625,
+ "reserved_peak_MiB": 3076.0,
+ "loss_mse_first10": 0.1392387,
+ "loss_mse_last10": 0.13379069999999998,
+ "val_eps_mse": [
+  [
+   0,
+   0.156485
+  ],
+  [
+   250,
+   0.152525
+  ],
+  [
+   500,
+   0.151523
+  ],
+  [
+   750,
+   0.151045
+  ],
+  [
+   1000,
+   0.150932
+  ],
+  [
+   1250,
+   0.150772
+  ],
+  [
+   1500,
+   0.150691
+  ]
+ ],
+ "drift_last": 5.592252
+}
+===== exit=0 2026-10-28 17:15:09
+
+===== 2026-10-28 17:33:40 "W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe" "W:\RGB2Thermal\P4\thera_pid_kit\learn_palette.py" --out "W:\RGB2Thermal\P4\P5\palette_learn" --steps 2000 --stop-at 2000
+W1028 17:33:44.180000 19844 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+W:\RGB2Thermal\P4\thera_pid_kit\learn_palette.py:97: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  mse_sum += float(mse)
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+✓ VAE loaded
+
+[2/5] Loading scheduler...
+✓ Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+✓ New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+✓ UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+✓ TextAdapter loaded (4096→768)
+  ✓ FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+✓ Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[2b] resumed at step 1500
+[2b] train 517 pairs (W:\RGB2Thermal\P4\P5\C1\train_night), val 30, steps 1500->2000/2000
+[2b] step 1510/2000 mse 0.2912 0.87s/step alloc 2513 reserved 2890 MiB
+[2b] step 1520/2000 mse 0.1714 0.86s/step alloc 2513 reserved 2890 MiB
+[2b] step 1530/2000 mse 0.0923 0.88s/step alloc 2513 reserved 2890 MiB
+[2b] step 1540/2000 mse 0.0311 0.86s/step alloc 2513 reserved 2890 MiB
+[2b] step 1550/2000 mse 0.2706 0.84s/step alloc 2513 reserved 2890 MiB
+[2b] step 1560/2000 mse 0.0085 0.86s/step alloc 2513 reserved 2890 MiB
+[2b] step 1570/2000 mse 0.0735 0.87s/step alloc 2513 reserved 2890 MiB
+[2b] step 1580/2000 mse 0.0574 0.86s/step alloc 2513 reserved 2890 MiB
+[2b] step 1590/2000 mse 0.1778 0.85s/step alloc 2513 reserved 2890 MiB
+[2b] step 1600/2000 mse 0.1458 0.85s/step alloc 2513 reserved 2890 MiB
+[2b] step 1610/2000 mse 0.0234 0.86s/step alloc 2513 reserved 2890 MiB
+[2b] step 1620/2000 mse 0.1290 0.84s/step alloc 2513 reserved 2890 MiB
+[2b] step 1630/2000 mse 0.0642 0.85s/step alloc 2513 reserved 2890 MiB
+[2b] step 1640/2000 mse 0.1162 0.85s/step alloc 2513 reserved 2890 MiB
+[2b] step 1650/2000 mse 0.2317 0.86s/step alloc 2513 reserved 2890 MiB
+[2b] step 1660/2000 mse 0.2688 0.94s/step alloc 2513 reserved 2890 MiB
+[2b] step 1670/2000 mse 0.1448 0.95s/step alloc 2513 reserved 2890 MiB
+[2b] step 1680/2000 mse 0.4252 0.83s/step alloc 2513 reserved 2890 MiB
+[2b] step 1690/2000 mse 0.3239 0.85s/step alloc 2513 reserved 2890 MiB
+[2b] step 1700/2000 mse 0.2533 0.84s/step alloc 2513 reserved 2890 MiB
+[2b] step 1710/2000 mse 0.0307 0.86s/step alloc 2513 reserved 2890 MiB
+[2b] step 1720/2000 mse 0.0918 0.89s/step alloc 2513 reserved 2890 MiB
+[2b] step 1730/2000 mse 0.0410 0.84s/step alloc 2513 reserved 2890 MiB
+[2b] step 1740/2000 mse 0.1236 0.82s/step alloc 2513 reserved 2890 MiB
+[2b] step 1750/2000 mse 0.3256 0.86s/step alloc 2513 reserved 2890 MiB
+W:\RGB2Thermal\P4\thera_pid_kit\thera_train_core.py:71: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  return torch.from_numpy(np.ascontiguousarray(a)).permute(2, 0, 1).float().div(127.5).sub(1)[None]
+[2b] step 1750 val_eps_mse 0.15049
+[2b] step 1760/2000 mse 0.1086 0.84s/step alloc 2665 reserved 3076 MiB
+[2b] step 1770/2000 mse 0.1350 0.83s/step alloc 2665 reserved 3076 MiB
+[2b] step 1780/2000 mse 0.2126 0.85s/step alloc 2665 reserved 3076 MiB
+[2b] step 1790/2000 mse 0.0910 0.85s/step alloc 2665 reserved 3076 MiB
+[2b] step 1800/2000 mse 0.0447 0.83s/step alloc 2665 reserved 3076 MiB
+[2b] step 1810/2000 mse 0.2269 0.85s/step alloc 2665 reserved 3076 MiB
+[2b] step 1820/2000 mse 0.1915 0.83s/step alloc 2665 reserved 3076 MiB
+[2b] step 1830/2000 mse 0.1242 0.82s/step alloc 2665 reserved 3076 MiB
+[2b] step 1840/2000 mse 0.1749 0.84s/step alloc 2665 reserved 3076 MiB
+[2b] step 1850/2000 mse 0.2005 0.86s/step alloc 2665 reserved 3076 MiB
+[2b] step 1860/2000 mse 0.1967 0.92s/step alloc 2665 reserved 3076 MiB
+[2b] step 1870/2000 mse 0.1065 0.93s/step alloc 2665 reserved 3076 MiB
+[2b] step 1880/2000 mse 0.0545 0.84s/step alloc 2665 reserved 3076 MiB
+[2b] step 1890/2000 mse 0.3169 0.86s/step alloc 2665 reserved 3076 MiB
+[2b] step 1900/2000 mse 0.2439 0.83s/step alloc 2665 reserved 3076 MiB
+[2b] step 1910/2000 mse 0.0757 0.83s/step alloc 2665 reserved 3076 MiB
+[2b] step 1920/2000 mse 0.1374 0.86s/step alloc 2665 reserved 3076 MiB
+[2b] step 1930/2000 mse 0.1212 0.83s/step alloc 2665 reserved 3076 MiB
+[2b] step 1940/2000 mse 0.1158 0.88s/step alloc 2665 reserved 3076 MiB
+[2b] step 1950/2000 mse 0.0458 0.83s/step alloc 2665 reserved 3076 MiB
+[2b] step 1960/2000 mse 0.0952 0.84s/step alloc 2665 reserved 3076 MiB
+[2b] step 1970/2000 mse 0.1208 0.85s/step alloc 2665 reserved 3076 MiB
+[2b] step 1980/2000 mse 0.1554 0.83s/step alloc 2665 reserved 3076 MiB
+[2b] step 1990/2000 mse 0.1758 0.84s/step alloc 2665 reserved 3076 MiB
+[2b] step 2000/2000 mse 0.3020 0.85s/step alloc 2665 reserved 3076 MiB
+[2b] step 2000 val_eps_mse 0.15041
+{
+ "step": 2000,
+ "steps_total": 2000,
+ "this_run_steps": 500,
+ "s_per_step_mean_this_run": 0.8996182678000004,
+ "s_per_step_mean_excl_first": 0.858632316158079,
+ "alloc_peak_MiB": 2664.83447265625,
+ "reserved_peak_MiB": 3076.0,
+ "loss_mse_first10": 0.1392387,
+ "loss_mse_last10": 0.1908423,
+ "val_eps_mse": [
+  [
+   0,
+   0.156485
+  ],
+  [
+   250,
+   0.152525
+  ],
+  [
+   500,
+   0.151523
+  ],
+  [
+   750,
+   0.151045
+  ],
+  [
+   1000,
+   0.150932
+  ],
+  [
+   1250,
+   0.150772
+  ],
+  [
+   1500,
+   0.150691
+  ],
+  [
+   1750,
+   0.150494
+  ],
+  [
+   2000,
+   0.150411
+  ]
+ ],
+ "drift_last": 5.747785
+}
+===== exit=0 2026-10-28 17:41:19

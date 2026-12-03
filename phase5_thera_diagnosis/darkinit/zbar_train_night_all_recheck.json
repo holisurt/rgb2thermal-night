@@ -1,0 +1,13 @@
+{
+ "out": "W:\\RGB2Thermal\\P4\\P5\\darkinit\\zbar_train_night_all_recheck.pt",
+ "channel_mean": [
+  -0.7266435027122498,
+  -1.6502012014389038,
+  0.6329659223556519,
+  0.7675891518592834
+ ],
+ "n": 517,
+ "n_pool": 517,
+ "source": "W:\\RGB2Thermal\\P4\\P5\\C1\\train_night\\ir_all",
+ "names": null
+}

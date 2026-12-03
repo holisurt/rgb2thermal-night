@@ -1,0 +1,3 @@
+﻿done: n=30 night=30 day=0 missing=0 -> W:\RGB2Thermal\P4\P5\C1\val30_night
+done: n=517 night=517 day=0 missing=0 -> W:\RGB2Thermal\P4\P5\C1\train_night
+done: n=536 night=0 day=536 missing=0 -> W:\RGB2Thermal\P4\P5\C1\train_day

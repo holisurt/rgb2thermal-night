@@ -1,0 +1,13 @@
+{
+ "out": "W:\\RGB2Thermal\\P4\\P5\\darkinit\\zbar_train_day.pt",
+ "channel_mean": [
+  -0.5833630561828613,
+  -1.534582495689392,
+  0.6067454814910889,
+  0.7024604082107544
+ ],
+ "n": 536,
+ "n_pool": 536,
+ "source": "W:\\RGB2Thermal\\P4\\P5\\C1\\train_day\\ir_all",
+ "names": null
+}

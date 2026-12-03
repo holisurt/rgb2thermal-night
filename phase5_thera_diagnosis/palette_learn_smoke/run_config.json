@@ -1,0 +1,27 @@
+{
+ "train": "W:\\RGB2Thermal\\P4\\P5\\C1\\train_night",
+ "val": "W:\\RGB2Thermal\\P4\\P5\\C1\\val30_night",
+ "init": "W:\\RGB2Thermal\\P4\\TherA\\weights\\palettes\\NIGHT.pt",
+ "out": "W:\\RGB2Thermal\\P4\\P5\\palette_learn_smoke",
+ "steps": 50,
+ "stop_at": null,
+ "save_every": 50,
+ "val_every": 50,
+ "accum": 4,
+ "lr": 0.001,
+ "lam": 0.0001,
+ "crop": 256,
+ "flip": false,
+ "p_drop_txt": 0.0,
+ "p_drop_img": 0.05,
+ "p_drop_both": 0.0,
+ "seed": 0,
+ "no_ckpt": false,
+ "no_val": false,
+ "palette_shape": [
+  596,
+  4096
+ ],
+ "step_def": "1 step = 1 optimizer update = accum images",
+ "reg": "lam * mean_L(sum_4096 (c-c0)^2)"
+}

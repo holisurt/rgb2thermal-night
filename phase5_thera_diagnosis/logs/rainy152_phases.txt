@@ -1,0 +1,4 @@
+﻿2026-10-28 18:39:10 start TherA RAINY night152
+2026-10-28 19:53:41 end   TherA RAINY night152: 152/152, mean 29.33 s/img, peak 5372 MiB
+2026-10-28 19:53:41 start eval night152
+2026-10-28 19:55:12 end   eval night152

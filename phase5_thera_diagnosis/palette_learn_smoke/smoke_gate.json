@@ -1,0 +1,21 @@
+﻿{
+    "py_dedicated_max_MiB":  3674,
+    "torch_reserved_peak_MiB":  3076.0,
+    "torch_alloc_peak_MiB":  2665.01416015625,
+    "gate_value_MiB":  3674,
+    "limit_MiB":  6656,
+    "pass":  true,
+    "s_per_step":  0.8729183673469387,
+    "loss_first10":  0.13924,
+    "loss_last10":  0.1531428,
+    "val":  [
+                [
+                    0,
+                    0.156485
+                ],
+                [
+                    50,
+                    0.15524
+                ]
+            ]
+}

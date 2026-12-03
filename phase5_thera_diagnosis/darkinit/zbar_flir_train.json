@@ -1,0 +1,13 @@
+{
+ "out": "W:\\RGB2Thermal\\P4\\P5\\darkinit\\zbar_flir_train.pt",
+ "channel_mean": [
+  0.03979552164673805,
+  0.1462310403585434,
+  0.07629930227994919,
+  -0.33738818764686584
+ ],
+ "n": 4129,
+ "n_pool": 4129,
+ "source": "W:\\RGB2Thermal\\ThermalGen\\datasets_raw\\FLIR\\align\\align_train.txt -> W:\\RGB2Thermal\\ThermalGen\\datasets_raw\\FLIR\\align\\JPEGImages/*.jpeg (center square)",
+ "names": null
+}

@@ -1,0 +1,5 @@
+﻿2026-10-29 00:17:52 waiting for PID 29580
+2026-10-29 03:49:27 start smoke
+2026-10-29 03:54:33 end   smoke rc=0
+2026-10-29 03:54:33 start dry-run
+2026-10-29 04:29:58 end   dry-run rc=1

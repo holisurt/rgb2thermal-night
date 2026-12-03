@@ -1,0 +1,106 @@
+﻿2026-10-29 03:54:34 weekend begin stage=all dry=True | lora root W:\RGB2Thermal\P4\P5\_dryrun_weekend\lora | free W 22.6 GB, F 130.6 GB | gpu log W:\RGB2Thermal\P4\P5\_dryrun_weekend\logs\gpu_weekend_20261029_035434.csv | browsers: msedgex7
+2026-10-29 03:54:34 WARN browser running before train S1_night_r16_o0 ->10 (msedgex7) - continuing (warn-only rule)
+2026-10-29 03:54:34 start train S1_night_r16_o0 ->10 (offset 0, data W:\RGB2Thermal\P4\P5\C1\train_night)
+2026-10-29 03:55:23 end   train S1_night_r16_o0 ->10: 1.30 s/step, torch reserved peak 3,136 MiB, loss first/last50 0.1391/0.1391
+2026-10-29 03:55:23 WARN browser running before S1_night_r16_o0 s10 darkinit (msedgex7) - continuing (warn-only rule)
+2026-10-29 03:55:23 start infer S1_night_r16_o0 s10 darkinit (val30, 3 img)
+2026-10-29 03:57:05 end   infer S1_night_r16_o0 s10 darkinit: 3/3, 30.9 s/img, torch peak 5378 MiB
+2026-10-29 03:57:05 WARN browser running before train S1_night_r16_o0 ->20 (msedgex7) - continuing (warn-only rule)
+2026-10-29 03:57:05 start train S1_night_r16_o0 ->20 (offset 0, data W:\RGB2Thermal\P4\P5\C1\train_night)
+2026-10-29 03:57:41 end   train S1_night_r16_o0 ->20: 1.33 s/step, torch reserved peak 3,136 MiB, loss first/last50 0.1558/0.1558
+2026-10-29 03:57:41 WARN browser running before S1_night_r16_o0 s20 darkinit (msedgex7) - continuing (warn-only rule)
+2026-10-29 03:57:41 start infer S1_night_r16_o0 s20 darkinit (val30, 3 img)
+2026-10-29 03:59:23 end   infer S1_night_r16_o0 s20 darkinit: 3/3, 30.9 s/img, torch peak 5378 MiB
+2026-10-29 03:59:23 WARN browser running before S1_night_r16_o0 s20 standard-init (msedgex7) - continuing (warn-only rule)
+2026-10-29 03:59:23 start infer S1_night_r16_o0 s20 standard-init (val30, 3 img)
+2026-10-29 04:01:05 end   infer S1_night_r16_o0 s20 standard-init: 3/3, 30.9 s/img, torch peak 5384 MiB
+2026-10-29 04:01:05 WARN browser running before eval W:\RGB2Thermal\P4\P5\_dryrun_weekend\results\val30_lora_S1_night_r16_o0 (msedgex7) - continuing (warn-only rule)
+2026-10-29 04:01:05 start eval -> W:\RGB2Thermal\P4\P5\_dryrun_weekend\results\val30_lora_S1_night_r16_o0
+2026-10-29 04:01:16 end   eval -> W:\RGB2Thermal\P4\P5\_dryrun_weekend\results\val30_lora_S1_night_r16_o0
+2026-10-29 04:01:17 S1_night_r16_o0 best = step_0010 (val30 dk pearson 0.471, hot_frac 0.590)
+2026-10-29 04:01:17 WARN browser running before train S2_night_r16_o0.1 ->10 (msedgex7) - continuing (warn-only rule)
+2026-10-29 04:01:17 start train S2_night_r16_o0.1 ->10 (offset 0.1, data W:\RGB2Thermal\P4\P5\C1\train_night)
+2026-10-29 04:02:06 end   train S2_night_r16_o0.1 ->10: 1.31 s/step, torch reserved peak 3,136 MiB, loss first/last50 0.1433/0.1433
+2026-10-29 04:02:06 WARN browser running before S2_night_r16_o0.1 s10 darkinit (msedgex7) - continuing (warn-only rule)
+2026-10-29 04:02:06 start infer S2_night_r16_o0.1 s10 darkinit (val30, 3 img)
+2026-10-29 04:03:48 end   infer S2_night_r16_o0.1 s10 darkinit: 3/3, 30.9 s/img, torch peak 5378 MiB
+2026-10-29 04:03:48 WARN browser running before train S2_night_r16_o0.1 ->20 (msedgex7) - continuing (warn-only rule)
+2026-10-29 04:03:48 start train S2_night_r16_o0.1 ->20 (offset 0.1, data W:\RGB2Thermal\P4\P5\C1\train_night)
+2026-10-29 04:04:24 end   train S2_night_r16_o0.1 ->20: 1.33 s/step, torch reserved peak 3,136 MiB, loss first/last50 0.1599/0.1599
+2026-10-29 04:04:24 WARN browser running before S2_night_r16_o0.1 s20 darkinit (msedgex7) - continuing (warn-only rule)
+2026-10-29 04:04:24 start infer S2_night_r16_o0.1 s20 darkinit (val30, 3 img)
+2026-10-29 04:06:06 end   infer S2_night_r16_o0.1 s20 darkinit: 3/3, 30.9 s/img, torch peak 5378 MiB
+2026-10-29 04:06:06 WARN browser running before S2_night_r16_o0.1 s20 standard-init (msedgex7) - continuing (warn-only rule)
+2026-10-29 04:06:06 start infer S2_night_r16_o0.1 s20 standard-init (val30, 3 img)
+2026-10-29 04:07:47 end   infer S2_night_r16_o0.1 s20 standard-init: 3/3, 30.9 s/img, torch peak 5384 MiB
+2026-10-29 04:07:47 WARN browser running before eval W:\RGB2Thermal\P4\P5\_dryrun_weekend\results\val30_lora_S2_night_r16_o0.1 (msedgex7) - continuing (warn-only rule)
+2026-10-29 04:07:47 start eval -> W:\RGB2Thermal\P4\P5\_dryrun_weekend\results\val30_lora_S2_night_r16_o0.1
+2026-10-29 04:07:59 end   eval -> W:\RGB2Thermal\P4\P5\_dryrun_weekend\results\val30_lora_S2_night_r16_o0.1
+2026-10-29 04:07:59 S2_night_r16_o0.1 best = step_0010 (val30 dk pearson 0.472, hot_frac 0.590)
+2026-10-29 04:07:59 WARN browser running before train S3_day_r16_o0 ->10 (msedgex7) - continuing (warn-only rule)
+2026-10-29 04:07:59 start train S3_day_r16_o0 ->10 (offset 0, data W:\RGB2Thermal\P4\P5\C1\train_day)
+2026-10-29 04:08:48 end   train S3_day_r16_o0 ->10: 1.30 s/step, torch reserved peak 3,136 MiB, loss first/last50 0.1399/0.1399
+2026-10-29 04:08:48 WARN browser running before S3_day_r16_o0 s10 darkinit (msedgex7) - continuing (warn-only rule)
+2026-10-29 04:08:48 start infer S3_day_r16_o0 s10 darkinit (val30, 3 img)
+2026-10-29 04:10:30 end   infer S3_day_r16_o0 s10 darkinit: 3/3, 30.9 s/img, torch peak 5378 MiB
+2026-10-29 04:10:30 WARN browser running before train S3_day_r16_o0 ->20 (msedgex7) - continuing (warn-only rule)
+2026-10-29 04:10:30 start train S3_day_r16_o0 ->20 (offset 0, data W:\RGB2Thermal\P4\P5\C1\train_day)
+2026-10-29 04:11:07 end   train S3_day_r16_o0 ->20: 1.34 s/step, torch reserved peak 3,136 MiB, loss first/last50 0.1577/0.1577
+2026-10-29 04:11:07 WARN browser running before S3_day_r16_o0 s20 darkinit (msedgex7) - continuing (warn-only rule)
+2026-10-29 04:11:07 start infer S3_day_r16_o0 s20 darkinit (val30, 3 img)
+2026-10-29 04:12:48 end   infer S3_day_r16_o0 s20 darkinit: 3/3, 30.9 s/img, torch peak 5378 MiB
+2026-10-29 04:12:48 WARN browser running before S3_day_r16_o0 s20 standard-init (msedgex7) - continuing (warn-only rule)
+2026-10-29 04:12:48 start infer S3_day_r16_o0 s20 standard-init (val30, 3 img)
+2026-10-29 04:14:30 end   infer S3_day_r16_o0 s20 standard-init: 3/3, 30.9 s/img, torch peak 5384 MiB
+2026-10-29 04:14:30 WARN browser running before eval W:\RGB2Thermal\P4\P5\_dryrun_weekend\results\val30_lora_S3_day_r16_o0 (msedgex7) - continuing (warn-only rule)
+2026-10-29 04:14:30 start eval -> W:\RGB2Thermal\P4\P5\_dryrun_weekend\results\val30_lora_S3_day_r16_o0
+2026-10-29 04:14:41 end   eval -> W:\RGB2Thermal\P4\P5\_dryrun_weekend\results\val30_lora_S3_day_r16_o0
+2026-10-29 04:14:41 S3_day_r16_o0 best = step_0020 (val30 dk pearson 0.472, hot_frac 0.590)
+2026-10-29 04:14:41 WARN browser running before S1 best step_0010 darkinit (msedgex7) - continuing (warn-only rule)
+2026-10-29 04:14:41 start infer S1 best step_0010 darkinit (night152, 3 img)
+2026-10-29 04:16:23 end   infer S1 best step_0010 darkinit: 3/3, 30.9 s/img, torch peak 5378 MiB
+2026-10-29 04:16:23 WARN browser running before S2 best step_0010 darkinit (msedgex7) - continuing (warn-only rule)
+2026-10-29 04:16:23 start infer S2 best step_0010 darkinit (night152, 3 img)
+2026-10-29 04:18:05 end   infer S2 best step_0010 darkinit: 3/3, 30.9 s/img, torch peak 5378 MiB
+2026-10-29 04:18:05 WARN browser running before S3 best step_0020 darkinit (msedgex7) - continuing (warn-only rule)
+2026-10-29 04:18:05 start infer S3 best step_0020 darkinit (night152, 3 img)
+2026-10-29 04:19:47 end   infer S3 best step_0020 darkinit: 3/3, 30.9 s/img, torch peak 5378 MiB
+2026-10-29 04:19:47 WARN browser running before S1 best step_0010 standard-init (msedgex7) - continuing (warn-only rule)
+2026-10-29 04:19:47 start infer S1 best step_0010 standard-init (night152, 3 img)
+2026-10-29 04:21:29 end   infer S1 best step_0010 standard-init: 3/3, 30.9 s/img, torch peak 5384 MiB
+2026-10-29 04:21:29 WARN browser running before eval W:\RGB2Thermal\P4\P5\_dryrun_weekend\results\night152_lora (msedgex7) - continuing (warn-only rule)
+2026-10-29 04:21:29 start eval -> W:\RGB2Thermal\P4\P5\_dryrun_weekend\results\night152_lora
+2026-10-29 04:21:41 end   eval -> W:\RGB2Thermal\P4\P5\_dryrun_weekend\results\night152_lora
+2026-10-29 04:21:41 (dry-run) test touch not logged: night152 = report - S4: best ckpt (val30 rule) of S1/S2/S3 with dark init + S1 standard init; eval vs ThermalGen, TherA NIGHT (std/dk)
+2026-10-29 04:21:41 S5 guide = S2 step_0010 (val30 rule) -> W:\RGB2Thermal\P4\P5\_dryrun_weekend\runs\thera_lora_S2_night_r16_o0.1_step_0010_dk_night152_s42
+2026-10-29 04:21:41 start S5 fusion (CPU)
+2026-10-29 04:22:26 end   S5 fusion
+2026-10-29 04:22:26 (dry-run) test touch not logged: night152 = report - S5: fusion F0/F2/F4 (selected_params.json unchanged), guide = best LoRA S2 dark init
+2026-10-29 04:22:26 WARN browser running before S6 base darkinit(day) day30 (msedgex7) - continuing (warn-only rule)
+2026-10-29 04:22:26 start infer S6 base darkinit(day) day30 (day30, 3 img)
+2026-10-29 04:24:03 end   infer S6 base darkinit(day) day30: 3/3, 29.3 s/img, torch peak 5366 MiB
+2026-10-29 04:24:03 WARN browser running before S6 S2 LoRA darkinit(day) day30 (msedgex7) - continuing (warn-only rule)
+2026-10-29 04:24:03 start infer S6 S2 LoRA darkinit(day) day30 (day30, 3 img)
+2026-10-29 04:25:44 end   infer S6 S2 LoRA darkinit(day) day30: 3/3, 30.9 s/img, torch peak 5378 MiB
+2026-10-29 04:25:44 WARN browser running before eval W:\RGB2Thermal\P4\P5\_dryrun_weekend\results\day30_lora (msedgex7) - continuing (warn-only rule)
+2026-10-29 04:25:44 start eval -> W:\RGB2Thermal\P4\P5\_dryrun_weekend\results\day30_lora
+2026-10-29 04:25:55 end   eval -> W:\RGB2Thermal\P4\P5\_dryrun_weekend\results\day30_lora
+2026-10-29 04:25:55 (dry-run) test touch not logged: day30 (MSRS test day) - S6: best LoRA S2 vs TherA base, both NIGHT palette + dark init z̄ train_day
+2026-10-29 04:25:55 WARN browser running before S6 base dkflir flir20 (msedgex7) - continuing (warn-only rule)
+2026-10-29 04:25:55 start infer S6 base dkflir flir20 (flir20, 3 img)
+2026-10-29 04:27:49 end   infer S6 base dkflir flir20: 3/3, 35.0 s/img, torch peak 5482 MiB
+2026-10-29 04:27:49 WARN browser running before S6 S2 LoRA dkflir flir20 (msedgex7) - continuing (warn-only rule)
+2026-10-29 04:27:49 start infer S6 S2 LoRA dkflir flir20 (flir20, 3 img)
+2026-10-29 04:29:48 end   infer S6 S2 LoRA dkflir flir20: 3/3, 36.7 s/img, torch peak 5494 MiB
+2026-10-29 04:29:48 WARN browser running before eval W:\RGB2Thermal\P4\P5\_dryrun_weekend\results\flir20_lora (msedgex7) - continuing (warn-only rule)
+2026-10-29 04:29:48 start eval -> W:\RGB2Thermal\P4\P5\_dryrun_weekend\results\flir20_lora
+2026-10-29 04:29:58 end   eval -> W:\RGB2Thermal\P4\P5\_dryrun_weekend\results\flir20_lora
+2026-10-29 04:29:58 (dry-run) test touch not logged: flir20 (FLIR val) - S6: best LoRA S2 vs TherA base, NIGHT palette, init = dkflir
+2026-10-29 04:29:58 start S7 package
+2026-10-29 04:29:58 ERROR: exit 1 -> W:\RGB2Thermal\P4\P5\_dryrun_weekend\logs\weekend_pack.log
+2026-10-29 04:29:58 weekend end
+2026-10-29 04:30:20 weekend begin stage=S7 dry=True | lora root W:\RGB2Thermal\P4\P5\_dryrun_weekend\lora | free W 22.4 GB, F 130.6 GB | gpu log W:\RGB2Thermal\P4\P5\_dryrun_weekend\logs\gpu_weekend_20261029_043020.csv | browsers: msedgex7
+2026-10-29 04:30:20 start S7 package
+2026-10-29 04:30:21 end   S7 package
+2026-10-29 04:30:21 weekend DONE stage=S7
+2026-10-29 04:30:21 weekend end

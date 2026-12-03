@@ -1,0 +1,9 @@
+{
+ "set": "val30_night (MSRS train, 256 px, diag_eval_v2) - P5\\results\\val30_2b\\summary.json",
+ "rule": "proposal (P2-A gives no rule; P3 rule reused): highest pearson, then hot_frac, tie-break c_lost",
+ "best_learned_checkpoint": "step_2000.pt",
+ "best_learned_val": {"pearson": 0.116, "hot_frac": 0.287, "mef1_stretch": 0.412, "mean_int": 195.0, "dists": 0.442},
+ "TherA_NIGHT_val": {"pearson": 0.062, "hot_frac": 0.383, "mef1_stretch": 0.553, "mean_int": 75.1, "dists": 0.357},
+ "paired_s2000_minus_NIGHT": {"pearson": [0.054, -0.017, 0.129], "hot_frac": [-0.096, -0.219, 0.025], "mef1_stretch": [-0.141, -0.186, -0.097]},
+ "recommendation": "No learned checkpoint beats the original NIGHT palette: pearson gain not significant, mef1_stretch significantly worse, outputs washed out (mean_int ~195-203 vs GT 18.8). Do NOT take 2b to night182/night152 as is; decide at CP-A."
+}

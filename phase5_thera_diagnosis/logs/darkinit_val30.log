@@ -1,0 +1,87 @@
+﻿python.exe : W1028 20:36:31.555000 30884 
+.venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not 
+supported in Windows or MacOs.
+At line:1 char:572
++ ... ython.exe"; & $PY thera_infer_lora.py --rgb-dir "$P5\C1\val30_night\r ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1028 20:36:31....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+✓ VAE loaded
+
+[2/5] Loading scheduler...
+✓ Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+✓ New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+✓ UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+✓ TextAdapter loaded (4096→768)
+  ✓ FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+✓ Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 00003N.png
+[infer] 00029N.png
+[infer] 00679N.png
+[infer] 00708N.png
+[infer] 00733N.png
+[infer] 00759N.png
+[infer] 00784N.png
+[infer] 00809N.png
+[infer] 00839N.png
+[infer] 00863N.png
+[infer] 00888N.png
+[infer] 00913N.png
+[infer] 00940N.png
+[infer] 00966N.png
+[infer] 00991N.png
+[infer] 01015N.png
+[infer] 01042N.png
+[infer] 01068N.png
+[infer] 01093N.png
+[infer] 01119N.png
+[infer] 01146N.png
+[infer] 01172N.png
+[infer] 01197N.png
+[infer] 01223N.png
+[infer] 01248N.png
+[infer] 01273N.png
+[infer] 01299N.png
+[infer] 01324N.png
+[infer] 01350N.png
+[infer] 01375N.png

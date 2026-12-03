@@ -1,0 +1,22 @@
+﻿{
+    "tag":  "S1_night_r16_o0",
+    "py_dedicated_max_MiB":  4636,
+    "torch_reserved_peak_MiB":  3136.0,
+    "torch_alloc_peak_MiB":  2674.6171875,
+    "gate_value_MiB":  4636,
+    "limit_MiB":  6656,
+    "pass":  true,
+    "s_per_step":  1.3153265306122448,
+    "loss_first50":  0.15723434,
+    "val_eps_mse":  [
+                        [
+                            0,
+                            0.156485
+                        ],
+                        [
+                            50,
+                            0.15277
+                        ]
+                    ],
+    "noise_offset":  "0"
+}

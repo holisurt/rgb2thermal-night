@@ -1,0 +1,3 @@
+[diag2] image set n=152  (00008N .. 01372N)
+  GT_as_pred         PSNR 100.00 SSIM 1.000 LPIPS 0.000 DISTS 0.000 mEF1 1.000 lost 0.000 KID nan | r 1.000 mEF1s 1.000 hot 0.998 leak 0.000
+[diag2] -> W:\RGB2Thermal\P4\P5\results\night152_hotprec_sanityGT

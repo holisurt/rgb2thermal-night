@@ -1,0 +1,22 @@
+﻿{
+    "tag":  "S2_night_r16_o0.1",
+    "py_dedicated_max_MiB":  3300,
+    "torch_reserved_peak_MiB":  3136.0,
+    "torch_alloc_peak_MiB":  2674.6171875,
+    "gate_value_MiB":  3300,
+    "limit_MiB":  6656,
+    "pass":  true,
+    "s_per_step":  1.2970204081632655,
+    "loss_first50":  0.16107980000000005,
+    "val_eps_mse":  [
+                        [
+                            0,
+                            0.156485
+                        ],
+                        [
+                            50,
+                            0.153106
+                        ]
+                    ],
+    "noise_offset":  "0.1"
+}

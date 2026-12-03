@@ -1,0 +1,96 @@
+﻿python.exe : W1028 20:01:09.922000 5940 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] 
+NOTE: Redirects are currently not supported in Windows or MacOs.
+At line:1 char:625
++ ... e_lora.log; & $PYV probe_vlm_layers.py --image $img --no-lora --out W ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1028 20:01:09....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+You are using a model of type llava to instantiate a model of type llava_llama. This is not supported for all 
+configurations of models and can yield errors.
+F:\RGB2Thermal_P5\vlm_venv\Lib\site-packages\huggingface_hub\file_download.py:1150: FutureWarning: `resume_download` 
+is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new 
+download, use `force_download=True`.
+  warnings.warn(
+W1028 20:01:11.305000 5940 Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not 
+work for triton kernels
+Loading frozen LLaVA from: F:\RGB2Thermal_P5\weights\llava-v1.5-7b
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:04<00:04,  4.32s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:05<00:00,  2.73s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:05<00:00,  2.97s/it]
+You shouldn't move a model when it is dispatched on multiple devices.
+✓ LLaVA model loaded and frozen
+{
+ "no_lora": true,
+ "mm_projector_max_abs_diff_vs_TherA_VLM": {
+  "base_model.model.model.mm_projector.0.weight": 0.0177764892578125,
+  "base_model.model.model.mm_projector.0.bias": 0.000701904296875,
+  "base_model.model.model.mm_projector.2.weight": 0.017974853515625,
+  "base_model.model.model.mm_projector.2.bias": 0.0007476806640625
+ },
+ "n_hidden_states": 33,
+ "L": 595,
+ "lora_dtypes": [],
+ "vram_MiB": {
+  "load_peak_alloc": 4481.6328125,
+  "load_peak_reserved": 4520.0,
+  "forward_peak_alloc": 5000.689453125
+ },
+ "night": {
+  "absmax": 81.6875,
+  "norm_tok": 95.45042419433594
+ },
+ "layers": {
+  "hs[-1]": {
+   "cos_img_block": 0.043896060436964035,
+   "cos_tail15": 0.01737046241760254,
+   "cos_tok0": 0.9905837178230286,
+   "absmax": 109.625,
+   "norm_tok": 107.1287612915039
+  },
+  "hs[-2]": {
+   "cos_img_block": 0.029562780633568764,
+   "cos_tail15": 0.02355257421731949,
+   "cos_tok0": 0.9851952791213989,
+   "absmax": 31920.0,
+   "norm_tok": 1161.783935546875
+  },
+  "hs[-3]": {
+   "cos_img_block": 0.015339766629040241,
+   "cos_tail15": -0.0021342195104807615,
+   "cos_tok0": 0.9873960614204407,
+   "absmax": 1915.0,
+   "norm_tok": 246.9033660888672
+  },
+  "hs[-5]": {
+   "cos_img_block": 0.01338396966457367,
+   "cos_tail15": -0.003159675747156143,
+   "cos_tok0": 0.9872676730155945,
+   "absmax": 1918.0,
+   "norm_tok": 238.88540649414062
+  },
+  "hs[-9]": {
+   "cos_img_block": 0.012550086714327335,
+   "cos_tail15": -0.0020286249928176403,
+   "cos_tok0": 0.9871523380279541,
+   "absmax": 1924.0,
+   "norm_tok": 228.17835998535156
+  },
+  "hs[-17]": {
+   "cos_img_block": 0.011888331733644009,
+   "cos_tail15": -0.0030208423268049955,
+   "cos_tok0": 0.9873831868171692,
+   "absmax": 1922.0,
+   "norm_tok": 217.5204315185547
+  },
+  "prenorm_last": {
+   "cos_img_block": 0.03691023960709572,
+   "cos_tail15": 0.013825181871652603,
+   "cos_tok0": 0.9837570190429688,
+   "absmax": 31712.0,
+   "norm_tok": 1158.0015869140625
+  }
+ }
+}

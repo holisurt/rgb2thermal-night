@@ -1,0 +1,11 @@
+﻿2026-10-29 03:49:27 p3 smoke begin | gpu log W:\RGB2Thermal\P4\P5\logs\gpu_p3smoke_20261029_034927.csv | browsers: msedgex7
+2026-10-29 03:49:27 WARN browser running before smoke S1_night_r16_o0 (msedgex7) - continuing
+2026-10-29 03:49:27 start smoke S1_night_r16_o0
+2026-10-29 03:51:10 end   smoke S1_night_r16_o0: 1.32 s/step, dedicated max 4636 MiB, torch reserved 3,136 MiB, val eps 0.15649->0.15277 -> gate PASS
+2026-10-29 03:51:10 WARN browser running before smoke S2_night_r16_o0.1 (msedgex7) - continuing
+2026-10-29 03:51:10 start smoke S2_night_r16_o0.1
+2026-10-29 03:52:51 end   smoke S2_night_r16_o0.1: 1.30 s/step, dedicated max 3300 MiB, torch reserved 3,136 MiB, val eps 0.15649->0.15311 -> gate PASS
+2026-10-29 03:52:51 WARN browser running before smoke S3_day_r16_o0 (msedgex7) - continuing
+2026-10-29 03:52:51 start smoke S3_day_r16_o0
+2026-10-29 03:54:33 end   smoke S3_day_r16_o0: 1.31 s/step, dedicated max 3300 MiB, torch reserved 3,136 MiB, val eps 0.15649->0.15349 -> gate PASS
+2026-10-29 03:54:33 p3 smoke DONE: pass = True,True,True

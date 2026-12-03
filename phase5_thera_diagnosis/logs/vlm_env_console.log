@@ -1,0 +1,9 @@
+﻿2026-10-28 15:01:53 >> F:\RGB2Thermal_P5\vlm_venv\Scripts\python.exe -m pip install --upgrade pip
+2026-10-28 15:01:54 >> F:\RGB2Thermal_P5\vlm_venv\Scripts\python.exe -m pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu128
+2026-10-28 15:01:55 >> F:\RGB2Thermal_P5\vlm_venv\Scripts\python.exe -m pip install transformers==4.37.2 tokenizers<0.16 peft==0.11.1 accelerate==0.27.2 bitsandbytes huggingface_hub<0.25 safetensors sentencepiece protobuf einops timm pillow numpy<2 shortuuid
+2026-10-28 15:01:56 >> F:\RGB2Thermal_P5\vlm_venv\Scripts\python.exe -c import torch, transformers, peft, accelerate, bitsandbytes as b; print('torch', torch.__version__, 'cuda', torch.version.cuda, '| transformers', transformers.__version__, '| peft', peft.__version__, '| accelerate', accelerate.__version__, '| bitsandbytes', b.__version__)
+2026-10-28 15:02:05 >> F:\RGB2Thermal_P5\vlm_venv\Scripts\python.exe -m pip freeze
+2026-10-28 15:02:05 >> F:\RGB2Thermal_P5\vlm_venv\Scripts\huggingface-cli.exe download liuhaotian/llava-v1.5-7b --local-dir F:\RGB2Thermal_P5\weights\llava-v1.5-7b --local-dir-use-symlinks False
+2026-10-28 15:04:37 >> F:\RGB2Thermal_P5\vlm_venv\Scripts\huggingface-cli.exe download openai/clip-vit-large-patch14-336 --include *.json *.txt pytorch_model.bin
+2026-10-28 15:05:02 >> F:\RGB2Thermal_P5\vlm_venv\Scripts\python.exe -c from huggingface_hub import HfApi; a=HfApi(); [print(r, a.model_info(r).sha) for r in ('liuhaotian/llava-v1.5-7b','openai/clip-vit-large-patch14-336')]
+2026-10-28 15:05:03 DONE vlm env + weights

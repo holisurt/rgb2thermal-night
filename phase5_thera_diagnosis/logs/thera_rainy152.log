@@ -1,0 +1,82 @@
+﻿
+===== 2026-10-28 18:39:10 "W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe" infer_custom.py --rgb-dir "W:\RGB2Thermal\P4\C1\msrs\rgb_night152" --output-dir "W:\RGB2Thermal\P4\P5\runs\thera_RAINY_night152_s42" --reference-cache weights\palettes\RAINY.pt --checkpoint weights --seed 42 --per-image-seed --skip-existing
+W1028 18:39:15.666000 30996 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Custom Dataset Inference (Reference Cache Mode)
+================================================================================
+RGB directory: W:\RGB2Thermal\P4\C1\msrs\rgb_night152
+Checkpoint: weights
+Reference cache: weights\palettes\RAINY.pt
+Output directory: W:\RGB2Thermal\P4\P5\runs\thera_RAINY_night152_s42
+DDIM steps: 100
+CFG scales: text=3.5, image=1.5
+================================================================================
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+✓ VAE loaded
+
+[2/5] Loading scheduler...
+✓ Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+✓ New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+✓ UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+✓ TextAdapter loaded (4096→768)
+  ✓ FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+✓ Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+
+Loading reference cache from: weights\palettes\RAINY.pt
+✓ Reference cache loaded: torch.Size([1, 595, 4096])
+
+Found 152 images
+
+================================================================================
+Generating predictions...
+================================================================================
+Processing images:   0%|          | 0/152 [00:00<?, ?it/s]Processing images:   1%|          | 1/152 [00:30<1:15:54, 30.16s/it]Processing images:   1%|▏         | 2/152 [00:59<1:14:47, 29.91s/it]Processing images:   2%|▏         | 3/152 [01:29<1:14:26, 29.98s/it]Processing images:   3%|▎         | 4/152 [01:59<1:13:45, 29.90s/it]Processing images:   3%|▎         | 5/152 [02:29<1:13:09, 29.86s/it]Processing images:   4%|▍         | 6/152 [02:59<1:12:46, 29.91s/it]Processing images:   5%|▍         | 7/152 [03:29<1:12:03, 29.81s/it]Processing images:   5%|▌         | 8/152 [03:58<1:11:24, 29.76s/it]Processing images:   6%|▌         | 9/152 [04:28<1:10:58, 29.78s/it]Processing images:   7%|▋         | 10/152 [04:58<1:10:22, 29.74s/it]Processing images:   7%|▋         | 11/152 [05:27<1:09:48, 29.70s/it]Processing images:   8%|▊         | 12/152 [05:57<1:09:18, 29.70s/it]Processing images:   9%|▊         | 13/152 [06:27<1:08:51, 29.72s/it]Processing images:   9%|▉         | 14/152 [06:56<1:08:17, 29.69s/it]Processing images:  10%|▉         | 15/152 [07:26<1:07:44, 29.67s/it]Processing images:  11%|█         | 16/152 [07:56<1:07:23, 29.73s/it]Processing images:  11%|█         | 17/152 [08:26<1:06:48, 29.69s/it]Processing images:  12%|█▏        | 18/152 [08:55<1:06:15, 29.67s/it]Processing images:  12%|█▎        | 19/152 [09:25<1:05:52, 29.72s/it]Processing images:  13%|█▎        | 20/152 [09:55<1:05:19, 29.69s/it]Processing images:  14%|█▍        | 21/152 [10:24<1:04:47, 29.67s/it]Processing images:  14%|█▍        | 22/152 [10:54<1:04:18, 29.68s/it]Processing images:  15%|█▌        | 23/152 [11:23<1:03:42, 29.63s/it]Processing images:  16%|█▌        | 24/152 [11:53<1:02:57, 29.51s/it]Processing images:  16%|█▋        | 25/152 [12:22<1:02:17, 29.43s/it]Processing images:  17%|█▋        | 26/152 [12:51<1:01:40, 29.37s/it]Processing images:  18%|█▊        | 27/152 [13:20<1:01:06, 29.33s/it]Processing images:  18%|█▊        | 28/152 [13:50<1:00:33, 29.30s/it]Processing images:  19%|█▉        | 29/152 [14:19<1:00:01, 29.28s/it]Processing images:  20%|█▉        | 30/152 [14:48<59:30, 29.27s/it]  Processing images:  20%|██        | 31/152 [15:17<59:00, 29.26s/it]Processing images:  21%|██        | 32/152 [15:47<58:29, 29.25s/it]Processing images:  22%|██▏       | 33/152 [16:16<58:00, 29.25s/it]Processing images:  22%|██▏       | 34/152 [16:45<57:31, 29.25s/it]Processing images:  23%|██▎       | 35/152 [17:14<57:01, 29.24s/it]Processing images:  24%|██▎       | 36/152 [17:44<56:31, 29.24s/it]Processing images:  24%|██▍       | 37/152 [18:13<56:02, 29.24s/it]Processing images:  25%|██▌       | 38/152 [18:42<55:33, 29.24s/it]Processing images:  26%|██▌       | 39/152 [19:11<55:03, 29.24s/it]Processing images:  26%|██▋       | 40/152 [19:40<54:34, 29.24s/it]Processing images:  27%|██▋       | 41/152 [20:10<54:05, 29.24s/it]Processing images:  28%|██▊       | 42/152 [20:39<53:36, 29.24s/it]Processing images:  28%|██▊       | 43/152 [21:08<53:06, 29.23s/it]Processing images:  29%|██▉       | 44/152 [21:37<52:37, 29.23s/it]Processing images:  30%|██▉       | 45/152 [22:07<52:08, 29.24s/it]Processing images:  30%|███       | 46/152 [22:36<51:38, 29.23s/it]Processing images:  31%|███       | 47/152 [23:05<51:09, 29.23s/it]Processing images:  32%|███▏      | 48/152 [23:34<50:40, 29.23s/it]Processing images:  32%|███▏      | 49/152 [24:04<50:11, 29.23s/it]Processing images:  33%|███▎      | 50/152 [24:33<49:41, 29.23s/it]Processing images:  34%|███▎      | 51/152 [25:02<49:12, 29.23s/it]Processing images:  34%|███▍      | 52/152 [25:31<48:42, 29.23s/it]Processing images:  35%|███▍      | 53/152 [26:01<48:13, 29.23s/it]Processing images:  36%|███▌      | 54/152 [26:30<47:44, 29.23s/it]Processing images:  36%|███▌      | 55/152 [26:59<47:15, 29.23s/it]Processing images:  37%|███▋      | 56/152 [27:28<46:46, 29.24s/it]Processing images:  38%|███▊      | 57/152 [27:57<46:17, 29.24s/it]Processing images:  38%|███▊      | 58/152 [28:27<45:48, 29.24s/it]Processing images:  39%|███▉      | 59/152 [28:56<45:19, 29.24s/it]Processing images:  39%|███▉      | 60/152 [29:25<44:50, 29.25s/it]Processing images:  40%|████      | 61/152 [29:54<44:21, 29.25s/it]Processing images:  41%|████      | 62/152 [30:24<43:52, 29.25s/it]Processing images:  41%|████▏     | 63/152 [30:53<43:23, 29.25s/it]Processing images:  42%|████▏     | 64/152 [31:22<42:53, 29.24s/it]Processing images:  43%|████▎     | 65/152 [31:51<42:23, 29.24s/it]Processing images:  43%|████▎     | 66/152 [32:21<41:54, 29.24s/it]Processing images:  44%|████▍     | 67/152 [32:50<41:25, 29.24s/it]Processing images:  45%|████▍     | 68/152 [33:19<40:55, 29.24s/it]Processing images:  45%|████▌     | 69/152 [33:48<40:26, 29.24s/it]Processing images:  46%|████▌     | 70/152 [34:18<39:57, 29.24s/it]Processing images:  47%|████▋     | 71/152 [34:47<39:28, 29.24s/it]Processing images:  47%|████▋     | 72/152 [35:16<38:59, 29.24s/it]Processing images:  48%|████▊     | 73/152 [35:45<38:29, 29.24s/it]Processing images:  49%|████▊     | 74/152 [36:15<38:00, 29.24s/it]Processing images:  49%|████▉     | 75/152 [36:44<37:31, 29.24s/it]Processing images:  50%|█████     | 76/152 [37:13<37:04, 29.27s/it]Processing images:  51%|█████     | 77/152 [37:42<36:34, 29.26s/it]Processing images:  51%|█████▏    | 78/152 [38:12<36:04, 29.25s/it]Processing images:  52%|█████▏    | 79/152 [38:41<35:35, 29.25s/it]Processing images:  53%|█████▎    | 80/152 [39:10<35:05, 29.24s/it]Processing images:  53%|█████▎    | 81/152 [39:39<34:36, 29.24s/it]Processing images:  54%|█████▍    | 82/152 [40:09<34:07, 29.24s/it]Processing images:  55%|█████▍    | 83/152 [40:38<33:37, 29.24s/it]Processing images:  55%|█████▌    | 84/152 [41:07<33:08, 29.24s/it]Processing images:  56%|█████▌    | 85/152 [41:36<32:39, 29.25s/it]Processing images:  57%|█████▋    | 86/152 [42:06<32:09, 29.24s/it]Processing images:  57%|█████▋    | 87/152 [42:35<31:40, 29.23s/it]Processing images:  58%|█████▊    | 88/152 [43:04<31:10, 29.23s/it]Processing images:  59%|█████▊    | 89/152 [43:33<30:41, 29.24s/it]Processing images:  59%|█████▉    | 90/152 [44:02<30:12, 29.23s/it]Processing images:  60%|█████▉    | 91/152 [44:32<29:43, 29.24s/it]Processing images:  61%|██████    | 92/152 [45:01<29:14, 29.23s/it]Processing images:  61%|██████    | 93/152 [45:30<28:44, 29.24s/it]Processing images:  62%|██████▏   | 94/152 [45:59<28:15, 29.24s/it]Processing images:  62%|██████▎   | 95/152 [46:29<27:46, 29.23s/it]Processing images:  63%|██████▎   | 96/152 [46:58<27:17, 29.23s/it]Processing images:  64%|██████▍   | 97/152 [47:27<26:47, 29.23s/it]Processing images:  64%|██████▍   | 98/152 [47:56<26:18, 29.23s/it]Processing images:  65%|██████▌   | 99/152 [48:26<25:50, 29.26s/it]Processing images:  66%|██████▌   | 100/152 [48:55<25:23, 29.29s/it]Processing images:  66%|██████▋   | 101/152 [49:24<24:54, 29.31s/it]Processing images:  67%|██████▋   | 102/152 [49:54<24:26, 29.33s/it]Processing images:  68%|██████▊   | 103/152 [50:23<23:57, 29.34s/it]Processing images:  68%|██████▊   | 104/152 [50:53<23:28, 29.35s/it]Processing images:  69%|██████▉   | 105/152 [51:22<22:59, 29.36s/it]Processing images:  70%|██████▉   | 106/152 [51:51<22:30, 29.36s/it]Processing images:  70%|███████   | 107/152 [52:21<22:01, 29.36s/it]Processing images:  71%|███████   | 108/152 [52:50<21:32, 29.37s/it]Processing images:  72%|███████▏  | 109/152 [53:19<21:02, 29.37s/it]Processing images:  72%|███████▏  | 110/152 [53:49<20:33, 29.37s/it]Processing images:  73%|███████▎  | 111/152 [54:18<20:04, 29.37s/it]Processing images:  74%|███████▎  | 112/152 [54:47<19:34, 29.37s/it]Processing images:  74%|███████▍  | 113/152 [55:17<19:05, 29.37s/it]Processing images:  75%|███████▌  | 114/152 [55:46<18:35, 29.37s/it]Processing images:  76%|███████▌  | 115/152 [56:16<18:06, 29.37s/it]Processing images:  76%|███████▋  | 116/152 [56:45<17:37, 29.36s/it]Processing images:  77%|███████▋  | 117/152 [57:14<17:07, 29.36s/it]Processing images:  78%|███████▊  | 118/152 [57:44<16:38, 29.36s/it]Processing images:  78%|███████▊  | 119/152 [58:13<16:09, 29.37s/it]Processing images:  79%|███████▉  | 120/152 [58:42<15:39, 29.36s/it]Processing images:  80%|███████▉  | 121/152 [59:12<15:09, 29.32s/it]Processing images:  80%|████████  | 122/152 [59:41<14:39, 29.30s/it]Processing images:  81%|████████  | 123/152 [1:00:10<14:09, 29.28s/it]Processing images:  82%|████████▏ | 124/152 [1:00:39<13:39, 29.27s/it]Processing images:  82%|████████▏ | 125/152 [1:01:09<13:09, 29.26s/it]Processing images:  83%|████████▎ | 126/152 [1:01:38<12:40, 29.25s/it]Processing images:  84%|████████▎ | 127/152 [1:02:07<12:11, 29.25s/it]Processing images:  84%|████████▍ | 128/152 [1:02:36<11:41, 29.24s/it]Processing images:  85%|████████▍ | 129/152 [1:03:06<11:12, 29.25s/it]Processing images:  86%|████████▌ | 130/152 [1:03:35<10:43, 29.24s/it]Processing images:  86%|████████▌ | 131/152 [1:04:04<10:14, 29.24s/it]Processing images:  87%|████████▋ | 132/152 [1:04:33<09:44, 29.24s/it]Processing images:  88%|████████▊ | 133/152 [1:05:02<09:15, 29.25s/it]Processing images:  88%|████████▊ | 134/152 [1:05:32<08:46, 29.24s/it]Processing images:  89%|████████▉ | 135/152 [1:06:01<08:17, 29.24s/it]Processing images:  89%|████████▉ | 136/152 [1:06:30<07:47, 29.24s/it]Processing images:  90%|█████████ | 137/152 [1:06:59<07:18, 29.24s/it]Processing images:  91%|█████████ | 138/152 [1:07:29<06:49, 29.24s/it]Processing images:  91%|█████████▏| 139/152 [1:07:58<06:20, 29.23s/it]Processing images:  92%|█████████▏| 140/152 [1:08:27<05:50, 29.24s/it]Processing images:  93%|█████████▎| 141/152 [1:08:56<05:21, 29.24s/it]Processing images:  93%|█████████▎| 142/152 [1:09:26<04:52, 29.24s/it]Processing images:  94%|█████████▍| 143/152 [1:09:55<04:23, 29.24s/it]Processing images:  95%|█████████▍| 144/152 [1:10:24<03:53, 29.24s/it]Processing images:  95%|█████████▌| 145/152 [1:10:53<03:24, 29.23s/it]Processing images:  96%|█████████▌| 146/152 [1:11:23<02:55, 29.23s/it]Processing images:  97%|█████████▋| 147/152 [1:11:52<02:26, 29.24s/it]Processing images:  97%|█████████▋| 148/152 [1:12:21<01:56, 29.24s/it]Processing images:  98%|█████████▊| 149/152 [1:12:50<01:27, 29.24s/it]Processing images:  99%|█████████▊| 150/152 [1:13:20<00:58, 29.24s/it]Processing images:  99%|█████████▉| 151/152 [1:13:49<00:29, 29.24s/it]Processing images: 100%|██████████| 152/152 [1:14:18<00:00, 29.24s/it]Processing images: 100%|██████████| 152/152 [1:14:18<00:00, 29.33s/it]
+
+================================================================================
+INFERENCE COMPLETE
+================================================================================
+Total images: 152
+Successful: 152
+Failed: 0
+Success rate: 100.0%
+Predictions saved to: W:\RGB2Thermal\P4\P5\runs\thera_RAINY_night152_s42
+================================================================================

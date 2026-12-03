@@ -1,0 +1,196 @@
+﻿python.exe : W1028 18:26:05.795000 19000 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] 
+NOTE: Redirects are currently not supported in Windows or MacOs.
+At line:1 char:698
++ ... TEXITCODE"; & $PY core_sanity.py --dtype fp32 --out W:\RGB2Thermal\P4 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1028 18:26:05....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to 
+inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to 
+inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+W:\RGB2Thermal\P4\thera_pid_kit\thera_train_core.py:71: UserWarning: The given NumPy array is not writable, and 
+PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. 
+You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of 
+warning will be suppressed for the rest of this program. (Triggered internally at 
+C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  return torch.from_numpy(np.ascontiguousarray(a)).permute(2, 0, 1).float().div(127.5).sub(1)[None]
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+✓ VAE loaded
+
+[2/5] Loading scheduler...
+✓ Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+✓ New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+✓ UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+✓ TextAdapter loaded (4096→768)
+  ✓ FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+✓ Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+{
+ "dtype": "fp32",
+ "1_scheduler": {
+  "inference_DDIM": {
+   "prediction_type": "epsilon",
+   "beta_schedule": "scaled_linear",
+   "beta_start": 0.00085,
+   "beta_end": 0.012,
+   "num_train_timesteps": 1000,
+   "steps_offset": 1,
+   "clip_sample": false,
+   "set_alpha_to_one": false,
+   "timestep_spacing": "leading",
+   "thresholding": false,
+   "rescale_betas_zero_snr": false
+  },
+  "core_DDPM": {
+   "prediction_type": "epsilon",
+   "beta_schedule": "scaled_linear",
+   "beta_start": 0.00085,
+   "beta_end": 0.012,
+   "num_train_timesteps": 1000,
+   "steps_offset": 1,
+   "clip_sample": false,
+   "set_alpha_to_one": false,
+   "timestep_spacing": "leading",
+   "thresholding": false,
+   "rescale_betas_zero_snr": false
+  },
+  "alphas_cumprod_max_abs_diff": 0.0,
+  "ddim_timesteps_100_first_last": [
+   991,
+   1
+  ],
+  "core_train_t_range": [
+   0,
+   999
+  ],
+  "note": "weights/scheduler.pt is an LR-scheduler state (LambdaLR), not a noise scheduler"
+ },
+ "2_roundtrip": {
+  "scaling_factor": 0.18215,
+  "images": [
+   {
+    "name": "00005N",
+    "input_range": [
+     -1.0,
+     0.8901960849761963
+    ],
+    "tir_3ch_identical": true,
+    "gt_mean_int": 14.5641450881958,
+    "rec_sample_mean_int": 12.97278881072998,
+    "rec_sample_psnr": 38.19978526029671,
+    "rec_mode_mean_int": 12.972521781921387,
+    "rec_mode_psnr": 38.19943684639168,
+    "z_tir_std": 1.1870826482772827,
+    "z_tir_mean": -0.2572265565395355,
+    "z_rgb_std": 1.1305298805236816,
+    "latent_hw": [
+     60,
+     60
+    ]
+   },
+   {
+    "name": "00880N",
+    "input_range": [
+     -1.0,
+     1.0
+    ],
+    "tir_3ch_identical": true,
+    "gt_mean_int": 17.004140853881836,
+    "rec_sample_mean_int": 15.459227561950684,
+    "rec_sample_psnr": 34.039600588544836,
+    "rec_mode_mean_int": 15.459272384643555,
+    "rec_mode_psnr": 34.03955473423688,
+    "z_tir_std": 1.077166199684143,
+    "z_tir_mean": -0.3363057076931,
+    "z_rgb_std": 1.3008989095687866,
+    "latent_hw": [
+     60,
+     60
+    ]
+   },
+   {
+    "name": "01127N",
+    "input_range": [
+     -1.0,
+     0.16078436374664307
+    ],
+    "tir_3ch_identical": true,
+    "gt_mean_int": 26.657608032226562,
+    "rec_sample_mean_int": 25.61205291748047,
+    "rec_sample_psnr": 38.083127926029114,
+    "rec_mode_mean_int": 25.61260986328125,
+    "rec_mode_psnr": 38.0835576739707,
+    "z_tir_std": 1.0463718175888062,
+    "z_tir_mean": -0.17245453596115112,
+    "z_rgb_std": 1.126188039779663,
+    "latent_hw": [
+     60,
+     60
+    ]
+   },
+   {
+    "name": "01374N",
+    "input_range": [
+     -1.0,
+     0.3176470994949341
+    ],
+    "tir_3ch_identical": true,
+    "gt_mean_int": 16.087982177734375,
+    "rec_sample_mean_int": 14.700114250183105,
+    "rec_sample_psnr": 38.94387712515255,
+    "rec_mode_mean_int": 14.699932098388672,
+    "rec_mode_psnr": 38.94356997445368,
+    "z_tir_std": 1.1894553899765015,
+    "z_tir_mean": -0.2586399018764496,
+    "z_rgb_std": 1.3186688423156738,
+    "latent_hw": [
+     60,
+     60
+    ]
+   }
+  ]
+ },
+ "2_tokens": {
+  "autocast_fp16_vs_bf16_rel_diff": 0.0033230113331228495,
+  "token_norm_mean": 13.232673645019531
+ }
+}

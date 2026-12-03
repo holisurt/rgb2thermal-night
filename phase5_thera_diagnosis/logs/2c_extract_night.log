@@ -1,0 +1,106 @@
+﻿
+===== 2026-10-28 19:58:31 F:\RGB2Thermal_P5\vlm_venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\extract_vlm_cache.py --images W:\RGB2Thermal\P4\P5\C1\val30_night\rgb_all --out W:\RGB2Thermal\P4\P5\vlm_cache\night --prompt How would this RGB scene appear in long-wave thermal infrared spectrum at night? Nighttime thermal scene: asphalt and walls have cooled, sky is cold, people and running vehicles are the hottest objects --limit 2
+W1028 19:58:33.265000 14988 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+You are using a model of type llava to instantiate a model of type llava_llama. This is not supported for all configurations of models and can yield errors.
+F:\RGB2Thermal_P5\vlm_venv\Lib\site-packages\huggingface_hub\file_download.py:1150: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+W1028 19:58:34.602000 14988 Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+Loading frozen LLaVA from: F:\RGB2Thermal_P5\weights\llava-v1.5-7b
+  + LoRA weights from: W:\RGB2Thermal\P4\TherA\weights\TherA_VLM
+System.Management.Automation.RemoteException
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:04<00:04,  4.32s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:05<00:00,  2.72s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:05<00:00,  2.96s/it]
+Loading LoRA adapter...
+Loading mm_projector weights...
+✓ LLaVA model loaded and frozen
+[2c] 00003N.png L=627
+[2c] 00029N.png L=627
+{
+ "prompt": "How would this RGB scene appear in long-wave thermal infrared spectrum at night? Nighttime thermal scene: asphalt and walls have cooled, sky is cold, people and running vehicles are the hottest objects",
+ "base": "F:\\RGB2Thermal_P5\\weights\\llava-v1.5-7b",
+ "lora": "W:\\RGB2Thermal\\P4\\TherA\\weights\\TherA_VLM",
+ "quant": "4-bit NF4 double-quant, fp16 compute",
+ "skip_modules": [
+  "mm_projector",
+  "lm_head"
+ ],
+ "load_s": 12.660905400000047,
+ "peak_alloc_MiB": 6306.615234375,
+ "peak_reserved_MiB": 6760.0,
+ "L_values": [
+  627
+ ],
+ "night_palette_L": 596,
+ "cos_text_tail15_vs_NIGHT_mean": 0.0050532345194369555,
+ "cos_image_tokens_vs_NIGHT_note": "NIGHT comes from an unknown reference image -> image tokens not comparable",
+ "merge_lora": false
+}
+
+===== 2026-10-28 20:17:01 F:\RGB2Thermal_P5\vlm_venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\extract_vlm_cache.py --images W:\RGB2Thermal\P4\P5\C1\val30_night\rgb_all --out W:\RGB2Thermal\P4\P5\vlm_cache\night --prompt How would this RGB scene appear in long-wave thermal infrared spectrum at night? Nighttime thermal scene: asphalt and walls have cooled, sky is cold, people and running vehicles are the hottest objects --limit 0
+W1028 20:17:03.951000 3964 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+You are using a model of type llava to instantiate a model of type llava_llama. This is not supported for all configurations of models and can yield errors.
+F:\RGB2Thermal_P5\vlm_venv\Lib\site-packages\huggingface_hub\file_download.py:1150: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+W1028 20:17:05.515000 3964 Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+Loading frozen LLaVA from: F:\RGB2Thermal_P5\weights\llava-v1.5-7b
+  + LoRA weights from: W:\RGB2Thermal\P4\TherA\weights\TherA_VLM
+System.Management.Automation.RemoteException
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:08<00:08,  8.92s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:11<00:00,  5.40s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:11<00:00,  5.93s/it]
+Loading LoRA adapter...
+Loading mm_projector weights...
+✓ LLaVA model loaded and frozen
+[2c] 00003N.png L=627
+[2c] 00029N.png L=627
+[2c] 00679N.png L=627
+[2c] 00708N.png L=627
+[2c] 00733N.png L=627
+[2c] 00759N.png L=627
+[2c] 00784N.png L=627
+[2c] 00809N.png L=627
+[2c] 00839N.png L=627
+[2c] 00863N.png L=627
+[2c] 00888N.png L=627
+[2c] 00913N.png L=627
+[2c] 00940N.png L=627
+[2c] 00966N.png L=627
+[2c] 00991N.png L=627
+[2c] 01015N.png L=627
+[2c] 01042N.png L=627
+[2c] 01068N.png L=627
+[2c] 01093N.png L=627
+[2c] 01119N.png L=627
+[2c] 01146N.png L=627
+[2c] 01172N.png L=627
+[2c] 01197N.png L=627
+[2c] 01223N.png L=627
+[2c] 01248N.png L=627
+[2c] 01273N.png L=627
+[2c] 01299N.png L=627
+[2c] 01324N.png L=627
+[2c] 01350N.png L=627
+[2c] 01375N.png L=627
+{
+ "prompt": "How would this RGB scene appear in long-wave thermal infrared spectrum at night? Nighttime thermal scene: asphalt and walls have cooled, sky is cold, people and running vehicles are the hottest objects",
+ "base": "F:\\RGB2Thermal_P5\\weights\\llava-v1.5-7b",
+ "lora": "W:\\RGB2Thermal\\P4\\TherA\\weights\\TherA_VLM",
+ "quant": "4-bit NF4 double-quant, fp16 compute",
+ "skip_modules": [
+  "mm_projector",
+  "lm_head"
+ ],
+ "load_s": 21.90657250000004,
+ "peak_alloc_MiB": 5676.51953125,
+ "peak_reserved_MiB": 6096.0,
+ "L_values": [
+  627
+ ],
+ "night_palette_L": 596,
+ "cos_text_tail15_vs_NIGHT_mean": 0.2907933751742045,
+ "cos_image_tokens_vs_NIGHT_note": "NIGHT comes from an unknown reference image -> image tokens not comparable",
+ "merge_lora": false
+}

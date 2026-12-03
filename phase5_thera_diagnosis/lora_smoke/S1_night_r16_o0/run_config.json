@@ -1,0 +1,33 @@
+{
+ "train": "W:\\RGB2Thermal\\P4\\P5\\C1\\train_night",
+ "val": "W:\\RGB2Thermal\\P4\\P5\\C1\\val30_night",
+ "palette": "W:\\RGB2Thermal\\P4\\TherA\\weights\\palettes\\NIGHT.pt",
+ "out": "W:\\RGB2Thermal\\P4\\P5\\lora_smoke\\S1_night_r16_o0",
+ "steps": 4000,
+ "stop_at": 50,
+ "save_every": 50,
+ "val_every": 50,
+ "accum": 4,
+ "lr": 0.0001,
+ "warmup": 100,
+ "rank": 16,
+ "alpha": 16,
+ "crop": 256,
+ "no_flip": false,
+ "noise_offset": 0.0,
+ "p_drop_txt": 0.05,
+ "p_drop_img": 0.05,
+ "p_drop_both": 0.05,
+ "seed": 0,
+ "no_val": false,
+ "limit_train": 0,
+ "targets": [
+  "to_q",
+  "to_k",
+  "to_v",
+  "to_out.0"
+ ],
+ "n_lora_params": 3188736,
+ "step_def": "1 step = 1 optimizer update = accum images",
+ "lr_schedule": "linear warmup 100 steps, cosine to 0 at 4000"
+}

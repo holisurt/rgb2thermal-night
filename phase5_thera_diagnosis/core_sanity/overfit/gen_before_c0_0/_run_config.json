@@ -1,0 +1,12 @@
+{
+ "rgb_dir": "W:\\RGB2Thermal\\P4\\P5\\core_sanity\\overfit\\in",
+ "output_dir": "W:\\RGB2Thermal\\P4\\P5\\core_sanity\\overfit\\gen_before_c0_0",
+ "reference_cache": "W:\\RGB2Thermal\\P4\\TherA\\weights\\palettes\\NIGHT.pt",
+ "lora": null,
+ "init_mean": null,
+ "num_steps": 100,
+ "cfg_text": 0.0,
+ "cfg_image": 0.0,
+ "seed": 42,
+ "skip_existing": true
+}

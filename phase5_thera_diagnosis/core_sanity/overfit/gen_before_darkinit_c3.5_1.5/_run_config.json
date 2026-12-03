@@ -1,0 +1,12 @@
+{
+ "rgb_dir": "W:\\RGB2Thermal\\P4\\P5\\core_sanity\\overfit\\in",
+ "output_dir": "W:\\RGB2Thermal\\P4\\P5\\core_sanity\\overfit\\gen_before_darkinit_c3.5_1.5",
+ "reference_cache": "W:\\RGB2Thermal\\P4\\TherA\\weights\\palettes\\NIGHT.pt",
+ "lora": null,
+ "init_mean": "W:\\RGB2Thermal\\P4\\P5\\core_sanity\\overfit\\train_night_latent_mean.pt",
+ "num_steps": 100,
+ "cfg_text": 3.5,
+ "cfg_image": 1.5,
+ "seed": 42,
+ "skip_existing": true
+}

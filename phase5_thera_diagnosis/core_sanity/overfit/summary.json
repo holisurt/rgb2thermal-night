@@ -1,0 +1,16 @@
+{
+ "stem": "01003N",
+ "out": "W:\\RGB2Thermal\\P4\\P5\\core_sanity\\overfit",
+ "steps": 300,
+ "lr": 0.0001,
+ "rank": 16,
+ "crop": 256,
+ "seed": 0,
+ "latent_mean": true,
+ "n_lora_params": 3188736,
+ "s_per_step": 0.45395305766667055,
+ "loss_first50": 0.16956691918894648,
+ "loss_last50": 0.15085821569897234,
+ "alloc_peak_MiB": 2434.2255859375,
+ "reserved_peak_MiB": 2952.0
+}

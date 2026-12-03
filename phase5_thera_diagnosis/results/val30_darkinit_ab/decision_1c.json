@@ -1,0 +1,15 @@
+﻿{
+    "rule":  "run on night152 iff pearson or hot_frac CI lower bound \u003e 0 for (VLM4b night + darkinit) - darkinit, val30",
+    "pearson":  [
+                    0.09557577516386516,
+                    0.05753686721045193,
+                    0.14265486732162405
+                ],
+    "hot_frac":  [
+                     0.06227887852887853,
+                     0.0023542117604617593,
+                     0.12090315355940352
+                 ],
+    "run_night152":  true,
+    "at":  "2026-10-29T02:26:43"
+}

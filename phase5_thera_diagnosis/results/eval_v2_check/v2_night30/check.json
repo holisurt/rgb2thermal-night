@@ -1,0 +1,175 @@
+{
+ "atol": 1e-06,
+ "cp3_shared": {
+  "psnr": {
+   "n": 270,
+   "max_abs_diff": 0.0,
+   "pass": true
+  },
+  "ssim": {
+   "n": 270,
+   "max_abs_diff": 0.0,
+   "pass": true
+  },
+  "lpips": {
+   "n": 270,
+   "max_abs_diff": 6.371736526489258e-05,
+   "pass": false
+  },
+  "ms_ssim": {
+   "n": 270,
+   "max_abs_diff": 5.155801773071289e-06,
+   "pass": false
+  },
+  "gmsd": {
+   "n": 270,
+   "max_abs_diff": 5.960464477539063e-08,
+   "pass": true
+  },
+  "dists": {
+   "n": 270,
+   "max_abs_diff": 5.155801773071289e-05,
+   "pass": false
+  },
+  "mef1": {
+   "n": 270,
+   "max_abs_diff": 0.0,
+   "pass": true
+  },
+  "c_kept": {
+   "n": 270,
+   "max_abs_diff": 0.0,
+   "pass": true
+  },
+  "c_leak": {
+   "n": 270,
+   "max_abs_diff": 0.0,
+   "pass": true
+  },
+  "c_hall": {
+   "n": 270,
+   "max_abs_diff": 0.0,
+   "pass": true
+  },
+  "c_lost": {
+   "n": 270,
+   "max_abs_diff": 0.0,
+   "pass": true
+  },
+  "c_n_gen_edges": {
+   "n": 270,
+   "max_abs_diff": 0.0,
+   "pass": true
+  },
+  "c_n_gt_edges": {
+   "n": 270,
+   "max_abs_diff": 0.0,
+   "pass": true
+  },
+  "pcc": {
+   "n": 270,
+   "max_abs_diff": 0.0,
+   "pass": true
+  },
+  "mean_gap": {
+   "n": 270,
+   "max_abs_diff": 0.0,
+   "pass": true
+  },
+  "ssim_hist": {
+   "n": 270,
+   "max_abs_diff": 0.0,
+   "pass": true
+  },
+  "dists_hist": {
+   "n": 270,
+   "max_abs_diff": 6.854534149169922e-05,
+   "pass": false
+  },
+  "mef1_hist": {
+   "n": 270,
+   "max_abs_diff": 0.0,
+   "pass": true
+  }
+ },
+ "hotfrac_new": {
+  "pearson": {
+   "n": 150,
+   "max_abs_diff": 0.0,
+   "pass": true
+  },
+  "spearman": {
+   "n": 150,
+   "max_abs_diff": 0.0,
+   "pass": true
+  },
+  "mef1_stretch": {
+   "n": 150,
+   "max_abs_diff": 0.0,
+   "pass": true
+  },
+  "hot_frac": {
+   "n": 150,
+   "max_abs_diff": 0.0,
+   "pass": true
+  },
+  "hot_z_med": {
+   "n": 150,
+   "max_abs_diff": 0.0,
+   "pass": true
+  },
+  "rgb_likeness": {
+   "n": 150,
+   "max_abs_diff": 0.0,
+   "pass": true
+  },
+  "ssim_s": {
+   "n": 150,
+   "max_abs_diff": 0.0,
+   "pass": true
+  },
+  "mean_int": {
+   "n": 150,
+   "max_abs_diff": 0.0,
+   "pass": true
+  }
+ },
+ "kid": {
+  "TherA_enh": {
+   "cp3": 0.11825515329837799,
+   "v2": 0.11827132850885391
+  },
+  "PID_enh": {
+   "cp3": 0.1902121752500534,
+   "v2": 0.19022580981254578
+  },
+  "TherA": {
+   "cp3": 0.10785301774740219,
+   "v2": 0.10780349373817444
+  },
+  "PID": {
+   "cp3": 0.1926446259021759,
+   "v2": 0.19258929789066315
+  },
+  "ThermalGen": {
+   "cp3": 0.006695256102830172,
+   "v2": 0.006681180093437433
+  },
+  "BL_RGBgray": {
+   "cp3": 0.07208147644996643,
+   "v2": 0.07204260677099228
+  },
+  "BL_RGBgray_inv": {
+   "cp3": 0.16745352745056152,
+   "v2": 0.16737258434295654
+  },
+  "BL_GTmean": {
+   "cp3": 0.6622958183288574,
+   "v2": 0.6615655422210693
+  },
+  "BL_RGBenh_gray": {
+   "cp3": 0.06892291456460953,
+   "v2": 0.06888385862112045
+  }
+ }
+}

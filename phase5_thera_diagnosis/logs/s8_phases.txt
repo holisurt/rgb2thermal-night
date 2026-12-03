@@ -1,0 +1,2 @@
+﻿2026-10-29 09:39:44 S8 begin dry=False | waiting for 'W:\RGB2Thermal\P4\P5\logs\weekend_phases.txt' to contain 'end   S7 package' (poll 10 min) | browsers: msedgex7
+2026-10-29 09:39:44 waiting (weekend last line: 2026-10-29 04:31:29 waiting until 10/30/2026 19:00:00 (NotBefore))

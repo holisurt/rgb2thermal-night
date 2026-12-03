@@ -1,0 +1,52 @@
+{
+ "C:\\Users\\hhadu\\AppData\\Local\\Temp\\claude\\W--RGB2Thermal\\21946191-4d91-4162-ae82-9373963cd3a0\\scratchpad\\sub_old": {
+  "models": [
+   "BL_GTmean",
+   "BL_RGBgray",
+   "BL_RGBgray_inv",
+   "ThermalGen",
+   "VLM"
+  ],
+  "n_rows": 100,
+  "per_image_maxabs": {
+   "psnr": 0.0,
+   "ssim": 0.0,
+   "lpips": 0.0,
+   "ms_ssim": 0.0,
+   "gmsd": 0.0,
+   "dists": 0.0,
+   "mef1": 0.0,
+   "c_kept": 0.0,
+   "c_leak": 0.0,
+   "c_hall": 0.0,
+   "c_lost": 0.0,
+   "c_n_gen_edges": 0.0,
+   "c_n_gt_edges": 0.0,
+   "pcc": 0.0,
+   "mean_gap": 0.0,
+   "ssim_hist": 0.0,
+   "dists_hist": 0.0,
+   "mef1_hist": 0.0,
+   "pearson": 0.0,
+   "spearman": 0.0,
+   "mef1_stretch": 0.0,
+   "hot_frac": 0.0,
+   "hot_z_med": 0.0,
+   "n_hot": 0.0,
+   "rgb_likeness": 0.0,
+   "ssim_s": 0.0,
+   "mean_int": 0.0,
+   "road_ratio": 0.0
+  },
+  "per_image_maxabs_all": 0.0,
+  "summary_entries": 146,
+  "summary_maxabs_all": 0.0,
+  "summary_nonzero": {},
+  "new_columns": [
+   "hot_precision",
+   "false_hot_per_img",
+   "n_hot_pred",
+   "n_hot_pred_real"
+  ]
+ }
+}

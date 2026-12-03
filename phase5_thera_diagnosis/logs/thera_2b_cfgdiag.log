@@ -1,0 +1,320 @@
+W1028 17:57:47.639000 27464 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Custom Dataset Inference (Reference Cache Mode)
+================================================================================
+RGB directory: W:\RGB2Thermal\P4\P5\palette_learn\_diag\names
+Checkpoint: weights
+Reference cache: W:\RGB2Thermal\P4\TherA\weights\palettes\NIGHT.pt
+Output directory: W:\RGB2Thermal\P4\P5\palette_learn\_diag\cfg_NIGHT_t0_i0
+DDIM steps: 100
+CFG scales: text=0.0, image=0.0
+================================================================================
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+✓ VAE loaded
+
+[2/5] Loading scheduler...
+✓ Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+✓ New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+✓ UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+✓ TextAdapter loaded (4096→768)
+  ✓ FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+✓ Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+
+Loading reference cache from: W:\RGB2Thermal\P4\TherA\weights\palettes\NIGHT.pt
+✓ Reference cache loaded: torch.Size([1, 596, 4096])
+
+Found 4 images
+
+================================================================================
+Generating predictions...
+================================================================================
+Processing images:   0%|          | 0/4 [00:00<?, ?it/s]Processing images:  25%|██▌       | 1/4 [00:29<01:29, 29.74s/it]Processing images:  50%|█████     | 2/4 [00:59<00:59, 29.57s/it]Processing images:  75%|███████▌  | 3/4 [01:35<00:32, 32.77s/it]Processing images: 100%|██████████| 4/4 [02:12<00:00, 34.29s/it]Processing images: 100%|██████████| 4/4 [02:12<00:00, 33.10s/it]
+
+================================================================================
+INFERENCE COMPLETE
+================================================================================
+Total images: 4
+Successful: 4
+Failed: 0
+Success rate: 100.0%
+Predictions saved to: W:\RGB2Thermal\P4\P5\palette_learn\_diag\cfg_NIGHT_t0_i0
+================================================================================
+W1028 18:00:08.751000 27104 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Custom Dataset Inference (Reference Cache Mode)
+================================================================================
+RGB directory: W:\RGB2Thermal\P4\P5\palette_learn\_diag\names
+Checkpoint: weights
+Reference cache: W:\RGB2Thermal\P4\TherA\weights\palettes\NIGHT.pt
+Output directory: W:\RGB2Thermal\P4\P5\palette_learn\_diag\cfg_NIGHT_t1_i0
+DDIM steps: 100
+CFG scales: text=1.0, image=0.0
+================================================================================
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+✓ VAE loaded
+
+[2/5] Loading scheduler...
+✓ Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+✓ New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+✓ UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+✓ TextAdapter loaded (4096→768)
+  ✓ FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+✓ Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+
+Loading reference cache from: W:\RGB2Thermal\P4\TherA\weights\palettes\NIGHT.pt
+✓ Reference cache loaded: torch.Size([1, 596, 4096])
+
+Found 4 images
+
+================================================================================
+Generating predictions...
+================================================================================
+Processing images:   0%|          | 0/4 [00:00<?, ?it/s]Processing images:  25%|██▌       | 1/4 [00:29<01:29, 29.88s/it]Processing images:  50%|█████     | 2/4 [00:59<00:59, 29.68s/it]Processing images:  75%|███████▌  | 3/4 [01:36<00:32, 32.88s/it]Processing images: 100%|██████████| 4/4 [02:12<00:00, 34.39s/it]Processing images: 100%|██████████| 4/4 [02:12<00:00, 33.20s/it]
+
+================================================================================
+INFERENCE COMPLETE
+================================================================================
+Total images: 4
+Successful: 4
+Failed: 0
+Success rate: 100.0%
+Predictions saved to: W:\RGB2Thermal\P4\P5\palette_learn\_diag\cfg_NIGHT_t1_i0
+================================================================================
+W1028 18:02:30.242000 30148 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Custom Dataset Inference (Reference Cache Mode)
+================================================================================
+RGB directory: W:\RGB2Thermal\P4\P5\palette_learn\_diag\names
+Checkpoint: weights
+Reference cache: W:\RGB2Thermal\P4\P5\palette_learn\step_2000.pt
+Output directory: W:\RGB2Thermal\P4\P5\palette_learn\_diag\cfg_s2000_t0_i0
+DDIM steps: 100
+CFG scales: text=0.0, image=0.0
+================================================================================
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+✓ VAE loaded
+
+[2/5] Loading scheduler...
+✓ Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+✓ New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+✓ UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+✓ TextAdapter loaded (4096→768)
+  ✓ FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+✓ Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+
+Loading reference cache from: W:\RGB2Thermal\P4\P5\palette_learn\step_2000.pt
+✓ Reference cache loaded: torch.Size([1, 596, 4096])
+
+Found 4 images
+
+================================================================================
+Generating predictions...
+================================================================================
+Processing images:   0%|          | 0/4 [00:00<?, ?it/s]Processing images:  25%|██▌       | 1/4 [00:29<01:28, 29.63s/it]Processing images:  50%|█████     | 2/4 [00:58<00:58, 29.40s/it]Processing images:  75%|███████▌  | 3/4 [01:28<00:29, 29.32s/it]Processing images: 100%|██████████| 4/4 [01:57<00:00, 29.29s/it]Processing images: 100%|██████████| 4/4 [01:57<00:00, 29.33s/it]
+
+================================================================================
+INFERENCE COMPLETE
+================================================================================
+Total images: 4
+Successful: 4
+Failed: 0
+Success rate: 100.0%
+Predictions saved to: W:\RGB2Thermal\P4\P5\palette_learn\_diag\cfg_s2000_t0_i0
+================================================================================
+W1028 18:04:36.231000 21184 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Custom Dataset Inference (Reference Cache Mode)
+================================================================================
+RGB directory: W:\RGB2Thermal\P4\P5\palette_learn\_diag\names
+Checkpoint: weights
+Reference cache: W:\RGB2Thermal\P4\P5\palette_learn\step_2000.pt
+Output directory: W:\RGB2Thermal\P4\P5\palette_learn\_diag\cfg_s2000_t1_i0
+DDIM steps: 100
+CFG scales: text=1.0, image=0.0
+================================================================================
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+✓ VAE loaded
+
+[2/5] Loading scheduler...
+✓ Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+✓ New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+✓ UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+✓ TextAdapter loaded (4096→768)
+  ✓ FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+✓ Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+
+Loading reference cache from: W:\RGB2Thermal\P4\P5\palette_learn\step_2000.pt
+✓ Reference cache loaded: torch.Size([1, 596, 4096])
+
+Found 4 images
+
+================================================================================
+Generating predictions...
+================================================================================
+Processing images:   0%|          | 0/4 [00:00<?, ?it/s]Processing images:  25%|██▌       | 1/4 [00:29<01:28, 29.65s/it]Processing images:  50%|█████     | 2/4 [00:58<00:58, 29.41s/it]Processing images:  75%|███████▌  | 3/4 [01:28<00:29, 29.34s/it]Processing images: 100%|██████████| 4/4 [01:57<00:00, 29.31s/it]Processing images: 100%|██████████| 4/4 [01:57<00:00, 29.35s/it]
+
+================================================================================
+INFERENCE COMPLETE
+================================================================================
+Total images: 4
+Successful: 4
+Failed: 0
+Success rate: 100.0%
+Predictions saved to: W:\RGB2Thermal\P4\P5\palette_learn\_diag\cfg_s2000_t1_i0
+================================================================================

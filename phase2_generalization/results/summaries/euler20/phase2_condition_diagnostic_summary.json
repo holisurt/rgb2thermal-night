@@ -1,0 +1,46 @@
+{
+  "conditions": {
+    "day": {
+      "edge_f1_mean": 0.24119951666019535,
+      "grayscale_pearson_mean": -0.20554487791615278,
+      "n": 35,
+      "output_contrast_mean": 0.07091043522315366,
+      "review_priority_mean": 0.28079048851661065,
+      "review_priority_std": 0.8240924349799061
+    },
+    "fog_rain": {
+      "edge_f1_mean": 0.1908539931863924,
+      "grayscale_pearson_mean": -0.31350202052598514,
+      "n": 35,
+      "output_contrast_mean": 0.06694623780037676,
+      "review_priority_mean": 0.09783806647443567,
+      "review_priority_std": 0.5253383224397045
+    },
+    "indoor": {
+      "edge_f1_mean": 0.17872251636637324,
+      "grayscale_pearson_mean": -0.12130360076571323,
+      "n": 35,
+      "output_contrast_mean": 0.06856673870767865,
+      "review_priority_mean": 2.1862413026853167,
+      "review_priority_std": 5.733319557899473
+    },
+    "low_light": {
+      "edge_f1_mean": 0.3286016269682544,
+      "grayscale_pearson_mean": -0.11666319422803867,
+      "n": 35,
+      "output_contrast_mean": 0.09511220348732811,
+      "review_priority_mean": 0.2416716838317782,
+      "review_priority_std": 0.6697225070821905
+    },
+    "night": {
+      "edge_f1_mean": 0.30197583613370715,
+      "grayscale_pearson_mean": 0.18433216168077368,
+      "n": 35,
+      "output_contrast_mean": 0.08577112928032875,
+      "review_priority_mean": 0.32470445839896483,
+      "review_priority_std": 0.9376599933110835
+    }
+  },
+  "diagnostic_scope": "heuristic_nonsemantic",
+  "limitations": "No semantic thermal plausibility, object correctness, or hallucination judgment is made."
+}

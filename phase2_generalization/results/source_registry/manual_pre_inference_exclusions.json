@@ -1,0 +1,667 @@
+{
+  "policy": "Apply the frozen Phase 2 source-image exclusions before any ThermalGen inference; exclude rather than relabel.",
+  "review_scope": "source_rgb_before_model_inference",
+  "reviewed_at_utc": "2026-09-26T06:15:00Z",
+  "records": [
+    {
+      "condition_as_acquired": "day",
+      "original_filename": "Inverness-shire Constabulary Mountain Rescue off-road vehicle.jpg",
+      "pageid": 34238391,
+      "reason": "grayscale_only_source"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Ferdinand Hodler 005.jpg",
+      "pageid": 152787,
+      "reason": "non_photographic_painting"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Lemur catta in Wingham Wildlife Park.jpg",
+      "pageid": 22480640,
+      "reason": "condition_not_confident_daylight_scene_in_night_stratum"
+    },
+    {
+      "condition_as_acquired": "indoor",
+      "original_filename": "Classroom Horner Avenue School 1916.jpg",
+      "pageid": 3486869,
+      "reason": "grayscale_only_source"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Njommelsaska i Lappland by Carl Svantje Hallbeck.jpg",
+      "pageid": 5757859,
+      "reason": "non_photographic_illustration"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Flickr - law keven - Don't even think about it, I've got my eye on you Mister....jpg",
+      "pageid": 22480862,
+      "reason": "condition_not_confident_daylight_scene_in_night_stratum"
+    },
+    {
+      "condition_as_acquired": "indoor",
+      "original_filename": "Jan Jansz van Buesem (attr) A classroom interior.jpg",
+      "pageid": 17863860,
+      "reason": "non_photographic_painting"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Flickr - law keven - Happy Duck.....jpg",
+      "pageid": 22481216,
+      "reason": "condition_not_confident_daylight_scene_in_night_stratum"
+    },
+    {
+      "condition_as_acquired": "indoor",
+      "original_filename": "St. Louis Public Schools classroom exhibit in the Palace of Education at the 1904 World's Fair.jpg",
+      "pageid": 61616754,
+      "reason": "grayscale_only_source"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Cottonwood Campground and Eagle Mountain.jpg",
+      "pageid": 32618600,
+      "reason": "condition_not_confident_daylight_scene_in_night_stratum"
+    },
+    {
+      "condition_as_acquired": "indoor",
+      "original_filename": "Kindergarten classroom interior at Des Peres School on 6307 Michigan Avenue. First kindergarten in the United States, established by Susan Blow, 1876.jpg",
+      "pageid": 61774613,
+      "reason": "grayscale_only_source"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Cottonwood Campground restrooms.jpg",
+      "pageid": 32618601,
+      "reason": "condition_not_confident_daylight_scene_in_night_stratum"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Cottonwood Campground amphitheater.jpg",
+      "pageid": 32618602,
+      "reason": "condition_not_confident_daylight_scene_in_night_stratum"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Cottonwood Campground RV dump station.jpg",
+      "pageid": 32618604,
+      "reason": "condition_not_confident_same_daylight_cottonwood_series"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Cottonwood Campground day-use picnic area.jpg",
+      "pageid": 32618605,
+      "reason": "condition_not_confident_same_daylight_cottonwood_series"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Cottonwood Campground.jpg",
+      "pageid": 32618606,
+      "reason": "condition_not_confident_same_daylight_cottonwood_series"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Cottonwood Campground - 12750390503.jpg",
+      "pageid": 32618607,
+      "reason": "condition_not_confident_same_daylight_cottonwood_series"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Cottonwood Campground group site.jpg",
+      "pageid": 32618608,
+      "reason": "condition_not_confident_same_daylight_cottonwood_series"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Cottonwood Campground group site parking.jpg",
+      "pageid": 32618609,
+      "reason": "condition_not_confident_same_daylight_cottonwood_series"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Cottonwood Campground registration kiosk.jpg",
+      "pageid": 32618611,
+      "reason": "condition_not_confident_same_daylight_cottonwood_series"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Cottonwood Campground - 12750361443.jpg",
+      "pageid": 32618613,
+      "reason": "condition_not_confident_same_daylight_cottonwood_series"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Cottonwood Campground - 12750249425.jpg",
+      "pageid": 32618614,
+      "reason": "condition_not_confident_same_daylight_cottonwood_series"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Cottonwood Campground - 12750351163.jpg",
+      "pageid": 32618615,
+      "reason": "condition_not_confident_same_daylight_cottonwood_series"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Thomas Butler Gunn Diaries- Volume 4, page 117, May 16, 1852.jpg",
+      "pageid": 61764989,
+      "reason": "non_photographic_document_scan"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "A hermit crab (Paguroidea) emerges from its shell.jpg",
+      "pageid": 90784023,
+      "reason": "condition_not_confident_no_clear_outdoor_night_scene_context"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "GRAND CANAL SQUARE (DUBLIN DOCKLANDS)-162317.jpg",
+      "pageid": 91128495,
+      "reason": "condition_not_confident_daylight_scene_in_night_stratum"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Shanghai Urban Planning Exhibition Center at night 2011-10-11 cropped.jpg",
+      "pageid": 17230196,
+      "reason": "near_duplicate_cropped_version"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "MondayMorningAfterDecaturStNOLA.JPG",
+      "pageid": 9441797,
+      "reason": "condition_not_confident_daylight_scene_in_night_stratum"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Washington Allston - Hermia and Helena - Google Art Project.jpg",
+      "pageid": 21977327,
+      "reason": "non_photographic_painting"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Chester cathedral at night - edit 3.jpg",
+      "pageid": 6088725,
+      "reason": "near_duplicate_alternate_edit"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Ringtail running (9bec1da5-6d04-4ac8-823d-c435385d90f9).JPG",
+      "pageid": 105482969,
+      "reason": "infrared_or_night_vision_trail_camera_source"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Bobcat (e1c25a5a-17c3-4458-ae38-2944f58b2eb3).JPG",
+      "pageid": 105502718,
+      "reason": "infrared_or_night_vision_trail_camera_source"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Boland's Quay Construction Dublin 2020.jpg",
+      "pageid": 112463500,
+      "reason": "condition_not_confident_daylight_scene_in_night_stratum"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Crystal Boat Chinese Restaurant (3939231953).jpg",
+      "pageid": 115440256,
+      "reason": "condition_not_confident_indoor_scene_in_night_stratum"
+    },
+    {
+      "condition_as_acquired": "indoor",
+      "original_filename": "Emanuel de Witte - View of a church Interior - Google Art Project.jpg",
+      "pageid": 22136549,
+      "reason": "non_photographic_painting"
+    },
+    {
+      "condition_as_acquired": "indoor",
+      "original_filename": "Daniël de Blieck - Interior of a church,.jpg",
+      "pageid": 39432124,
+      "reason": "non_photographic_painting"
+    },
+    {
+      "condition_as_acquired": "indoor",
+      "original_filename": "Man in workshop, Seattle, circa 1900 (27453263490).jpg",
+      "pageid": 49764453,
+      "reason": "grayscale_only_source"
+    },
+    {
+      "condition_as_acquired": "indoor",
+      "original_filename": "De slijper, SK-A-3669.jpg",
+      "pageid": 83582275,
+      "reason": "non_photographic_painting"
+    },
+    {
+      "condition_as_acquired": "indoor",
+      "original_filename": "DWÓR ZIELENIEWSKICH W TRZEBINI, fot. M. Klag (MIK, 2002) (3533890061).jpg",
+      "pageid": 91465127,
+      "reason": "condition_not_confident_outdoor_scene_in_indoor_stratum"
+    },
+    {
+      "condition_as_acquired": "low_light",
+      "original_filename": "Rapperwil - Christkindlimärt IMG 4894 ShiftN.jpg",
+      "pageid": 8731688,
+      "reason": "near_duplicate_alternate_edit"
+    },
+    {
+      "condition_as_acquired": "low_light",
+      "original_filename": "New Design For Police Cars Ukraine (102854559).jpeg",
+      "pageid": 73249515,
+      "reason": "condition_not_confident_daylight_scene_in_low_light_stratum"
+    },
+    {
+      "condition_as_acquired": "low_light",
+      "original_filename": "Au crépuscule, Chabas (1910 reproduction).jpg",
+      "pageid": 35616362,
+      "reason": "non_photographic_art_reproduction"
+    },
+    {
+      "condition_as_acquired": "low_light",
+      "original_filename": "2014-07-10. Lugansk region 045.jpg",
+      "pageid": 37031923,
+      "reason": "condition_not_confident_daylight_scene_in_low_light_stratum"
+    },
+    {
+      "condition_as_acquired": "low_light",
+      "original_filename": "Chester cathedral at dusk 9 - edit1.jpg",
+      "pageid": 3808345,
+      "reason": "near_duplicate_alternate_edit"
+    },
+    {
+      "condition_as_acquired": "low_light",
+      "original_filename": "Chester cathedral at dusk 9 - edit2.jpg",
+      "pageid": 3808350,
+      "reason": "near_duplicate_alternate_edit"
+    },
+    {
+      "condition_as_acquired": "low_light",
+      "original_filename": "Dülmen, Kirchspiel, Dernekamp, Feld im Sonnenaufgang -- 2023 -- 6384.jpg",
+      "pageid": 128588104,
+      "reason": "near_duplicate_adjacent_frame"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "GlockSousafonMG2003Cont.jpg",
+      "pageid": 35590,
+      "reason": "condition_not_confident_weather_not_clearly_present"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Fog signal clock.jpg",
+      "pageid": 2820133,
+      "reason": "query_semantic_mismatch_fog_signal_hardware"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Needles Lighthouse fog signal bank.jpg",
+      "pageid": 2820140,
+      "reason": "query_semantic_mismatch_fog_signal_hardware"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Foghorn building on Flat Holm Island.jpg",
+      "pageid": 3910704,
+      "reason": "query_semantic_mismatch_foghorn_not_fog_weather"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "USDA meeting with livestock producers hurt by Atlas Blizzard (10442619464).jpg",
+      "pageid": 65874738,
+      "reason": "condition_not_confident_indoor_meeting_without_visible_weather"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Venice, fog blowing up from the Adriatic.jpg",
+      "pageid": 4223109,
+      "reason": "non_photographic_painting"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Monet, Claude - Waterloo Bridge. Effect of Fog.jpg",
+      "pageid": 5503781,
+      "reason": "non_photographic_painting"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Carport In Front Of Garages.jpg",
+      "pageid": 87714,
+      "reason": "condition_not_confident_rain_or_wet_weather_not_visible"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "A MAJOR ENVIRONMENTAL PROBLEM IN THE CANYONLANDS IS THE OFF-ROAD USE OF VEHICLES.jpg",
+      "pageid": 17100263,
+      "reason": "condition_not_confident_dry_desert_scene_in_rain_stratum"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Rain-Schwabtor.jpg",
+      "pageid": 9700733,
+      "reason": "condition_not_confident_rain_or_wet_weather_not_visible"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Lincoln EMMTEC building in the rain, England - DSCF1588.JPG",
+      "pageid": 15596856,
+      "reason": "condition_not_confident_rain_or_wet_weather_not_visible"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Road in the dune Salomon Van Ruysdael.jpg",
+      "pageid": 17641264,
+      "reason": "non_photographic_painting_and_no_visible_rain"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Cappadocia March 2006.jpg",
+      "pageid": 6553010,
+      "reason": "condition_not_confident_rain_or_fog_not_clearly_present"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "People sleeping before the Rose Parade.jpg",
+      "pageid": 33184953,
+      "reason": "condition_not_confident_daylight_scene_in_night_stratum"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Hudson River Park td (2022-04-08) 013.jpg",
+      "pageid": 117602992,
+      "reason": "near_duplicate_adjacent_frame"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "The rains on the previous night had made the jungle paths wet and slushy (49695780048).jpg",
+      "pageid": 123683682,
+      "reason": "condition_not_confident_daylight_scene_in_night_stratum"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Junonia coenia coenia (Common Buckeye).jpg",
+      "pageid": 131308498,
+      "reason": "condition_not_confident_no_clear_outdoor_night_scene_context"
+    },
+    {
+      "condition_as_acquired": "indoor",
+      "original_filename": "DWÓR ZIELENIEWSKICH W TRZEBINI, fot. M. Klag (MIK, 2002) (3534708594).jpg",
+      "pageid": 91465129,
+      "reason": "condition_not_confident_outdoor_scene_in_indoor_stratum"
+    },
+    {
+      "condition_as_acquired": "low_light",
+      "original_filename": "Russia, Irkutsk - Урик WMID5906557.jpg",
+      "pageid": 182104956,
+      "reason": "condition_not_confident_visibly_daylight_scene"
+    },
+    {
+      "condition_as_acquired": "low_light",
+      "original_filename": "DFC 4597 Sunset by the lighthouse in Nong Pla Lai - quiet steps warm stone and the soft glow of evening in Pattaya.jpg",
+      "pageid": 189021802,
+      "reason": "condition_not_confident_not_visibly_under_illuminated"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Foghorns.jpg",
+      "pageid": 4950551,
+      "reason": "query_semantic_mismatch_foghorn_hardware"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Mukilteo Light-house foghorn 01.jpg",
+      "pageid": 7858071,
+      "reason": "query_semantic_mismatch_foghorn_not_fog_weather"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Conservation Help Continues After Winter Storm Atlas (11948327154).jpg",
+      "pageid": 65874874,
+      "reason": "condition_not_confident_post_storm_scene_without_visible_weather"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Rain am Lech, Pfarrstraße 1, 001.jpg",
+      "pageid": 33062611,
+      "reason": "query_semantic_mismatch_place_named_rain_without_visible_weather"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Salomon van Ruysdael - Road in the Dunes with a Passanger Coach - Google Art Project.jpg",
+      "pageid": 22007492,
+      "reason": "non_photographic_painting"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Baluschek Regen.jpg",
+      "pageid": 7209286,
+      "reason": "non_photographic_painting"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Cosplayer of Saber Lily wearing white bikini (8860574079).jpg",
+      "pageid": 40242190,
+      "reason": "condition_not_confident_daylight_scene_in_night_stratum"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Thomas Butler Gunn Diaries- Volume 4, page 117, May 16, 1852 - DPLA - 961603f002e67f6e2d668e327d190f02.jpg",
+      "pageid": 158001247,
+      "reason": "non_photographic_document_scan"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Singapore and Malaysia at Night (154170).jpg",
+      "pageid": 176168812,
+      "reason": "nonordinary_satellite_or_map_like_source"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "East River Park td (2025-11-21) 051 - Delancey Street Basketball Courts.jpg",
+      "pageid": 178821968,
+      "reason": "condition_not_confident_daylight_scene_in_night_stratum"
+    },
+    {
+      "condition_as_acquired": "indoor",
+      "original_filename": "DWÓR ZIELENIEWSKICH W TRZEBINI, fot. M. Klag (MIK, 2002) (3533891423).jpg",
+      "pageid": 91465134,
+      "reason": "condition_not_confident_outdoor_scene_in_indoor_stratum"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Souterhouse Fog Horn - geograph.org.uk - 1774891.jpg",
+      "pageid": 14598651,
+      "reason": "query_semantic_mismatch_fog_horn_not_fog_weather"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Fog Signal Building at Point Arena Lighthouse.jpg",
+      "pageid": 18843783,
+      "reason": "query_semantic_mismatch_fog_signal_building_without_fog"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Conservation Help Continues After Winter Storm Atlas (11948332824).jpg",
+      "pageid": 65874892,
+      "reason": "condition_not_confident_post_storm_scene_without_visible_weather"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Rain am Lech, Pfarrstraße 4, 1, 001.jpg",
+      "pageid": 33062620,
+      "reason": "query_semantic_mismatch_place_named_rain_without_visible_weather"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "WetterOnline Bonn-Graurheindorf (2010).jpg",
+      "pageid": 11226047,
+      "reason": "query_semantic_mismatch_weather_company_without_wet_street"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Eje ambiental, Bogotá, Colombia.jpg",
+      "pageid": 7991564,
+      "reason": "condition_not_confident_rain_or_wet_weather_not_visible"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Night Blooming Cereus plant, an exotic invasive species. - DPLA - 237a80778779715bfd4e4cf9832e321d.jpg",
+      "pageid": 193805464,
+      "reason": "condition_not_confident_daylight_scene_in_night_stratum"
+    },
+    {
+      "condition_as_acquired": "indoor",
+      "original_filename": "DWR ZIELENIEWSKICH W TRZEBINI, exterior series replacement",
+      "pageid": 91465135,
+      "reason": "condition_not_confident_outdoor_scene_in_indoor_stratum"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Point Arena Lighthouse, Fog Signal Building.jpg",
+      "pageid": 18844266,
+      "reason": "query_semantic_mismatch_fog_signal_building_without_visible_fog"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Truck with fog lights on (5371607944).jpg",
+      "pageid": 24374880,
+      "reason": "condition_not_confident_fog_or_wet_weather_not_visible"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Conservation Help Continues After Winter Storm Atlas (11947885295).jpg",
+      "pageid": 65874896,
+      "reason": "condition_not_confident_post_storm_scene_without_visible_weather"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Rain am Lech, Schlossstrasse 1, 001.jpg",
+      "pageid": 33062693,
+      "reason": "query_semantic_mismatch_place_named_rain_without_visible_weather"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "OIC pemberton brockman street wet weather.jpg",
+      "pageid": 18908518,
+      "reason": "condition_not_confident_wet_weather_not_clearly_visible"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "The Avenue in the Rain Frederick Childe Hassam 1917.jpeg",
+      "pageid": 10520376,
+      "reason": "non_photographic_painting"
+    },
+    {
+      "condition_as_acquired": "night",
+      "original_filename": "Night Blooming Cereus plant, an exotic invasive species. - DPLA - cb3bd69d769ec85a92ad21ba7d630c74.jpg",
+      "pageid": 193831726,
+      "reason": "condition_not_confident_daylight_scene_in_night_stratum"
+    },
+    {
+      "condition_as_acquired": "indoor",
+      "original_filename": "DWR ZIELENIEWSKICH W TRZEBINI, exterior series replacement",
+      "pageid": 91465137,
+      "reason": "condition_not_confident_outdoor_scene_in_indoor_stratum"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Car with fog lights on (5371607642).jpg",
+      "pageid": 24374887,
+      "reason": "condition_not_confident_fog_or_wet_weather_not_visible"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Car with fog lights on (5371001885).jpg",
+      "pageid": 24374888,
+      "reason": "condition_not_confident_fog_or_wet_weather_not_visible"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Rain am Lech, Schlossstrasse 18, 001.jpg",
+      "pageid": 33062779,
+      "reason": "query_semantic_mismatch_place_named_rain_without_visible_weather"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Reflejo del Eje ambiental.JPG",
+      "pageid": 12251098,
+      "reason": "condition_not_confident_rain_or_wet_weather_not_visible"
+    },
+    {
+      "condition_as_acquired": "indoor",
+      "original_filename": "DWR ZIELENIEWSKICH W TRZEBINI, exterior series replacement",
+      "pageid": 91465138,
+      "reason": "condition_not_confident_outdoor_scene_in_indoor_stratum"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Nash Point Lighthouse foghorn (7961812304).jpg",
+      "pageid": 31861907,
+      "reason": "query_semantic_mismatch_foghorn_hardware"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Rain am Lech, Schlossstrasse 5, 001.jpg",
+      "pageid": 33062784,
+      "reason": "query_semantic_mismatch_place_named_rain_without_visible_weather"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Ludwig Munthe - Stadttheater und Alleestrasse (1891).jpg",
+      "pageid": 14634767,
+      "reason": "non_photographic_painting"
+    },
+    {
+      "condition_as_acquired": "indoor",
+      "original_filename": "DWR ZIELENIEWSKICH W TRZEBINI, exterior series replacement",
+      "pageid": 91465141,
+      "reason": "condition_not_confident_outdoor_scene_in_indoor_stratum"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "InubosakiLighthouseFoghorn.JPG",
+      "pageid": 38382289,
+      "reason": "query_semantic_mismatch_foghorn_hardware"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Rain am Lech, Schulgasse 22, 001.jpg",
+      "pageid": 33062792,
+      "reason": "query_semantic_mismatch_place_named_rain_without_visible_weather"
+    },
+    {
+      "condition_as_acquired": "indoor",
+      "original_filename": "DWR ZIELENIEWSKICH W TRZEBINI, exterior series replacement",
+      "pageid": 91465142,
+      "reason": "condition_not_confident_outdoor_scene_in_indoor_stratum"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Amphibious Assault Vehicles arrive at Fog Bay 150708-M-PK203-197.jpg",
+      "pageid": 41632411,
+      "reason": "query_semantic_mismatch_place_named_fog_bay_without_visible_fog"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Rain am Lech, Schulstrasse 11, 001.jpg",
+      "pageid": 33062795,
+      "reason": "query_semantic_mismatch_place_named_rain_without_visible_weather"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Amphibious Assault Vehicles arrive at Fog Bay 150708-M-PK203-154.jpg",
+      "pageid": 41649807,
+      "reason": "query_semantic_mismatch_place_named_fog_bay_without_visible_fog"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Rain am Lech, Schulstrasse 11, 002.jpg",
+      "pageid": 33062818,
+      "reason": "query_semantic_mismatch_place_named_rain_without_visible_weather"
+    },
+    {
+      "condition_as_acquired": "fog_rain",
+      "original_filename": "Buildings and roof after rain in Dhanmondi, Dhaka.JPG",
+      "pageid": 33393289,
+      "reason": "condition_not_confident_post_rain_scene_without_visible_wet_weather"
+    }
+  ]
+}

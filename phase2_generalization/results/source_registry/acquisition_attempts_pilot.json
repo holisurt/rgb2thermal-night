@@ -1,0 +1,175 @@
+{
+  "attempts": [
+    {
+      "accepted": true,
+      "pageid": 22428297,
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "pageid": 71406858,
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "pageid": 21030254,
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "pageid": 71318144,
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "pageid": 54431057,
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "pageid": 11733,
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "pageid": 8911306,
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "pageid": 3667524,
+      "reason": null
+    },
+    {
+      "accepted": false,
+      "pageid": 30886902,
+      "reason": "pixel_validation:grayscale_source"
+    },
+    {
+      "accepted": true,
+      "pageid": 97454955,
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "pageid": 1334723,
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "pageid": 1084404,
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "pageid": 43804844,
+      "reason": null
+    },
+    {
+      "accepted": false,
+      "pageid": 17160488,
+      "reason": "pixel_validation:grayscale_source"
+    },
+    {
+      "accepted": false,
+      "pageid": 17160660,
+      "reason": "pixel_validation:grayscale_source"
+    },
+    {
+      "accepted": false,
+      "pageid": 17223709,
+      "reason": "pixel_validation:grayscale_source"
+    },
+    {
+      "accepted": false,
+      "pageid": 27412071,
+      "reason": "pixel_validation:grayscale_source"
+    },
+    {
+      "accepted": false,
+      "pageid": 38914671,
+      "reason": "pixel_validation:grayscale_source"
+    },
+    {
+      "accepted": false,
+      "pageid": 45704781,
+      "reason": "pixel_validation:grayscale_source"
+    },
+    {
+      "accepted": true,
+      "pageid": 542294,
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "pageid": 7081459,
+      "reason": null
+    },
+    {
+      "accepted": false,
+      "pageid": 1565302,
+      "reason": "pixel_validation:grayscale_source"
+    },
+    {
+      "accepted": true,
+      "pageid": 5087608,
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "pageid": 8731669,
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "pageid": 12654068,
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "pageid": 4786363,
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "pageid": 3808276,
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "pageid": 128588100,
+      "reason": null
+    },
+    {
+      "accepted": false,
+      "pageid": 326254,
+      "reason": "pixel_validation:grayscale_source"
+    },
+    {
+      "accepted": true,
+      "pageid": 3771115,
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "pageid": 3308018,
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "pageid": 521430,
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "pageid": 524093,
+      "reason": null
+    },
+    {
+      "accepted": true,
+      "pageid": 4330587,
+      "reason": null
+    }
+  ],
+  "stage": "pilot"
+}

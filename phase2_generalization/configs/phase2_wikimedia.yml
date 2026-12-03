@@ -1,0 +1,134 @@
+protocol_id: thermalgen_phase2_commons_solo_v2.0
+frozen_at: '2026-09-26T00:00:00+07:00'
+source: Wikimedia Commons
+api_endpoint: https://commons.wikimedia.org/w/api.php
+user_agent: RGB2Thermal-Phase2Bot/2.0 (mailto:<email-redacted>; non-commercial research)
+commons_transport:
+  request_interval_seconds: 3.0
+  max_retries: 6
+  backoff_initial_seconds: 5.0
+  backoff_max_seconds: 120.0
+search_limit_per_query: 100
+download_max_width: 1600
+total_samples: 175
+pilot_samples_per_condition: 5
+base_seed: 42
+blinding_seed: 20260926
+minimum_short_side: 720
+minimum_long_side: 960
+maximum_author_per_condition: 3
+near_duplicate_phash_hamming: 6
+preprocessing_policy: rgb_srgb_shorter256_bilinear_antialias_centercrop256_norm0.5_v1
+model: xjh19972/ThermalGen-L-2
+style_condition: MSRS
+dataset_index: 10
+cfg_scale: 2.0
+primary_solver: euler
+primary_integration_intervals: 20
+reference_solver: dopri5
+reference_output_points: 50
+reference_samples_per_condition: 10
+reference_atol: 1.0e-6
+reference_rtol: 1.0e-3
+human_review_samples_per_condition: 12
+license_whitelist:
+  - Public domain
+  - CC0
+  - CC0 1.0
+  - CC BY 2.0
+  - CC BY 2.5
+  - CC BY 3.0
+  - CC BY 4.0
+  - CC BY-SA 2.0
+  - CC BY-SA 2.5
+  - CC BY-SA 3.0
+  - CC BY-SA 4.0
+metadata_exclusion_terms:
+  - infrared
+  - infra-red
+  - thermal
+  - thermogram
+  - night vision
+  - false color
+  - false colour
+  - heat map
+  - diagram
+  - illustration
+  - render
+  - screenshot
+  - collage
+  - composite
+  - painting
+  - drawing
+  - map
+conditions:
+  day:
+    label: Day
+    target: 35
+    positive_terms: [daytime, daylight, day light, sunlit, sunny, outdoor]
+    negative_terms: [night, nighttime, twilight, dusk, dawn, indoor, interior, fog, mist, rain]
+    queries:
+      - {bucket: urban_street, query: daytime urban street, target: 5}
+      - {bucket: people, query: people outdoors daylight, target: 5}
+      - {bucket: vehicles, query: vehicles outdoors daylight, target: 5}
+      - {bucket: buildings, query: buildings daylight exterior, target: 5}
+      - {bucket: vegetation, query: vegetation landscape daylight, target: 5}
+      - {bucket: roads, query: road daylight outdoor, target: 5}
+      - {bucket: viewpoints, query: daylight outdoor wide angle, target: 5}
+  night:
+    label: Night
+    target: 35
+    positive_terms: [night, nighttime, at night, after dark, nightscape]
+    negative_terms: [twilight, dusk, dawn, blue hour, indoor, interior, fog, mist, rain]
+    queries:
+      - {bucket: urban_street, query: night urban street, target: 5}
+      - {bucket: people, query: people outdoors at night, target: 5}
+      - {bucket: vehicles, query: vehicles at night, target: 5}
+      - {bucket: buildings, query: buildings at night exterior, target: 5}
+      - {bucket: vegetation, query: park vegetation at night, target: 5}
+      - {bucket: roads, query: road at night, target: 5}
+      - {bucket: viewpoints, query: night cityscape waterfront, target: 5}
+  indoor:
+    label: Indoor
+    target: 35
+    positive_terms: [indoor, interior, room, office, classroom, shop, cafe, museum, church, workshop]
+    negative_terms: [outdoor, exterior, street, road, landscape]
+    queries:
+      - {bucket: home, query: home room interior, target: 5}
+      - {bucket: public_space, query: indoor public space interior, target: 5}
+      - {bucket: retail, query: shop cafe interior, target: 5}
+      - {bucket: work_learning, query: office classroom interior, target: 5}
+      - {bucket: transport, query: train bus interior, target: 5}
+      - {bucket: cultural, query: museum church interior, target: 5}
+      - {bucket: industrial, query: workshop industrial interior, target: 5}
+  low_light:
+    label: Low-light
+    target: 35
+    positive_terms: [twilight, dusk, dawn, blue hour, low light]
+    negative_terms: [nighttime, midnight, indoor, interior, fog, mist, rain]
+    queries:
+      - {bucket: urban, query: twilight urban scene, target: 5}
+      - {bucket: street, query: blue hour street, target: 5}
+      - {bucket: people, query: people outdoors at dusk, target: 5}
+      - {bucket: vehicles, query: vehicles at dusk, target: 5}
+      - {bucket: buildings, query: buildings at dusk exterior, target: 5}
+      - {bucket: landscape, query: dawn landscape low light, target: 5}
+      - {bucket: vegetation, query: twilight vegetation landscape, target: 5}
+  fog_rain:
+    label: Fog/Rain
+    target: 35
+    positive_terms: [fog, foggy, mist, misty, rain, rainy, wet weather, downpour, precipitation]
+    negative_terms: [infrared, thermal]
+    queries:
+      - {bucket: fog_people, query: people in fog, target: 3}
+      - {bucket: fog_vehicles, query: vehicles in fog, target: 3}
+      - {bucket: fog_buildings, query: buildings in fog, target: 3}
+      - {bucket: fog_roads, query: road in fog, target: 3}
+      - {bucket: fog_vegetation, query: vegetation landscape fog, target: 3}
+      - {bucket: fog_cityscape, query: fog cityscape, target: 3}
+      - {bucket: rain_people, query: people in rain, target: 3}
+      - {bucket: rain_vehicles, query: vehicles in rain, target: 3}
+      - {bucket: rain_buildings, query: buildings in rain, target: 3}
+      - {bucket: rain_roads, query: road in rain, target: 3}
+      - {bucket: wet_street, query: wet weather street, target: 3}
+      - {bucket: rain_cityscape, query: rain cityscape, target: 2}

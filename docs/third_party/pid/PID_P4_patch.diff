@@ -1,0 +1,92 @@
+﻿diff --git a/ldm/models/diffusion/ddpm.py b/ldm/models/diffusion/ddpm.py
+index 1217843..2b2b155 100644
+--- a/ldm/models/diffusion/ddpm.py
++++ b/ldm/models/diffusion/ddpm.py
+@@ -16,7 +16,10 @@ from contextlib import contextmanager
+ from functools import partial
+ from tqdm import tqdm
+ from torchvision.utils import make_grid
+-from pytorch_lightning.utilities.distributed import rank_zero_only
++try:
++    from pytorch_lightning.utilities.distributed import rank_zero_only
++except Exception:  # PATCH_RGB2THERMAL: PL>=1.6 moved it
++    from pytorch_lightning.utilities.rank_zero import rank_zero_only
+ 
+ from ldm.util import log_txt_as_img, exists, default, ismap, isimage, mean_flat, count_params, instantiate_from_config
+ from ldm.modules.ema import LitEma
+diff --git a/ldm/models/diffusion/ddpm_tev.py b/ldm/models/diffusion/ddpm_tev.py
+index 320ca24..ea0aadd 100644
+--- a/ldm/models/diffusion/ddpm_tev.py
++++ b/ldm/models/diffusion/ddpm_tev.py
+@@ -16,7 +16,10 @@ from contextlib import contextmanager
+ from functools import partial
+ from tqdm import tqdm
+ from torchvision.utils import make_grid
+-from pytorch_lightning.utilities.distributed import rank_zero_only
++try:
++    from pytorch_lightning.utilities.distributed import rank_zero_only
++except Exception:  # PATCH_RGB2THERMAL: PL>=1.6 moved it
++    from pytorch_lightning.utilities.rank_zero import rank_zero_only
+ 
+ from ldm.util import log_txt_as_img, exists, default, ismap, isimage, mean_flat, count_params, instantiate_from_config
+ from ldm.modules.ema import LitEma
+diff --git a/main.py b/main.py
+index d9a45ed..38c1347 100644
+--- a/main.py
++++ b/main.py
+@@ -14,7 +14,10 @@ from PIL import Image
+ from pytorch_lightning import seed_everything
+ from pytorch_lightning.trainer import Trainer
+ from pytorch_lightning.callbacks import ModelCheckpoint, Callback, LearningRateMonitor
+-from pytorch_lightning.utilities.distributed import rank_zero_only
++try:
++    from pytorch_lightning.utilities.distributed import rank_zero_only
++except Exception:  # PATCH_RGB2THERMAL: PL>=1.6 moved it
++    from pytorch_lightning.utilities.rank_zero import rank_zero_only
+ from pytorch_lightning.utilities import rank_zero_info
+ 
+ from ldm.data.base import Txt2ImgIterableBaseDataset
+diff --git a/scripts/rgb2ir_vqf8.py b/scripts/rgb2ir_vqf8.py
+index 1446cfa..28d7caf 100644
+--- a/scripts/rgb2ir_vqf8.py
++++ b/scripts/rgb2ir_vqf8.py
+@@ -1,4 +1,4 @@
+-import argparse, os, sys, glob
++import argparse, os, sys, glob, zlib, time  # PATCH_RGB2THERMAL
+ from omegaconf import OmegaConf
+ from PIL import Image
+ from tqdm import tqdm
+@@ -66,6 +66,8 @@ if __name__ == "__main__":
+         type=float,
+         default=0.0
+     )
++    parser.add_argument("--seed", type=int, default=42)
++    parser.add_argument("--skip-existing", action="store_true")
+     opt = parser.parse_args()
+ 
+     visibles = sorted(glob.glob(os.path.join(opt.indir, "*.jpg")))
+@@ -87,7 +89,13 @@ if __name__ == "__main__":
+         with model.ema_scope():
+             i = 0
+             for visible in tqdm(visibles):
+-                outpath = os.path.join(opt.outdir, os.path.split(visible)[1])
++                _name = os.path.splitext(os.path.split(visible)[1])[0] + ".png"
++                outpath = os.path.join(opt.outdir, _name)
++                if opt.skip_existing and os.path.exists(outpath):
++                    continue
++                _s = (opt.seed + zlib.crc32(_name.encode())) % (2**31)
++                torch.manual_seed(_s); torch.cuda.manual_seed_all(_s)
++                torch.cuda.reset_peak_memory_stats(); _t0 = time.perf_counter()
+                 batch = make_batch(visible, device=device)
+ 
+                 c = model.cond_stage_model.encode(batch["conditional"])
+@@ -106,4 +114,7 @@ if __name__ == "__main__":
+                                               min=0.0, max=1.0)
+                 
+                 predicted_image = predicted_image.cpu().numpy().transpose(0,2,3,1)[0]*255
+-                Image.fromarray(predicted_image.astype(np.uint8)).save(outpath)
+\ No newline at end of file
++                Image.fromarray(predicted_image.astype(np.uint8)).save(outpath)
++                torch.cuda.synchronize()
++                with open(os.path.join(opt.outdir, "_timing.csv"), "a") as _f:
++                    _f.write(f"{_name},{time.perf_counter()-_t0:.3f},{torch.cuda.max_memory_allocated()/2**20:.0f}\n")

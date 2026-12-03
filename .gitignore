@@ -1,0 +1,45 @@
+# Trọng số / checkpoint
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.npy
+*.npz
+*.h5
+# Gói nén
+*.zip
+*.tar
+*.tar.gz
+*.7z
+# Môi trường
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Dữ liệu và ảnh sinh hàng loạt
+datasets*/
+**/pred/
+**/preds/
+**/vlm_cache/
+**/source_images/
+**/inputs_preprocessed/
+**/predictions/
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+# PNG chỉ cho phép trong thư mục figures/
+*.png
+!**/figures/*.png
+!**/figures/**/*.png
+# Đường cong train / hình tổng hợp của YOLO (Phase 3)
+!phase3_downstream_yolo/results/**/*.png
+# Strip định tính nhỏ trong thư mục figures
+!**/figures/**/*.jpg
+# Bí mật
+.env
+*.key
+*token*

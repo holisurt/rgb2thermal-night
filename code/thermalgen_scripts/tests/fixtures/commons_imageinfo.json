@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 101,
+        "ns": 6,
+        "title": "File:Daylight street.jpg",
+        "imageinfo": [
+          {
+            "timestamp": "2024-01-02T03:04:05Z",
+            "user": "Uploader",
+            "size": 345678,
+            "width": 2400,
+            "height": 1600,
+            "url": "https://upload.wikimedia.org/original/daylight.jpg",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Daylight_street.jpg",
+            "thumburl": "https://upload.wikimedia.org/thumb/daylight-1600.jpg",
+            "thumbwidth": 1600,
+            "thumbheight": 1067,
+            "mime": "image/jpeg",
+            "mediatype": "BITMAP",
+            "sha1": "0123456789abcdef0123456789abcdef01234567",
+            "extmetadata": {
+              "Artist": {"value": "<a href=\"/wiki/User:Jane\">Jane Doe</a>"},
+              "LicenseShortName": {"value": "CC BY-SA 4.0"},
+              "LicenseUrl": {"value": "https://creativecommons.org/licenses/by-sa/4.0/"},
+              "UsageTerms": {"value": "Creative Commons Attribution-Share Alike 4.0"},
+              "AttributionRequired": {"value": "true"},
+              "ImageDescription": {"value": "A daytime urban street with people and buildings."},
+              "Categories": {"value": "Daylight|Urban streets|Photographs"}
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

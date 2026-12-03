@@ -1,0 +1,10 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "searchinfo": {"totalhits": 2},
+    "search": [
+      {"ns": 6, "title": "File:Later.jpg", "pageid": 202, "size": 100, "wordcount": 10, "timestamp": "2024-01-01T00:00:00Z"},
+      {"ns": 6, "title": "File:Earlier.jpg", "pageid": 101, "size": 100, "wordcount": 10, "timestamp": "2024-01-01T00:00:00Z"}
+    ]
+  }
+}

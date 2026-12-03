@@ -64,6 +64,8 @@ Chi tiết (CI 95% bootstrap, so sánh cặp, dao động seed, hạn chế): [`
 | `code/thera_kit/` | Code P4–P6 (`thera_pid_kit`): trainer LoRA, inference, evaluator v2, hàng đợi GPU. `snapshots/` giữ bản script theo từng phiên |
 | `code/thermalgen_scripts/` | Test và tiện ích riêng của dự án nằm trong cây ThermalGen, cùng 2 file upstream đã sửa |
 
+**Clone trên Windows:** một số đường dẫn tương đối dài tới 145 ký tự. Nên clone vào thư mục ngắn, hoặc dùng `git -c core.longpaths=true clone …`.
+
 **Lưu ý về đường dẫn:** script dùng đường dẫn tuyệt đối `W:\RGB2Thermal\...` của máy làm việc (Windows, RTX 5060 Ti 8 GB). Repo này để lưu trữ và đọc, không chạy được ngay sau khi clone.
 
 **Quy ước số liệu:**

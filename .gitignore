@@ -43,3 +43,7 @@ datasets*/
 .env
 *.key
 *token*
+
+# Docker / local runs (weights, data, outputs are never committed)
+_docker/
+weights/

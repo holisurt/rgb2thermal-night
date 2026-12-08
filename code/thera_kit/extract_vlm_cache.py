@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 """P2 2c: per-image TherA-VLM hidden-state caches with TherA's own FrozenLLaVAExtractor (file not modified), 4-bit.
-Run with F:\\RGB2Thermal_P5\\vlm_venv. Output: <out>/<stem>.pt = [L,4096] fp16 (same format as palettes -> infer_custom --cache-dir).
+Run with F:\\RGB2Thermal_P5\\vlm_venv (Docker: /opt/venv-vlm). Paths: kit_paths.py (THERA_ROOT, WEIGHTS_ROOT). Output: <out>/<stem>.pt = [L,4096] fp16 (same format as palettes -> infer_custom --cache-dir).
 DEVIATIONS (runtime only, logged in <out>/_extract_config.json):
   * base LLaVA-1.5-7B loaded in 4-bit NF4 (double quant, fp16 compute) via the extractor's load_4bit=True; TherA's palettes
     were presumably extracted unquantized (fp16)
@@ -20,8 +20,13 @@ from pathlib import Path
 import torch
 from PIL import Image
 
-THERA = Path(r"W:\RGB2Thermal\P4\TherA")
-BASE = Path(r"F:\RGB2Thermal_P5\weights\llava-v1.5-7b")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import kit_paths as KP
+
+THERA = KP.thera_root()       # TherA code (llava package); default W:\RGB2Thermal\P4\TherA (env THERA_ROOT)
+THERA_W = KP.thera_weights()  # default THERA\weights (env THERA_WEIGHTS / WEIGHTS_ROOT)
+BASE = KP.llava_base()        # default F:\RGB2Thermal_P5\weights\llava-v1.5-7b (env LLAVA_BASE / WEIGHTS_ROOT)
+VLM_LORA = THERA_W / "TherA_VLM"
 EXTS = (".png", ".jpg", ".jpeg")
 
 def main():
@@ -35,7 +40,7 @@ def main():
         prev = json.loads((out / "_extract_config.json").read_text(encoding="utf-8"))
         if not (out / "_extract_config_prev.json").exists():   # keep the ORIGINAL (smoke) config once
             shutil.copy2(out / "_extract_config.json", out / "_extract_config_prev.json")
-    same_cfg = bool(prev) and prev.get("prompt") == a.prompt and prev.get("base") == str(BASE) and prev.get("lora") == str(THERA / "weights/TherA_VLM")
+    same_cfg = bool(prev) and prev.get("prompt") == a.prompt and prev.get("base") == str(BASE) and prev.get("lora") == str(VLM_LORA)
     prev_info = {d["name"]: d for d in prev.get("images", [])} if same_cfg else {}
     def tensor_sha(t):
         b = io.BytesIO(); b.write(t.contiguous().numpy().tobytes()); return hashlib.sha256(b.getvalue()).hexdigest()
@@ -49,16 +54,16 @@ def main():
     # 28/10) and adds rounding error -> keep PEFT wrappers (QLoRA-style forward)
     # LoRA layers created in fp16 (r128 on 7 proj x 32 layers ~ 320M params; fp32 pushed the peak to 6.3 GB alloc)
     torch.set_default_dtype(torch.float16)
-    ex = FrozenLLaVAExtractor(str(BASE), str(THERA / "weights/TherA_VLM"), device="cuda", load_4bit=True, merge_lora=False)
+    ex = FrozenLLaVAExtractor(str(BASE), str(VLM_LORA), device="cuda", load_4bit=True, merge_lora=False)
     torch.set_default_dtype(torch.float32)
     load_s = time.perf_counter() - t0
     imgs = sorted(p for p in Path(a.images).iterdir() if p.suffix.lower() in EXTS)
     if a.limit: imgs = imgs[:a.limit]
-    night = torch.load(THERA / "weights/palettes/NIGHT.pt", map_location="cpu", weights_only=True).float()
+    night = torch.load(THERA_W / "palettes/NIGHT.pt", map_location="cpu", weights_only=True).float()
     info, Ls, cos_tail, reuse = [], set(), [], []
     n_new = n_reused = n_over = 0
     def flush_cfg(final=False):   # written every 50 images too (crash-safe resume keeps the reuse/info records)
-        cfg = {"prompt": a.prompt, "base": str(BASE), "lora": str(THERA / "weights/TherA_VLM"), "quant": "4-bit NF4 double-quant, fp16 compute",
+        cfg = {"prompt": a.prompt, "base": str(BASE), "lora": str(VLM_LORA), "quant": "4-bit NF4 double-quant, fp16 compute",
                "skip_modules": ["mm_projector", "lm_head"], "load_s": load_s, "peak_alloc_MiB": torch.cuda.max_memory_allocated() / 2**20,
                "peak_reserved_MiB": torch.cuda.max_memory_reserved() / 2**20, "L_values": sorted(Ls), "night_palette_L": night.shape[0],
                "cos_text_tail15_vs_NIGHT_mean": (sum(cos_tail) / len(cos_tail)) if cos_tail else None,

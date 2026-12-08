@@ -19,7 +19,10 @@ import torch
 import torch.nn.functional as F
 from PIL import Image
 
-THERA = Path(r"W:\RGB2Thermal\P4\TherA")
+import kit_paths as KP
+
+THERA = KP.thera_root()        # default W:\RGB2Thermal\P4\TherA (env THERA_ROOT)
+THERA_W = KP.thera_weights()   # default THERA\weights (env THERA_WEIGHTS / WEIGHTS_ROOT)
 EXTS = (".png", ".jpg", ".jpeg", ".bmp", ".tif", ".tiff")
 
 def load_thera(device="cuda", thera_root=THERA, train_dtype=torch.float16):
@@ -27,7 +30,7 @@ def load_thera(device="cuda", thera_root=THERA, train_dtype=torch.float16):
     sys.path.insert(0, str(thera_root))
     import infer_custom as ic
     from diffusers import DDPMScheduler
-    w = Path(thera_root) / "weights"
+    w = THERA_W if Path(thera_root) == THERA else Path(thera_root) / "weights"
     args = Namespace(checkpoint=str(w), merged_model_path=str(w / "merged_models"), pretrained_sd=str(w / "stable-diffusion"),
                      reference_cache="(training)", cache_dir=None, device=device, llava_base_path=None, llava_lora_path=None)
     vae, unet, adapter, sched, _, dev = ic.load_models(args)

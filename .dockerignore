@@ -1,0 +1,30 @@
+# Build context = repo root. Allow-list: only what docker/Dockerfile copies.
+*
+!docker/Dockerfile
+!docker/requirements-docker.txt
+!docker/requirements-vlm.txt
+!docker/scripts/
+!code/thera_kit/
+!scripts/
+!phase5_thera_diagnosis/C1/splits/
+!phase6_lora_finetune/night152_clean/
+!phase6_lora_finetune/val12/
+# never in the image: weights, data, outputs, envs, archives, caches
+code/thera_kit/snapshots/
+**/__pycache__/
+**/*.pyc
+**/.venv/
+**/venv/
+**/weights/
+**/data/
+**/runs/
+**/_docker/
+**/archive/
+**/*.pt
+**/*.pth
+**/*.ckpt
+**/*.safetensors
+**/*.bin
+**/*.zip
+**/*.png
+**/*.jpg

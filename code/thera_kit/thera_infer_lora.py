@@ -2,7 +2,9 @@
 """TherA inference wrapper (fp32, same as infer_custom.py) with optional LoRA and optional "dark init".
 Uses infer_custom.load_models / load_and_prepare_image / translate_image unchanged (no file of TherA is modified);
 per-image seed = (seed + crc32(name)) % 2**31 exactly as infer_custom --per-image-seed.
-  --lora PATH        peft LoRA state dict saved by thera_train_core.lora_state (rank/alpha/targets from its json)
+  --lora PATH        peft LoRA state dict saved by thera_train_core.lora_state (rank/alpha/targets from its json), or a
+                     released .safetensors (rank/alpha/targets from its header metadata)
+  Paths of TherA code / weights: kit_paths.py (env THERA_ROOT, THERA_WEIGHTS, WEIGHTS_ROOT; defaults = workstation layout)
   --init-mean PATH   "dark init" (official eval mode from CP-A round 2): start DDIM from sqrt(abar_T0)*zbar + sqrt(1-abar_T0)*eps
                      instead of eps, zbar = per-channel latent mean of the TRAIN GT set of the target sensor (latent_mean.py);
                      otherwise translate_image as is.
@@ -15,7 +17,10 @@ from pathlib import Path
 import torch
 from torchvision.utils import save_image
 
-THERA = Path(r"W:\RGB2Thermal\P4\TherA")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import kit_paths as KP
+
+THERA = KP.thera_root()   # default W:\RGB2Thermal\P4\TherA (env THERA_ROOT); weights: env THERA_WEIGHTS / WEIGHTS_ROOT
 
 @torch.no_grad()
 def translate_init(ic, vae, unet, adapter, scheduler, rgb_tensor, llava_hidden, zbar, num_steps, cfg_text, cfg_image, device):
@@ -105,18 +110,27 @@ def main():
     if (a.reference_cache is None) == (a.cache_dir is None):
         raise SystemExit("give exactly one of --reference-cache / --cache-dir")
     sys.path.insert(0, str(THERA)); import infer_custom as ic
-    w = THERA / "weights"
+    w = KP.thera_weights()
     vae, unet, adapter, scheduler, _, dev = ic.load_models(Namespace(
         checkpoint=str(w), merged_model_path=str(w / "merged_models"), pretrained_sd=str(w / "stable-diffusion"),
         reference_cache=a.reference_cache, cache_dir=a.cache_dir, device="cuda", llava_base_path=None, llava_lora_path=None))
     if a.lora:
         from peft import LoraConfig, set_peft_model_state_dict
-        cfg = json.loads(Path(a.lora).with_suffix(".json").read_text(encoding="utf-8"))
+        if Path(a.lora).suffix == ".safetensors":   # released LoRA: config in the header (scripts/convert_lora_to_safetensors.py)
+            from safetensors import safe_open
+            from safetensors.torch import load_file
+            with safe_open(a.lora, "pt") as f: md = f.metadata() or {}
+            cfg = {"rank": int(md["rank"]), "alpha": int(md["alpha"]), "targets": json.loads(md["targets"]),
+                   "use_dora": md.get("use_dora") == "true"}
+            lora_sd = load_file(a.lora)
+        else:   # P6 checkpoint step_XXXX.pt + sidecar step_XXXX.json (unchanged)
+            cfg = json.loads(Path(a.lora).with_suffix(".json").read_text(encoding="utf-8"))
+            lora_sd = torch.load(a.lora, map_location="cpu")
         if cfg.get("use_dora"):   # P6 (json key absent in older checkpoints -> old call unchanged)
             unet.add_adapter(LoraConfig(r=cfg["rank"], lora_alpha=cfg["alpha"], target_modules=cfg["targets"], use_dora=True))
         else:
             unet.add_adapter(LoraConfig(r=cfg["rank"], lora_alpha=cfg["alpha"], target_modules=cfg["targets"]))
-        res = set_peft_model_state_dict(unet, torch.load(a.lora, map_location="cpu"))
+        res = set_peft_model_state_dict(unet, lora_sd)
         assert not getattr(res, "unexpected_keys", []), res
         unet.to(dev).eval()
     p6 = a.unet_fp16 or a.e7

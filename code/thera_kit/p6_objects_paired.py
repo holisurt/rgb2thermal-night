@@ -16,12 +16,16 @@ ap.add_argument("--pairs", default=None, help="S4: 'A:B,A:B' (default: B0_s6000 
 ap.add_argument("--out-name", default="objects_paired")
 A_ = ap.parse_args()
 for k in ("OMP_NUM_THREADS", "MKL_NUM_THREADS", "OPENBLAS_NUM_THREADS"): os.environ[k] = str(A_.threads)
-import csv, json
+import csv, json, sys
 from pathlib import Path
 import numpy as np
 
-P6 = Path(r"W:\RGB2Thermal\P4\P6"); SRC = P6 / "cpu" / A_.src_name / "per_object_v2.csv"; OUT = P6 / "cpu" / A_.out_name
-CLEAN = set(json.loads((P6 / "night152_clean" / "night152_clean.json").read_text(encoding="utf-8"))["keep"])
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import kit_paths as KP   # RUNS_ROOT / DATA_ROOT; defaults = the original Windows paths below
+P6 = Path(r"W:\RGB2Thermal\P4\P6"); CPU = KP.runs("cpu", P6 / "cpu")
+SRC = CPU / A_.src_name / "per_object_v2.csv"; OUT = CPU / A_.out_name
+CLEAN = set(json.loads(KP.data("night152_clean/night152_clean.json", P6 / "night152_clean" / "night152_clean.json")
+                       .read_text(encoding="utf-8"))["keep"])
 PAIRS = [tuple(p.split(":", 1)) for p in A_.pairs.split(",")] if A_.pairs else \
         [("B0_s6000", "ThermalGen"), ("B0_s6000", "TherA_VLM4b_night_darkinit")]
 CLASSES = ("person", "car")

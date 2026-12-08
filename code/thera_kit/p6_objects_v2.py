@@ -11,6 +11,8 @@ import argparse, os, sys
 ap = argparse.ArgumentParser(); ap.add_argument("--threads", type=int, default=1); ap.add_argument("--with-b0", action="store_true")
 ap.add_argument("--size", type=int, default=256); ap.add_argument("--thr", type=float, default=0.25)
 ap.add_argument("--model", action="append", default=[]); ap.add_argument("--out-name", default=None)
+ap.add_argument("--no-default-models", action="store_true",
+                help="only the --model dirs (skip the 4 P4/P5 reference outputs; for machines without them, e.g. Docker)")
 A = ap.parse_args()
 for k in ("OMP_NUM_THREADS", "MKL_NUM_THREADS", "OPENBLAS_NUM_THREADS"): os.environ[k] = str(A.threads)
 import csv, json
@@ -21,18 +23,22 @@ from scipy import ndimage as ndi
 import cv2
 cv2.setNumThreads(A.threads)
 
-P4 = Path(r"W:\RGB2Thermal\P4"); P5 = P4 / "P5"; P6 = P4 / "P6"; MS = P4 / "C1" / "msrs"
-SEG = Path(r"W:\RGB2Thermal\ThermalGen\datasets_raw\MSRS\test\Segmentation_labels")
-MODELS = {"ThermalGen": P4 / "runs" / "thermalgen_L2e20_msrsN_s42", "TherA_NIGHT": P4 / "runs" / "thera_matched_msrs_s42",
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import kit_paths as KP   # DATA_ROOT / RUNS_ROOT; defaults = the original Windows paths below
+P4 = Path(r"W:\RGB2Thermal\P4"); P5 = P4 / "P5"; P6 = P4 / "P6"; MS = KP.data("C1/msrs", P4 / "C1" / "msrs")
+SEG = KP.data("MSRS/test/Segmentation_labels", r"W:\RGB2Thermal\ThermalGen\datasets_raw\MSRS\test\Segmentation_labels")
+MODELS = {} if A.no_default_models else {
+          "ThermalGen": P4 / "runs" / "thermalgen_L2e20_msrsN_s42", "TherA_NIGHT": P4 / "runs" / "thera_matched_msrs_s42",
           "TherA_NIGHT_darkinit": P5 / "runs" / "thera_NIGHT_darkinit_night152_s42",
           "TherA_VLM4b_night_darkinit": P5 / "runs" / "thera_vlm4b_night_darkinit_night152_s42"}
 if A.with_b0: MODELS["B0_s6000"] = P6 / "n152" / "B0_s6000" / "pred"
 for kv in A.model:
     k, v = kv.split("=", 1); MODELS[k] = Path(v)
-OUT = P6 / "cpu" / (A.out_name or ("objects_v2_b0" if A.with_b0 else "objects_v2")); OUT.mkdir(parents=True, exist_ok=True)
+OUT = KP.runs("cpu", P6 / "cpu") / (A.out_name or ("objects_v2_b0" if A.with_b0 else "objects_v2")); OUT.mkdir(parents=True, exist_ok=True)
 MAN = json.loads((MS / "manifest_night152.json").read_text(encoding="utf-8"))
 ITEMS = {Path(it["name"]).stem: it for it in MAN["items"]}; STEMS = sorted(ITEMS)
-CLEAN = set(json.loads((P6 / "night152_clean" / "night152_clean.json").read_text(encoding="utf-8"))["keep"])
+CLEAN = set(json.loads(KP.data("night152_clean/night152_clean.json", P6 / "night152_clean" / "night152_clean.json")
+                       .read_text(encoding="utf-8"))["keep"])
 K = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (15, 15)); NAMES = {1: "car", 2: "person", 3: "bike"}
 
 def load_eval(p, size):

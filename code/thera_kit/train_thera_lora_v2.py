@@ -28,10 +28,15 @@ import torch
 import torch.nn.functional as F
 
 import thera_train_core as core
+import kit_paths as KP
 
 ATTN = ["to_q", "to_k", "to_v", "to_out.0"]
 CONV_REGEX = r".*(to_q|to_k|to_v|to_out\.0|resnets\.\d+\.conv1|resnets\.\d+\.conv2|resnets\.\d+\.conv_shortcut)$|^conv_in$|^conv_out$"
-VAL_NOISE_DEFAULT = r"W:\RGB2Thermal\P4\P6\val_noise_fixed.pt"
+# path defaults: original Windows paths unless DATA_ROOT / RUNS_ROOT are set (kit_paths.py)
+VAL_NOISE_DEFAULT = str(KP.runs("val_noise_fixed.pt", r"W:\RGB2Thermal\P4\P6\val_noise_fixed.pt"))
+TRAIN_DEFAULT = str(KP.data("C1/train_night", r"W:\RGB2Thermal\P4\P5\C1\train_night"))
+VAL_DEFAULT = str(KP.data("C1/val30_night", r"W:\RGB2Thermal\P4\P5\C1\val30_night"))
+VAL_CACHE_DEFAULT = str(KP.data("vlm_cache/val30_night", r"W:\RGB2Thermal\P4\P5\vlm_cache\night"))
 N_BANDS = 10
 
 def sha256_file(p):
@@ -88,11 +93,11 @@ def lora_dw_norms(unet):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--train", default=r"W:\RGB2Thermal\P4\P5\C1\train_night")
-    ap.add_argument("--val", default=r"W:\RGB2Thermal\P4\P5\C1\val30_night")
-    ap.add_argument("--palette", default=str(core.THERA / "weights" / "palettes" / "NIGHT.pt"))
+    ap.add_argument("--train", default=TRAIN_DEFAULT)
+    ap.add_argument("--val", default=VAL_DEFAULT)
+    ap.add_argument("--palette", default=str(core.THERA_W / "palettes" / "NIGHT.pt"))
     ap.add_argument("--cond-cache-dir", default=None, help="train caches dir (per-image <stem>.pt)")
-    ap.add_argument("--val-cache-dir", default=r"W:\RGB2Thermal\P4\P5\vlm_cache\night", help="val caches (with --cond-cache-dir)")
+    ap.add_argument("--val-cache-dir", default=VAL_CACHE_DEFAULT, help="val caches (with --cond-cache-dir)")
     ap.add_argument("--out", required=True)
     ap.add_argument("--steps", type=int, default=4000); ap.add_argument("--stop-at", type=int, default=None)
     ap.add_argument("--save-every", type=int, default=500); ap.add_argument("--val-every", type=int, default=250)

@@ -7,3 +7,7 @@ docker/Dockerfile text eol=lf
 *.jsonl -text
 *.sha256 -text
 *.svg -text
+# copies of release assets: must stay byte-identical to SHA256SUMS.txt
+checkpoints/MODEL_CARD.md -text
+checkpoints/SHA256SUMS.txt -text
+checkpoints/LICENSE-CreativeML-OpenRAIL-M.txt -text

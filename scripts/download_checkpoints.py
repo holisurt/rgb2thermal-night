@@ -21,7 +21,7 @@ PINNED = {   # sha256 of the released .safetensors (= checkpoints/SHA256SUMS.txt
     "thera-night-lora-F-s2.safetensors": "c20397bef79d468140ab8902c927d2683667db5a21f73a85974251ccffa4bae7",
     "thera-night-lora-B0-s6000.safetensors": "824ce0c295478bf92864421a19b16b8024887d253bd524997a221a9aa61eb2b6",
 }
-EXTRA = ["lora_config.json", "MODEL_CARD.md"]
+EXTRA = ["lora_config.json", "MODEL_CARD.md", "LICENSE-CreativeML-OpenRAIL-M.txt"]
 
 
 def sha256(p):

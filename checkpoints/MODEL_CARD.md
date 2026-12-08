@@ -12,6 +12,7 @@ LoRA adapters for the 8-channel UNet of **TherA** (RGB → thermal IR, CVPR 2026
 | `thera-night-lora-B0-s6000.safetensors` | B0 (earlier baseline, reference only) | lr 1e-4, step 6000 of an 8000-step schedule |
 | `lora_config.json` | full training / inference / VLM configuration | |
 | `SHA256SUMS.txt` | checksums | |
+| `LICENSE-CreativeML-OpenRAIL-M.txt` | full license text (see Licenses) | |
 
 ## Model
 
@@ -71,7 +72,7 @@ Confidence intervals (per-image bootstrap) and paired tests are in `phase6_lora_
 
 - **One dataset, one viewpoint.** The model was trained and tested only on MSRS (ground-level street scenes, one sensor). It has not been tested on aerial imagery, other thermal sensors or other cities.
 - **Cars are weak.** Car recall of F (0.412) is far below ThermalGen (0.618). The LoRA trades car recall for person recall and fewer false hot spots.
-- **Possible test overlap in TherA's own training data.** TherA's R2T2 training set contains about 1,340 MSRS pairs. They may include images from the MSRS test split used here. This has **not** been checked. ThermalGen was trained on MSRS-train.
+- **Possible test overlap in TherA's own training data.** TherA's R2T2 training set contains about 1,340 MSRS pairs. They may include images from the MSRS test split used here. This has **not** been checked. ThermalGen was trained on MSRS-train (ThermalGen paper, arXiv 2509.24878: Table 1, p. 5, lists MSRS as 1,083 train / 361 test; Sec. 4 "Implementation Details", p. 7: batches are sampled "from all available training sets").
 - **Small, noisy evaluation set.** 98 images. 54 near-duplicates of training frames were removed from night152 to form the clean set.
 - **Research use only.** The outputs are synthetic and must not be used as real temperature measurements.
 
@@ -90,8 +91,72 @@ Confidence intervals (per-image bootstrap) and paired tests are in `phase6_lora_
   10. to provide medical advice or interpret medical results;
   11. to generate or disseminate information for the administration of justice, law enforcement, immigration or asylum processes, such as predicting that an individual will commit fraud or a crime.
 
-  This list is a summary; the license text is authoritative. Anyone who redistributes the weights must pass these restrictions on and include a copy of the license.
+  This list is a summary; the license text is authoritative. Anyone who redistributes the weights must pass these restrictions on and include a copy of the license. A full copy of the license is included as LICENSE-CreativeML-OpenRAIL-M.txt.
 - **TherA** code and weights: MIT (HF `donkeymouse/TherA` declares `license: mit`). The MIT license does not remove the Open RAIL-M obligations inherited from Stable Diffusion.
 - **LLaVA-1.5-7B**, **TherA-VLM** and **CLIP ViT-L/14-336** keep their own licenses. They are not redistributed here.
 - **MSRS** keeps its own terms. No images are redistributed.
 - **Project code** (`code/thera_kit`): see the repository.
+
+## Citation
+
+BibTeX entries are copied unchanged from each work's official source (named above each entry). This project has no paper of its own.
+
+**TherA** (base model), from the official repository README (`github.com/donkeymouse/TherA`):
+
+```bibtex
+@inproceedings{lee2026thera,
+  title     = {TherA: Thermal-Aware Visual-Language Prompting for Controllable RGB-to-Thermal Infrared Translation},
+  author    = {Lee, Dong-Guw and Rhee, Tai Hyoung and Jang, Hyunsoo and Shin, Young-Sik and Shin, Ukcheol and Kim, Ayoung},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},
+  year      = {2026}
+}
+```
+
+**MSRS / PIAFusion** (dataset), from the official MSRS repository README (`github.com/Linfeng-Tang/MSRS`):
+
+```bibtex
+@article{Tang2022PIAFusion,
+  title={PIAFusion: A progressive infrared and visible image fusion network based on illumination aware},
+  author={Tang, Linfeng and Yuan, Jiteng and Zhang, Hao and Jiang, Xingyu and Ma, Jiayi},
+  journal={Information Fusion},
+  year={2022},
+  publisher={Elsevier}
+}
+```
+
+**Stable Diffusion** (origin of TherA's UNet), from the official model card (`huggingface.co/CompVis/stable-diffusion-v1-4`):
+
+```bibtex
+    @InProceedings{Rombach_2022_CVPR,
+        author    = {Rombach, Robin and Blattmann, Andreas and Lorenz, Dominik and Esser, Patrick and Ommer, Bj\"orn},
+        title     = {High-Resolution Image Synthesis With Latent Diffusion Models},
+        booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+        month     = {June},
+        year      = {2022},
+        pages     = {10684-10695}
+    }
+```
+
+**LLaVA-1.5** (VLM used by FV), from the official repository README (`github.com/haotian-liu/LLaVA`):
+
+```bibtex
+@misc{liu2023improvedllava,
+      title={Improved Baselines with Visual Instruction Tuning}, 
+      author={Liu, Haotian and Li, Chunyuan and Li, Yuheng and Lee, Yong Jae},
+      publisher={arXiv:2310.03744},
+      year={2023},
+}
+```
+
+**ThermalGen** (comparison baseline), from the official repository README (`github.com/arplaboratory/ThermalGen`):
+
+```bibtex
+@inproceedings{
+xiao2025thermalgen,
+title={ThermalGen: Style-Disentangled Flow-Based Generative Models for {RGB}-to-Thermal Image Translation},
+author={Jiuhong Xiao and Roshan Nayak and Ning Zhang and Daniel Toertei and Giuseppe Loianno},
+booktitle={The Thirty-ninth Annual Conference on Neural Information Processing Systems},
+year={2025},
+url={https://openreview.net/forum?id=o0JSYq1TQ4}
+}
+```

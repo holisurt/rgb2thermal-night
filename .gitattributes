@@ -1,3 +1,9 @@
 # shell scripts and the Dockerfile run in Linux containers: always LF
 *.sh text eol=lf
 docker/Dockerfile text eol=lf
+# data files: never convert line endings (hashes / byte-exact tables)
+*.csv -text
+*.json -text
+*.jsonl -text
+*.sha256 -text
+*.svg -text

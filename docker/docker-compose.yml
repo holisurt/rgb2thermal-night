@@ -1,0 +1,32 @@
+# docker compose -f docker/docker-compose.yml build
+# docker compose -f docker/docker-compose.yml run --rm train            # = train_lora.sh (F config, seed 1)
+# docker compose -f docker/docker-compose.yml run --rm infer --mode FV  # = infer.sh
+# docker compose -f docker/docker-compose.yml run --rm eval --pred /runs/infer/F_thera-night-lora-F-s0
+# Host folders (override in docker/.env or the shell): DATA_DIR, WEIGHTS_DIR, RUNS_DIR, HF_CACHE_DIR. See docs/DOCKER.md.
+x-common: &common
+  image: rgb2thermal-night:0.6
+  build:
+    context: ..
+    dockerfile: docker/Dockerfile
+  gpus: all
+  shm_size: "4gb"
+  volumes:
+    - ${DATA_DIR:-../_docker/data}:/data
+    - ${WEIGHTS_DIR:-../_docker/weights}:/weights
+    - ${RUNS_DIR:-../_docker/runs}:/runs
+    - ${HF_CACHE_DIR:-../_docker/cache_hf}:/cache/hf
+
+services:
+  train:
+    <<: *common
+    entrypoint: ["train_lora.sh"]
+  infer:
+    <<: *common
+    entrypoint: ["infer.sh"]
+  eval:
+    <<: *common
+    entrypoint: ["eval.sh"]
+  shell:
+    <<: *common
+    entrypoint: ["bash"]
+    profiles: ["tools"]

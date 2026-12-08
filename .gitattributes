@@ -1,0 +1,3 @@
+# shell scripts and the Dockerfile run in Linux containers: always LF
+*.sh text eol=lf
+docker/Dockerfile text eol=lf

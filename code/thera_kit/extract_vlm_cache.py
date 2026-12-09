@@ -28,6 +28,35 @@ THERA_W = KP.thera_weights()  # default THERA\weights (env THERA_WEIGHTS / WEIGH
 BASE = KP.llava_base()        # default F:\RGB2Thermal_P5\weights\llava-v1.5-7b (env LLAVA_BASE / WEIGHTS_ROOT)
 VLM_LORA = THERA_W / "TherA_VLM"
 EXTS = (".png", ".jpg", ".jpeg")
+# Vision tower: LLaVA's config names it "openai/clip-vit-large-patch14-336" and TherA's clip_encoder.py loads it BY NAME,
+# i.e. at the Hub's current `main`. Pin it to the snapshot used in the project and load it from the local HF cache
+# (works with HF_HUB_OFFLINE=1 and a fresh cache that only holds this revision, e.g. from scripts/download_weights.py).
+CLIP_REPO = "openai/clip-vit-large-patch14-336"
+CLIP_REV = "ce19dc912ca5cd21c8a653c79e251e808ccabcd1"
+CLIP_FILES = ["*.json", "*.txt", "pytorch_model.bin"]
+
+
+def clip_snapshot():
+    """Local folder of CLIP-336 @ CLIP_REV in the HF cache (HF_HOME); downloaded (1.7 GB) only if absent and online."""
+    from huggingface_hub import snapshot_download
+    try:
+        return snapshot_download(CLIP_REPO, revision=CLIP_REV, allow_patterns=CLIP_FILES, local_files_only=True)
+    except Exception:
+        return snapshot_download(CLIP_REPO, revision=CLIP_REV, allow_patterns=CLIP_FILES)
+
+
+def pin_clip(local_dir):
+    """Make TherA's llava clip_encoder load CLIP_REPO from `local_dir` (TherA files are not modified)."""
+    import llava.model.multimodal_encoder.clip_encoder as CE
+
+    class _Pinned:
+        def __init__(self, cls): self._cls = cls
+        def from_pretrained(self, name, *a, **kw):
+            return self._cls.from_pretrained(local_dir if str(name) == CLIP_REPO else name, *a, **kw)
+        def __getattr__(self, k): return getattr(self._cls, k)
+
+    for n in ("CLIPVisionModel", "CLIPImageProcessor", "CLIPVisionConfig"):
+        setattr(CE, n, _Pinned(getattr(CE, n)))
 
 def main():
     ap = argparse.ArgumentParser()
@@ -53,6 +82,8 @@ def main():
     import llava.model.builder as B
     _BnB = B.BitsAndBytesConfig
     B.BitsAndBytesConfig = lambda **kw: _BnB(**kw, llm_int8_skip_modules=["mm_projector", "lm_head"])
+    clip_dir = clip_snapshot(); pin_clip(clip_dir)
+    print(f"[vlm] vision tower {CLIP_REPO} @ {CLIP_REV[:7]} -> {clip_dir}", flush=True)
     from llava.model.frozen_llava_extractor import FrozenLLaVAExtractor
     torch.cuda.reset_peak_memory_stats(); t0 = time.perf_counter()
     # merge_lora=False: merging r128 LoRA into NF4 weights dequantizes layers (peak 7.3 GB reserved, > 6.5 GB limit, measured
@@ -73,7 +104,7 @@ def main():
                "peak_reserved_MiB": torch.cuda.max_memory_reserved() / 2**20, "L_values": sorted(Ls), "night_palette_L": night.shape[0],
                "cos_text_tail15_vs_NIGHT_mean": (sum(cos_tail) / len(cos_tail)) if cos_tail else None,
                "cos_image_tokens_vs_NIGHT_note": "NIGHT comes from an unknown reference image -> image tokens not comparable",
-               "merge_lora": False, "n_images": len(imgs), "n_new": n_new, "n_reused_hash_ok": n_reused, "n_overwritten_hash_diff": n_over,
+               "clip": {"repo": CLIP_REPO, "revision": CLIP_REV}, "merge_lora": False, "n_images": len(imgs), "n_new": n_new, "n_reused_hash_ok": n_reused, "n_overwritten_hash_diff": n_over,
                "prev_config_same_prompt_base_lora": same_cfg, "complete": final, "reuse_check": reuse, "images": info}
         (out / "_extract_config.json").write_text(json.dumps(cfg, indent=1), encoding="utf-8")
         return cfg

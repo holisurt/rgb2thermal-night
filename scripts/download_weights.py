@@ -61,7 +61,7 @@ def main():
     ap.add_argument("--dest", default=str(Path(__file__).resolve().parents[1] / "weights"))
     ap.add_argument("--no-vlm", action="store_true", help="skip LLaVA + CLIP (only needed for FV / VLM features)")
     ap.add_argument("--verify", action="store_true", help="afterwards re-hash every file against the Hub's SHA256 / "
-                    "git blob id (reads all files: about 1-3 min for TherA, 4-8 min with LLaVA)")
+                    "git blob id (reads every file once: 25 s for all 25.7 GB on an NVMe SSD, several minutes on a hard disk)")
     a = ap.parse_args()
     from huggingface_hub import snapshot_download
     dest = Path(a.dest); dest.mkdir(parents=True, exist_ok=True); t = time.time()

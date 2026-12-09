@@ -137,7 +137,12 @@ def main():
     tr = Path(a.thera_root or os.environ.get("THERA_ROOT") or REPO / "third_party" / "TherA").resolve()
     ensure_thera_code(tr, tr_default)
 
-    dl = f'{Path(sys.executable).name} scripts/download_weights.py --dest "{wr}"'
+    try:   # show the interpreter the way the user typed it, e.g. .venv\Scripts\python
+        py_show = os.path.relpath(sys.executable)
+        py_show = sys.executable if py_show.startswith("..") else py_show
+    except ValueError:   # other drive (Windows)
+        py_show = sys.executable
+    dl = f'{py_show} scripts/download_weights.py --dest "{wr}"'
     tw = wr / "TherA"
     need = [tw / "model.pt", tw / "merged_models" / "unet", tw / "merged_models" / "adapter", tw / "stable-diffusion" / "vae",
             tw / "stable-diffusion" / "scheduler", tw / "palettes" / "NIGHT.pt"]
@@ -150,7 +155,7 @@ def main():
         vlm_py = Path(a.vlm_python or os.environ.get("PY_VLM") or venv_python(REPO / ".venv-vlm"))
         if not vlm_py.exists():
             die(f"FV needs the VLM env (transformers 4.37.2, bitsandbytes), not found: {vlm_py}\n"
-                "  create it as in docs/QUICKSTART.md (section 'VLM env'), or pass --vlm-python,\n"
+                "  create it as in docs/QUICKSTART.md (section 'FV (optional)'), or pass --vlm-python,\n"
                 "  or run the main model without it: --model F")
         if not (wr / "llava-v1.5-7b" / "config.json").exists() or not (tw / "TherA_VLM" / "adapter_model.safetensors").exists():
             die(f"LLaVA-1.5-7B / TherA_VLM not found under {wr}. Download them (15 GB more) with\n  {dl}")

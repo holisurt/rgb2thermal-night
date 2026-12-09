@@ -49,6 +49,8 @@ python3.11 -m venv .venv && .venv/bin/python -m pip install torch==2.11.0 torchv
 .venv/bin/python scripts/run_thermal.py --input /path/to/my_images --output out
 ```
 
+`download_weights.py` is resumable. Add `--verify` to re-hash every file against the Hugging Face SHA256 / git blob ids.
+
 On its first run, `run_thermal.py` also fetches the TherA code (`github.com/donkeymouse/TherA` @ `48b7394`, into `third_party/TherA`) and the released LoRA (13 MB, SHA256-checked, into `weights/lora`). It prints the expected time before it starts.
 
 ### What you get (`--output out`)

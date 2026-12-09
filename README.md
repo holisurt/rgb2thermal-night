@@ -68,12 +68,13 @@ Chi tiết (CI 95% bootstrap, so sánh cặp, dao động seed, hạn chế): [`
 
 LoRA đêm của dự án (F 3 seed + B0) **không nằm trong git**. Chúng là asset của GitHub release `v0.6-night-lora`, định dạng `.safetensors`, kèm `lora_config.json`, `MODEL_CARD.md` và `SHA256SUMS.txt`. Chỉ phát hành LoRA của nhóm; trọng số TherA, LLaVA, TherA-VLM và dữ liệu MSRS tải từ nguồn gốc.
 - Bảng file, SHA256 và cách dùng: [`checkpoints/README.md`](checkpoints/README.md). Kết quả, hạn chế và license (CreativeML Open RAIL-M): [`checkpoints/MODEL_CARD.md`](checkpoints/MODEL_CARD.md).
-- Tải và kiểm SHA256: `python scripts/download_checkpoints.py` (đặt file vào `weights/lora/`).
+- **Chạy F / FV trên máy mới, không cần Docker (Windows / Linux):** [`docs/QUICKSTART.md`](docs/QUICKSTART.md).
+- Tải và kiểm SHA256: `python scripts/download_checkpoints.py` (đặt file vào `weights/lora/`); trọng số bên thứ ba: `python scripts/download_weights.py`.
 - Chạy train / inference / eval trong Docker: [`docs/DOCKER.md`](docs/DOCKER.md).
 
 **Clone trên Windows:** một số đường dẫn tương đối dài tới 145 ký tự. Nên clone vào thư mục ngắn, hoặc dùng `git -c core.longpaths=true clone …`.
 
-**Lưu ý về đường dẫn:** script dùng đường dẫn tuyệt đối `W:\RGB2Thermal\...` của máy làm việc (Windows, RTX 5060 Ti 8 GB). Repo này chủ yếu để lưu trữ và đọc. Riêng pipeline P6 (train / inference / eval) đọc được đường dẫn từ biến môi trường `DATA_ROOT`, `WEIGHTS_ROOT`, `RUNS_ROOT`, `THERA_ROOT` (`code/thera_kit/kit_paths.py`; không đặt biến thì giữ nguyên đường dẫn Windows) và có Docker (`docs/DOCKER.md`).
+**Lưu ý về đường dẫn:** script dùng đường dẫn tuyệt đối `W:\RGB2Thermal\...` của máy làm việc (Windows, RTX 5060 Ti 8 GB). Repo này chủ yếu để lưu trữ và đọc. Riêng pipeline P6 (train / inference / eval) đọc được đường dẫn từ biến môi trường `DATA_ROOT`, `WEIGHTS_ROOT`, `RUNS_ROOT`, `THERA_ROOT` (`code/thera_kit/kit_paths.py`; không đặt biến thì giữ nguyên đường dẫn Windows và script báo lỗi rõ nếu không tìm thấy), có hướng dẫn chạy native (`docs/QUICKSTART.md`) và Docker (`docs/DOCKER.md`).
 
 **Quy ước số liệu:**
 - Metric vùng nóng chỉ báo ở 256 px (D8).

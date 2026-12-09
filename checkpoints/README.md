@@ -27,11 +27,21 @@ The script uses `gh release download` when the GitHub CLI is logged in (required
 
 ## Use
 
+**Step by step, from an empty machine (Windows / Linux, no Docker): [`docs/QUICKSTART.md`](../docs/QUICKSTART.md).** It covers TherA code @ `48b7394`, both Python envs, `scripts/download_weights.py`, F and FV.
+
 ```bash
+# THERA_ROOT = TherA code @ 48b7394 + patch_thera.py, WEIGHTS_ROOT = folder with TherA/ (and llava-v1.5-7b/ for FV)
 python code/thera_kit/thera_infer_lora.py --rgb-dir RGB --output-dir OUT \
   --lora weights/lora/thera-night-lora-F-s0.safetensors \
-  --reference-cache <TherA weights>/palettes/NIGHT.pt --init-mean <train_night_latent_mean.pt> \
+  --reference-cache $WEIGHTS_ROOT/TherA/palettes/NIGHT.pt --init-mean weights/lora/lora_config.json \
   --num-steps 100 --cfg-text 3.5 --cfg-image 1.5 --seed 42
 ```
 
-FV: replace `--reference-cache …` with `--cache-dir <per-image TherA-VLM caches>`. `--init-mean` (dark init) expects a file with `channel_mean` = [−0.7266, −1.6502, 0.6330, 0.7676]. Create it with `code/thera_kit/latent_mean.py`, or with `docker/scripts/prepare_data.sh --with-zbar`.
+FV: replace `--reference-cache …` with `--cache-dir <per-image TherA-VLM caches>` (made by `code/thera_kit/extract_vlm_cache.py`, see the quickstart).
+
+`--init-mean` (dark init) takes z̄ = [−0.7266, −1.6502, 0.6330, 0.7676] from one of three sources:
+- the release's `lora_config.json` (`inference.dark_init.zbar`, bit-equal to the project's `train_night_latent_mean.pt`);
+- 4 comma-separated numbers, written as `--init-mean=-0.7266433238983154,-1.6502012014389038,0.6329659819602966,0.7675891518592834` (the `=` is needed because of the leading minus);
+- a `.pt` with `channel_mean`, made by `code/thera_kit/latent_mean.py` or `docker/scripts/prepare_data.sh --with-zbar` (needs MSRS).
+
+The command in `MODEL_CARD.md` is the short form of this one; that file is a byte-identical copy of the release asset, so it is not edited here.

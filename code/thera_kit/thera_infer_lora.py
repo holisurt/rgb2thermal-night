@@ -5,9 +5,12 @@ per-image seed = (seed + crc32(name)) % 2**31 exactly as infer_custom --per-imag
   --lora PATH        peft LoRA state dict saved by thera_train_core.lora_state (rank/alpha/targets from its json), or a
                      released .safetensors (rank/alpha/targets from its header metadata)
   Paths of TherA code / weights: kit_paths.py (env THERA_ROOT, THERA_WEIGHTS, WEIGHTS_ROOT; defaults = workstation layout)
-  --init-mean PATH   "dark init" (official eval mode from CP-A round 2): start DDIM from sqrt(abar_T0)*zbar + sqrt(1-abar_T0)*eps
+  --init-mean ZBAR   "dark init" (official eval mode from CP-A round 2): start DDIM from sqrt(abar_T0)*zbar + sqrt(1-abar_T0)*eps
                      instead of eps, zbar = per-channel latent mean of the TRAIN GT set of the target sensor (latent_mean.py);
-                     otherwise translate_image as is.
+                     otherwise translate_image as is. ZBAR is one of: a .pt with "channel_mean" (latent_mean.py); the
+                     release's lora_config.json (inference.dark_init.zbar) or any .json with "channel_mean"; or 4
+                     comma-separated numbers, given as --init-mean=-0.72,... (with "=": argparse would read a leading "-"
+                     as an option). The release values give a float32 tensor bit-equal to train_night_latent_mean.pt.
   --cache-dir DIR    per-image LLaVA caches <stem>.pt (infer_custom.find_cache_for_image) instead of one --reference-cache
   python thera_infer_lora.py --rgb-dir IN --output-dir OUT --reference-cache NIGHT.pt [--lora lora.pt] [--cfg-text 0 --cfg-image 0]
 """
@@ -21,6 +24,23 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import kit_paths as KP
 
 THERA = KP.thera_root()   # default W:\RGB2Thermal\P4\TherA (env THERA_ROOT); weights: env THERA_WEIGHTS / WEIGHTS_ROOT
+
+def load_zbar(spec):
+    """--init-mean: .pt {"channel_mean"} | .json (lora_config.json inference.dark_init.zbar, or {"channel_mean"}) | "a,b,c,d"."""
+    p = Path(spec)
+    if p.is_file() and p.suffix.lower() == ".json":
+        d = json.loads(p.read_text(encoding="utf-8"))
+        z = d["inference"]["dark_init"]["zbar"] if "inference" in d else d["channel_mean"]
+    elif p.is_file():
+        return torch.load(p)["channel_mean"].float()
+    else:
+        try:
+            z = [float(x) for x in spec.split(",")]
+        except ValueError:
+            raise SystemExit(f"--init-mean: no such file and not 4 comma-separated numbers: {spec}")
+    if len(z) != 4:
+        raise SystemExit(f"--init-mean: expected 4 values (one per latent channel), got {len(z)}")
+    return torch.tensor(z, dtype=torch.float32)
 
 @torch.no_grad()
 def translate_init(ic, vae, unet, adapter, scheduler, rgb_tensor, llava_hidden, zbar, num_steps, cfg_text, cfg_image, device):
@@ -109,8 +129,12 @@ def main():
         raise SystemExit("--e7 uses the standard init: do not give --init-mean")
     if (a.reference_cache is None) == (a.cache_dir is None):
         raise SystemExit("give exactly one of --reference-cache / --cache-dir")
-    sys.path.insert(0, str(THERA)); import infer_custom as ic
+    KP.utf8_stdio()
+    KP.require(THERA, "TherA code (github.com/donkeymouse/TherA @ 48b7394 + patch_thera.py)", "THERA_ROOT", "infer_custom.py")
     w = KP.thera_weights()
+    KP.require(w, "TherA weights (HF donkeymouse/TherA @ f06978ac)", "WEIGHTS_ROOT", "model.pt")
+    zbar = load_zbar(a.init_mean) if a.init_mean else None   # parsed early: fail before the models are loaded
+    sys.path.insert(0, str(THERA)); import infer_custom as ic
     vae, unet, adapter, scheduler, _, dev = ic.load_models(Namespace(
         checkpoint=str(w), merged_model_path=str(w / "merged_models"), pretrained_sd=str(w / "stable-diffusion"),
         reference_cache=a.reference_cache, cache_dir=a.cache_dir, device="cuda", llava_base_path=None, llava_lora_path=None))
@@ -138,7 +162,7 @@ def main():
     if a.e7_dark_init:
         if not a.e7: raise SystemExit("--e7-dark-init needs --e7")
         scheduler.set_timesteps(a.num_steps, device="cpu"); ab_init = float(scheduler.alphas_cumprod[int(scheduler.timesteps[0])])
-        a.init_mean = a.e7_dark_init; print(f"[infer] e7 dark init: abar0 (original schedule, t={int(scheduler.timesteps[0])}) = {ab_init:.6f}", flush=True)
+        a.init_mean = a.e7_dark_init; zbar = load_zbar(a.init_mean); print(f"[infer] e7 dark init: abar0 (original schedule, t={int(scheduler.timesteps[0])}) = {ab_init:.6f}", flush=True)
     if a.e7:
         from diffusers import DDIMScheduler
         scheduler = DDIMScheduler.from_config(scheduler.config, rescale_betas_zero_snr=True, timestep_spacing="trailing",
@@ -146,7 +170,6 @@ def main():
     if a.unet_fp16:
         unet.to(dtype=torch.float16)
     hidden = ic.load_llava_cache(Path(a.reference_cache), dev) if a.reference_cache else None
-    zbar = torch.load(a.init_mean)["channel_mean"].float() if a.init_mean else None
     out = Path(a.output_dir); out.mkdir(parents=True, exist_ok=True)
     rc = dict(vars(a))
     if p6:

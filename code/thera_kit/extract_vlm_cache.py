@@ -34,7 +34,12 @@ def main():
     ap.add_argument("--images", required=True); ap.add_argument("--out", required=True); ap.add_argument("--prompt", required=True)
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--skip-existing", action="store_true", help="resume; existing files verified by hash (see doc)")
-    a = ap.parse_args(); out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
+    a = ap.parse_args()
+    KP.utf8_stdio()
+    KP.require(THERA, "TherA code (github.com/donkeymouse/TherA @ 48b7394, llava package)", "THERA_ROOT", "llava")
+    KP.require(VLM_LORA, "TherA_VLM LoRA (HF donkeymouse/TherA @ f06978ac)", "WEIGHTS_ROOT", "adapter_model.safetensors")
+    KP.require(BASE, "LLaVA-1.5-7B (HF liuhaotian/llava-v1.5-7b @ 4481d27)", "WEIGHTS_ROOT", "config.json")
+    out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     prev = {}
     if (out / "_extract_config.json").exists():
         prev = json.loads((out / "_extract_config.json").read_text(encoding="utf-8"))

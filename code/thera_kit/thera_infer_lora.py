@@ -9,7 +9,8 @@ per-image seed = (seed + crc32(name)) % 2**31 exactly as infer_custom --per-imag
                      instead of eps, zbar = per-channel latent mean of the TRAIN GT set of the target sensor (latent_mean.py);
                      otherwise translate_image as is. ZBAR is one of: a .pt with "channel_mean" (latent_mean.py); the
                      release's lora_config.json (inference.dark_init.zbar) or any .json with "channel_mean"; or 4
-                     comma-separated numbers. The release values give a float32 tensor bit-equal to train_night_latent_mean.pt.
+                     comma-separated numbers, given as --init-mean=-0.72,... (with "=": argparse would read a leading "-"
+                     as an option). The release values give a float32 tensor bit-equal to train_night_latent_mean.pt.
   --cache-dir DIR    per-image LLaVA caches <stem>.pt (infer_custom.find_cache_for_image) instead of one --reference-cache
   python thera_infer_lora.py --rgb-dir IN --output-dir OUT --reference-cache NIGHT.pt [--lora lora.pt] [--cfg-text 0 --cfg-image 0]
 """

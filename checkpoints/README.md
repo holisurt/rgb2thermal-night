@@ -41,7 +41,7 @@ FV: replace `--reference-cache …` with `--cache-dir <per-image TherA-VLM cache
 
 `--init-mean` (dark init) takes z̄ = [−0.7266, −1.6502, 0.6330, 0.7676] from one of three sources:
 - the release's `lora_config.json` (`inference.dark_init.zbar`, bit-equal to the project's `train_night_latent_mean.pt`);
-- 4 comma-separated numbers;
+- 4 comma-separated numbers, written as `--init-mean=-0.7266433238983154,-1.6502012014389038,0.6329659819602966,0.7675891518592834` (the `=` is needed because of the leading minus);
 - a `.pt` with `channel_mean`, made by `code/thera_kit/latent_mean.py` or `docker/scripts/prepare_data.sh --with-zbar` (needs MSRS).
 
 The command in `MODEL_CARD.md` is the short form of this one; that file is a byte-identical copy of the release asset, so it is not edited here.

@@ -61,7 +61,7 @@ python scripts/download_weights.py                   # F + FV: also LLaVA-1.5-7B
 
 `NIGHT.pt` (the F palette) is in the TherA weights: `weights/TherA/palettes/NIGHT.pt`.
 
-**Dark init** needs z̄, the 4-value latent mean of the training IR images. You do **not** need MSRS for it: `--init-mean weights/lora/lora_config.json` reads `inference.dark_init.zbar`, which is bit-equal (float32) to the project's `train_night_latent_mean.pt`. `--init-mean` also accepts `"-0.7266433238983154,-1.6502012014389038,0.6329659819602966,0.7675891518592834"` or a `.pt` file made with `code/thera_kit/latent_mean.py`.
+**Dark init** needs z̄, the 4-value latent mean of the training IR images. You do **not** need MSRS for it: `--init-mean weights/lora/lora_config.json` reads `inference.dark_init.zbar`, which is bit-equal (float32) to the project's `train_night_latent_mean.pt`. `--init-mean` also accepts the 4 numbers, written with `=` because the first value starts with a minus sign: `--init-mean=-0.7266433238983154,-1.6502012014389038,0.6329659819602966,0.7675891518592834`. It also accepts a `.pt` file made with `code/thera_kit/latent_mean.py`.
 
 ## 4. Environment variables
 

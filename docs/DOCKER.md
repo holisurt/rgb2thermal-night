@@ -72,7 +72,7 @@ docker compose -f docker/docker-compose.yml run --rm infer --lora /runs/F_s1/ckp
 docker compose -f docker/docker-compose.yml run --rm eval --pred /runs/infer/F_step_4000 --name F_s1
 ```
 
-Use the released weights instead of training: `--lora /weights/lora/thera-night-lora-F-s0.safetensors` (or `-F-s1`, `-F-s2`).
+Use the released weights instead of training: `--lora /weights/lora/thera-night-lora-F-s0.safetensors` (or `-F-s1`, `-F-s2`). Without `prepare_data.sh --with-zbar`, `infer.sh` takes the dark-init z̄ from the release's `/weights/lora/lora_config.json` (bit-equal values). Running natively without Docker is covered in [`QUICKSTART.md`](QUICKSTART.md).
 
 Script options (full usage is in each script's header comment, `docker/scripts/*.sh`):
 

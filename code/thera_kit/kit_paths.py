@@ -44,6 +44,27 @@ def llava_base():
     return (r / "llava-v1.5-7b") if r else LLAVA_DEFAULT
 
 
+def require(path, what, env, marker=None):
+    """Exit with a clear message if `path` (or `path/marker`) does not exist. Without the env var the defaults point to
+    the original workstation (W:\\, F:\\), which other machines do not have -> say which variable to set."""
+    p = Path(path) / marker if marker else Path(path)
+    if not p.exists():
+        raise SystemExit(f"{what} not found: {p}\n  set {env} (see docs/QUICKSTART.md); "
+                         f"{env} is {'set to ' + repr(os.environ[env]) if os.environ.get(env) else 'NOT set, so the workstation default was used'}")
+    return path
+
+
+def utf8_stdio():
+    """TherA / LLaVA print non-ASCII characters (e.g. U+2713). On Windows, redirected stdout uses the ANSI code page
+    (cp1252) and raises UnicodeEncodeError unless PYTHONUTF8=1 -> force UTF-8 (output only, no effect on results)."""
+    import sys
+    for s in (sys.stdout, sys.stderr):
+        try:
+            s.reconfigure(encoding="utf-8", errors="backslashreplace")
+        except (AttributeError, ValueError):
+            pass
+
+
 def data(rel, default):
     """<DATA_ROOT>/<rel> if DATA_ROOT is set, else the original Windows path `default`."""
     r = _env("DATA_ROOT")

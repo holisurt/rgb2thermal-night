@@ -47,3 +47,7 @@ datasets*/
 # Docker / local runs (weights, data, outputs are never committed)
 _docker/
 weights/
+# native quickstart (docs/QUICKSTART.md): upstream TherA clone, VLM env, outputs
+third_party/
+.venv-vlm/
+out/

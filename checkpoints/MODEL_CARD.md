@@ -4,6 +4,10 @@ LoRA adapters for the 8-channel UNet of **TherA** (RGB → thermal IR, CVPR 2026
 
 **What is released:** only the LoRA tensors trained by this project (rank 16, 3.19 M parameters, fp32, about 12.8 MB each). The TherA base weights, LLaVA, TherA-VLM and MSRS are **not** included; download them from their original sources.
 
+**Try it on your own images:** see [Quick use](#quick-use) below and [`docs/QUICKSTART.md`](https://github.com/holisurt/rgb2thermal-night/blob/main/docs/QUICKSTART.md).
+
+**Changes since v0.6** (`v0.6-night-lora`): weights and `lora_config.json` are unchanged (same SHA256). This release adds one-command inference on any RGB image (`scripts/run_thermal.py`), a native Windows / Linux quickstart and a fixed manual command (dark init from `lora_config.json`). The CLIP vision tower used for FV is now pinned to revision `ce19dc9`, so FV works offline.
+
 | File | Model | Training |
 |---|---|---|
 | `thera-night-lora-F-s0.safetensors` | **F**, seed 0 | lr 2e-4, 4000 steps |
@@ -26,7 +30,50 @@ LoRA adapters for the 8-channel UNet of **TherA** (RGB → thermal IR, CVPR 2026
 
 > Night-aware prompt: "How would this RGB scene appear in long-wave thermal infrared spectrum at night? Nighttime thermal scene: asphalt and walls have cooled, sky is cold, people and running vehicles are the hottest objects"
 
-### Attaching the LoRA
+### Quick use
+
+Requirements: an NVIDIA GPU with 8 GB or more and a driver for CUDA 12.8 or later (CPU is not supported), plus Python 3.11. Installing the environment takes about 3 minutes; the TherA weights are 10.4 GB. Full guide, Windows and Linux: [`docs/QUICKSTART.md`](https://github.com/holisurt/rgb2thermal-night/blob/main/docs/QUICKSTART.md).
+
+```bash
+git clone https://github.com/holisurt/rgb2thermal-night && cd rgb2thermal-night
+# install (Windows: .venv\Scripts\python instead of .venv/bin/python)
+python3.11 -m venv .venv
+.venv/bin/python -m pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu128
+.venv/bin/python -m pip install -r docker/requirements-docker.txt
+# download the TherA weights (10.4 GB; without --no-vlm also LLaVA + CLIP for FV)
+.venv/bin/python scripts/download_weights.py --no-vlm
+# run: any .png/.jpg -> center-square crop, 480x480 -> thermal image; the LoRA is fetched from this release
+.venv/bin/python scripts/run_thermal.py --input MY_IMAGES --output out            # F
+.venv/bin/python scripts/run_thermal.py --input MY_IMAGES --output out_fv --model FV   # FV (needs .venv-vlm, see the quickstart)
+```
+
+It takes about 32 s per image on an RTX 5060 Ti. Outputs: `out/<name>.png` (grayscale thermal), `out/_side_by_side/` (RGB | thermal) and `out/_run_config.json`.
+
+**Manual command** (the same protocol). It runs verbatim from the repo root after `scripts/download_checkpoints.py` (LoRA into `weights/lora/`) and `scripts/download_weights.py` (TherA into `weights/TherA/`):
+
+```bash
+# Linux (bash)
+git clone https://github.com/donkeymouse/TherA third_party/TherA
+git -C third_party/TherA checkout 48b73942d2ac09c777da17aa6104961dc6395fde
+(cd third_party/TherA && ../../.venv/bin/python ../../code/thera_kit/patch_thera.py)
+export THERA_ROOT=$PWD/third_party/TherA WEIGHTS_ROOT=$PWD/weights
+.venv/bin/python code/thera_kit/thera_infer_lora.py --rgb-dir RGB --output-dir OUT \
+  --lora weights/lora/thera-night-lora-F-s0.safetensors --reference-cache weights/TherA/palettes/NIGHT.pt \
+  --init-mean weights/lora/lora_config.json --num-steps 100 --cfg-text 3.5 --cfg-image 1.5 --seed 42
+```
+```powershell
+# Windows (PowerShell)
+git clone https://github.com/donkeymouse/TherA third_party/TherA
+git -C third_party/TherA checkout 48b73942d2ac09c777da17aa6104961dc6395fde
+cd third_party/TherA; ..\..\.venv\Scripts\python ..\..\code\thera_kit\patch_thera.py; cd ..\..
+$env:THERA_ROOT = "$PWD\third_party\TherA"; $env:WEIGHTS_ROOT = "$PWD\weights"
+.venv\Scripts\python code/thera_kit/thera_infer_lora.py --rgb-dir RGB --output-dir OUT --lora weights/lora/thera-night-lora-F-s0.safetensors --reference-cache weights/TherA/palettes/NIGHT.pt --init-mean weights/lora/lora_config.json --num-steps 100 --cfg-text 3.5 --cfg-image 1.5 --seed 42
+```
+For FV, first run `code/thera_kit/extract_vlm_cache.py` (VLM env, the prompt above), then pass `--cache-dir <caches>` instead of `--reference-cache`.
+
+`RGB` should contain center-square crops; the reported results use 480×480 crops of 640×480 MSRS frames. `--init-mean weights/lora/lora_config.json` reads z̄ from the config; it is bit-equal to the `train_night_latent_mean.pt` used for the results.
+
+### Attaching the LoRA in your own code
 
 ```python
 from safetensors import safe_open
@@ -42,14 +89,7 @@ set_peft_model_state_dict(unet, load_file(path))
 unet.to(dev).eval()
 ```
 
-Or use the project script, which also applies dark init and per-image VLM caches:
-
-```bash
-python code/thera_kit/thera_infer_lora.py --rgb-dir RGB --output-dir OUT \
-  --lora thera-night-lora-F-s0.safetensors --reference-cache <TherA>/palettes/NIGHT.pt \
-  --init-mean train_night_latent_mean.pt --num-steps 100 --cfg-text 3.5 --cfg-image 1.5 --seed 42
-# FV: replace --reference-cache ... with --cache-dir <per-image VLM caches>
-```
+Dark init and the CFG loop are in `code/thera_kit/thera_infer_lora.py` (`translate_init`).
 
 ## Results: MSRS night152-clean (98 test images, 256 px)
 

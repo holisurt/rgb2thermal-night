@@ -2,6 +2,10 @@
 
 Nghiên cứu **dịch ảnh RGB → ảnh nhiệt hồng ngoại (thermal IR) cho cảnh ban đêm**. Repo lưu tiến độ, quyết định và kết quả từ 08/2026 đến 11/2026: code riêng của dự án, báo cáo và bảng số. **Repo không chứa** dataset, trọng số hay ảnh sinh hàng loạt (xem [THIRD_PARTY.md](THIRD_PARTY.md) để tải lại).
 
+> **Chạy thử mô hình trên ảnh của bạn** (3 lệnh: cài → tải → chạy; Windows / Linux, GPU NVIDIA ≥ 8 GB): [`docs/QUICKSTART.md`](docs/QUICKSTART.md). LoRA đã fine-tune: release [`v0.6.1`](https://github.com/holisurt/rgb2thermal-night/releases/tag/v0.6.1) (model card: [`checkpoints/MODEL_CARD.md`](checkpoints/MODEL_CARD.md)).
+>
+> **Try the model on your own images** (install → download → run): [`docs/QUICKSTART.md`](docs/QUICKSTART.md) · release [`v0.6.1`](https://github.com/holisurt/rgb2thermal-night/releases/tag/v0.6.1).
+
 ## Câu hỏi nghiên cứu
 
 1. **Baseline:** ThermalGen (NeurIPS 2025) hoạt động thế nào theo CFG, solver/NFE, trên ảnh ngoài phân bố, và với detector downstream?
@@ -66,10 +70,10 @@ Chi tiết (CI 95% bootstrap, so sánh cặp, dao động seed, hạn chế): [`
 
 ## Checkpoints
 
-LoRA đêm của dự án (F 3 seed + B0) **không nằm trong git**. Chúng là asset của GitHub release `v0.6-night-lora`, định dạng `.safetensors`, kèm `lora_config.json`, `MODEL_CARD.md` và `SHA256SUMS.txt`. Chỉ phát hành LoRA của nhóm; trọng số TherA, LLaVA, TherA-VLM và dữ liệu MSRS tải từ nguồn gốc.
+LoRA đêm của dự án (F 3 seed + B0) **không nằm trong git**. Chúng là asset của GitHub release [`v0.6.1`](https://github.com/holisurt/rgb2thermal-night/releases/tag/v0.6.1) (bản mới nhất; cùng file `.safetensors` với `v0.6-night-lora`), định dạng `.safetensors`, kèm `lora_config.json`, `MODEL_CARD.md` và `SHA256SUMS.txt`. Chỉ phát hành LoRA của nhóm; trọng số TherA, LLaVA, TherA-VLM và dữ liệu MSRS tải từ nguồn gốc.
 - Bảng file, SHA256 và cách dùng: [`checkpoints/README.md`](checkpoints/README.md). Kết quả, hạn chế và license (CreativeML Open RAIL-M): [`checkpoints/MODEL_CARD.md`](checkpoints/MODEL_CARD.md).
-- **Chạy F / FV trên máy mới, không cần Docker (Windows / Linux):** [`docs/QUICKSTART.md`](docs/QUICKSTART.md).
-- Tải và kiểm SHA256: `python scripts/download_checkpoints.py` (đặt file vào `weights/lora/`); trọng số bên thứ ba: `python scripts/download_weights.py`.
+- **Chạy F / FV trên ảnh bất kỳ, không cần Docker (Windows / Linux):** [`docs/QUICKSTART.md`](docs/QUICKSTART.md) (`scripts/run_thermal.py`).
+- Tải và kiểm SHA256: `python scripts/download_checkpoints.py` (mặc định `v0.6.1`, `--tag` chọn bản cũ; đặt file vào `weights/lora/`); trọng số bên thứ ba: `python scripts/download_weights.py`.
 - Chạy train / inference / eval trong Docker: [`docs/DOCKER.md`](docs/DOCKER.md).
 
 **Clone trên Windows:** một số đường dẫn tương đối dài tới 145 ký tự. Nên clone vào thư mục ngắn, hoặc dùng `git -c core.longpaths=true clone …`.

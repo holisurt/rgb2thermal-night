@@ -11,19 +11,22 @@ Thứ tự: T1 → T2 → T3. Quy tắc chung ở RULES.md. Mọi lần chạm n
 3. Sinh **night152** cho R0, R1, R3 (seed 42) và so với bảng night152 / night152-clean trong RESULTS_BASELINE.md. R0/R1/R3 đã có kết quả chuẩn trên night152, nên lần chạy này **không** cần đăng ký trước. Vẫn ghi TEST_LOG.
 4. **TherA + VLM prompt gốc trên night152 chưa từng chạy.** Muốn đưa vào bảng 4 cấu hình thì phải đăng ký trước (RULES.md §3; mẫu ở `decisions_excerpt.md` §8), sau đó mới sinh ảnh.
 
-**Sai lệch cho phép khi so với mốc** (đề xuất, nhóm xác nhận):
+**Sai lệch cho phép khi so với mốc** (nhóm chốt 2026-12-11). Áp dụng trên **night152 @ 256 px**, trung bình theo tập, so với RESULTS_BASELINE.md:
 
-| mức | điều kiện | nghĩa |
-|---|---|---|
-| trùng | ảnh PNG trùng từng byte, hoặc mọi metric trùng (DISTS/LPIPS ≤ 6e-5 mỗi ảnh nếu khác thiết bị eval) | tái lập hoàn toàn |
-| chấp nhận | trung bình theo tập: \|Δ pearson\| ≤ 0.005, \|Δ hot_frac\| ≤ 0.01, \|Δ DISTS\| ≤ 0.002, \|Δ PSNR\| ≤ 0.1 dB; **và** paired mới − mốc có CI chứa 0 ở mọi metric chính | khác GPU / driver (thuật toán không tất định); dùng được |
-| không đạt | vượt ngưỡng trên | dừng lại, kiểm cấu hình (prompt, z̄, phiên bản package, quantization) trước khi làm T2 |
+| metric | ngưỡng |
+|---|---|
+| pearson | \|Δ\| ≤ **0.01** |
+| hot_frac | \|Δ\| ≤ **0.02** |
+| false_hot / ảnh | \|Δ\| ≤ **0.3** |
+| paired (mới − mốc, cùng ảnh, bootstrap 2000) | CI 95% của Δ **chứa 0** (`diag_eval_v2.py --pair`) |
 
-Ngưỡng "chấp nhận" chọn nhỏ hơn nhiều so với dao động giữa seed đã đo (D17: range pearson 0.010, hot_frac 0.030, DISTS 0.005 giữa 3 seed LoRA).
+- Đạt cả 4 điều kiện: tái lập thành công, chuyển sang T2.
+- **Vượt ngưỡng: báo lại cho nhóm** (kèm `_run_config.json`, `_extract_config.json`, `pip freeze`, GPU/driver). **Không chỉnh tham số** (CFG, z̄, số bước, prompt, seed, …) để kéo số về mốc.
+- Ghi chú: ảnh trùng từng byte thì metric trùng hoàn toàn. Khác thiết bị eval (GPU/CPU) thì DISTS/LPIPS có thể lệch tới 6e-5 mỗi ảnh (RESULTS_BASELINE.md). Smoke test 2026-12-11 trên chính máy dự án lệch ≤ 7e-4 ở mọi metric (INSTALL.md §6).
 
 ## T2. 10 seed cho 4 cấu hình → mean ± std
 
-1. Seed suy luận: **42 (đã có) và 9 seed mới**. Chọn trước và ghi vào file quyết định (đề xuất: 0, 1, 2, 3, 4, 5, 6, 7, 8). Seed được cộng với crc32 của tên ảnh, nên mỗi seed là một bộ nhiễu khác nhau cho mọi ảnh.
+1. Seed suy luận (nhóm chốt 2026-12-11): **0, 1, 2, 3, 4, 5, 6, 7, 8** và **42** đã có = **10 seed**. Không thay hay bỏ seed sau khi đã xem kết quả. Seed được cộng với crc32 của tên ảnh, nên mỗi seed là một bộ nhiễu khác nhau cho mọi ảnh.
 2. Cấu hình: R0, R1, R2 hoặc R2d, R3. Cache VLM **không phụ thuộc seed**, chỉ trích một lần cho mỗi prompt.
 3. Tập: dev val30_night trước. night152 + night152-clean khi đã đăng ký (RULES.md §3).
 4. Mỗi seed chạy `diag_eval_v2.py` (256 px, tol 2) và `p6_objects_v2.py`.

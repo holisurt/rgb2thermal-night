@@ -13,6 +13,8 @@ TherA (CVPR 2026; SD-1.4 với UNet 8 kênh + TextAdapter, điều kiện là hi
    với z̄ = trung bình latent theo kênh của 517 ảnh nhiệt đêm train (4 số, CONFIG.md §3). Kết quả: pearson 0.068 → 0.325 trên night152.
 2. **Prompt VLM ban đêm.** Thay palette cố định `NIGHT.pt` bằng feature TherA-VLM **theo từng ảnh** (LLaVA-1.5-7B + LoRA TherA-VLM, 4-bit), với prompt có thêm "at night" và một câu prior nhiệt (prompt **v1**, PROMPTS.md). Cộng với dark init: pearson 0.450, hot_frac 0.578 trên night152 (cấu hình **TherA-B v1**).
 
+> **Lưu ý về palette `NIGHT.pt`** (điều kiện của "TherA gốc"): nguồn gốc (prompt, ảnh, cách trích) **chưa xác định**; TherA không công bố. Cách kiểm tra: đối chiếu thư mục `palettes/` của weights TherA đã tải với danh sách file của repo Hugging Face `donkeymouse/TherA` @ `f06978ac` (lệnh mẫu ở CONFIG.md §7).
+
 ## Nhiệm vụ của người nhận
 
 1. **So sánh** TherA gốc / TherA + dark init / TherA + VLM prompt gốc / TherA + VLM prompt night (v1) + dark init trên cùng split, cùng bộ đánh giá.

@@ -76,6 +76,9 @@ Mọi giá trị dưới đây được trích từ code, `_run_config.json`, `_
 
 ## 7. Tham số chưa xác định được (UNKNOWN — cần hỏi)
 
-- **Prompt / ảnh tạo ra palette `NIGHT.pt` của TherA**: không công bố. L = 596 khác 595 của prompt mặc định (PROMPTS.md).
+- **Nguồn gốc `NIGHT.pt` (prompt, ảnh, cách trích): CHƯA XÁC ĐỊNH.** TherA không công bố. L = 596 khác 595 của prompt mặc định (PROMPTS.md). File dùng trong mọi run chuẩn là bản tải từ HF `donkeymouse/TherA` @ `f06978ac`, đặt ở `<TherA weights>/palettes/NIGHT.pt`.
+  **Cách kiểm tra:** đối chiếu thư mục `palettes/` của bản tải về với danh sách file của repo Hugging Face TherA ở đúng revision, ví dụ
+  `python -c "from huggingface_hub import list_repo_files as f; print([x for x in f('donkeymouse/TherA', revision='f06978ac1f99b167ecfa6d0b8a67a397fa7a6ce8') if x.startswith('palettes/')])"`.
+  Kiểm thêm kích thước / hash từng file (`scripts/download_weights.py --verify` so SHA256 / git blob id với Hub). Bản tải trên workstation có 4 file: `CLOUDY.pt` 4,875,435 B, `NIGHT.pt` 4,883,543 B, `RAINY.pt` 4,875,435 B, `SUNNY.pt` 4,883,543 B. Repo HF có file nào ngoài 4 file này (ví dụ script hay prompt sinh palette) thì đó là manh mối về nguồn gốc. Kết quả kiểm tra ghi vào PROMPTS.md.
 - **TherA có trích palette bằng VLM 4-bit không**: không rõ. Docstring của `extract_vlm_cache.py` ghi "presumably extracted unquantized (fp16)" [giả thuyết].
 - Batch > 1: không có run chuẩn nào dùng batch > 1 (`thera_infer_lora.py` chỉ xử lý từng ảnh). Ảnh hưởng của batch lên kết quả: chưa đo.

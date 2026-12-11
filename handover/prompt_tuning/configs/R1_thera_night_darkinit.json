@@ -1,0 +1,36 @@
+{
+ "name": "R1_thera_night_darkinit",
+ "label": "TherA + dark init: palette NIGHT, x_T = sqrt(abar_991)*zbar + sqrt(1-abar_991)*eps",
+ "vlm": null,
+ "infer": {
+  "palette": "NIGHT",
+  "dark_init": true,
+  "zbar": [-0.7266433238983154, -1.6502012014389038, 0.6329659819602966, 0.7675891518592834],
+  "num_steps": 100,
+  "cfg_text": 3.5,
+  "cfg_image": 1.5,
+  "seed": 42,
+  "lora": null
+ },
+ "fixed_by_code": {
+  "scheduler": "DDIMScheduler from <TherA>/stable-diffusion/scheduler (scaled_linear 0.00085-0.012, 1000 steps, steps_offset 1); eta 0; first DDIM100 timestep t0 = 991, abar_t0 = 0.00513 (sqrt = 0.0716)",
+  "dark_init": "thera_infer_lora.translate_init: latents = sqrt(abar_t0)*zbar.view(1,4,1,1) + sqrt(1-abar_t0)*noise; rest = infer_custom.translate_image",
+  "zbar_source": "per-channel mean of VAE latents (latent_dist.mode() * scaling_factor, fp16 encode) of the 517 MSRS train_night IR images, C1 480 px (code/thera_kit/latent_mean.py; file <WORKSPACE>/P4/P5/core_sanity/overfit/train_night_latent_mean.pt, n = 517; also inference.dark_init.zbar in checkpoints/lora_config.json, bit-equal float32)",
+  "cfg_formula": "eps = clamp(e_full + cfg_text*(e_full - e_null_text) + cfg_image*(e_full - e_null_img), -5, 5)",
+  "per_image_seed": "(seed + crc32(file name)) % 2**31",
+  "dtype": "VAE / UNet fp32; TextAdapter under autocast bf16",
+  "resolution": "input C1 480x480, output 480x480",
+  "conditioning": "<TherA>/palettes/NIGHT.pt [596, 4096]"
+ },
+ "original_run": {
+  "generated_by": "code/thera_kit/thera_infer_lora.py (P5, run_cpa2.ps1 step 1a)",
+  "run_config_json": {"rgb_dir": "<WORKSPACE>/P4/C1/msrs/rgb_night152", "output_dir": "<WORKSPACE>/P4/P5/runs/thera_NIGHT_darkinit_night152_s42", "reference_cache": "<WORKSPACE>/P4/TherA/weights/palettes/NIGHT.pt", "cache_dir": null, "lora": null, "init_mean": "<WORKSPACE>/P4/P5/core_sanity/overfit/train_night_latent_mean.pt", "num_steps": 100, "cfg_text": 3.5, "cfg_image": 1.5, "seed": 42, "skip_existing": true},
+  "val30_run": "<WORKSPACE>/P4/P5/runs/thera_NIGHT_darkinit_val30N_s42 (same args, rgb_dir = val30_night)",
+  "timing": "<WORKSPACE>/P4/P5/runs/thera_NIGHT_darkinit_night152_s42/_timing.csv: mean 29.26 s/img (152 images), peak torch alloc 5367 MiB"
+ },
+ "results": {
+  "night152": "phase6_lora_finetune/final/main_table.csv ('NIGHT + dk'); per-image: phase5_thera_diagnosis/results/night152_hotprec/per_image.csv (CPU eval) and phase6_lora_finetune/n152/*/eval_*_256/per_image.csv (GPU eval), model TherA_NIGHT_darkinit",
+  "val30_night": "phase5_thera_diagnosis/results/val30_darkinit_ab"
+ },
+ "eval": {"size": 256, "tol": 2, "loader": "struct_eval.load_gray (PIL BICUBIC -> uint8)", "gt": "C1 ir_all (480 px crop)"}
+}

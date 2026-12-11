@@ -1,0 +1,37 @@
+{
+ "name": "R2d_vlm_orig_darkinit",
+ "label": "TherA + VLM prompt gốc + dark init",
+ "vlm": {
+  "prompt_version": "orig",
+  "prompt": "How would this RGB scene appear in long-wave thermal infrared spectrum",
+  "quant": "4bit-nf4"
+ },
+ "infer": {
+  "palette": null,
+  "dark_init": true,
+  "zbar": [-0.7266433238983154, -1.6502012014389038, 0.6329659819602966, 0.7675891518592834],
+  "num_steps": 100,
+  "cfg_text": 3.5,
+  "cfg_image": 1.5,
+  "seed": 42,
+  "lora": null
+ },
+ "fixed_by_code": {
+  "vlm": "as R2_vlm_orig_std (4-bit NF4, L = 595)",
+  "dark_init": "thera_infer_lora.translate_init, t0 = 991, abar_t0 = 0.00513; zbar = train_night (517 IR images) latent mean",
+  "scheduler": "DDIM100 eta 0",
+  "per_image_seed": "(seed + crc32(file name)) % 2**31",
+  "dtype": "VAE / UNet fp32; TextAdapter autocast bf16",
+  "resolution": "input C1 480x480, output 480x480"
+ },
+ "original_run": {
+  "generated_by": "code/thera_kit/thera_infer_lora.py (P5, run_cpa2.ps1 step 1b)",
+  "run_config_json": {"rgb_dir": "<WORKSPACE>/P4/P5/C1/val30_night/rgb_all", "output_dir": "<WORKSPACE>/P4/P5/runs/thera_vlm4b_orig_darkinit_val30N_s42", "reference_cache": null, "cache_dir": "<WORKSPACE>/P4/P5/vlm_cache/orig", "lora": null, "init_mean": "<WORKSPACE>/P4/P5/core_sanity/overfit/train_night_latent_mean.pt", "num_steps": 100, "cfg_text": 3.5, "cfg_image": 1.5, "seed": 42, "skip_existing": true},
+  "sets_run": "val30_night ONLY. Never run on night152."
+ },
+ "results": {
+  "night152": "NOT AVAILABLE",
+  "val30_night": "phase5_thera_diagnosis/results/val30_darkinit_ab (model TherA_VLM4b_orig_darkinit)"
+ },
+ "eval": {"size": 256, "tol": 2, "loader": "struct_eval.load_gray (PIL BICUBIC -> uint8)", "gt": "C1 ir_all (480 px crop)"}
+}

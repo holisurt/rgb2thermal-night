@@ -1,0 +1,41 @@
+{
+ "name": "R3_vlm_v1_darkinit",
+ "label": "TherA-B v1 = TherA + VLM prompt v1 (night) + dark init. FROZEN for the fusion branch until 2026-12-15",
+ "vlm": {
+  "prompt_version": "v1",
+  "prompt": "How would this RGB scene appear in long-wave thermal infrared spectrum at night? Nighttime thermal scene: asphalt and walls have cooled, sky is cold, people and running vehicles are the hottest objects",
+  "quant": "4bit-nf4"
+ },
+ "infer": {
+  "palette": null,
+  "dark_init": true,
+  "zbar": [-0.7266433238983154, -1.6502012014389038, 0.6329659819602966, 0.7675891518592834],
+  "num_steps": 100,
+  "cfg_text": 3.5,
+  "cfg_image": 1.5,
+  "seed": 42,
+  "lora": null
+ },
+ "fixed_by_code": {
+  "vlm": "extract_vlm_cache.py: LLaVA-1.5-7B @ 4481d27 + TherA_VLM LoRA (TherA @ f06978ac), 4-bit NF4 double quant, fp16 compute, skip [mm_projector, lm_head], LoRA not merged, CLIP-336 @ ce19dc9; <stem>.pt = [627, 4096] fp16; deterministic (sha256-reproducible)",
+  "dark_init": "thera_infer_lora.translate_init, t0 = 991, abar_t0 = 0.00513; zbar = train_night (517 IR images) latent mean",
+  "scheduler": "DDIM100 eta 0 (TherA scheduler config)",
+  "cfg_formula": "eps = clamp(e_full + cfg_text*(e_full - e_null_text) + cfg_image*(e_full - e_null_img), -5, 5)",
+  "per_image_seed": "(seed + crc32(file name)) % 2**31",
+  "dtype": "VAE / UNet fp32; TextAdapter autocast bf16",
+  "resolution": "input C1 480x480, output 480x480"
+ },
+ "original_run": {
+  "generated_by": "code/thera_kit/run_cpa2.ps1 step 1c: extract_vlm_cache.py then thera_infer_lora.py",
+  "extract_command": "python extract_vlm_cache.py --images <WORKSPACE>/P4/C1/msrs/rgb_night152 --out <WORKSPACE>/P4/P5/vlm_cache/night_night152 --prompt \"<prompt above>\"",
+  "extract_config": "<WORKSPACE>/P4/P5/vlm_cache/night_night152/_extract_config.json: n = 152, L = 627, model load 21.5 s, mean 0.344 s/img, peak alloc 5677 MiB / reserved 6096 MiB",
+  "run_config_json": {"rgb_dir": "<WORKSPACE>/P4/C1/msrs/rgb_night152", "output_dir": "<WORKSPACE>/P4/P5/runs/thera_vlm4b_night_darkinit_night152_s42", "reference_cache": null, "cache_dir": "<WORKSPACE>/P4/P5/vlm_cache/night_night152", "lora": null, "init_mean": "<WORKSPACE>/P4/P5/core_sanity/overfit/train_night_latent_mean.pt", "num_steps": 100, "cfg_text": 3.5, "cfg_image": 1.5, "seed": 42, "skip_existing": true},
+  "val30_run": "<WORKSPACE>/P4/P5/runs/thera_vlm4b_night_darkinit_val30N_s42 (cache <WORKSPACE>/P4/P5/vlm_cache/night)",
+  "timing": "<WORKSPACE>/P4/P5/runs/thera_vlm4b_night_darkinit_night152_s42/_timing.csv: mean 29.34 s/img (152 images), peak torch alloc 5369 MiB"
+ },
+ "results": {
+  "night152": "phase6_lora_finetune/final/main_table.csv ('VLM night + dk'); per-image: phase5_thera_diagnosis/results/night152_hotprec/per_image.csv, phase6_lora_finetune/n152/*/eval_*_256/per_image.csv (model TherA_VLM4b_night_darkinit)",
+  "val30_night": "phase5_thera_diagnosis/results/val30_darkinit_ab"
+ },
+ "eval": {"size": 256, "tol": 2, "loader": "struct_eval.load_gray (PIL BICUBIC -> uint8)", "gt": "C1 ir_all (480 px crop)"}
+}

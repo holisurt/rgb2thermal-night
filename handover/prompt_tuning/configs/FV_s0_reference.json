@@ -1,0 +1,32 @@
+{
+ "name": "FV_s0_reference",
+ "label": "Tham chiếu (không thuộc nhiệm vụ): FV = LoRA F seed 0 + VLM v1 + dark init (release v0.6.1)",
+ "vlm": {
+  "prompt_version": "v1",
+  "prompt": "How would this RGB scene appear in long-wave thermal infrared spectrum at night? Nighttime thermal scene: asphalt and walls have cooled, sky is cold, people and running vehicles are the hottest objects",
+  "quant": "4bit-nf4"
+ },
+ "infer": {
+  "palette": null,
+  "dark_init": true,
+  "zbar": [-0.7266433238983154, -1.6502012014389038, 0.6329659819602966, 0.7675891518592834],
+  "num_steps": 100,
+  "cfg_text": 3.5,
+  "cfg_image": 1.5,
+  "seed": 42,
+  "lora": "lora/thera-night-lora-F-s0.safetensors"
+ },
+ "fixed_by_code": {
+  "lora": "rank 16, alpha 16, to_q/to_k/to_v/to_out.0, trained with palette NIGHT (VLM features only at inference); full config: checkpoints/lora_config.json",
+  "lora_download": "python scripts/download_checkpoints.py --only F-s0  (GitHub release v0.6.1 / v0.6-night-lora, SHA256 in checkpoints/SHA256SUMS.txt)",
+  "other": "as R3_vlm_v1_darkinit"
+ },
+ "original_run": {
+  "generated_by": "code/thera_kit/run_p6.ps1 stages FV_N152 / FVS_N152 (thera_infer_lora.py --lora <E3b/F_S1/F_S2 step_4000.pt> --cache-dir P5/vlm_cache/night_night152 --init-mean train_night_latent_mean.pt --seed 42)",
+  "note": "FV in RESULTS_BASELINE is the MEAN of 3 LoRA seeds (FV_s0, FV_s1, FV_s2); inference seed 42 in all three"
+ },
+ "results": {
+  "night152": "phase6_lora_finetune/final/main_table.csv ('FV (3 seed)'); per-image: phase6_lora_finetune/n152/FV_s{0,1,2}/eval_{full,clean}_256/per_image.csv"
+ },
+ "eval": {"size": 256, "tol": 2, "loader": "struct_eval.load_gray (PIL BICUBIC -> uint8)", "gt": "C1 ir_all (480 px crop)"}
+}

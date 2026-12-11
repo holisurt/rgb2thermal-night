@@ -1,0 +1,36 @@
+{
+ "name": "R0_thera_night_std",
+ "label": "TherA gốc: palette NIGHT, khởi tạo chuẩn (không dark init, không VLM)",
+ "vlm": null,
+ "infer": {
+  "palette": "NIGHT",
+  "dark_init": false,
+  "zbar": null,
+  "num_steps": 100,
+  "cfg_text": 3.5,
+  "cfg_image": 1.5,
+  "seed": 42,
+  "lora": null
+ },
+ "fixed_by_code": {
+  "scheduler": "DDIMScheduler.from_pretrained(<TherA>/stable-diffusion, subfolder=scheduler): scaled_linear 0.00085-0.012, 1000 train steps, steps_offset 1, set_alpha_to_one false; eta 0; DDIM100 timesteps 991 ... 1",
+  "cfg_formula": "eps = clamp(e_full + cfg_text*(e_full - e_null_text) + cfg_image*(e_full - e_null_img), -5, 5)",
+  "per_image_seed": "(seed + crc32(file name)) % 2**31; torch.manual_seed + torch.cuda.manual_seed_all before each image",
+  "dtype": "VAE / UNet fp32; TextAdapter under torch.autocast bf16",
+  "resolution": "input = C1 crop 480x480 (MSRS 640x480 center square, no resize); output 480x480",
+  "conditioning": "<TherA>/palettes/NIGHT.pt = one fixed TherA-VLM hidden-state sequence [596, 4096] for every image"
+ },
+ "original_run": {
+  "generated_by": "TherA infer_custom.py (github donkeymouse/TherA @ 48b7394 + code/thera_kit/patch_thera.py), via code/thera_kit/run_local.ps1 (function Thera, line 73)",
+  "command": "python infer_custom.py --rgb-dir <WORKSPACE>/P4/C1/msrs/rgb_night --output-dir <WORKSPACE>/P4/runs/thera_matched_msrs_s42 --reference-cache weights/palettes/NIGHT.pt --checkpoint weights --seed 42 --per-image-seed --skip-existing",
+  "defaults_used": "--num-steps 100 --cfg-text 3.5 --cfg-image 1.5 --target-size None (infer_custom.py defaults)",
+  "output": "<WORKSPACE>/P4/runs/thera_matched_msrs_s42 (night182 = night152 + night30); no _run_config.json was written by infer_custom.py",
+  "equivalent_here": "thera_infer_lora.py without --init-mean / --lora calls infer_custom.translate_image unchanged with the same per-image seed (checked byte-for-byte on 1 val30 image in the 2026-12-11 smoke test, see the handover report)",
+  "timing": "<WORKSPACE>/P4/runs/thera_matched_msrs_s42/_timing.csv: mean 39.70 s/img over 182 images, peak torch alloc 5372 MiB (CP2, 2026-10; the later P5 runs measured 29.3 s/img)"
+ },
+ "results": {
+  "night152": "phase6_lora_finetune/final/main_table.csv (model 'TherA NIGHT std'); per-image: phase6_lora_finetune/final/eval_extra_{full,clean}_256/per_image.csv (model TherA_NIGHT); objects: phase6_lora_finetune/final/objects_final.csv (TherA_NIGHT)",
+  "val30_night": "phase5_thera_diagnosis/results/val30_darkinit_ab (and val30_p1, val30_2c), model TherA_NIGHT"
+ },
+ "eval": {"size": 256, "tol": 2, "loader": "struct_eval.load_gray (PIL BICUBIC -> uint8)", "gt": "C1 ir_all (480 px crop)"}
+}

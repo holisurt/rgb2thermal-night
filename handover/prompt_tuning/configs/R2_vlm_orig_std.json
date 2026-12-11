@@ -1,0 +1,39 @@
+{
+ "name": "R2_vlm_orig_std",
+ "label": "TherA + VLM prompt gốc (per-image TherA-VLM features), khởi tạo chuẩn",
+ "vlm": {
+  "prompt_version": "orig",
+  "prompt": "How would this RGB scene appear in long-wave thermal infrared spectrum",
+  "quant": "4bit-nf4"
+ },
+ "infer": {
+  "palette": null,
+  "dark_init": false,
+  "zbar": null,
+  "num_steps": 100,
+  "cfg_text": 3.5,
+  "cfg_image": 1.5,
+  "seed": 42,
+  "lora": null
+ },
+ "fixed_by_code": {
+  "vlm": "extract_vlm_cache.py: LLaVA-1.5-7B (HF liuhaotian/llava-v1.5-7b @ 4481d27) + TherA_VLM LoRA (HF donkeymouse/TherA @ f06978ac, TherA_VLM/), TherA's FrozenLLaVAExtractor; 4-bit NF4 double quant, fp16 compute, llm_int8_skip_modules [mm_projector, lm_head], LoRA NOT merged; CLIP ViT-L/14-336 pinned @ ce19dc9; output <stem>.pt = hidden states [L, 4096] fp16; this prompt gives L = 595",
+  "scheduler": "DDIM100 eta 0 (TherA scheduler config)",
+  "cfg_formula": "eps = clamp(e_full + cfg_text*(e_full - e_null_text) + cfg_image*(e_full - e_null_img), -5, 5)",
+  "per_image_seed": "(seed + crc32(file name)) % 2**31",
+  "dtype": "VAE / UNet fp32; TextAdapter autocast bf16",
+  "resolution": "input C1 480x480, output 480x480"
+ },
+ "original_run": {
+  "generated_by": "code/thera_kit/run_2c.ps1: extract_vlm_cache.py (prompt 'orig') then TherA infer_custom.py --cache-dir",
+  "extract_command": "python extract_vlm_cache.py --images <WORKSPACE>/P4/P5/C1/val30_night/rgb_all --out <WORKSPACE>/P4/P5/vlm_cache/orig --prompt \"How would this RGB scene appear in long-wave thermal infrared spectrum\" --limit 0",
+  "infer_command": "python infer_custom.py --rgb-dir <WORKSPACE>/P4/P5/C1/val30_night/rgb_all --output-dir <WORKSPACE>/P4/P5/runs/thera_vlm4b_orig_val30N_s42 --cache-dir <WORKSPACE>/P4/P5/vlm_cache/orig --checkpoint weights --seed 42 --per-image-seed --skip-existing",
+  "extract_config": "<WORKSPACE>/P4/P5/vlm_cache/orig/_extract_config.json: n = 30, L = 595, load 14.2 s, peak reserved 6096 MiB",
+  "sets_run": "val30_night ONLY. Never run on night152."
+ },
+ "results": {
+  "night152": "NOT AVAILABLE",
+  "val30_night": "phase5_thera_diagnosis/results/val30_darkinit_ab and val30_2c (model TherA_VLM4b_orig)"
+ },
+ "eval": {"size": 256, "tol": 2, "loader": "struct_eval.load_gray (PIL BICUBIC -> uint8)", "gt": "C1 ir_all (480 px crop)"}
+}

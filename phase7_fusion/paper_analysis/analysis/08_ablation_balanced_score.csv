@@ -1,0 +1,17 @@
+method,J_score,J_person_recall,J_pearson_r,J_DISTS,J_false_hot_regions_per_image
+"TAB-Fuse, mid-tone reference",1.05378,0.909177,0.830023,1.64353,0.832401
+TAB-Fuse (alpha=0.5),0.828396,0.904748,0.825988,0.773451,0.809399
+Hot-region restoration (kappa=3),0.810002,0.910022,0.821619,0.776932,0.731433
+"Laplacian-pyramid fusion, base TAB-Fuse",0.786815,0.887809,0.802248,0.797467,0.659736
+"Consensus-region fusion, agreement + lamp-filtered, base TAB-Fuse",0.777863,0.88026,0.799057,0.795509,0.636626
+"Consensus-region fusion, agreement-weighted, base TAB-Fuse",0.756032,0.868967,0.785537,0.796504,0.57312
+"Consensus-region fusion, lamp-filtered, base TAB-Fuse",0.683808,0.880172,0.765289,0.81631,0.27346
+TherA,0.637369,0.576689,0.55749,1.16489,0.250409
+"Saliency weighting, soft",0.473194,0.87245,0.534788,0.428272,0.0572682
+TherA tone-aligned (alpha=1.0),0.443846,0.585715,0.554363,0.445999,0.189305
+"Saliency weighting, binary",0.436878,0.863572,0.513964,0.367581,0.00239343
+"Laplacian-pyramid fusion, base ThermalGen",0.362861,0.439165,0.284376,0.508821,0.219081
+ThermalGen,0.362371,0.248331,0.264894,0.451492,0.484768
+"Consensus-region fusion, agreement + lamp-filtered, base ThermalGen",0.325475,0.419816,0.277993,0.499499,0.104592
+"Consensus-region fusion, agreement-weighted, base ThermalGen",0.318118,0.444596,0.279809,0.510634,0.0374328
+"Consensus-region fusion, lamp-filtered, base ThermalGen",0.307959,0.686484,0.287853,0.54182,-0.28432

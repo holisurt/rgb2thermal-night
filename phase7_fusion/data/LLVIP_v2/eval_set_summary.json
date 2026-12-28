@@ -1,0 +1,32 @@
+{
+ "domain": "LLVIP-N",
+ "time": "2026-12-15T00:46:31",
+ "n": 120,
+ "n_clusters": 64,
+ "n_scenes": 7,
+ "eval_set_sha256": "3dee1f914a7146a7a58d38c794f25dcfd04c502db80725af06ab91475bf11447",
+ "crop": [
+  128,
+  0,
+  1152,
+  1024
+ ],
+ "n_images": 120,
+ "n_person_xml": 275,
+ "n_person": 242,
+ "n_hot_person": 57,
+ "n_gt_blobs": 82,
+ "n_images_with_person": 115,
+ "n_images_blob_metric_valid": 24,
+ "n_images_thr_ge_255": 30,
+ "person_area_px256_median_of_image_medians": 1485.0,
+ "Y_min": 12.505,
+ "Y_p10": 15.0318,
+ "Y_median": 37.1005,
+ "Y_p90": 92.25640000000004,
+ "Y_max": 115.138,
+ "n_Y_lt_40": 61,
+ "n_Y_lt_20": 31,
+ "MDE_rho0.082": 0.1725070064192866,
+ "MDE_rho0.2": 0.18645089544061727
+}

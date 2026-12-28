@@ -1,0 +1,49 @@
+setting,method,reference,metric,delta,ci95_low,ci95_high,n_pairs
+MSRS,"Equal-weight fusion, 1+1 samples","ThermalGen, 2-sample average",person_recall,0.143646,0.0959988,0.19535,5
+MSRS,"Equal-weight fusion, 1+1 samples","ThermalGen, 2-sample average",pearson_r,0.0212243,0.00708597,0.0346025,5
+MSRS,"Equal-weight fusion, 1+1 samples","ThermalGen, 2-sample average",DISTS,-0.00666287,-0.0100379,-0.0032009,5
+MSRS,"Equal-weight fusion, 1+1 samples","ThermalGen, 2-sample average",false_hot_regions_per_image,0.802041,0.436735,1.1776,5
+MSRS,"Equal-weight fusion, 1+1 samples","TherA tone-aligned, 2-sample average",person_recall,0.0276243,-0.0165839,0.071346,5
+MSRS,"Equal-weight fusion, 1+1 samples","TherA tone-aligned, 2-sample average",pearson_r,0.110609,0.0946353,0.1278,5
+MSRS,"Equal-weight fusion, 1+1 samples","TherA tone-aligned, 2-sample average",DISTS,-0.0151323,-0.0185549,-0.0115791,5
+MSRS,"Equal-weight fusion, 1+1 samples","TherA tone-aligned, 2-sample average",false_hot_regions_per_image,-1.34898,-1.78577,-0.932602,5
+FMB (MSRS style),"Equal-weight fusion, 1+1 samples","ThermalGen, 2-sample average",person_recall,0.155251,0.0799955,0.231264,5
+FMB (MSRS style),"Equal-weight fusion, 1+1 samples","ThermalGen, 2-sample average",pearson_r,0.228837,0.202312,0.255023,5
+FMB (MSRS style),"Equal-weight fusion, 1+1 samples","ThermalGen, 2-sample average",DISTS,-0.016628,-0.0185621,-0.0147535,5
+FMB (MSRS style),"Equal-weight fusion, 1+1 samples","ThermalGen, 2-sample average",false_hot_regions_per_image,-1.24844,-1.54848,-0.940586,5
+FMB (MSRS style),"Equal-weight fusion, 1+1 samples","TherA tone-aligned, 2-sample average",person_recall,-0.0283105,-0.0631128,0.00555685,5
+FMB (MSRS style),"Equal-weight fusion, 1+1 samples","TherA tone-aligned, 2-sample average",pearson_r,-0.0979472,-0.114578,-0.0804029,5
+FMB (MSRS style),"Equal-weight fusion, 1+1 samples","TherA tone-aligned, 2-sample average",DISTS,-0.0012118,-0.00397874,0.00131451,5
+FMB (MSRS style),"Equal-weight fusion, 1+1 samples","TherA tone-aligned, 2-sample average",false_hot_regions_per_image,0.4625,0.0593359,0.884414,5
+FMB (M3FD style),"Equal-weight fusion, 1+1 samples","ThermalGen, 2-sample average",person_recall,0.0995434,0.0357078,0.158797,5
+FMB (M3FD style),"Equal-weight fusion, 1+1 samples","ThermalGen, 2-sample average",pearson_r,0.0398831,0.0226719,0.05919,5
+FMB (M3FD style),"Equal-weight fusion, 1+1 samples","ThermalGen, 2-sample average",DISTS,-0.0141982,-0.0182365,-0.00969566,5
+FMB (M3FD style),"Equal-weight fusion, 1+1 samples","ThermalGen, 2-sample average",false_hot_regions_per_image,-0.914062,-1.16254,-0.668711,5
+FMB (M3FD style),"Equal-weight fusion, 1+1 samples","TherA tone-aligned, 2-sample average",person_recall,-0.00456621,-0.0405441,0.0310949,5
+FMB (M3FD style),"Equal-weight fusion, 1+1 samples","TherA tone-aligned, 2-sample average",pearson_r,0.0275026,0.0130558,0.0414007,5
+FMB (M3FD style),"Equal-weight fusion, 1+1 samples","TherA tone-aligned, 2-sample average",DISTS,-0.0238925,-0.027343,-0.0204745,5
+FMB (M3FD style),"Equal-weight fusion, 1+1 samples","TherA tone-aligned, 2-sample average",false_hot_regions_per_image,-0.884375,-1.25473,-0.538984,5
+M3FD,"Equal-weight fusion, 1+1 samples","ThermalGen, 2-sample average",person_recall,-0.0979592,-0.131798,-0.0586167,5
+M3FD,"Equal-weight fusion, 1+1 samples","ThermalGen, 2-sample average",pearson_r,-0.0295027,-0.0367997,-0.023112,5
+M3FD,"Equal-weight fusion, 1+1 samples","ThermalGen, 2-sample average",DISTS,0.0213717,0.0158665,0.0266711,5
+M3FD,"Equal-weight fusion, 1+1 samples","ThermalGen, 2-sample average",false_hot_regions_per_image,0.12,-0.0250114,0.297875,5
+M3FD,"Equal-weight fusion, 1+1 samples","TherA tone-aligned, 2-sample average",person_recall,0.27449,0.182739,0.366883,5
+M3FD,"Equal-weight fusion, 1+1 samples","TherA tone-aligned, 2-sample average",pearson_r,0.0945748,0.0776001,0.114373,5
+M3FD,"Equal-weight fusion, 1+1 samples","TherA tone-aligned, 2-sample average",DISTS,-0.0329457,-0.037953,-0.027893,5
+M3FD,"Equal-weight fusion, 1+1 samples","TherA tone-aligned, 2-sample average",false_hot_regions_per_image,-2.716,-3.50399,-1.94807,5
+KAIST,"Equal-weight fusion, 1+1 samples","ThermalGen, 2-sample average",person_recall,0.139604,0.0857105,0.190517,5
+KAIST,"Equal-weight fusion, 1+1 samples","ThermalGen, 2-sample average",pearson_r,0.35798,0.329069,0.386799,5
+KAIST,"Equal-weight fusion, 1+1 samples","ThermalGen, 2-sample average",DISTS,-0.0423039,-0.0454974,-0.0391907,5
+KAIST,"Equal-weight fusion, 1+1 samples","ThermalGen, 2-sample average",false_hot_regions_per_image,0.835922,0.666659,1.01607,5
+KAIST,"Equal-weight fusion, 1+1 samples","TherA tone-aligned, 2-sample average",person_recall,-0.0376238,-0.0802095,0.00756964,5
+KAIST,"Equal-weight fusion, 1+1 samples","TherA tone-aligned, 2-sample average",pearson_r,-0.135964,-0.157076,-0.11548,5
+KAIST,"Equal-weight fusion, 1+1 samples","TherA tone-aligned, 2-sample average",DISTS,0.000388808,-0.0034901,0.00450918,5
+KAIST,"Equal-weight fusion, 1+1 samples","TherA tone-aligned, 2-sample average",false_hot_regions_per_image,-1.56602,-1.78755,-1.3373,5
+LLVIP,"Equal-weight fusion, 1+1 samples","ThermalGen, 2-sample average",person_recall,-0.0175439,-0.132075,0.0819703,1
+LLVIP,"Equal-weight fusion, 1+1 samples","ThermalGen, 2-sample average",pearson_r,0.16617,0.120542,0.215076,1
+LLVIP,"Equal-weight fusion, 1+1 samples","ThermalGen, 2-sample average",DISTS,-0.0451404,-0.05421,-0.0368484,1
+LLVIP,"Equal-weight fusion, 1+1 samples","ThermalGen, 2-sample average",false_hot_regions_per_image,-0.145833,-1.34783,1.18182,1
+LLVIP,"Equal-weight fusion, 1+1 samples","TherA tone-aligned, 2-sample average",person_recall,0.192982,0.0882353,0.31,1
+LLVIP,"Equal-weight fusion, 1+1 samples","TherA tone-aligned, 2-sample average",pearson_r,-0.0748242,-0.116207,-0.0386111,1
+LLVIP,"Equal-weight fusion, 1+1 samples","TherA tone-aligned, 2-sample average",DISTS,0.0189995,0.0122338,0.0255193,1
+LLVIP,"Equal-weight fusion, 1+1 samples","TherA tone-aligned, 2-sample average",false_hot_regions_per_image,0.1875,-0.720182,1.06529,1

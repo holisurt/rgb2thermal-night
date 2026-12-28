@@ -1,0 +1,24 @@
+{
+ "domain": "KAIST-N",
+ "n": 240,
+ "n_clusters": 82,
+ "eval_set_sha256": "c804317174961703e0d7074a8422afb769b10729e2f85d968d8fa355d3c6582e",
+ "crop": [
+  64,
+  0,
+  576,
+  512
+ ],
+ "n_images": 240,
+ "n_person": 277,
+ "n_ignore_boxes": 100,
+ "n_two_wheeler": 0,
+ "n_hot_person": 202,
+ "n_gt_blobs": 677,
+ "n_images_with_person": 121,
+ "n_images_blob_metric_valid": 206,
+ "n_images_thr_ge_255": 0,
+ "person_area_px256_median_of_image_medians": 273.0,
+ "MDE_rho0.082": 0.10498655120044717,
+ "MDE_rho0.2": 0.12732591888596495
+}

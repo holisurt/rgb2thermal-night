@@ -1,0 +1,20 @@
+{
+ "min_inliers": 40,
+ "n_fmb_night": 540,
+ "DUP": 25,
+ "SCENE": 1,
+ "NONE": 514,
+ "control_fmb_id": "train/00037",
+ "control_row": {
+  "fmb": "train/00037",
+  "best_m3fd": "00334",
+  "cos32": "0.9672",
+  "inliers": 74,
+  "ratio": "1.000",
+  "ncc_warp": "1.000",
+  "class": "DUP",
+  "night": true,
+  "ctrl_pair_00329": "10|0.526|0.938|NONE"
+ },
+ "control_pass": false
+}

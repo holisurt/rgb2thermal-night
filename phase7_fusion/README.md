@@ -16,6 +16,8 @@ Mã, báo cáo và số liệu của phần fusion. Số kết quả nằm trong
 | `audit/` | `audit` | script và log kiểm tra |
 | `frozen/` | `FROZEN` | các bản đóng băng số liệu v1, v2 và bản nháp v2, v3 |
 | `other/` | `P4\thera_pid_kit`, `P4\P5\logs`, thư mục gốc | script `fuse*`/`fusion*`, log và báo cáo fusion theo vùng |
+| `data/` | `data\FMB_v2`, `M3FD_v2`, `KAIST_v2`, `LLVIP_v2` | danh sách ảnh đánh giá, cụm cảnh, nhãn ngày/đêm, thống kê nhãn và sha256; không có ảnh hay annotation gốc |
+| `paper_analysis/` | `TABFuse_ICISN2027_V15_RESEARCH_ARCHIVE.zip` (`analysis/`, `config/`) | script và số liệu cho bảng, hình của bài báo; cấu hình thí nghiệm. `calibration_splits_seed0.npz` không kèm theo: chạy `analysis/selection_baselines.py` với seed 0 (mặc định) để tạo lại cùng các phép chia; script tạo chúng trong bộ nhớ, không ghi ra file `.npz` |
 
 ## Các CP và báo cáo
 

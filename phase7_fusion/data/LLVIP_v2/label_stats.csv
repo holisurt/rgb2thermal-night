@@ -1,0 +1,2 @@
+domain,n_images,n_person_xml,n_person,n_hot_person,n_gt_blobs,n_images_with_person,n_images_blob_metric_valid,n_images_thr_ge_255,person_area_px256_median_of_image_medians,Y_min,Y_p10,Y_median,Y_p90,Y_max,n_Y_lt_40,n_Y_lt_20
+LLVIP-N,120,275,242,57,82,115,24,30,1485.0,12.505,15.0318,37.1005,92.25640000000004,115.138,61,31

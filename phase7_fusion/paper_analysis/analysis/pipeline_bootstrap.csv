@@ -1,0 +1,7 @@
+calibration,comparison,difference,ci_low,ci_high,share_positive,bootstrap_mean
+half,rule - best single generator,0.005296,-0.000692,0.007218,0.958000,0.003966
+half,rule - direct selection,-0.000243,-0.002541,0.000656,0.140500,-0.000655
+half,"rule - direct, pixel average",-0.000860,-0.004167,0.000116,0.046000,-0.001562
+20,rule - best single generator,0.002691,-0.001381,0.007452,0.906000,0.002674
+20,rule - direct selection,-0.000590,-0.001974,0.001212,0.235000,-0.000425
+20,"rule - direct, pixel average",-0.001457,-0.003054,0.001035,0.191000,-0.000866

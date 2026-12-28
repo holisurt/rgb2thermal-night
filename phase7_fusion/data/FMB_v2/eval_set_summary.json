@@ -1,0 +1,13 @@
+{
+ "domain": "FMB",
+ "n": 175,
+ "n_zs": 146,
+ "n_clusters": 83,
+ "eval_set_sha256": "e9015fcc0cd5c6834535a500f75368a83d0f7334861f8cf3e6066a87aceddb63",
+ "n_fmb_zs_all": 494,
+ "n_zs_clusters": 66,
+ "n_flagged_clusters": 17,
+ "n_fmb_night": 540,
+ "n_selected_zs": 146,
+ "n_selected_flagged": 29
+}

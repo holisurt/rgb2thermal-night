@@ -1,0 +1,29 @@
+{
+ "time": "2026-12-14T20:37:00",
+ "tau_star": 0.22240949055828502,
+ "tau_label": "q0.1",
+ "H7": "ĐẠT",
+ "H7_kaistN": {
+  "tag": "kaistN",
+  "feature": "a1",
+  "n_images": 240,
+  "n_units": 82,
+  "spearman": 0.5335231514436014,
+  "lo": 0.39042496430731616,
+  "hi": 0.6615396183302478,
+  "p2": 0.0,
+  "p_holm_a2a3_kaistN": ""
+ },
+ "H7_dev_signs": {
+  "msrs": 0.1525352409004839,
+  "fmb": 0.7292857142857142
+ },
+ "H8": "KHÔNG ĐẠT",
+ "H8_parts": {
+  "G>R2 pearson (lo>0)": true,
+  "G<B false_hot (hi<0)": true,
+  "recall G - B lo >= -0.03": false
+ },
+ "better_recall_of_R2_B": "B",
+ "kaistN_frac_R2": 0.6833333333333333
+}

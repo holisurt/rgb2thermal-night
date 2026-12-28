@@ -1,0 +1,21 @@
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\P7\tools\cp1_eval.py:100: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  to_t = lambda x: torch.from_numpy(x).float().div(127.5).sub(1)[None, None].repeat(1, 3, 1, 1)
+03:15:16 sweep msrs 42 2/4 rows 192 1.28 s/row
+03:22:41 sweep fmb7 42 2/4 rows 544 1.27 s/row
+03:30:07 sweep fmb 42 2/4 rows 896 1.27 s/row
+03:33:30 sweep m3fdN 42 2/4 rows 1056 1.27 s/row
+03:43:33 sweep kaistN 42 2/4 rows 1536 1.26 s/row
+03:48:36 sweep llvipN 42 2/4 rows 1776 1.26 s/row
+03:52:40 sweep msrs 43 2/4 rows 1968 1.26 s/row
+04:00:03 sweep fmb7 43 2/4 rows 2320 1.26 s/row
+04:07:26 sweep fmb 43 2/4 rows 2672 1.26 s/row
+04:10:47 sweep m3fdN 43 2/4 rows 2832 1.26 s/row
+04:20:46 sweep kaistN 43 2/4 rows 3312 1.26 s/row
+04:25:36 sweep llvipN 43 2/4 rows 3552 1.26 s/row
+DONE sweep 2/4

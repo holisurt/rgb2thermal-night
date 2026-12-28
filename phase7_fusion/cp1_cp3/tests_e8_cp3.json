@@ -1,0 +1,33 @@
+{
+ "00008N_inf_bitidentical": true,
+ "00008N_k0_sum_le_1": true,
+ "00008N_k0_no_overlap": true,
+ "00008N_n_single_tg_b": [
+  5,
+  8
+ ],
+ "00008N_k0_full_mask_equals_TG": "no full-mask pixel",
+ "00012N_inf_bitidentical": true,
+ "00012N_k0_sum_le_1": true,
+ "00012N_k0_no_overlap": true,
+ "00012N_n_single_tg_b": [
+  5,
+  6
+ ],
+ "00012N_k0_full_mask_equals_TG": true,
+ "00020N_inf_bitidentical": true,
+ "00020N_k0_sum_le_1": true,
+ "00020N_k0_no_overlap": true,
+ "00020N_n_single_tg_b": [
+  2,
+  6
+ ],
+ "00020N_k0_full_mask_equals_TG": "no full-mask pixel",
+ "synthetic_shared_blob_not_single": true,
+ "synthetic_single_pasted": true,
+ "synthetic_mask_centre": [
+  0.9998577230014899,
+  0.9998577230014899
+ ],
+ "all_pass": true
+}

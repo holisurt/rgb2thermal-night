@@ -1,0 +1,69 @@
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\P7\tools\cp1_eval.py:100: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  to_t = lambda x: torch.from_numpy(x).float().div(127.5).sub(1)[None, None].repeat(1, 3, 1, 1)
+02:38:55 avg msrs 42 0/4 rows 25 1.08 s/row
+02:39:38 avg fmb7 42 0/4 rows 69 1.02 s/row
+02:40:19 avg fmb 42 0/4 rows 113 0.99 s/row
+02:40:40 avg m3fdN 42 0/4 rows 134 0.98 s/row
+02:41:37 avg kaistN 42 0/4 rows 194 0.97 s/row
+02:42:07 avg llvipN 42 0/4 rows 224 0.98 s/row
+02:42:31 avg msrs 43 0/4 rows 249 0.98 s/row
+02:43:12 avg fmb7 43 0/4 rows 293 0.97 s/row
+02:43:54 avg fmb 43 0/4 rows 337 0.97 s/row
+02:44:14 avg m3fdN 43 0/4 rows 358 0.97 s/row
+02:45:12 avg kaistN 43 0/4 rows 418 0.97 s/row
+02:45:41 avg llvipN 43 0/4 rows 448 0.97 s/row
+02:46:05 avg msrs 44 0/4 rows 473 0.97 s/row
+02:46:46 avg fmb7 44 0/4 rows 517 0.96 s/row
+02:47:27 avg fmb 44 0/4 rows 561 0.96 s/row
+02:47:48 avg m3fdN 44 0/4 rows 582 0.96 s/row
+02:48:44 avg kaistN 44 0/4 rows 642 0.96 s/row
+SKIP incomplete source: llvipN 44
+02:49:08 avg msrs 45 0/4 rows 667 0.96 s/row
+02:49:49 avg fmb7 45 0/4 rows 711 0.96 s/row
+02:50:31 avg fmb 45 0/4 rows 755 0.96 s/row
+02:50:51 avg m3fdN 45 0/4 rows 776 0.96 s/row
+02:51:47 avg kaistN 45 0/4 rows 836 0.96 s/row
+SKIP incomplete source: llvipN 45
+02:52:10 avg msrs 46 0/4 rows 861 0.96 s/row
+02:52:52 avg fmb7 46 0/4 rows 905 0.96 s/row
+02:53:33 avg fmb 46 0/4 rows 949 0.95 s/row
+02:53:53 avg m3fdN 46 0/4 rows 970 0.95 s/row
+02:54:50 avg kaistN 46 0/4 rows 1030 0.95 s/row
+SKIP incomplete source: llvipN 46
+02:55:13 avg msrs 47 0/4 rows 1055 0.95 s/row
+02:55:55 avg fmb7 47 0/4 rows 1099 0.95 s/row
+02:56:36 avg fmb 47 0/4 rows 1143 0.95 s/row
+02:56:56 avg m3fdN 47 0/4 rows 1164 0.95 s/row
+02:57:52 avg kaistN 47 0/4 rows 1224 0.95 s/row
+SKIP incomplete source: llvipN 47
+02:58:16 avg msrs 48 0/4 rows 1249 0.95 s/row
+02:58:57 avg fmb7 48 0/4 rows 1293 0.95 s/row
+02:59:39 avg fmb 48 0/4 rows 1337 0.95 s/row
+02:59:59 avg m3fdN 48 0/4 rows 1358 0.95 s/row
+03:00:55 avg kaistN 48 0/4 rows 1418 0.95 s/row
+SKIP incomplete source: llvipN 48
+03:01:18 avg msrs 49 0/4 rows 1443 0.95 s/row
+03:02:00 avg fmb7 49 0/4 rows 1487 0.95 s/row
+03:02:41 avg fmb 49 0/4 rows 1531 0.95 s/row
+03:03:01 avg m3fdN 49 0/4 rows 1552 0.95 s/row
+03:03:56 avg kaistN 49 0/4 rows 1612 0.95 s/row
+SKIP incomplete source: llvipN 49
+03:04:20 avg msrs 50 0/4 rows 1637 0.95 s/row
+03:05:01 avg fmb7 50 0/4 rows 1681 0.95 s/row
+03:05:42 avg fmb 50 0/4 rows 1725 0.95 s/row
+03:06:02 avg m3fdN 50 0/4 rows 1746 0.95 s/row
+03:07:17 avg kaistN 50 0/4 rows 1806 0.96 s/row
+SKIP incomplete source: llvipN 50
+03:07:50 avg msrs 51 0/4 rows 1831 0.96 s/row
+03:08:46 avg fmb7 51 0/4 rows 1875 0.97 s/row
+03:09:43 avg fmb 51 0/4 rows 1919 0.98 s/row
+03:10:10 avg m3fdN 51 0/4 rows 1940 0.98 s/row
+03:11:27 avg kaistN 51 0/4 rows 2000 0.99 s/row
+SKIP incomplete source: llvipN 51
+DONE avg 0/4

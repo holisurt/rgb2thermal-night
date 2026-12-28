@@ -1,0 +1,16 @@
+﻿2026-12-13T02:50:40 worker W4 pid 35728 jobs: run msrs 45 base | ens msrs all
+2026-12-13T02:50:40 start run msrs 45 base
+2026-12-13T02:59:48 end run msrs 45 base exit  :: 2026-12-13T02:59:48 msrs 45 images 98 545s
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\P7\tools\cp1_eval.py:100: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  to_t = lambda x: torch.from_numpy(x).float().div(127.5).sub(1)[None, None].repeat(1, 3, 1, 1)
+2026-12-13T02:59:48 start ens msrs all
+2026-12-13T03:20:58 end ens msrs all exit  :: 2026-12-13T03:20:57 msrs ens done
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\P7\tools\cp1_eval.py:100: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  to_t = lambda x: torch.from_numpy(x).float().div(127.5).sub(1)[None, None].repeat(1, 3, 1, 1)
+2026-12-13T03:20:58 worker W4 done

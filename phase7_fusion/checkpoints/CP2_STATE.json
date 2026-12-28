@@ -1,0 +1,42 @@
+{
+ "phase": "R",
+ "step": "report + zip",
+ "done": [
+  "0-manifest-env",
+  "0-D26-D27",
+  "K-search(no annotation)",
+  "TL32-34",
+  "C1",
+  "G1",
+  "C3-prelim",
+  "G2a",
+  "C4-3seeds",
+  "G2b",
+  "report"
+ ],
+ "outputs": {
+  "env": "checkpoints/env_cp2.txt",
+  "kaist_search": "P4/P7/kaist_annot_search.md"
+ },
+ "bg_pids": {
+  "gpu_queue_cp2": null,
+  "W1": null,
+  "W2": null,
+  "W3": null,
+  "W4": null,
+  "W5": null,
+  "F7_0": null,
+  "F7_1": null,
+  "F7_2": null,
+  "T7a": null,
+  "T7b": null,
+  "gpu_tail": null,
+  "watch_s44": null,
+  "watch_s45": null
+ },
+ "notes": [
+  "2026-12-13T14:57:21 TG10 s45 tail job queued after queue pid 8636",
+  "2026-12-13T15:17:26 incremental eval FMB s44 (TG10+TG7) started"
+ ],
+ "updated": "2026-12-13T17:49:46"
+}

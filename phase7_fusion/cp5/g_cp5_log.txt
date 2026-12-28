@@ -1,0 +1,3910 @@
+﻿2026-12-15T00:47:25 [cp5q] cp5 queue start pid 32084 deadline 2026-12-17T06:00 from V
+2026-12-15T00:47:26 [cp5q] L-TG pre-check: SAC (read only) SmartAppControlState=Off; TGBASE sha256 ac1e17eba07f7f5fef1021f0b3539c8f765ed671cc2b33717ee7215d7967f7db
+2026-12-15T00:47:26 [cp5q] L-TG TG style 5 llvipN seeds 42,43,44,45,46,47,48,49,50,51
+W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\huggingface_hub\utils\_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+[tg_cp2] llvipN seed=42 style=5 120 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_llvipN_s42
+W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\torch\functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\TensorShape.cpp:4383.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+[tg_cp2] done seed 42
+[tg_cp2] llvipN seed=43 style=5 120 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_llvipN_s43
+[tg_cp2] done seed 43
+[tg_cp2] llvipN seed=44 style=5 120 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_llvipN_s44
+[tg_cp2] done seed 44
+[tg_cp2] llvipN seed=45 style=5 120 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_llvipN_s45
+[tg_cp2] done seed 45
+[tg_cp2] llvipN seed=46 style=5 120 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_llvipN_s46
+[tg_cp2] done seed 46
+[tg_cp2] llvipN seed=47 style=5 120 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_llvipN_s47
+[tg_cp2] done seed 47
+[tg_cp2] llvipN seed=48 style=5 120 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_llvipN_s48
+[tg_cp2] done seed 48
+[tg_cp2] llvipN seed=49 style=5 120 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_llvipN_s49
+[tg_cp2] done seed 49
+[tg_cp2] llvipN seed=50 style=5 120 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_llvipN_s50
+[tg_cp2] done seed 50
+[tg_cp2] llvipN seed=51 style=5 120 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_llvipN_s51
+[tg_cp2] done seed 51
+2026-12-15T01:11:47 [cp5q] [cp5] L-TG rc 0 images (42,43,44,45,46,47,48,49,50,51) = 120/120/120/120/120/120/120/120/120/120 of 120
+2026-12-15T01:11:47 [cp5q] L-TG10 pre-check: SAC (read only) SmartAppControlState=Off; TGBASE sha256 ac1e17eba07f7f5fef1021f0b3539c8f765ed671cc2b33717ee7215d7967f7db
+2026-12-15T01:11:47 [cp5q] L-TG10 TG style 10 llvipN seeds 42,43
+W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\huggingface_hub\utils\_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+[tg_cp2] llvipN seed=42 style=10 120 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_llvipN_tg10_s42
+W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\torch\functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\TensorShape.cpp:4383.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+[tg_cp2] done seed 42
+[tg_cp2] llvipN seed=43 style=10 120 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_llvipN_tg10_s43
+[tg_cp2] done seed 43
+2026-12-15T01:16:46 [cp5q] [cp5] L-TG10 rc 0 images (42,43) = 120/120 of 120
+2026-12-15T01:16:46 [cp5q] L-VLM cache LLVIP-N
+W1215 01:16:56.423000 2984 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+You are using a model of type llava to instantiate a model of type llava_llama. This is not supported for all configurations of models and can yield errors.
+G:\fresh_test\venv_vlm\Lib\site-packages\huggingface_hub\file_download.py:1150: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+W1215 01:16:57.800000 2984 Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+Loading frozen LLaVA from: G:\fresh_test\weights\llava-v1.5-7b
+  + LoRA weights from: G:\fresh_test\weights\TherA\TherA_VLM
+System.Management.Automation.RemoteException
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|ΓûêΓûêΓûêΓûêΓûê     | 1/2 [00:09<00:09,  9.26s/it]
+Loading checkpoint shards: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 2/2 [00:12<00:00,  5.60s/it]
+Loading checkpoint shards: 100%|ΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûêΓûê| 2/2 [00:12<00:00,  6.15s/it]
+Loading LoRA adapter...
+Loading mm_projector weights...
+Γ£ô LLaVA model loaded and frozen
+[2c] 190002.png L=627
+[2c] 190044.png L=627
+[2c] 190058.png L=627
+[2c] 190141.png L=627
+[2c] 190166.png L=627
+[2c] 190229.png L=627
+[2c] 190247.png L=627
+[2c] 190360.png L=627
+[2c] 190372.png L=627
+[2c] 190396.png L=627
+[2c] 190428.png L=627
+[2c] 190437.png L=627
+[2c] 190483.png L=627
+[2c] 190540.png L=627
+[2c] 190542.png L=627
+[2c] 190585.png L=627
+[2c] 190605.png L=627
+[2c] 190609.png L=627
+[2c] 190689.png L=627
+[2c] 190728.png L=627
+[2c] 190743.png L=627
+[2c] 190748.png L=627
+[2c] 190818.png L=627
+[2c] 190829.png L=627
+[2c] 200033.png L=627
+[2c] 200068.png L=627
+[2c] 200132.png L=627
+[2c] 200160.png L=627
+[2c] 200174.png L=627
+[2c] 200208.png L=627
+[2c] 200211.png L=627
+[2c] 200227.png L=627
+[2c] 200261.png L=627
+[2c] 200274.png L=627
+[2c] 200297.png L=627
+[2c] 200301.png L=627
+[2c] 200303.png L=627
+[2c] 210067.png L=627
+[2c] 210073.png L=627
+[2c] 210101.png L=627
+[2c] 210138.png L=627
+[2c] 210157.png L=627
+[2c] 210230.png L=627
+[2c] 210244.png L=627
+[2c] 210276.png L=627
+[2c] 210294.png L=627
+[2c] 210303.png L=627
+[2c] 210323.png L=627
+[2c] 210333.png L=627
+[2c] 210350.png L=627
+[2c] 210382.png L=627
+[2c] 210396.png L=627
+[2c] 210427.png L=627
+[2c] 220019.png L=627
+[2c] 220035.png L=627
+[2c] 220049.png L=627
+[2c] 220063.png L=627
+[2c] 220069.png L=627
+[2c] 220074.png L=627
+[2c] 220111.png L=627
+[2c] 220120.png L=627
+[2c] 220189.png L=627
+[2c] 220203.png L=627
+[2c] 220228.png L=627
+[2c] 220298.png L=627
+[2c] 220316.png L=627
+[2c] 220361.png L=627
+[2c] 220363.png L=627
+[2c] 220367.png L=627
+[2c] 230025.png L=627
+[2c] 230051.png L=627
+[2c] 230080.png L=627
+[2c] 230091.png L=627
+[2c] 230120.png L=627
+[2c] 230127.png L=627
+[2c] 230153.png L=627
+[2c] 230254.png L=627
+[2c] 230267.png L=627
+[2c] 230325.png L=627
+[2c] 230332.png L=627
+[2c] 230367.png L=627
+[2c] 230390.png L=627
+[2c] 230406.png L=627
+[2c] 230426.png L=627
+[2c] 230464.png L=627
+[2c] 240002.png L=627
+[2c] 240010.png L=627
+[2c] 240022.png L=627
+[2c] 240128.png L=627
+[2c] 240132.png L=627
+[2c] 240137.png L=627
+[2c] 240168.png L=627
+[2c] 240174.png L=627
+[2c] 240179.png L=627
+[2c] 240202.png L=627
+[2c] 240259.png L=627
+[2c] 240276.png L=627
+[2c] 240377.png L=627
+[2c] 240379.png L=627
+[2c] 240406.png L=627
+[2c] 240408.png L=627
+[2c] 240463.png L=627
+[2c] 240499.png L=627
+[2c] 260009.png L=627
+[2c] 260083.png L=627
+[2c] 260111.png L=627
+[2c] 260134.png L=627
+[2c] 260153.png L=627
+[2c] 260197.png L=627
+[2c] 260246.png L=627
+[2c] 260247.png L=627
+[2c] 260252.png L=627
+[2c] 260337.png L=627
+[2c] 260423.png L=627
+[2c] 260425.png L=627
+[2c] 260469.png L=627
+[2c] 260475.png L=627
+[2c] 260503.png L=627
+[2c] 260515.png L=627
+[2c] 260536.png L=627
+{
+ "prompt": "How would this RGB scene appear in long-wave thermal infrared spectrum at night? Nighttime thermal scene: asphalt and walls have cooled, sky is cold, people and running vehicles are the hottest objects",
+ "base": "G:\\fresh_test\\weights\\llava-v1.5-7b",
+ "lora": "G:\\fresh_test\\weights\\TherA\\TherA_VLM",
+ "quant": "4-bit NF4 double-quant, fp16 compute",
+ "skip_modules": [
+  "mm_projector",
+  "lm_head"
+ ],
+ "load_s": 21.900142099999357,
+ "peak_alloc_MiB": 5676.51953125,
+ "peak_reserved_MiB": 6096.0,
+ "L_values": [
+  627
+ ],
+ "night_palette_L": 596,
+ "cos_text_tail15_vs_NIGHT_mean": 0.292422599842151,
+ "cos_image_tokens_vs_NIGHT_note": "NIGHT comes from an unknown reference image -> image tokens not comparable",
+ "merge_lora": false,
+ "n_images": 120,
+ "n_new": 120,
+ "n_reused_hash_ok": 0,
+ "n_overwritten_hash_diff": 0,
+ "prev_config_same_prompt_base_lora": false,
+ "complete": true
+}
+2026-12-15T01:18:02 [cp5q] [cp5] L-VLM cache rc 0 files 120/120
+2026-12-15T01:18:02 [cp5q] L-B TherA-B s42 llvipN -> W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_llvipN_s42
+W1215 01:18:07.813000 7596 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 190002.png
+[infer] 190044.png
+[infer] 190058.png
+[infer] 190141.png
+[infer] 190166.png
+[infer] 190229.png
+[infer] 190247.png
+[infer] 190360.png
+[infer] 190372.png
+[infer] 190396.png
+[infer] 190428.png
+[infer] 190437.png
+[infer] 190483.png
+[infer] 190540.png
+[infer] 190542.png
+[infer] 190585.png
+[infer] 190605.png
+[infer] 190609.png
+[infer] 190689.png
+[infer] 190728.png
+[infer] 190743.png
+[infer] 190748.png
+[infer] 190818.png
+[infer] 190829.png
+[infer] 200033.png
+[infer] 200068.png
+[infer] 200132.png
+[infer] 200160.png
+[infer] 200174.png
+[infer] 200208.png
+[infer] 200211.png
+[infer] 200227.png
+[infer] 200261.png
+[infer] 200274.png
+[infer] 200297.png
+[infer] 200301.png
+[infer] 200303.png
+[infer] 210067.png
+[infer] 210073.png
+[infer] 210101.png
+[infer] 210138.png
+[infer] 210157.png
+[infer] 210230.png
+[infer] 210244.png
+[infer] 210276.png
+[infer] 210294.png
+[infer] 210303.png
+[infer] 210323.png
+[infer] 210333.png
+[infer] 210350.png
+[infer] 210382.png
+[infer] 210396.png
+[infer] 210427.png
+[infer] 220019.png
+[infer] 220035.png
+[infer] 220049.png
+[infer] 220063.png
+[infer] 220069.png
+[infer] 220074.png
+[infer] 220111.png
+[infer] 220120.png
+[infer] 220189.png
+[infer] 220203.png
+[infer] 220228.png
+[infer] 220298.png
+[infer] 220316.png
+[infer] 220361.png
+[infer] 220363.png
+[infer] 220367.png
+[infer] 230025.png
+[infer] 230051.png
+[infer] 230080.png
+[infer] 230091.png
+[infer] 230120.png
+[infer] 230127.png
+[infer] 230153.png
+[infer] 230254.png
+[infer] 230267.png
+[infer] 230325.png
+[infer] 230332.png
+[infer] 230367.png
+[infer] 230390.png
+[infer] 230406.png
+[infer] 230426.png
+[infer] 230464.png
+[infer] 240002.png
+[infer] 240010.png
+[infer] 240022.png
+[infer] 240128.png
+[infer] 240132.png
+[infer] 240137.png
+[infer] 240168.png
+[infer] 240174.png
+[infer] 240179.png
+[infer] 240202.png
+[infer] 240259.png
+[infer] 240276.png
+[infer] 240377.png
+[infer] 240379.png
+[infer] 240406.png
+[infer] 240408.png
+[infer] 240463.png
+[infer] 240499.png
+[infer] 260009.png
+[infer] 260083.png
+[infer] 260111.png
+[infer] 260134.png
+[infer] 260153.png
+[infer] 260197.png
+[infer] 260246.png
+[infer] 260247.png
+[infer] 260252.png
+[infer] 260337.png
+[infer] 260423.png
+[infer] 260425.png
+[infer] 260469.png
+[infer] 260475.png
+[infer] 260503.png
+[infer] 260515.png
+[infer] 260536.png
+2026-12-15T02:16:50 [cp5q] [cp5] L-B llvipN s42 rc 0 images 120/120
+2026-12-15T02:16:50 [cp5q] L-B TherA-B s43 llvipN -> W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_llvipN_s43
+W1215 02:16:55.116000 32864 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 190002.png
+[infer] 190044.png
+[infer] 190058.png
+[infer] 190141.png
+[infer] 190166.png
+[infer] 190229.png
+[infer] 190247.png
+[infer] 190360.png
+[infer] 190372.png
+[infer] 190396.png
+[infer] 190428.png
+[infer] 190437.png
+[infer] 190483.png
+[infer] 190540.png
+[infer] 190542.png
+[infer] 190585.png
+[infer] 190605.png
+[infer] 190609.png
+[infer] 190689.png
+[infer] 190728.png
+[infer] 190743.png
+[infer] 190748.png
+[infer] 190818.png
+[infer] 190829.png
+[infer] 200033.png
+[infer] 200068.png
+[infer] 200132.png
+[infer] 200160.png
+[infer] 200174.png
+[infer] 200208.png
+[infer] 200211.png
+[infer] 200227.png
+[infer] 200261.png
+[infer] 200274.png
+[infer] 200297.png
+[infer] 200301.png
+[infer] 200303.png
+[infer] 210067.png
+[infer] 210073.png
+[infer] 210101.png
+[infer] 210138.png
+[infer] 210157.png
+[infer] 210230.png
+[infer] 210244.png
+[infer] 210276.png
+[infer] 210294.png
+[infer] 210303.png
+[infer] 210323.png
+[infer] 210333.png
+[infer] 210350.png
+[infer] 210382.png
+[infer] 210396.png
+[infer] 210427.png
+[infer] 220019.png
+[infer] 220035.png
+[infer] 220049.png
+[infer] 220063.png
+[infer] 220069.png
+[infer] 220074.png
+[infer] 220111.png
+[infer] 220120.png
+[infer] 220189.png
+[infer] 220203.png
+[infer] 220228.png
+[infer] 220298.png
+[infer] 220316.png
+[infer] 220361.png
+[infer] 220363.png
+[infer] 220367.png
+[infer] 230025.png
+[infer] 230051.png
+[infer] 230080.png
+[infer] 230091.png
+[infer] 230120.png
+[infer] 230127.png
+[infer] 230153.png
+[infer] 230254.png
+[infer] 230267.png
+[infer] 230325.png
+[infer] 230332.png
+[infer] 230367.png
+[infer] 230390.png
+[infer] 230406.png
+[infer] 230426.png
+[infer] 230464.png
+[infer] 240002.png
+[infer] 240010.png
+[infer] 240022.png
+[infer] 240128.png
+[infer] 240132.png
+[infer] 240137.png
+[infer] 240168.png
+[infer] 240174.png
+[infer] 240179.png
+[infer] 240202.png
+[infer] 240259.png
+[infer] 240276.png
+[infer] 240377.png
+[infer] 240379.png
+[infer] 240406.png
+[infer] 240408.png
+[infer] 240463.png
+[infer] 240499.png
+[infer] 260009.png
+[infer] 260083.png
+[infer] 260111.png
+[infer] 260134.png
+[infer] 260153.png
+[infer] 260197.png
+[infer] 260246.png
+[infer] 260247.png
+[infer] 260252.png
+[infer] 260337.png
+[infer] 260423.png
+[infer] 260425.png
+[infer] 260469.png
+[infer] 260475.png
+[infer] 260503.png
+[infer] 260515.png
+[infer] 260536.png
+2026-12-15T03:15:45 [cp5q] [cp5] L-B llvipN s43 rc 0 images 120/120
+2026-12-15T03:15:45 [cp5q] Pha V GPU done -> Pha 2
+2026-12-15T03:15:46 [cp5q] G1 TherA-B s49 fmb -> W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_fmb_s49
+W1215 03:16:07.815000 34716 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 00955.png
+[infer] 00958.png
+[infer] 00961.png
+[infer] 00970.png
+[infer] 00972.png
+[infer] 00982.png
+[infer] 00984.png
+[infer] 00986.png
+[infer] 00991.png
+[infer] 00992.png
+[infer] 00995.png
+[infer] 01003.png
+[infer] 01013.png
+[infer] 01019.png
+[infer] 01034.png
+[infer] 01036.png
+[infer] 01039.png
+[infer] 01045.png
+[infer] 01046.png
+[infer] 01048.png
+[infer] 01050.png
+[infer] 01051.png
+[infer] 01052.png
+[infer] 01053.png
+[infer] 01056.png
+[infer] 01057.png
+[infer] 01063.png
+[infer] 01070.png
+[infer] 01077.png
+[infer] 01083.png
+[infer] 01084.png
+[infer] 01086.png
+[infer] 01087.png
+[infer] 01090.png
+[infer] 01098.png
+[infer] 01099.png
+[infer] 01100.png
+2026-12-15T03:34:31 [cp5q] [cp5] G1 fmb s49 rc 4 images 175/175
+2026-12-15T03:34:31 [cp5q] G1 TherA-B s50 fmb -> W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_fmb_s50
+W1215 03:34:38.494000 32140 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 00036.png
+[infer] 00037.png
+[infer] 00038.png
+[infer] 00045.png
+[infer] 00047.png
+[infer] 00049.png
+[infer] 00053.png
+[infer] 00054.png
+[infer] 00059.png
+[infer] 00062.png
+[infer] 00064.png
+[infer] 00070.png
+[infer] 00071.png
+[infer] 00074.png
+[infer] 00076.png
+[infer] 00077.png
+[infer] 00078.png
+[infer] 00116.png
+[infer] 00119.png
+[infer] 00120.png
+[infer] 00128.png
+[infer] 00129.png
+[infer] 00130.png
+[infer] 00131.png
+[infer] 00132.png
+[infer] 00135.png
+[infer] 00382.png
+[infer] 00429.png
+[infer] 00432.png
+[infer] 00433.png
+[infer] 00436.png
+[infer] 00438.png
+[infer] 00441.png
+[infer] 00447.png
+[infer] 00449.png
+[infer] 00451.png
+[infer] 00453.png
+[infer] 00456.png
+[infer] 00458.png
+[infer] 00460.png
+[infer] 00462.png
+[infer] 00469.png
+[infer] 00470.png
+[infer] 00471.png
+[infer] 00472.png
+[infer] 00474.png
+[infer] 00482.png
+[infer] 00483.png
+[infer] 00486.png
+[infer] 00487.png
+[infer] 00489.png
+[infer] 00501.png
+[infer] 00503.png
+[infer] 00511.png
+[infer] 00557.png
+[infer] 00568.png
+[infer] 00569.png
+[infer] 00577.png
+[infer] 00578.png
+[infer] 00581.png
+[infer] 00584.png
+[infer] 00585.png
+[infer] 00586.png
+[infer] 00587.png
+[infer] 00588.png
+[infer] 00589.png
+[infer] 00591.png
+[infer] 00593.png
+[infer] 00604.png
+[infer] 00614.png
+[infer] 00626.png
+[infer] 00631.png
+[infer] 00632.png
+[infer] 00633.png
+[infer] 00638.png
+[infer] 00642.png
+[infer] 00643.png
+[infer] 00645.png
+[infer] 00647.png
+[infer] 00648.png
+[infer] 00656.png
+[infer] 00667.png
+[infer] 00669.png
+[infer] 00670.png
+[infer] 00672.png
+[infer] 00673.png
+[infer] 00684.png
+[infer] 00687.png
+[infer] 00688.png
+[infer] 00690.png
+[infer] 00693.png
+[infer] 00696.png
+[infer] 00697.png
+[infer] 00698.png
+[infer] 00702.png
+[infer] 00715.png
+[infer] 00726.png
+[infer] 00730.png
+[infer] 00741.png
+[infer] 00743.png
+[infer] 00757.png
+[infer] 00758.png
+[infer] 00769.png
+[infer] 00795.png
+[infer] 00797.png
+[infer] 00801.png
+[infer] 00806.png
+[infer] 00809.png
+[infer] 00810.png
+[infer] 00814.png
+[infer] 00815.png
+[infer] 00825.png
+[infer] 00827.png
+[infer] 00833.png
+[infer] 00837.png
+[infer] 00839.png
+[infer] 00843.png
+[infer] 00844.png
+[infer] 00847.png
+[infer] 00855.png
+[infer] 00856.png
+[infer] 00857.png
+[infer] 00865.png
+[infer] 00866.png
+[infer] 00873.png
+[infer] 00891.png
+[infer] 00895.png
+[infer] 00896.png
+[infer] 00897.png
+[infer] 00899.png
+[infer] 00900.png
+[infer] 00917.png
+[infer] 00922.png
+[infer] 00947.png
+[infer] 00949.png
+[infer] 00950.png
+[infer] 00951.png
+[infer] 00952.png
+[infer] 00955.png
+[infer] 00958.png
+[infer] 00961.png
+[infer] 00970.png
+[infer] 00972.png
+[infer] 00982.png
+[infer] 00984.png
+[infer] 00986.png
+[infer] 00991.png
+[infer] 00992.png
+[infer] 00995.png
+[infer] 01003.png
+[infer] 01013.png
+[infer] 01019.png
+[infer] 01034.png
+[infer] 01036.png
+[infer] 01039.png
+[infer] 01045.png
+[infer] 01046.png
+[infer] 01048.png
+[infer] 01050.png
+[infer] 01051.png
+[infer] 01052.png
+[infer] 01053.png
+[infer] 01056.png
+[infer] 01057.png
+[infer] 01063.png
+[infer] 01070.png
+[infer] 01077.png
+[infer] 01083.png
+[infer] 01084.png
+[infer] 01086.png
+[infer] 01087.png
+[infer] 01090.png
+[infer] 01098.png
+[infer] 01099.png
+[infer] 01100.png
+2026-12-15T05:00:28 [cp5q] [cp5] G1 fmb s50 rc 0 images 175/175
+2026-12-15T05:00:28 [cp5q] G1 TherA-B s51 fmb -> W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_fmb_s51
+W1215 05:00:33.600000 24268 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 00036.png
+[infer] 00037.png
+[infer] 00038.png
+[infer] 00045.png
+[infer] 00047.png
+[infer] 00049.png
+[infer] 00053.png
+[infer] 00054.png
+[infer] 00059.png
+[infer] 00062.png
+[infer] 00064.png
+[infer] 00070.png
+[infer] 00071.png
+[infer] 00074.png
+[infer] 00076.png
+[infer] 00077.png
+[infer] 00078.png
+[infer] 00116.png
+[infer] 00119.png
+[infer] 00120.png
+[infer] 00128.png
+[infer] 00129.png
+[infer] 00130.png
+[infer] 00131.png
+[infer] 00132.png
+[infer] 00135.png
+[infer] 00382.png
+[infer] 00429.png
+[infer] 00432.png
+[infer] 00433.png
+[infer] 00436.png
+[infer] 00438.png
+[infer] 00441.png
+[infer] 00447.png
+[infer] 00449.png
+[infer] 00451.png
+[infer] 00453.png
+[infer] 00456.png
+[infer] 00458.png
+[infer] 00460.png
+[infer] 00462.png
+[infer] 00469.png
+[infer] 00470.png
+[infer] 00471.png
+[infer] 00472.png
+[infer] 00474.png
+[infer] 00482.png
+[infer] 00483.png
+[infer] 00486.png
+[infer] 00487.png
+[infer] 00489.png
+[infer] 00501.png
+[infer] 00503.png
+[infer] 00511.png
+[infer] 00557.png
+[infer] 00568.png
+[infer] 00569.png
+[infer] 00577.png
+[infer] 00578.png
+[infer] 00581.png
+[infer] 00584.png
+[infer] 00585.png
+[infer] 00586.png
+[infer] 00587.png
+[infer] 00588.png
+[infer] 00589.png
+[infer] 00591.png
+[infer] 00593.png
+[infer] 00604.png
+[infer] 00614.png
+[infer] 00626.png
+[infer] 00631.png
+[infer] 00632.png
+[infer] 00633.png
+[infer] 00638.png
+[infer] 00642.png
+[infer] 00643.png
+[infer] 00645.png
+[infer] 00647.png
+[infer] 00648.png
+[infer] 00656.png
+[infer] 00667.png
+[infer] 00669.png
+[infer] 00670.png
+[infer] 00672.png
+[infer] 00673.png
+[infer] 00684.png
+[infer] 00687.png
+[infer] 00688.png
+[infer] 00690.png
+[infer] 00693.png
+[infer] 00696.png
+[infer] 00697.png
+[infer] 00698.png
+[infer] 00702.png
+[infer] 00715.png
+[infer] 00726.png
+[infer] 00730.png
+[infer] 00741.png
+[infer] 00743.png
+[infer] 00757.png
+[infer] 00758.png
+[infer] 00769.png
+[infer] 00795.png
+[infer] 00797.png
+[infer] 00801.png
+[infer] 00806.png
+[infer] 00809.png
+[infer] 00810.png
+[infer] 00814.png
+[infer] 00815.png
+[infer] 00825.png
+[infer] 00827.png
+[infer] 00833.png
+[infer] 00837.png
+[infer] 00839.png
+[infer] 00843.png
+[infer] 00844.png
+[infer] 00847.png
+[infer] 00855.png
+[infer] 00856.png
+[infer] 00857.png
+[infer] 00865.png
+[infer] 00866.png
+[infer] 00873.png
+[infer] 00891.png
+[infer] 00895.png
+[infer] 00896.png
+[infer] 00897.png
+[infer] 00899.png
+[infer] 00900.png
+[infer] 00917.png
+[infer] 00922.png
+[infer] 00947.png
+[infer] 00949.png
+[infer] 00950.png
+[infer] 00951.png
+[infer] 00952.png
+[infer] 00955.png
+[infer] 00958.png
+[infer] 00961.png
+[infer] 00970.png
+[infer] 00972.png
+[infer] 00982.png
+[infer] 00984.png
+[infer] 00986.png
+[infer] 00991.png
+[infer] 00992.png
+[infer] 00995.png
+[infer] 01003.png
+[infer] 01013.png
+[infer] 01019.png
+[infer] 01034.png
+[infer] 01036.png
+[infer] 01039.png
+[infer] 01045.png
+[infer] 01046.png
+[infer] 01048.png
+[infer] 01050.png
+[infer] 01051.png
+[infer] 01052.png
+[infer] 01053.png
+[infer] 01056.png
+[infer] 01057.png
+[infer] 01063.png
+[infer] 01070.png
+[infer] 01077.png
+[infer] 01083.png
+[infer] 01084.png
+[infer] 01086.png
+[infer] 01087.png
+[infer] 01090.png
+[infer] 01098.png
+[infer] 01099.png
+[infer] 01100.png
+2026-12-15T06:26:12 [cp5q] [cp5] G1 fmb s51 rc 0 images 175/175
+2026-12-15T06:26:12 [cp5q] G2 pre-check: SAC (read only) SmartAppControlState=Off; TGBASE sha256 ac1e17eba07f7f5fef1021f0b3539c8f765ed671cc2b33717ee7215d7967f7db
+2026-12-15T06:26:12 [cp5q] G2 TG style 7 m3fdN seeds 45,46,47,48,49,50,51
+W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\huggingface_hub\utils\_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+[tg_cp2] m3fdN seed=45 style=7 81 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_m3fdN_s45
+W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\torch\functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\TensorShape.cpp:4383.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+[tg_cp2] done seed 45
+[tg_cp2] m3fdN seed=46 style=7 81 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_m3fdN_s46
+[tg_cp2] done seed 46
+[tg_cp2] m3fdN seed=47 style=7 81 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_m3fdN_s47
+[tg_cp2] done seed 47
+[tg_cp2] m3fdN seed=48 style=7 81 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_m3fdN_s48
+[tg_cp2] done seed 48
+[tg_cp2] m3fdN seed=49 style=7 81 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_m3fdN_s49
+[tg_cp2] done seed 49
+[tg_cp2] m3fdN seed=50 style=7 81 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_m3fdN_s50
+[tg_cp2] done seed 50
+[tg_cp2] m3fdN seed=51 style=7 81 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_m3fdN_s51
+[tg_cp2] done seed 51
+2026-12-15T06:38:09 [cp5q] [cp5] G2 rc 0 images (45,46,47,48,49,50,51) = 81/81/81/81/81/81/81 of 81
+2026-12-15T06:38:09 [cp5q] G3 TherA-B s44 m3fdN -> W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_m3fdN_s44
+W1215 06:38:33.755000 11880 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 00183.png
+[infer] 00189.png
+[infer] 00190.png
+[infer] 00327.png
+[infer] 00334.png
+[infer] 00341.png
+[infer] 00391.png
+[infer] 00409.png
+[infer] 00410.png
+[infer] 00412.png
+[infer] 00421.png
+[infer] 00425.png
+[infer] 00426.png
+[infer] 00438.png
+[infer] 00439.png
+[infer] 00440.png
+[infer] 00451.png
+[infer] 00452.png
+[infer] 00453.png
+[infer] 00455.png
+[infer] 00457.png
+[infer] 00460.png
+[infer] 00467.png
+[infer] 00469.png
+[infer] 00472.png
+[infer] 00475.png
+[infer] 00506.png
+[infer] 00507.png
+[infer] 00508.png
+[infer] 00511.png
+[infer] 00512.png
+[infer] 00515.png
+[infer] 00540.png
+[infer] 00553.png
+[infer] 00558.png
+[infer] 00559.png
+[infer] 00560.png
+[infer] 00586.png
+[infer] 00588.png
+[infer] 00598.png
+[infer] 00602.png
+[infer] 00631.png
+[infer] 00639.png
+[infer] 00681.png
+[infer] 00693.png
+[infer] 00694.png
+[infer] 01231.png
+[infer] 01237.png
+[infer] 01243.png
+[infer] 01279.png
+[infer] 01280.png
+[infer] 01281.png
+[infer] 01298.png
+[infer] 01299.png
+[infer] 01451.png
+[infer] 01455.png
+[infer] 01464.png
+[infer] 01483.png
+[infer] 01489.png
+[infer] 01490.png
+[infer] 03877.png
+[infer] 03878.png
+[infer] 03887.png
+[infer] 03897.png
+[infer] 03898.png
+[infer] 03899.png
+[infer] 03906.png
+[infer] 03909.png
+[infer] 03915.png
+[infer] 03931.png
+[infer] 03933.png
+[infer] 03947.png
+[infer] 03971.png
+[infer] 03973.png
+[infer] 03989.png
+[infer] 04010.png
+[infer] 04013.png
+[infer] 04015.png
+[infer] 04022.png
+[infer] 04023.png
+[infer] 04028.png
+2026-12-15T07:18:40 [cp5q] [cp5] G3 m3fdN s44 rc 0 images 81/81
+2026-12-15T07:18:40 [cp5q] G3 TherA-B s45 m3fdN -> W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_m3fdN_s45
+W1215 07:18:47.516000 14196 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 00183.png
+[infer] 00189.png
+[infer] 00190.png
+[infer] 00327.png
+[infer] 00334.png
+[infer] 00341.png
+[infer] 00391.png
+[infer] 00409.png
+[infer] 00410.png
+[infer] 00412.png
+[infer] 00421.png
+[infer] 00425.png
+[infer] 00426.png
+[infer] 00438.png
+[infer] 00439.png
+[infer] 00440.png
+[infer] 00451.png
+[infer] 00452.png
+[infer] 00453.png
+[infer] 00455.png
+[infer] 00457.png
+[infer] 00460.png
+[infer] 00467.png
+[infer] 00469.png
+[infer] 00472.png
+[infer] 00475.png
+[infer] 00506.png
+[infer] 00507.png
+[infer] 00508.png
+[infer] 00511.png
+[infer] 00512.png
+[infer] 00515.png
+[infer] 00540.png
+[infer] 00553.png
+[infer] 00558.png
+[infer] 00559.png
+[infer] 00560.png
+[infer] 00586.png
+[infer] 00588.png
+[infer] 00598.png
+[infer] 00602.png
+[infer] 00631.png
+[infer] 00639.png
+[infer] 00681.png
+[infer] 00693.png
+[infer] 00694.png
+[infer] 01231.png
+[infer] 01237.png
+[infer] 01243.png
+[infer] 01279.png
+[infer] 01280.png
+[infer] 01281.png
+[infer] 01298.png
+[infer] 01299.png
+[infer] 01451.png
+[infer] 01455.png
+[infer] 01464.png
+[infer] 01483.png
+[infer] 01489.png
+[infer] 01490.png
+[infer] 03877.png
+[infer] 03878.png
+[infer] 03887.png
+[infer] 03897.png
+[infer] 03898.png
+[infer] 03899.png
+[infer] 03906.png
+[infer] 03909.png
+[infer] 03915.png
+[infer] 03931.png
+[infer] 03933.png
+[infer] 03947.png
+[infer] 03971.png
+[infer] 03973.png
+[infer] 03989.png
+[infer] 04010.png
+[infer] 04013.png
+[infer] 04015.png
+[infer] 04022.png
+[infer] 04023.png
+[infer] 04028.png
+2026-12-15T07:58:37 [cp5q] [cp5] G3 m3fdN s45 rc 0 images 81/81
+2026-12-15T07:58:37 [cp5q] G3 TherA-B s46 m3fdN -> W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_m3fdN_s46
+W1215 07:58:42.508000 32896 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 00183.png
+[infer] 00189.png
+[infer] 00190.png
+[infer] 00327.png
+[infer] 00334.png
+[infer] 00341.png
+[infer] 00391.png
+[infer] 00409.png
+[infer] 00410.png
+[infer] 00412.png
+[infer] 00421.png
+[infer] 00425.png
+[infer] 00426.png
+[infer] 00438.png
+[infer] 00439.png
+[infer] 00440.png
+[infer] 00451.png
+[infer] 00452.png
+[infer] 00453.png
+[infer] 00455.png
+[infer] 00457.png
+[infer] 00460.png
+[infer] 00467.png
+[infer] 00469.png
+[infer] 00472.png
+[infer] 00475.png
+[infer] 00506.png
+[infer] 00507.png
+[infer] 00508.png
+[infer] 00511.png
+[infer] 00512.png
+[infer] 00515.png
+[infer] 00540.png
+[infer] 00553.png
+[infer] 00558.png
+[infer] 00559.png
+[infer] 00560.png
+[infer] 00586.png
+[infer] 00588.png
+[infer] 00598.png
+[infer] 00602.png
+[infer] 00631.png
+[infer] 00639.png
+[infer] 00681.png
+[infer] 00693.png
+[infer] 00694.png
+[infer] 01231.png
+[infer] 01237.png
+[infer] 01243.png
+[infer] 01279.png
+[infer] 01280.png
+[infer] 01281.png
+[infer] 01298.png
+[infer] 01299.png
+[infer] 01451.png
+[infer] 01455.png
+[infer] 01464.png
+[infer] 01483.png
+[infer] 01489.png
+[infer] 01490.png
+[infer] 03877.png
+[infer] 03878.png
+[infer] 03887.png
+[infer] 03897.png
+[infer] 03898.png
+[infer] 03899.png
+[infer] 03906.png
+[infer] 03909.png
+[infer] 03915.png
+[infer] 03931.png
+[infer] 03933.png
+[infer] 03947.png
+[infer] 03971.png
+[infer] 03973.png
+[infer] 03989.png
+[infer] 04010.png
+[infer] 04013.png
+[infer] 04015.png
+[infer] 04022.png
+[infer] 04023.png
+[infer] 04028.png
+2026-12-15T08:38:19 [cp5q] [cp5] G3 m3fdN s46 rc 0 images 81/81
+2026-12-15T08:38:19 [cp5q] G3 TherA-B s47 m3fdN -> W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_m3fdN_s47
+W1215 08:38:24.091000 5140 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 00183.png
+[infer] 00189.png
+[infer] 00190.png
+[infer] 00327.png
+[infer] 00334.png
+[infer] 00341.png
+[infer] 00391.png
+[infer] 00409.png
+[infer] 00410.png
+[infer] 00412.png
+[infer] 00421.png
+[infer] 00425.png
+[infer] 00426.png
+[infer] 00438.png
+[infer] 00439.png
+[infer] 00440.png
+[infer] 00451.png
+[infer] 00452.png
+[infer] 00453.png
+[infer] 00455.png
+[infer] 00457.png
+[infer] 00460.png
+[infer] 00467.png
+[infer] 00469.png
+[infer] 00472.png
+[infer] 00475.png
+[infer] 00506.png
+[infer] 00507.png
+[infer] 00508.png
+[infer] 00511.png
+[infer] 00512.png
+[infer] 00515.png
+[infer] 00540.png
+[infer] 00553.png
+[infer] 00558.png
+[infer] 00559.png
+[infer] 00560.png
+[infer] 00586.png
+[infer] 00588.png
+[infer] 00598.png
+[infer] 00602.png
+[infer] 00631.png
+[infer] 00639.png
+[infer] 00681.png
+[infer] 00693.png
+[infer] 00694.png
+[infer] 01231.png
+[infer] 01237.png
+[infer] 01243.png
+[infer] 01279.png
+[infer] 01280.png
+[infer] 01281.png
+[infer] 01298.png
+[infer] 01299.png
+[infer] 01451.png
+[infer] 01455.png
+[infer] 01464.png
+[infer] 01483.png
+[infer] 01489.png
+[infer] 01490.png
+[infer] 03877.png
+[infer] 03878.png
+[infer] 03887.png
+[infer] 03897.png
+[infer] 03898.png
+[infer] 03899.png
+[infer] 03906.png
+[infer] 03909.png
+[infer] 03915.png
+[infer] 03931.png
+[infer] 03933.png
+[infer] 03947.png
+[infer] 03971.png
+[infer] 03973.png
+[infer] 03989.png
+[infer] 04010.png
+[infer] 04013.png
+[infer] 04015.png
+[infer] 04022.png
+[infer] 04023.png
+[infer] 04028.png
+2026-12-15T09:17:58 [cp5q] [cp5] G3 m3fdN s47 rc 0 images 81/81
+2026-12-15T09:17:58 [cp5q] G3 TherA-B s48 m3fdN -> W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_m3fdN_s48
+W1215 09:18:03.738000 34380 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 00183.png
+[infer] 00189.png
+[infer] 00190.png
+[infer] 00327.png
+[infer] 00334.png
+[infer] 00341.png
+[infer] 00391.png
+[infer] 00409.png
+[infer] 00410.png
+[infer] 00412.png
+[infer] 00421.png
+[infer] 00425.png
+[infer] 00426.png
+[infer] 00438.png
+[infer] 00439.png
+[infer] 00440.png
+[infer] 00451.png
+[infer] 00452.png
+[infer] 00453.png
+[infer] 00455.png
+[infer] 00457.png
+[infer] 00460.png
+[infer] 00467.png
+[infer] 00469.png
+[infer] 00472.png
+[infer] 00475.png
+[infer] 00506.png
+[infer] 00507.png
+[infer] 00508.png
+[infer] 00511.png
+[infer] 00512.png
+[infer] 00515.png
+[infer] 00540.png
+[infer] 00553.png
+[infer] 00558.png
+[infer] 00559.png
+[infer] 00560.png
+[infer] 00586.png
+[infer] 00588.png
+[infer] 00598.png
+[infer] 00602.png
+[infer] 00631.png
+[infer] 00639.png
+[infer] 00681.png
+[infer] 00693.png
+[infer] 00694.png
+[infer] 01231.png
+[infer] 01237.png
+[infer] 01243.png
+[infer] 01279.png
+[infer] 01280.png
+[infer] 01281.png
+[infer] 01298.png
+[infer] 01299.png
+[infer] 01451.png
+[infer] 01455.png
+[infer] 01464.png
+[infer] 01483.png
+[infer] 01489.png
+[infer] 01490.png
+[infer] 03877.png
+[infer] 03878.png
+[infer] 03887.png
+[infer] 03897.png
+[infer] 03898.png
+[infer] 03899.png
+[infer] 03906.png
+[infer] 03909.png
+[infer] 03915.png
+[infer] 03931.png
+[infer] 03933.png
+[infer] 03947.png
+[infer] 03971.png
+[infer] 03973.png
+[infer] 03989.png
+[infer] 04010.png
+[infer] 04013.png
+[infer] 04015.png
+[infer] 04022.png
+[infer] 04023.png
+[infer] 04028.png
+2026-12-15T09:57:38 [cp5q] [cp5] G3 m3fdN s48 rc 0 images 81/81
+2026-12-15T09:57:38 [cp5q] G3 TherA-B s49 m3fdN -> W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_m3fdN_s49
+W1215 09:57:43.735000 528 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 00183.png
+[infer] 00189.png
+[infer] 00190.png
+[infer] 00327.png
+[infer] 00334.png
+[infer] 00341.png
+[infer] 00391.png
+[infer] 00409.png
+[infer] 00410.png
+[infer] 00412.png
+[infer] 00421.png
+[infer] 00425.png
+[infer] 00426.png
+[infer] 00438.png
+[infer] 00439.png
+[infer] 00440.png
+[infer] 00451.png
+[infer] 00452.png
+[infer] 00453.png
+[infer] 00455.png
+[infer] 00457.png
+[infer] 00460.png
+[infer] 00467.png
+[infer] 00469.png
+[infer] 00472.png
+[infer] 00475.png
+[infer] 00506.png
+[infer] 00507.png
+[infer] 00508.png
+[infer] 00511.png
+[infer] 00512.png
+[infer] 00515.png
+[infer] 00540.png
+[infer] 00553.png
+[infer] 00558.png
+[infer] 00559.png
+[infer] 00560.png
+[infer] 00586.png
+[infer] 00588.png
+[infer] 00598.png
+[infer] 00602.png
+[infer] 00631.png
+[infer] 00639.png
+[infer] 00681.png
+[infer] 00693.png
+[infer] 00694.png
+[infer] 01231.png
+[infer] 01237.png
+[infer] 01243.png
+[infer] 01279.png
+[infer] 01280.png
+[infer] 01281.png
+[infer] 01298.png
+[infer] 01299.png
+[infer] 01451.png
+[infer] 01455.png
+[infer] 01464.png
+[infer] 01483.png
+[infer] 01489.png
+[infer] 01490.png
+[infer] 03877.png
+[infer] 03878.png
+[infer] 03887.png
+[infer] 03897.png
+[infer] 03898.png
+[infer] 03899.png
+[infer] 03906.png
+[infer] 03909.png
+[infer] 03915.png
+[infer] 03931.png
+[infer] 03933.png
+[infer] 03947.png
+[infer] 03971.png
+[infer] 03973.png
+[infer] 03989.png
+[infer] 04010.png
+[infer] 04013.png
+[infer] 04015.png
+[infer] 04022.png
+[infer] 04023.png
+[infer] 04028.png
+2026-12-15T10:37:18 [cp5q] [cp5] G3 m3fdN s49 rc 0 images 81/81
+2026-12-15T10:37:18 [cp5q] G3 TherA-B s50 m3fdN -> W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_m3fdN_s50
+W1215 10:37:23.052000 2548 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 00183.png
+[infer] 00189.png
+[infer] 00190.png
+[infer] 00327.png
+[infer] 00334.png
+[infer] 00341.png
+[infer] 00391.png
+[infer] 00409.png
+[infer] 00410.png
+[infer] 00412.png
+[infer] 00421.png
+[infer] 00425.png
+[infer] 00426.png
+[infer] 00438.png
+[infer] 00439.png
+[infer] 00440.png
+[infer] 00451.png
+[infer] 00452.png
+[infer] 00453.png
+[infer] 00455.png
+[infer] 00457.png
+[infer] 00460.png
+[infer] 00467.png
+[infer] 00469.png
+[infer] 00472.png
+[infer] 00475.png
+[infer] 00506.png
+[infer] 00507.png
+[infer] 00508.png
+[infer] 00511.png
+[infer] 00512.png
+[infer] 00515.png
+[infer] 00540.png
+[infer] 00553.png
+[infer] 00558.png
+[infer] 00559.png
+[infer] 00560.png
+[infer] 00586.png
+[infer] 00588.png
+[infer] 00598.png
+[infer] 00602.png
+[infer] 00631.png
+[infer] 00639.png
+[infer] 00681.png
+[infer] 00693.png
+[infer] 00694.png
+[infer] 01231.png
+[infer] 01237.png
+[infer] 01243.png
+[infer] 01279.png
+[infer] 01280.png
+[infer] 01281.png
+[infer] 01298.png
+[infer] 01299.png
+[infer] 01451.png
+[infer] 01455.png
+[infer] 01464.png
+[infer] 01483.png
+[infer] 01489.png
+[infer] 01490.png
+[infer] 03877.png
+[infer] 03878.png
+[infer] 03887.png
+[infer] 03897.png
+[infer] 03898.png
+[infer] 03899.png
+[infer] 03906.png
+[infer] 03909.png
+[infer] 03915.png
+[infer] 03931.png
+[infer] 03933.png
+[infer] 03947.png
+[infer] 03971.png
+[infer] 03973.png
+[infer] 03989.png
+[infer] 04010.png
+[infer] 04013.png
+[infer] 04015.png
+[infer] 04022.png
+[infer] 04023.png
+[infer] 04028.png
+2026-12-15T11:16:56 [cp5q] [cp5] G3 m3fdN s50 rc 0 images 81/81
+2026-12-15T11:16:56 [cp5q] G3 TherA-B s51 m3fdN -> W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_m3fdN_s51
+W1215 11:17:01.744000 3916 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 00183.png
+[infer] 00189.png
+[infer] 00190.png
+[infer] 00327.png
+[infer] 00334.png
+[infer] 00341.png
+[infer] 00391.png
+[infer] 00409.png
+[infer] 00410.png
+[infer] 00412.png
+[infer] 00421.png
+[infer] 00425.png
+[infer] 00426.png
+[infer] 00438.png
+[infer] 00439.png
+[infer] 00440.png
+[infer] 00451.png
+[infer] 00452.png
+[infer] 00453.png
+[infer] 00455.png
+[infer] 00457.png
+[infer] 00460.png
+[infer] 00467.png
+[infer] 00469.png
+[infer] 00472.png
+[infer] 00475.png
+[infer] 00506.png
+[infer] 00507.png
+[infer] 00508.png
+[infer] 00511.png
+[infer] 00512.png
+[infer] 00515.png
+[infer] 00540.png
+[infer] 00553.png
+[infer] 00558.png
+[infer] 00559.png
+[infer] 00560.png
+[infer] 00586.png
+[infer] 00588.png
+[infer] 00598.png
+[infer] 00602.png
+[infer] 00631.png
+[infer] 00639.png
+[infer] 00681.png
+[infer] 00693.png
+[infer] 00694.png
+[infer] 01231.png
+[infer] 01237.png
+[infer] 01243.png
+[infer] 01279.png
+[infer] 01280.png
+[infer] 01281.png
+[infer] 01298.png
+[infer] 01299.png
+[infer] 01451.png
+[infer] 01455.png
+[infer] 01464.png
+[infer] 01483.png
+[infer] 01489.png
+[infer] 01490.png
+[infer] 03877.png
+[infer] 03878.png
+[infer] 03887.png
+[infer] 03897.png
+[infer] 03898.png
+[infer] 03899.png
+[infer] 03906.png
+[infer] 03909.png
+[infer] 03915.png
+[infer] 03931.png
+[infer] 03933.png
+[infer] 03947.png
+[infer] 03971.png
+[infer] 03973.png
+[infer] 03989.png
+[infer] 04010.png
+[infer] 04013.png
+[infer] 04015.png
+[infer] 04022.png
+[infer] 04023.png
+[infer] 04028.png
+2026-12-15T11:56:36 [cp5q] [cp5] G3 m3fdN s51 rc 0 images 81/81
+2026-12-15T11:56:36 [cp5q] G4 TherA-B s46 kaistN -> W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_kaistN_s46
+W1215 11:56:41.014000 21624 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] set09_V000_I00039.png
+[infer] set09_V000_I00159.png
+[infer] set09_V000_I00179.png
+[infer] set09_V000_I00299.png
+[infer] set09_V000_I00379.png
+[infer] set09_V000_I00399.png
+[infer] set09_V000_I00419.png
+[infer] set09_V000_I00559.png
+[infer] set09_V000_I00599.png
+[infer] set09_V000_I00619.png
+[infer] set09_V000_I00659.png
+[infer] set09_V000_I00779.png
+[infer] set09_V000_I00839.png
+[infer] set09_V000_I00859.png
+[infer] set09_V000_I00899.png
+[infer] set09_V000_I01059.png
+[infer] set09_V000_I01139.png
+[infer] set09_V000_I01179.png
+[infer] set09_V000_I01319.png
+[infer] set09_V000_I01339.png
+[infer] set09_V000_I01419.png
+[infer] set09_V000_I01479.png
+[infer] set09_V000_I01519.png
+[infer] set09_V000_I01619.png
+[infer] set09_V000_I01679.png
+[infer] set09_V000_I01719.png
+[infer] set09_V000_I01939.png
+[infer] set09_V000_I01959.png
+[infer] set09_V000_I01999.png
+[infer] set09_V000_I02019.png
+[infer] set09_V000_I02079.png
+[infer] set09_V000_I02199.png
+[infer] set09_V000_I02239.png
+[infer] set09_V000_I02319.png
+[infer] set09_V000_I02359.png
+[infer] set09_V000_I02499.png
+[infer] set09_V000_I02539.png
+[infer] set09_V000_I02599.png
+[infer] set09_V000_I02699.png
+[infer] set09_V000_I02739.png
+[infer] set09_V000_I02779.png
+[infer] set09_V000_I02859.png
+[infer] set09_V000_I02879.png
+[infer] set09_V000_I02899.png
+[infer] set09_V000_I03059.png
+[infer] set09_V000_I03079.png
+[infer] set09_V000_I03199.png
+[infer] set09_V000_I03239.png
+[infer] set09_V000_I03259.png
+[infer] set09_V000_I03339.png
+[infer] set09_V000_I03439.png
+[infer] set09_V000_I03479.png
+[infer] set09_V000_I03499.png
+[infer] set10_V000_I00059.png
+[infer] set10_V000_I00159.png
+[infer] set10_V000_I00179.png
+[infer] set10_V000_I00219.png
+[infer] set10_V000_I00359.png
+[infer] set10_V000_I00399.png
+[infer] set10_V000_I00439.png
+[infer] set10_V000_I00479.png
+[infer] set10_V000_I00519.png
+[infer] set10_V000_I00639.png
+[infer] set10_V000_I00739.png
+[infer] set10_V000_I00779.png
+[infer] set10_V000_I00839.png
+[infer] set10_V000_I00959.png
+[infer] set10_V000_I00999.png
+[infer] set10_V000_I01159.png
+[infer] set10_V000_I01179.png
+[infer] set10_V000_I01239.png
+[infer] set10_V000_I01359.png
+[infer] set10_V000_I01379.png
+[infer] set10_V000_I01419.png
+[infer] set10_V000_I01539.png
+[infer] set10_V000_I01579.png
+[infer] set10_V000_I01659.png
+[infer] set10_V000_I01679.png
+[infer] set10_V000_I01699.png
+[infer] set10_V000_I01839.png
+[infer] set10_V000_I01919.png
+[infer] set10_V000_I01979.png
+[infer] set10_V000_I02059.png
+[infer] set10_V000_I02179.png
+[infer] set10_V000_I02199.png
+[infer] set10_V000_I02279.png
+[infer] set10_V000_I02299.png
+[infer] set10_V000_I02359.png
+[infer] set10_V000_I02519.png
+[infer] set10_V000_I02539.png
+[infer] set10_V000_I02559.png
+[infer] set10_V000_I02679.png
+[infer] set10_V000_I02699.png
+[infer] set10_V000_I02799.png
+[infer] set10_V000_I02879.png
+[infer] set10_V000_I02959.png
+[infer] set10_V000_I02999.png
+[infer] set10_V000_I03039.png
+[infer] set10_V000_I03139.png
+[infer] set10_V000_I03159.png
+[infer] set10_V000_I03219.png
+[infer] set10_V000_I03379.png
+[infer] set10_V000_I03399.png
+[infer] set10_V000_I03439.png
+[infer] set10_V000_I03479.png
+[infer] set10_V000_I03579.png
+[infer] set10_V000_I03679.png
+[infer] set10_V000_I03739.png
+[infer] set10_V000_I03799.png
+[infer] set10_V000_I03879.png
+[infer] set10_V000_I03939.png
+[infer] set10_V000_I03999.png
+[infer] set10_V000_I04039.png
+[infer] set10_V000_I04159.png
+[infer] set10_V000_I04179.png
+[infer] set10_V000_I04239.png
+[infer] set10_V000_I04259.png
+[infer] set10_V000_I04299.png
+[infer] set10_V000_I04419.png
+[infer] set10_V000_I04539.png
+[infer] set10_V000_I04559.png
+[infer] set10_V000_I04639.png
+[infer] set10_V000_I04659.png
+[infer] set10_V000_I04679.png
+[infer] set10_V001_I00039.png
+[infer] set10_V001_I00119.png
+[infer] set10_V001_I00179.png
+[infer] set10_V001_I00299.png
+[infer] set10_V001_I00359.png
+[infer] set10_V001_I00379.png
+[infer] set10_V001_I00459.png
+[infer] set10_V001_I00499.png
+[infer] set10_V001_I00679.png
+[infer] set10_V001_I00699.png
+[infer] set10_V001_I00779.png
+[infer] set10_V001_I00819.png
+[infer] set10_V001_I00919.png
+[infer] set10_V001_I00939.png
+[infer] set10_V001_I01019.png
+[infer] set10_V001_I01039.png
+[infer] set10_V001_I01159.png
+[infer] set10_V001_I01239.png
+[infer] set10_V001_I01359.png
+[infer] set10_V001_I01399.png
+[infer] set10_V001_I01439.png
+[infer] set10_V001_I01519.png
+[infer] set10_V001_I01699.png
+[infer] set10_V001_I01719.png
+[infer] set10_V001_I01799.png
+[infer] set10_V001_I01839.png
+[infer] set10_V001_I01979.png
+[infer] set10_V001_I01999.png
+[infer] set10_V001_I02019.png
+[infer] set10_V001_I02099.png
+[infer] set10_V001_I02119.png
+[infer] set10_V001_I02299.png
+[infer] set10_V001_I02339.png
+[infer] set10_V001_I02379.png
+[infer] set10_V001_I02419.png
+[infer] set10_V001_I02499.png
+[infer] set10_V001_I02579.png
+[infer] set10_V001_I02679.png
+[infer] set10_V001_I02699.png
+[infer] set10_V001_I02739.png
+[infer] set10_V001_I02879.png
+[infer] set10_V001_I02919.png
+[infer] set10_V001_I02979.png
+[infer] set10_V001_I03039.png
+[infer] set10_V001_I03059.png
+[infer] set10_V001_I03099.png
+[infer] set10_V001_I03239.png
+[infer] set10_V001_I03279.png
+[infer] set10_V001_I03339.png
+[infer] set10_V001_I03539.png
+[infer] set10_V001_I03579.png
+[infer] set10_V001_I03599.png
+[infer] set10_V001_I03719.png
+[infer] set10_V001_I03739.png
+[infer] set10_V001_I03779.png
+[infer] set10_V001_I03839.png
+[infer] set10_V001_I03939.png
+[infer] set10_V001_I03979.png
+[infer] set10_V001_I04059.png
+[infer] set10_V001_I04079.png
+[infer] set10_V001_I04159.png
+[infer] set11_V000_I00079.png
+[infer] set11_V000_I00119.png
+[infer] set11_V000_I00159.png
+[infer] set11_V000_I00259.png
+[infer] set11_V000_I00299.png
+[infer] set11_V000_I00319.png
+[infer] set11_V000_I00439.png
+[infer] set11_V000_I00519.png
+[infer] set11_V000_I00599.png
+[infer] set11_V000_I00679.png
+[infer] set11_V000_I00739.png
+[infer] set11_V000_I00779.png
+[infer] set11_V000_I00859.png
+[infer] set11_V000_I00939.png
+[infer] set11_V000_I00999.png
+[infer] set11_V000_I01059.png
+[infer] set11_V000_I01079.png
+[infer] set11_V000_I01139.png
+[infer] set11_V000_I01219.png
+[infer] set11_V000_I01279.png
+[infer] set11_V000_I01299.png
+[infer] set11_V000_I01419.png
+[infer] set11_V000_I01439.png
+[infer] set11_V000_I01479.png
+[infer] set11_V000_I01619.png
+[infer] set11_V000_I01659.png
+[infer] set11_V000_I01719.png
+[infer] set11_V000_I01819.png
+[infer] set11_V000_I01919.png
+[infer] set11_V000_I01959.png
+[infer] set11_V000_I02019.png
+[infer] set11_V001_I00079.png
+[infer] set11_V001_I00099.png
+[infer] set11_V001_I00199.png
+[infer] set11_V001_I00219.png
+[infer] set11_V001_I00239.png
+[infer] set11_V001_I00319.png
+[infer] set11_V001_I00439.png
+[infer] set11_V001_I00459.png
+[infer] set11_V001_I00499.png
+[infer] set11_V001_I00699.png
+[infer] set11_V001_I00739.png
+[infer] set11_V001_I00799.png
+[infer] set11_V001_I00819.png
+[infer] set11_V001_I00959.png
+[infer] set11_V001_I00999.png
+[infer] set11_V001_I01019.png
+[infer] set11_V001_I01119.png
+[infer] set11_V001_I01199.png
+[infer] set11_V001_I01319.png
+[infer] set11_V001_I01339.png
+[infer] set11_V001_I01399.png
+[infer] set11_V001_I01479.png
+[infer] set11_V001_I01499.png
+[infer] set11_V001_I01519.png
+2026-12-15T13:55:34 [cp5q] [cp5] G4 kaistN s46 rc 0 images 240/240
+2026-12-15T13:55:34 [cp5q] G4 TherA-B s47 kaistN -> W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_kaistN_s47
+W1215 13:55:38.911000 22588 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] set09_V000_I00039.png
+[infer] set09_V000_I00159.png
+[infer] set09_V000_I00179.png
+[infer] set09_V000_I00299.png
+[infer] set09_V000_I00379.png
+[infer] set09_V000_I00399.png
+[infer] set09_V000_I00419.png
+[infer] set09_V000_I00559.png
+[infer] set09_V000_I00599.png
+[infer] set09_V000_I00619.png
+[infer] set09_V000_I00659.png
+[infer] set09_V000_I00779.png
+[infer] set09_V000_I00839.png
+[infer] set09_V000_I00859.png
+[infer] set09_V000_I00899.png
+[infer] set09_V000_I01059.png
+[infer] set09_V000_I01139.png
+[infer] set09_V000_I01179.png
+[infer] set09_V000_I01319.png
+[infer] set09_V000_I01339.png
+[infer] set09_V000_I01419.png
+[infer] set09_V000_I01479.png
+[infer] set09_V000_I01519.png
+[infer] set09_V000_I01619.png
+[infer] set09_V000_I01679.png
+[infer] set09_V000_I01719.png
+[infer] set09_V000_I01939.png
+[infer] set09_V000_I01959.png
+[infer] set09_V000_I01999.png
+[infer] set09_V000_I02019.png
+[infer] set09_V000_I02079.png
+[infer] set09_V000_I02199.png
+[infer] set09_V000_I02239.png
+[infer] set09_V000_I02319.png
+[infer] set09_V000_I02359.png
+[infer] set09_V000_I02499.png
+[infer] set09_V000_I02539.png
+[infer] set09_V000_I02599.png
+[infer] set09_V000_I02699.png
+[infer] set09_V000_I02739.png
+[infer] set09_V000_I02779.png
+[infer] set09_V000_I02859.png
+[infer] set09_V000_I02879.png
+[infer] set09_V000_I02899.png
+[infer] set09_V000_I03059.png
+[infer] set09_V000_I03079.png
+[infer] set09_V000_I03199.png
+[infer] set09_V000_I03239.png
+[infer] set09_V000_I03259.png
+[infer] set09_V000_I03339.png
+[infer] set09_V000_I03439.png
+[infer] set09_V000_I03479.png
+[infer] set09_V000_I03499.png
+[infer] set10_V000_I00059.png
+[infer] set10_V000_I00159.png
+[infer] set10_V000_I00179.png
+[infer] set10_V000_I00219.png
+[infer] set10_V000_I00359.png
+[infer] set10_V000_I00399.png
+[infer] set10_V000_I00439.png
+[infer] set10_V000_I00479.png
+[infer] set10_V000_I00519.png
+[infer] set10_V000_I00639.png
+[infer] set10_V000_I00739.png
+[infer] set10_V000_I00779.png
+[infer] set10_V000_I00839.png
+[infer] set10_V000_I00959.png
+[infer] set10_V000_I00999.png
+[infer] set10_V000_I01159.png
+[infer] set10_V000_I01179.png
+[infer] set10_V000_I01239.png
+[infer] set10_V000_I01359.png
+[infer] set10_V000_I01379.png
+[infer] set10_V000_I01419.png
+[infer] set10_V000_I01539.png
+[infer] set10_V000_I01579.png
+[infer] set10_V000_I01659.png
+[infer] set10_V000_I01679.png
+[infer] set10_V000_I01699.png
+[infer] set10_V000_I01839.png
+[infer] set10_V000_I01919.png
+[infer] set10_V000_I01979.png
+[infer] set10_V000_I02059.png
+[infer] set10_V000_I02179.png
+[infer] set10_V000_I02199.png
+[infer] set10_V000_I02279.png
+[infer] set10_V000_I02299.png
+[infer] set10_V000_I02359.png
+[infer] set10_V000_I02519.png
+[infer] set10_V000_I02539.png
+[infer] set10_V000_I02559.png
+[infer] set10_V000_I02679.png
+[infer] set10_V000_I02699.png
+[infer] set10_V000_I02799.png
+[infer] set10_V000_I02879.png
+[infer] set10_V000_I02959.png
+[infer] set10_V000_I02999.png
+[infer] set10_V000_I03039.png
+[infer] set10_V000_I03139.png
+[infer] set10_V000_I03159.png
+[infer] set10_V000_I03219.png
+[infer] set10_V000_I03379.png
+[infer] set10_V000_I03399.png
+[infer] set10_V000_I03439.png
+[infer] set10_V000_I03479.png
+[infer] set10_V000_I03579.png
+[infer] set10_V000_I03679.png
+[infer] set10_V000_I03739.png
+[infer] set10_V000_I03799.png
+[infer] set10_V000_I03879.png
+[infer] set10_V000_I03939.png
+[infer] set10_V000_I03999.png
+[infer] set10_V000_I04039.png
+[infer] set10_V000_I04159.png
+[infer] set10_V000_I04179.png
+[infer] set10_V000_I04239.png
+[infer] set10_V000_I04259.png
+[infer] set10_V000_I04299.png
+[infer] set10_V000_I04419.png
+[infer] set10_V000_I04539.png
+[infer] set10_V000_I04559.png
+[infer] set10_V000_I04639.png
+[infer] set10_V000_I04659.png
+[infer] set10_V000_I04679.png
+[infer] set10_V001_I00039.png
+[infer] set10_V001_I00119.png
+[infer] set10_V001_I00179.png
+[infer] set10_V001_I00299.png
+[infer] set10_V001_I00359.png
+[infer] set10_V001_I00379.png
+[infer] set10_V001_I00459.png
+[infer] set10_V001_I00499.png
+[infer] set10_V001_I00679.png
+[infer] set10_V001_I00699.png
+[infer] set10_V001_I00779.png
+[infer] set10_V001_I00819.png
+[infer] set10_V001_I00919.png
+[infer] set10_V001_I00939.png
+[infer] set10_V001_I01019.png
+[infer] set10_V001_I01039.png
+[infer] set10_V001_I01159.png
+[infer] set10_V001_I01239.png
+[infer] set10_V001_I01359.png
+[infer] set10_V001_I01399.png
+[infer] set10_V001_I01439.png
+[infer] set10_V001_I01519.png
+[infer] set10_V001_I01699.png
+[infer] set10_V001_I01719.png
+[infer] set10_V001_I01799.png
+[infer] set10_V001_I01839.png
+[infer] set10_V001_I01979.png
+[infer] set10_V001_I01999.png
+[infer] set10_V001_I02019.png
+[infer] set10_V001_I02099.png
+[infer] set10_V001_I02119.png
+[infer] set10_V001_I02299.png
+[infer] set10_V001_I02339.png
+[infer] set10_V001_I02379.png
+[infer] set10_V001_I02419.png
+[infer] set10_V001_I02499.png
+[infer] set10_V001_I02579.png
+[infer] set10_V001_I02679.png
+[infer] set10_V001_I02699.png
+[infer] set10_V001_I02739.png
+[infer] set10_V001_I02879.png
+[infer] set10_V001_I02919.png
+[infer] set10_V001_I02979.png
+[infer] set10_V001_I03039.png
+[infer] set10_V001_I03059.png
+[infer] set10_V001_I03099.png
+[infer] set10_V001_I03239.png
+[infer] set10_V001_I03279.png
+[infer] set10_V001_I03339.png
+[infer] set10_V001_I03539.png
+[infer] set10_V001_I03579.png
+[infer] set10_V001_I03599.png
+[infer] set10_V001_I03719.png
+[infer] set10_V001_I03739.png
+[infer] set10_V001_I03779.png
+[infer] set10_V001_I03839.png
+[infer] set10_V001_I03939.png
+[infer] set10_V001_I03979.png
+[infer] set10_V001_I04059.png
+[infer] set10_V001_I04079.png
+[infer] set10_V001_I04159.png
+[infer] set11_V000_I00079.png
+[infer] set11_V000_I00119.png
+[infer] set11_V000_I00159.png
+[infer] set11_V000_I00259.png
+[infer] set11_V000_I00299.png
+[infer] set11_V000_I00319.png
+[infer] set11_V000_I00439.png
+[infer] set11_V000_I00519.png
+[infer] set11_V000_I00599.png
+[infer] set11_V000_I00679.png
+[infer] set11_V000_I00739.png
+[infer] set11_V000_I00779.png
+[infer] set11_V000_I00859.png
+[infer] set11_V000_I00939.png
+[infer] set11_V000_I00999.png
+[infer] set11_V000_I01059.png
+[infer] set11_V000_I01079.png
+[infer] set11_V000_I01139.png
+[infer] set11_V000_I01219.png
+[infer] set11_V000_I01279.png
+[infer] set11_V000_I01299.png
+[infer] set11_V000_I01419.png
+[infer] set11_V000_I01439.png
+[infer] set11_V000_I01479.png
+[infer] set11_V000_I01619.png
+[infer] set11_V000_I01659.png
+[infer] set11_V000_I01719.png
+[infer] set11_V000_I01819.png
+[infer] set11_V000_I01919.png
+[infer] set11_V000_I01959.png
+[infer] set11_V000_I02019.png
+[infer] set11_V001_I00079.png
+[infer] set11_V001_I00099.png
+[infer] set11_V001_I00199.png
+[infer] set11_V001_I00219.png
+[infer] set11_V001_I00239.png
+[infer] set11_V001_I00319.png
+[infer] set11_V001_I00439.png
+[infer] set11_V001_I00459.png
+[infer] set11_V001_I00499.png
+[infer] set11_V001_I00699.png
+[infer] set11_V001_I00739.png
+[infer] set11_V001_I00799.png
+[infer] set11_V001_I00819.png
+[infer] set11_V001_I00959.png
+[infer] set11_V001_I00999.png
+[infer] set11_V001_I01019.png
+[infer] set11_V001_I01119.png
+[infer] set11_V001_I01199.png
+[infer] set11_V001_I01319.png
+[infer] set11_V001_I01339.png
+[infer] set11_V001_I01399.png
+[infer] set11_V001_I01479.png
+[infer] set11_V001_I01499.png
+[infer] set11_V001_I01519.png
+2026-12-15T15:54:56 [cp5q] [cp5] G4 kaistN s47 rc 0 images 240/240
+2026-12-15T15:54:56 [cp5q] G4 TherA-B s48 kaistN -> W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_kaistN_s48
+W1215 15:55:24.567000 8868 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] set09_V000_I00039.png
+[infer] set09_V000_I00159.png
+[infer] set09_V000_I00179.png
+[infer] set09_V000_I00299.png
+[infer] set09_V000_I00379.png
+[infer] set09_V000_I00399.png
+[infer] set09_V000_I00419.png
+[infer] set09_V000_I00559.png
+[infer] set09_V000_I00599.png
+[infer] set09_V000_I00619.png
+[infer] set09_V000_I00659.png
+[infer] set09_V000_I00779.png
+[infer] set09_V000_I00839.png
+[infer] set09_V000_I00859.png
+[infer] set09_V000_I00899.png
+[infer] set09_V000_I01059.png
+[infer] set09_V000_I01139.png
+[infer] set09_V000_I01179.png
+[infer] set09_V000_I01319.png
+[infer] set09_V000_I01339.png
+[infer] set09_V000_I01419.png
+[infer] set09_V000_I01479.png
+[infer] set09_V000_I01519.png
+[infer] set09_V000_I01619.png
+[infer] set09_V000_I01679.png
+[infer] set09_V000_I01719.png
+[infer] set09_V000_I01939.png
+[infer] set09_V000_I01959.png
+[infer] set09_V000_I01999.png
+[infer] set09_V000_I02019.png
+[infer] set09_V000_I02079.png
+[infer] set09_V000_I02199.png
+[infer] set09_V000_I02239.png
+[infer] set09_V000_I02319.png
+[infer] set09_V000_I02359.png
+[infer] set09_V000_I02499.png
+[infer] set09_V000_I02539.png
+[infer] set09_V000_I02599.png
+[infer] set09_V000_I02699.png
+[infer] set09_V000_I02739.png
+[infer] set09_V000_I02779.png
+[infer] set09_V000_I02859.png
+[infer] set09_V000_I02879.png
+[infer] set09_V000_I02899.png
+[infer] set09_V000_I03059.png
+[infer] set09_V000_I03079.png
+[infer] set09_V000_I03199.png
+[infer] set09_V000_I03239.png
+[infer] set09_V000_I03259.png
+[infer] set09_V000_I03339.png
+[infer] set09_V000_I03439.png
+[infer] set09_V000_I03479.png
+[infer] set09_V000_I03499.png
+[infer] set10_V000_I00059.png
+[infer] set10_V000_I00159.png
+[infer] set10_V000_I00179.png
+[infer] set10_V000_I00219.png
+[infer] set10_V000_I00359.png
+[infer] set10_V000_I00399.png
+[infer] set10_V000_I00439.png
+[infer] set10_V000_I00479.png
+[infer] set10_V000_I00519.png
+[infer] set10_V000_I00639.png
+[infer] set10_V000_I00739.png
+[infer] set10_V000_I00779.png
+[infer] set10_V000_I00839.png
+[infer] set10_V000_I00959.png
+[infer] set10_V000_I00999.png
+[infer] set10_V000_I01159.png
+[infer] set10_V000_I01179.png
+[infer] set10_V000_I01239.png
+[infer] set10_V000_I01359.png
+[infer] set10_V000_I01379.png
+[infer] set10_V000_I01419.png
+[infer] set10_V000_I01539.png
+[infer] set10_V000_I01579.png
+[infer] set10_V000_I01659.png
+[infer] set10_V000_I01679.png
+[infer] set10_V000_I01699.png
+[infer] set10_V000_I01839.png
+[infer] set10_V000_I01919.png
+[infer] set10_V000_I01979.png
+[infer] set10_V000_I02059.png
+[infer] set10_V000_I02179.png
+[infer] set10_V000_I02199.png
+[infer] set10_V000_I02279.png
+[infer] set10_V000_I02299.png
+[infer] set10_V000_I02359.png
+[infer] set10_V000_I02519.png
+[infer] set10_V000_I02539.png
+[infer] set10_V000_I02559.png
+[infer] set10_V000_I02679.png
+[infer] set10_V000_I02699.png
+[infer] set10_V000_I02799.png
+[infer] set10_V000_I02879.png
+[infer] set10_V000_I02959.png
+[infer] set10_V000_I02999.png
+[infer] set10_V000_I03039.png
+[infer] set10_V000_I03139.png
+[infer] set10_V000_I03159.png
+[infer] set10_V000_I03219.png
+[infer] set10_V000_I03379.png
+[infer] set10_V000_I03399.png
+[infer] set10_V000_I03439.png
+[infer] set10_V000_I03479.png
+[infer] set10_V000_I03579.png
+[infer] set10_V000_I03679.png
+[infer] set10_V000_I03739.png
+[infer] set10_V000_I03799.png
+[infer] set10_V000_I03879.png
+[infer] set10_V000_I03939.png
+[infer] set10_V000_I03999.png
+[infer] set10_V000_I04039.png
+[infer] set10_V000_I04159.png
+[infer] set10_V000_I04179.png
+[infer] set10_V000_I04239.png
+[infer] set10_V000_I04259.png
+[infer] set10_V000_I04299.png
+[infer] set10_V000_I04419.png
+[infer] set10_V000_I04539.png
+[infer] set10_V000_I04559.png
+[infer] set10_V000_I04639.png
+[infer] set10_V000_I04659.png
+[infer] set10_V000_I04679.png
+[infer] set10_V001_I00039.png
+[infer] set10_V001_I00119.png
+[infer] set10_V001_I00179.png
+[infer] set10_V001_I00299.png
+[infer] set10_V001_I00359.png
+[infer] set10_V001_I00379.png
+[infer] set10_V001_I00459.png
+[infer] set10_V001_I00499.png
+[infer] set10_V001_I00679.png
+[infer] set10_V001_I00699.png
+[infer] set10_V001_I00779.png
+[infer] set10_V001_I00819.png
+[infer] set10_V001_I00919.png
+[infer] set10_V001_I00939.png
+[infer] set10_V001_I01019.png
+[infer] set10_V001_I01039.png
+[infer] set10_V001_I01159.png
+[infer] set10_V001_I01239.png
+[infer] set10_V001_I01359.png
+[infer] set10_V001_I01399.png
+[infer] set10_V001_I01439.png
+[infer] set10_V001_I01519.png
+[infer] set10_V001_I01699.png
+[infer] set10_V001_I01719.png
+[infer] set10_V001_I01799.png
+[infer] set10_V001_I01839.png
+[infer] set10_V001_I01979.png
+[infer] set10_V001_I01999.png
+[infer] set10_V001_I02019.png
+[infer] set10_V001_I02099.png
+[infer] set10_V001_I02119.png
+[infer] set10_V001_I02299.png
+[infer] set10_V001_I02339.png
+[infer] set10_V001_I02379.png
+[infer] set10_V001_I02419.png
+[infer] set10_V001_I02499.png
+[infer] set10_V001_I02579.png
+[infer] set10_V001_I02679.png
+[infer] set10_V001_I02699.png
+[infer] set10_V001_I02739.png
+[infer] set10_V001_I02879.png
+[infer] set10_V001_I02919.png
+[infer] set10_V001_I02979.png
+[infer] set10_V001_I03039.png
+[infer] set10_V001_I03059.png
+[infer] set10_V001_I03099.png
+[infer] set10_V001_I03239.png
+[infer] set10_V001_I03279.png
+[infer] set10_V001_I03339.png
+[infer] set10_V001_I03539.png
+[infer] set10_V001_I03579.png
+[infer] set10_V001_I03599.png
+[infer] set10_V001_I03719.png
+[infer] set10_V001_I03739.png
+[infer] set10_V001_I03779.png
+[infer] set10_V001_I03839.png
+[infer] set10_V001_I03939.png
+[infer] set10_V001_I03979.png
+[infer] set10_V001_I04059.png
+[infer] set10_V001_I04079.png
+[infer] set10_V001_I04159.png
+[infer] set11_V000_I00079.png
+[infer] set11_V000_I00119.png
+[infer] set11_V000_I00159.png
+[infer] set11_V000_I00259.png
+[infer] set11_V000_I00299.png
+[infer] set11_V000_I00319.png
+[infer] set11_V000_I00439.png
+[infer] set11_V000_I00519.png
+[infer] set11_V000_I00599.png
+[infer] set11_V000_I00679.png
+[infer] set11_V000_I00739.png
+[infer] set11_V000_I00779.png
+[infer] set11_V000_I00859.png
+[infer] set11_V000_I00939.png
+[infer] set11_V000_I00999.png
+[infer] set11_V000_I01059.png
+[infer] set11_V000_I01079.png
+[infer] set11_V000_I01139.png
+[infer] set11_V000_I01219.png
+[infer] set11_V000_I01279.png
+[infer] set11_V000_I01299.png
+[infer] set11_V000_I01419.png
+[infer] set11_V000_I01439.png
+[infer] set11_V000_I01479.png
+[infer] set11_V000_I01619.png
+[infer] set11_V000_I01659.png
+[infer] set11_V000_I01719.png
+[infer] set11_V000_I01819.png
+[infer] set11_V000_I01919.png
+[infer] set11_V000_I01959.png
+[infer] set11_V000_I02019.png
+[infer] set11_V001_I00079.png
+[infer] set11_V001_I00099.png
+[infer] set11_V001_I00199.png
+[infer] set11_V001_I00219.png
+[infer] set11_V001_I00239.png
+[infer] set11_V001_I00319.png
+[infer] set11_V001_I00439.png
+[infer] set11_V001_I00459.png
+[infer] set11_V001_I00499.png
+[infer] set11_V001_I00699.png
+[infer] set11_V001_I00739.png
+[infer] set11_V001_I00799.png
+[infer] set11_V001_I00819.png
+[infer] set11_V001_I00959.png
+[infer] set11_V001_I00999.png
+[infer] set11_V001_I01019.png
+[infer] set11_V001_I01119.png
+[infer] set11_V001_I01199.png
+[infer] set11_V001_I01319.png
+[infer] set11_V001_I01339.png
+[infer] set11_V001_I01399.png
+[infer] set11_V001_I01479.png
+[infer] set11_V001_I01499.png
+[infer] set11_V001_I01519.png
+2026-12-15T17:53:23 [cp5q] [cp5] G4 kaistN s48 rc 0 images 240/240
+2026-12-15T17:53:23 [cp5q] G4 TherA-B s49 kaistN -> W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_kaistN_s49
+W1215 17:53:28.561000 13740 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] set09_V000_I00039.png
+[infer] set09_V000_I00159.png
+[infer] set09_V000_I00179.png
+[infer] set09_V000_I00299.png
+[infer] set09_V000_I00379.png
+[infer] set09_V000_I00399.png
+[infer] set09_V000_I00419.png
+[infer] set09_V000_I00559.png
+[infer] set09_V000_I00599.png
+[infer] set09_V000_I00619.png
+[infer] set09_V000_I00659.png
+[infer] set09_V000_I00779.png
+[infer] set09_V000_I00839.png
+[infer] set09_V000_I00859.png
+[infer] set09_V000_I00899.png
+[infer] set09_V000_I01059.png
+[infer] set09_V000_I01139.png
+[infer] set09_V000_I01179.png
+[infer] set09_V000_I01319.png
+[infer] set09_V000_I01339.png
+[infer] set09_V000_I01419.png
+[infer] set09_V000_I01479.png
+[infer] set09_V000_I01519.png
+[infer] set09_V000_I01619.png
+[infer] set09_V000_I01679.png
+[infer] set09_V000_I01719.png
+[infer] set09_V000_I01939.png
+[infer] set09_V000_I01959.png
+[infer] set09_V000_I01999.png
+[infer] set09_V000_I02019.png
+[infer] set09_V000_I02079.png
+[infer] set09_V000_I02199.png
+[infer] set09_V000_I02239.png
+[infer] set09_V000_I02319.png
+[infer] set09_V000_I02359.png
+[infer] set09_V000_I02499.png
+[infer] set09_V000_I02539.png
+[infer] set09_V000_I02599.png
+[infer] set09_V000_I02699.png
+[infer] set09_V000_I02739.png
+[infer] set09_V000_I02779.png
+[infer] set09_V000_I02859.png
+[infer] set09_V000_I02879.png
+[infer] set09_V000_I02899.png
+[infer] set09_V000_I03059.png
+[infer] set09_V000_I03079.png
+[infer] set09_V000_I03199.png
+[infer] set09_V000_I03239.png
+[infer] set09_V000_I03259.png
+[infer] set09_V000_I03339.png
+[infer] set09_V000_I03439.png
+[infer] set09_V000_I03479.png
+[infer] set09_V000_I03499.png
+[infer] set10_V000_I00059.png
+[infer] set10_V000_I00159.png
+[infer] set10_V000_I00179.png
+[infer] set10_V000_I00219.png
+[infer] set10_V000_I00359.png
+[infer] set10_V000_I00399.png
+[infer] set10_V000_I00439.png
+[infer] set10_V000_I00479.png
+[infer] set10_V000_I00519.png
+[infer] set10_V000_I00639.png
+[infer] set10_V000_I00739.png
+[infer] set10_V000_I00779.png
+[infer] set10_V000_I00839.png
+[infer] set10_V000_I00959.png
+[infer] set10_V000_I00999.png
+[infer] set10_V000_I01159.png
+[infer] set10_V000_I01179.png
+[infer] set10_V000_I01239.png
+[infer] set10_V000_I01359.png
+[infer] set10_V000_I01379.png
+[infer] set10_V000_I01419.png
+[infer] set10_V000_I01539.png
+[infer] set10_V000_I01579.png
+[infer] set10_V000_I01659.png
+[infer] set10_V000_I01679.png
+[infer] set10_V000_I01699.png
+[infer] set10_V000_I01839.png
+[infer] set10_V000_I01919.png
+[infer] set10_V000_I01979.png
+[infer] set10_V000_I02059.png
+[infer] set10_V000_I02179.png
+[infer] set10_V000_I02199.png
+[infer] set10_V000_I02279.png
+[infer] set10_V000_I02299.png
+[infer] set10_V000_I02359.png
+[infer] set10_V000_I02519.png
+[infer] set10_V000_I02539.png
+[infer] set10_V000_I02559.png
+[infer] set10_V000_I02679.png
+[infer] set10_V000_I02699.png
+[infer] set10_V000_I02799.png
+[infer] set10_V000_I02879.png
+[infer] set10_V000_I02959.png
+[infer] set10_V000_I02999.png
+[infer] set10_V000_I03039.png
+[infer] set10_V000_I03139.png
+[infer] set10_V000_I03159.png
+[infer] set10_V000_I03219.png
+[infer] set10_V000_I03379.png
+[infer] set10_V000_I03399.png
+[infer] set10_V000_I03439.png
+[infer] set10_V000_I03479.png
+[infer] set10_V000_I03579.png
+[infer] set10_V000_I03679.png
+[infer] set10_V000_I03739.png
+[infer] set10_V000_I03799.png
+[infer] set10_V000_I03879.png
+[infer] set10_V000_I03939.png
+[infer] set10_V000_I03999.png
+[infer] set10_V000_I04039.png
+[infer] set10_V000_I04159.png
+[infer] set10_V000_I04179.png
+[infer] set10_V000_I04239.png
+[infer] set10_V000_I04259.png
+[infer] set10_V000_I04299.png
+[infer] set10_V000_I04419.png
+[infer] set10_V000_I04539.png
+[infer] set10_V000_I04559.png
+[infer] set10_V000_I04639.png
+[infer] set10_V000_I04659.png
+[infer] set10_V000_I04679.png
+[infer] set10_V001_I00039.png
+[infer] set10_V001_I00119.png
+[infer] set10_V001_I00179.png
+[infer] set10_V001_I00299.png
+[infer] set10_V001_I00359.png
+[infer] set10_V001_I00379.png
+[infer] set10_V001_I00459.png
+[infer] set10_V001_I00499.png
+[infer] set10_V001_I00679.png
+[infer] set10_V001_I00699.png
+[infer] set10_V001_I00779.png
+[infer] set10_V001_I00819.png
+[infer] set10_V001_I00919.png
+[infer] set10_V001_I00939.png
+[infer] set10_V001_I01019.png
+[infer] set10_V001_I01039.png
+[infer] set10_V001_I01159.png
+[infer] set10_V001_I01239.png
+[infer] set10_V001_I01359.png
+[infer] set10_V001_I01399.png
+[infer] set10_V001_I01439.png
+[infer] set10_V001_I01519.png
+[infer] set10_V001_I01699.png
+[infer] set10_V001_I01719.png
+[infer] set10_V001_I01799.png
+[infer] set10_V001_I01839.png
+[infer] set10_V001_I01979.png
+[infer] set10_V001_I01999.png
+[infer] set10_V001_I02019.png
+[infer] set10_V001_I02099.png
+[infer] set10_V001_I02119.png
+[infer] set10_V001_I02299.png
+[infer] set10_V001_I02339.png
+[infer] set10_V001_I02379.png
+[infer] set10_V001_I02419.png
+[infer] set10_V001_I02499.png
+[infer] set10_V001_I02579.png
+[infer] set10_V001_I02679.png
+[infer] set10_V001_I02699.png
+[infer] set10_V001_I02739.png
+[infer] set10_V001_I02879.png
+[infer] set10_V001_I02919.png
+[infer] set10_V001_I02979.png
+[infer] set10_V001_I03039.png
+[infer] set10_V001_I03059.png
+[infer] set10_V001_I03099.png
+[infer] set10_V001_I03239.png
+[infer] set10_V001_I03279.png
+[infer] set10_V001_I03339.png
+[infer] set10_V001_I03539.png
+[infer] set10_V001_I03579.png
+[infer] set10_V001_I03599.png
+[infer] set10_V001_I03719.png
+[infer] set10_V001_I03739.png
+[infer] set10_V001_I03779.png
+[infer] set10_V001_I03839.png
+[infer] set10_V001_I03939.png
+[infer] set10_V001_I03979.png
+[infer] set10_V001_I04059.png
+[infer] set10_V001_I04079.png
+[infer] set10_V001_I04159.png
+[infer] set11_V000_I00079.png
+[infer] set11_V000_I00119.png
+[infer] set11_V000_I00159.png
+[infer] set11_V000_I00259.png
+[infer] set11_V000_I00299.png
+[infer] set11_V000_I00319.png
+[infer] set11_V000_I00439.png
+[infer] set11_V000_I00519.png
+[infer] set11_V000_I00599.png
+[infer] set11_V000_I00679.png
+[infer] set11_V000_I00739.png
+[infer] set11_V000_I00779.png
+[infer] set11_V000_I00859.png
+[infer] set11_V000_I00939.png
+[infer] set11_V000_I00999.png
+[infer] set11_V000_I01059.png
+[infer] set11_V000_I01079.png
+[infer] set11_V000_I01139.png
+[infer] set11_V000_I01219.png
+[infer] set11_V000_I01279.png
+[infer] set11_V000_I01299.png
+[infer] set11_V000_I01419.png
+[infer] set11_V000_I01439.png
+[infer] set11_V000_I01479.png
+[infer] set11_V000_I01619.png
+[infer] set11_V000_I01659.png
+[infer] set11_V000_I01719.png
+[infer] set11_V000_I01819.png
+[infer] set11_V000_I01919.png
+[infer] set11_V000_I01959.png
+[infer] set11_V000_I02019.png
+[infer] set11_V001_I00079.png
+[infer] set11_V001_I00099.png
+[infer] set11_V001_I00199.png
+[infer] set11_V001_I00219.png
+[infer] set11_V001_I00239.png
+[infer] set11_V001_I00319.png
+[infer] set11_V001_I00439.png
+[infer] set11_V001_I00459.png
+[infer] set11_V001_I00499.png
+[infer] set11_V001_I00699.png
+[infer] set11_V001_I00739.png
+[infer] set11_V001_I00799.png
+[infer] set11_V001_I00819.png
+[infer] set11_V001_I00959.png
+[infer] set11_V001_I00999.png
+[infer] set11_V001_I01019.png
+[infer] set11_V001_I01119.png
+[infer] set11_V001_I01199.png
+[infer] set11_V001_I01319.png
+[infer] set11_V001_I01339.png
+[infer] set11_V001_I01399.png
+[infer] set11_V001_I01479.png
+[infer] set11_V001_I01499.png
+[infer] set11_V001_I01519.png
+2026-12-15T19:53:22 [cp5q] [cp5] G4 kaistN s49 rc 0 images 240/240
+2026-12-15T19:53:22 [cp5q] G4 TherA-B s50 kaistN -> W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_kaistN_s50
+W1215 19:53:28.042000 536 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] set09_V000_I00039.png
+[infer] set09_V000_I00159.png
+[infer] set09_V000_I00179.png
+[infer] set09_V000_I00299.png
+[infer] set09_V000_I00379.png
+[infer] set09_V000_I00399.png
+[infer] set09_V000_I00419.png
+[infer] set09_V000_I00559.png
+[infer] set09_V000_I00599.png
+[infer] set09_V000_I00619.png
+[infer] set09_V000_I00659.png
+[infer] set09_V000_I00779.png
+[infer] set09_V000_I00839.png
+[infer] set09_V000_I00859.png
+[infer] set09_V000_I00899.png
+[infer] set09_V000_I01059.png
+[infer] set09_V000_I01139.png
+[infer] set09_V000_I01179.png
+[infer] set09_V000_I01319.png
+[infer] set09_V000_I01339.png
+[infer] set09_V000_I01419.png
+[infer] set09_V000_I01479.png
+[infer] set09_V000_I01519.png
+[infer] set09_V000_I01619.png
+[infer] set09_V000_I01679.png
+[infer] set09_V000_I01719.png
+[infer] set09_V000_I01939.png
+[infer] set09_V000_I01959.png
+[infer] set09_V000_I01999.png
+[infer] set09_V000_I02019.png
+[infer] set09_V000_I02079.png
+[infer] set09_V000_I02199.png
+[infer] set09_V000_I02239.png
+[infer] set09_V000_I02319.png
+[infer] set09_V000_I02359.png
+[infer] set09_V000_I02499.png
+[infer] set09_V000_I02539.png
+[infer] set09_V000_I02599.png
+[infer] set09_V000_I02699.png
+[infer] set09_V000_I02739.png
+[infer] set09_V000_I02779.png
+[infer] set09_V000_I02859.png
+[infer] set09_V000_I02879.png
+[infer] set09_V000_I02899.png
+[infer] set09_V000_I03059.png
+[infer] set09_V000_I03079.png
+[infer] set09_V000_I03199.png
+[infer] set09_V000_I03239.png
+[infer] set09_V000_I03259.png
+[infer] set09_V000_I03339.png
+[infer] set09_V000_I03439.png
+[infer] set09_V000_I03479.png
+[infer] set09_V000_I03499.png
+[infer] set10_V000_I00059.png
+[infer] set10_V000_I00159.png
+[infer] set10_V000_I00179.png
+[infer] set10_V000_I00219.png
+[infer] set10_V000_I00359.png
+[infer] set10_V000_I00399.png
+[infer] set10_V000_I00439.png
+[infer] set10_V000_I00479.png
+[infer] set10_V000_I00519.png
+[infer] set10_V000_I00639.png
+[infer] set10_V000_I00739.png
+[infer] set10_V000_I00779.png
+[infer] set10_V000_I00839.png
+[infer] set10_V000_I00959.png
+[infer] set10_V000_I00999.png
+[infer] set10_V000_I01159.png
+[infer] set10_V000_I01179.png
+[infer] set10_V000_I01239.png
+[infer] set10_V000_I01359.png
+[infer] set10_V000_I01379.png
+[infer] set10_V000_I01419.png
+[infer] set10_V000_I01539.png
+[infer] set10_V000_I01579.png
+[infer] set10_V000_I01659.png
+[infer] set10_V000_I01679.png
+[infer] set10_V000_I01699.png
+[infer] set10_V000_I01839.png
+[infer] set10_V000_I01919.png
+[infer] set10_V000_I01979.png
+[infer] set10_V000_I02059.png
+[infer] set10_V000_I02179.png
+[infer] set10_V000_I02199.png
+[infer] set10_V000_I02279.png
+[infer] set10_V000_I02299.png
+[infer] set10_V000_I02359.png
+[infer] set10_V000_I02519.png
+[infer] set10_V000_I02539.png
+[infer] set10_V000_I02559.png
+[infer] set10_V000_I02679.png
+[infer] set10_V000_I02699.png
+[infer] set10_V000_I02799.png
+[infer] set10_V000_I02879.png
+[infer] set10_V000_I02959.png
+[infer] set10_V000_I02999.png
+[infer] set10_V000_I03039.png
+[infer] set10_V000_I03139.png
+[infer] set10_V000_I03159.png
+[infer] set10_V000_I03219.png
+[infer] set10_V000_I03379.png
+[infer] set10_V000_I03399.png
+[infer] set10_V000_I03439.png
+[infer] set10_V000_I03479.png
+[infer] set10_V000_I03579.png
+[infer] set10_V000_I03679.png
+[infer] set10_V000_I03739.png
+[infer] set10_V000_I03799.png
+[infer] set10_V000_I03879.png
+[infer] set10_V000_I03939.png
+[infer] set10_V000_I03999.png
+[infer] set10_V000_I04039.png
+[infer] set10_V000_I04159.png
+[infer] set10_V000_I04179.png
+[infer] set10_V000_I04239.png
+[infer] set10_V000_I04259.png
+[infer] set10_V000_I04299.png
+[infer] set10_V000_I04419.png
+[infer] set10_V000_I04539.png
+[infer] set10_V000_I04559.png
+[infer] set10_V000_I04639.png
+[infer] set10_V000_I04659.png
+[infer] set10_V000_I04679.png
+[infer] set10_V001_I00039.png
+[infer] set10_V001_I00119.png
+[infer] set10_V001_I00179.png
+[infer] set10_V001_I00299.png
+[infer] set10_V001_I00359.png
+[infer] set10_V001_I00379.png
+[infer] set10_V001_I00459.png
+[infer] set10_V001_I00499.png
+[infer] set10_V001_I00679.png
+[infer] set10_V001_I00699.png
+[infer] set10_V001_I00779.png
+[infer] set10_V001_I00819.png
+[infer] set10_V001_I00919.png
+[infer] set10_V001_I00939.png
+[infer] set10_V001_I01019.png
+[infer] set10_V001_I01039.png
+[infer] set10_V001_I01159.png
+[infer] set10_V001_I01239.png
+[infer] set10_V001_I01359.png
+[infer] set10_V001_I01399.png
+[infer] set10_V001_I01439.png
+[infer] set10_V001_I01519.png
+[infer] set10_V001_I01699.png
+[infer] set10_V001_I01719.png
+[infer] set10_V001_I01799.png
+[infer] set10_V001_I01839.png
+[infer] set10_V001_I01979.png
+[infer] set10_V001_I01999.png
+[infer] set10_V001_I02019.png
+[infer] set10_V001_I02099.png
+[infer] set10_V001_I02119.png
+[infer] set10_V001_I02299.png
+[infer] set10_V001_I02339.png
+[infer] set10_V001_I02379.png
+[infer] set10_V001_I02419.png
+[infer] set10_V001_I02499.png
+[infer] set10_V001_I02579.png
+[infer] set10_V001_I02679.png
+[infer] set10_V001_I02699.png
+[infer] set10_V001_I02739.png
+[infer] set10_V001_I02879.png
+[infer] set10_V001_I02919.png
+[infer] set10_V001_I02979.png
+[infer] set10_V001_I03039.png
+[infer] set10_V001_I03059.png
+[infer] set10_V001_I03099.png
+[infer] set10_V001_I03239.png
+[infer] set10_V001_I03279.png
+[infer] set10_V001_I03339.png
+[infer] set10_V001_I03539.png
+[infer] set10_V001_I03579.png
+[infer] set10_V001_I03599.png
+[infer] set10_V001_I03719.png
+[infer] set10_V001_I03739.png
+[infer] set10_V001_I03779.png
+[infer] set10_V001_I03839.png
+[infer] set10_V001_I03939.png
+[infer] set10_V001_I03979.png
+[infer] set10_V001_I04059.png
+[infer] set10_V001_I04079.png
+[infer] set10_V001_I04159.png
+[infer] set11_V000_I00079.png
+[infer] set11_V000_I00119.png
+[infer] set11_V000_I00159.png
+[infer] set11_V000_I00259.png
+[infer] set11_V000_I00299.png
+[infer] set11_V000_I00319.png
+[infer] set11_V000_I00439.png
+[infer] set11_V000_I00519.png
+[infer] set11_V000_I00599.png
+[infer] set11_V000_I00679.png
+[infer] set11_V000_I00739.png
+[infer] set11_V000_I00779.png
+[infer] set11_V000_I00859.png
+[infer] set11_V000_I00939.png
+[infer] set11_V000_I00999.png
+[infer] set11_V000_I01059.png
+[infer] set11_V000_I01079.png
+[infer] set11_V000_I01139.png
+[infer] set11_V000_I01219.png
+[infer] set11_V000_I01279.png
+[infer] set11_V000_I01299.png
+[infer] set11_V000_I01419.png
+[infer] set11_V000_I01439.png
+[infer] set11_V000_I01479.png
+[infer] set11_V000_I01619.png
+[infer] set11_V000_I01659.png
+[infer] set11_V000_I01719.png
+[infer] set11_V000_I01819.png
+[infer] set11_V000_I01919.png
+[infer] set11_V000_I01959.png
+[infer] set11_V000_I02019.png
+[infer] set11_V001_I00079.png
+[infer] set11_V001_I00099.png
+[infer] set11_V001_I00199.png
+[infer] set11_V001_I00219.png
+[infer] set11_V001_I00239.png
+[infer] set11_V001_I00319.png
+[infer] set11_V001_I00439.png
+[infer] set11_V001_I00459.png
+[infer] set11_V001_I00499.png
+[infer] set11_V001_I00699.png
+[infer] set11_V001_I00739.png
+[infer] set11_V001_I00799.png
+[infer] set11_V001_I00819.png
+[infer] set11_V001_I00959.png
+[infer] set11_V001_I00999.png
+[infer] set11_V001_I01019.png
+[infer] set11_V001_I01119.png
+[infer] set11_V001_I01199.png
+[infer] set11_V001_I01319.png
+[infer] set11_V001_I01339.png
+[infer] set11_V001_I01399.png
+[infer] set11_V001_I01479.png
+[infer] set11_V001_I01499.png
+[infer] set11_V001_I01519.png
+2026-12-15T21:52:41 [cp5q] [cp5] G4 kaistN s50 rc 0 images 240/240
+2026-12-15T21:52:41 [cp5q] G4 TherA-B s51 kaistN -> W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_kaistN_s51
+W1215 21:52:47.409000 616 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] set09_V000_I00039.png
+[infer] set09_V000_I00159.png
+[infer] set09_V000_I00179.png
+[infer] set09_V000_I00299.png
+[infer] set09_V000_I00379.png
+[infer] set09_V000_I00399.png
+[infer] set09_V000_I00419.png
+[infer] set09_V000_I00559.png
+[infer] set09_V000_I00599.png
+[infer] set09_V000_I00619.png
+[infer] set09_V000_I00659.png
+[infer] set09_V000_I00779.png
+[infer] set09_V000_I00839.png
+[infer] set09_V000_I00859.png
+[infer] set09_V000_I00899.png
+[infer] set09_V000_I01059.png
+[infer] set09_V000_I01139.png
+[infer] set09_V000_I01179.png
+[infer] set09_V000_I01319.png
+[infer] set09_V000_I01339.png
+[infer] set09_V000_I01419.png
+[infer] set09_V000_I01479.png
+[infer] set09_V000_I01519.png
+[infer] set09_V000_I01619.png
+[infer] set09_V000_I01679.png
+[infer] set09_V000_I01719.png
+[infer] set09_V000_I01939.png
+[infer] set09_V000_I01959.png
+[infer] set09_V000_I01999.png
+[infer] set09_V000_I02019.png
+[infer] set09_V000_I02079.png
+[infer] set09_V000_I02199.png
+[infer] set09_V000_I02239.png
+[infer] set09_V000_I02319.png
+[infer] set09_V000_I02359.png
+[infer] set09_V000_I02499.png
+[infer] set09_V000_I02539.png
+[infer] set09_V000_I02599.png
+[infer] set09_V000_I02699.png
+[infer] set09_V000_I02739.png
+[infer] set09_V000_I02779.png
+[infer] set09_V000_I02859.png
+[infer] set09_V000_I02879.png
+[infer] set09_V000_I02899.png
+[infer] set09_V000_I03059.png
+[infer] set09_V000_I03079.png
+[infer] set09_V000_I03199.png
+[infer] set09_V000_I03239.png
+[infer] set09_V000_I03259.png
+[infer] set09_V000_I03339.png
+[infer] set09_V000_I03439.png
+[infer] set09_V000_I03479.png
+[infer] set09_V000_I03499.png
+[infer] set10_V000_I00059.png
+[infer] set10_V000_I00159.png
+[infer] set10_V000_I00179.png
+[infer] set10_V000_I00219.png
+[infer] set10_V000_I00359.png
+[infer] set10_V000_I00399.png
+[infer] set10_V000_I00439.png
+[infer] set10_V000_I00479.png
+[infer] set10_V000_I00519.png
+[infer] set10_V000_I00639.png
+[infer] set10_V000_I00739.png
+[infer] set10_V000_I00779.png
+[infer] set10_V000_I00839.png
+[infer] set10_V000_I00959.png
+[infer] set10_V000_I00999.png
+[infer] set10_V000_I01159.png
+[infer] set10_V000_I01179.png
+[infer] set10_V000_I01239.png
+[infer] set10_V000_I01359.png
+[infer] set10_V000_I01379.png
+[infer] set10_V000_I01419.png
+[infer] set10_V000_I01539.png
+[infer] set10_V000_I01579.png
+[infer] set10_V000_I01659.png
+[infer] set10_V000_I01679.png
+[infer] set10_V000_I01699.png
+[infer] set10_V000_I01839.png
+[infer] set10_V000_I01919.png
+[infer] set10_V000_I01979.png
+[infer] set10_V000_I02059.png
+[infer] set10_V000_I02179.png
+[infer] set10_V000_I02199.png
+[infer] set10_V000_I02279.png
+[infer] set10_V000_I02299.png
+[infer] set10_V000_I02359.png
+[infer] set10_V000_I02519.png
+[infer] set10_V000_I02539.png
+[infer] set10_V000_I02559.png
+[infer] set10_V000_I02679.png
+[infer] set10_V000_I02699.png
+[infer] set10_V000_I02799.png
+[infer] set10_V000_I02879.png
+[infer] set10_V000_I02959.png
+[infer] set10_V000_I02999.png
+[infer] set10_V000_I03039.png
+[infer] set10_V000_I03139.png
+[infer] set10_V000_I03159.png
+[infer] set10_V000_I03219.png
+[infer] set10_V000_I03379.png
+[infer] set10_V000_I03399.png
+[infer] set10_V000_I03439.png
+[infer] set10_V000_I03479.png
+[infer] set10_V000_I03579.png
+[infer] set10_V000_I03679.png
+[infer] set10_V000_I03739.png
+[infer] set10_V000_I03799.png
+[infer] set10_V000_I03879.png
+[infer] set10_V000_I03939.png
+[infer] set10_V000_I03999.png
+[infer] set10_V000_I04039.png
+[infer] set10_V000_I04159.png
+[infer] set10_V000_I04179.png
+[infer] set10_V000_I04239.png
+[infer] set10_V000_I04259.png
+[infer] set10_V000_I04299.png
+[infer] set10_V000_I04419.png
+[infer] set10_V000_I04539.png
+[infer] set10_V000_I04559.png
+[infer] set10_V000_I04639.png
+[infer] set10_V000_I04659.png
+[infer] set10_V000_I04679.png
+[infer] set10_V001_I00039.png
+[infer] set10_V001_I00119.png
+[infer] set10_V001_I00179.png
+[infer] set10_V001_I00299.png
+[infer] set10_V001_I00359.png
+[infer] set10_V001_I00379.png
+[infer] set10_V001_I00459.png
+[infer] set10_V001_I00499.png
+[infer] set10_V001_I00679.png
+[infer] set10_V001_I00699.png
+[infer] set10_V001_I00779.png
+[infer] set10_V001_I00819.png
+[infer] set10_V001_I00919.png
+[infer] set10_V001_I00939.png
+[infer] set10_V001_I01019.png
+[infer] set10_V001_I01039.png
+[infer] set10_V001_I01159.png
+[infer] set10_V001_I01239.png
+[infer] set10_V001_I01359.png
+[infer] set10_V001_I01399.png
+[infer] set10_V001_I01439.png
+[infer] set10_V001_I01519.png
+[infer] set10_V001_I01699.png
+[infer] set10_V001_I01719.png
+[infer] set10_V001_I01799.png
+[infer] set10_V001_I01839.png
+[infer] set10_V001_I01979.png
+[infer] set10_V001_I01999.png
+[infer] set10_V001_I02019.png
+[infer] set10_V001_I02099.png
+[infer] set10_V001_I02119.png
+[infer] set10_V001_I02299.png
+[infer] set10_V001_I02339.png
+[infer] set10_V001_I02379.png
+[infer] set10_V001_I02419.png
+[infer] set10_V001_I02499.png
+[infer] set10_V001_I02579.png
+[infer] set10_V001_I02679.png
+[infer] set10_V001_I02699.png
+[infer] set10_V001_I02739.png
+[infer] set10_V001_I02879.png
+[infer] set10_V001_I02919.png
+[infer] set10_V001_I02979.png
+[infer] set10_V001_I03039.png
+[infer] set10_V001_I03059.png
+[infer] set10_V001_I03099.png
+[infer] set10_V001_I03239.png
+[infer] set10_V001_I03279.png
+[infer] set10_V001_I03339.png
+[infer] set10_V001_I03539.png
+[infer] set10_V001_I03579.png
+[infer] set10_V001_I03599.png
+[infer] set10_V001_I03719.png
+[infer] set10_V001_I03739.png
+[infer] set10_V001_I03779.png
+[infer] set10_V001_I03839.png
+[infer] set10_V001_I03939.png
+[infer] set10_V001_I03979.png
+[infer] set10_V001_I04059.png
+[infer] set10_V001_I04079.png
+[infer] set10_V001_I04159.png
+[infer] set11_V000_I00079.png
+[infer] set11_V000_I00119.png
+[infer] set11_V000_I00159.png
+[infer] set11_V000_I00259.png
+[infer] set11_V000_I00299.png
+[infer] set11_V000_I00319.png
+[infer] set11_V000_I00439.png
+[infer] set11_V000_I00519.png
+[infer] set11_V000_I00599.png
+[infer] set11_V000_I00679.png
+[infer] set11_V000_I00739.png
+[infer] set11_V000_I00779.png
+[infer] set11_V000_I00859.png
+[infer] set11_V000_I00939.png
+[infer] set11_V000_I00999.png
+[infer] set11_V000_I01059.png
+[infer] set11_V000_I01079.png
+[infer] set11_V000_I01139.png
+[infer] set11_V000_I01219.png
+[infer] set11_V000_I01279.png
+[infer] set11_V000_I01299.png
+[infer] set11_V000_I01419.png
+[infer] set11_V000_I01439.png
+[infer] set11_V000_I01479.png
+[infer] set11_V000_I01619.png
+[infer] set11_V000_I01659.png
+[infer] set11_V000_I01719.png
+[infer] set11_V000_I01819.png
+[infer] set11_V000_I01919.png
+[infer] set11_V000_I01959.png
+[infer] set11_V000_I02019.png
+[infer] set11_V001_I00079.png
+[infer] set11_V001_I00099.png
+[infer] set11_V001_I00199.png
+[infer] set11_V001_I00219.png
+[infer] set11_V001_I00239.png
+[infer] set11_V001_I00319.png
+[infer] set11_V001_I00439.png
+[infer] set11_V001_I00459.png
+[infer] set11_V001_I00499.png
+[infer] set11_V001_I00699.png
+[infer] set11_V001_I00739.png
+[infer] set11_V001_I00799.png
+[infer] set11_V001_I00819.png
+[infer] set11_V001_I00959.png
+[infer] set11_V001_I00999.png
+[infer] set11_V001_I01019.png
+[infer] set11_V001_I01119.png
+[infer] set11_V001_I01199.png
+[infer] set11_V001_I01319.png
+[infer] set11_V001_I01339.png
+[infer] set11_V001_I01399.png
+[infer] set11_V001_I01479.png
+[infer] set11_V001_I01499.png
+[infer] set11_V001_I01519.png
+2026-12-15T23:51:35 [cp5q] [cp5] G4 kaistN s51 rc 0 images 240/240
+2026-12-15T23:51:35 [cp5q] cp5 queue end (all jobs attempted = True)
+2026-12-15T23:51:35 [cp5q] cp5 queue end

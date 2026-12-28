@@ -1,0 +1,77 @@
+{
+ "dom": "m3fdN",
+ "name": "03887",
+ "seed": 42,
+ "grid": 256,
+ "bbox_format": "[x0, y0, x1, y1], x1/y1 exclusive",
+ "contrast": "EA.objz: (mean core - mean ring)/(std ring + std core)",
+ "gray_diff": "mean core - mean ring, gray levels",
+ "persons": [
+  {
+   "obj": "person0",
+   "bbox": [
+    30,
+    151,
+    50,
+    206
+   ],
+   "area": 1100,
+   "contrast": {
+    "real": 0.6154284374265556,
+    "thermalgen": 0.7191493168170482,
+    "thera": 0.3231279334638154,
+    "tabfuse": 0.5428704283539183
+   },
+   "gray_diff": {
+    "real": 53.15012403327009,
+    "thermalgen": 58.153772070626005,
+    "thera": 36.47450605574201,
+    "tabfuse": 47.04897563111045
+   }
+  },
+  {
+   "obj": "person1",
+   "bbox": [
+    34,
+    147,
+    60,
+    209
+   ],
+   "area": 1612,
+   "contrast": {
+    "real": 0.7223257670089529,
+    "thermalgen": 0.7182546552611837,
+    "thera": 0.5546107959907791,
+    "tabfuse": 0.7129965427780833
+   },
+   "gray_diff": {
+    "real": 55.438670753661256,
+    "thermalgen": 54.85597340673242,
+    "thera": 53.28703317555309,
+    "tabfuse": 54.1001834977167
+   }
+  },
+  {
+   "obj": "person2",
+   "bbox": [
+    83,
+    150,
+    100,
+    206
+   ],
+   "area": 952,
+   "contrast": {
+    "real": 0.3938032212296292,
+    "thermalgen": 0.39376510322609276,
+    "thera": 0.34336016652069434,
+    "tabfuse": 0.4413621855667252
+   },
+   "gray_diff": {
+    "real": 25.16275475707525,
+    "thermalgen": 25.782550951415047,
+    "thera": 33.09083116005023,
+    "tabfuse": 29.59441707717569
+   }
+  }
+ ]
+}

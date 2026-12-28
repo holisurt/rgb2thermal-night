@@ -1,0 +1,6 @@
+﻿2026-12-13T13:59:16 worker F7_2 pid 9160 jobs: full fmb 42 --tg7 --part 2/3 | full fmb 43 --tg7 --part 2/3
+2026-12-13T13:59:16 start full fmb 42 --tg7 --part 2/3
+2026-12-13T14:24:58 end full fmb 42 --tg7 --part 2/3 exit 0 :: 2026-12-13T14:24:58 full fmb7 42 2/3 images 58 1537s
+2026-12-13T14:24:58 start full fmb 43 --tg7 --part 2/3
+2026-12-13T14:52:03 end full fmb 43 --tg7 --part 2/3 exit 0 :: 2026-12-13T14:52:02 full fmb7 43 2/3 images 58 1620s
+2026-12-13T14:52:03 worker F7_2 done

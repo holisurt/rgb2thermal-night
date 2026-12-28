@@ -1,0 +1,6 @@
+﻿TEST_LOG #29 rows: 1; DECISIONS D21=1 D22=1
+g2_gate.json: {  "TG": {   "identical_first5": true,   "min_psnr_first5": Infinity,   "mean_abs_dpearson_first5": 0.0,   "max_abs_dpixel_first5": 0.0,   "mean_abs_ddists_first5": 0.0,   "PASS": true  },  "TherA-B": {   "identical_first5": false,   "min_psnr_first5": 68.75184770748382,   "mean_abs_dpearson_first5": 4.470361544632873e-05,   "max_abs_dpixel_first5": 1.0,   "mean_abs_ddists_first5": 0.0002255678176
+TherA-B s44 missing 49: first=01012N.png last=01372N.png
+night_list_FMB: rows=1500 cols=['set', 'split', 'stem', 'out_stem', 'Y_med', 'night', 'borderline', 'w', 'h', 'rgb_member', 'thermal_member', 'label_members'] is_night=38
+night_list_M3FD: rows=4200 cols=['set', 'split', 'stem', 'out_stem', 'Y_med', 'night', 'borderline', 'w', 'h', 'rgb_member', 'thermal_member', 'label_members'] is_night=255
+newest pre-boot file: 2026-12-12 05:28:47 W:\RGB2Thermal\checkpoints\seed_progress.csv

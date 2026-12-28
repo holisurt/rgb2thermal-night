@@ -1,0 +1,10 @@
+﻿2026-12-13T14:16:36 worker T7a pid 29996 jobs: full fmb 44 --tg7 | full fmb 45 --tg7 | full fmb 46 --tg7 | full fmb 47 --tg7
+2026-12-13T14:16:36 start full fmb 44 --tg7
+2026-12-13T14:20:05 end full fmb 44 --tg7 exit 0 :: 2026-12-13T14:20:04 full fmb7 44  images 175 205s
+2026-12-13T14:20:05 start full fmb 45 --tg7
+2026-12-13T14:23:34 end full fmb 45 --tg7 exit 0 :: 2026-12-13T14:23:33 full fmb7 45  images 175 205s
+2026-12-13T14:23:34 start full fmb 46 --tg7
+2026-12-13T14:27:03 end full fmb 46 --tg7 exit 0 :: 2026-12-13T14:27:03 full fmb7 46  images 175 206s
+2026-12-13T14:27:03 start full fmb 47 --tg7
+2026-12-13T14:30:53 end full fmb 47 --tg7 exit 0 :: 2026-12-13T14:30:52 full fmb7 47  images 175 225s
+2026-12-13T14:30:53 worker T7a done

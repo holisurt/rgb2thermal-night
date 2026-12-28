@@ -1,0 +1,1 @@
+﻿A DONE; D1-D4 DONE (D5 = written proposal in CP0_REPORT s8); VERIFY_ANSWERS done; G3 TherA-B seeds running; phase E runner waiting for gate (>=2 new TherA-B seeds); CP0_REPORT draft written

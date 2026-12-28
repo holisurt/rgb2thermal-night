@@ -1,0 +1,4 @@
+﻿2026-12-13T23:25:51 worker G42 pid 30452 jobs: e8grid msrs 42
+2026-12-13T23:25:51 start e8grid msrs 42
+2026-12-13T23:26:33 end e8grid msrs 42 exit 0 :: 2026-12-13T23:26:33 e8grid msrs 42  kappa None images 98 40s
+2026-12-13T23:26:33 worker G42 done

@@ -1,0 +1,2 @@
+﻿2026-12-13T15:17:27 watch start pid 23152 seed 44
+2026-12-13T16:04:05 stopped by Claude: round 1 (old code, no sibling check) duplicated reverse workers

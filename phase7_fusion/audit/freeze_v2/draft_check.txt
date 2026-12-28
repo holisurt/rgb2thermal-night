@@ -1,0 +1,11 @@
+# FROZEN v2_draft check 2026-12-14T20:20:59
+manifest lines: 105 (expected 105)
+match: 105 / 105
+mismatch: 0 []
+missing: 0 []
+extra on disk (not in manifest): 0 []
+ledger sha256: 79e5e77540f3a13bb1b11818d4fdde6437f29538b42b4b44654f1c7722080500
+ledger expected: 79e5e77540f3a13bb1b11818d4fdde6437f29538b42b4b44654f1c7722080500
+ledger ok: True
+MANIFEST.sha256 sha256: 039c49609abcc47b2f87435a5dbc4bf9f99b13481c72f09794543cbdc9df4ab4
+RESULT: PASS

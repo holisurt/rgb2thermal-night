@@ -1,0 +1,11 @@
+{
+ "method": "F1",
+ "method_name": "tg_guided_rgb",
+ "tg": "W:\\RGB2Thermal\\P4\\runs\\thermalgen_L2e20_msrsN_s42",
+ "guide": "W:\\RGB2Thermal\\P4\\C1\\msrs\\rgb_all",
+ "size": 480,
+ "tg_upsample": "PIL bicubic 256->size",
+ "r": 4,
+ "eps": 0.001,
+ "gf_norm": "TG and guide each p1-p99 per image; q mapped back to TG scale"
+}

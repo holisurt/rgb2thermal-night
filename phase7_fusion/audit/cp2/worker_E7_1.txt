@@ -1,0 +1,4 @@
+﻿2026-12-13T14:33:20 worker E7_1 pid 28224 jobs: ens fmb --tg7 --part 1/3
+2026-12-13T14:33:20 start ens fmb --tg7 --part 1/3
+2026-12-13T14:40:23 end ens fmb --tg7 --part 1/3 exit 0 :: 2026-12-13T14:40:22 fmb7 ens done; TG [42, 43, 44, 45, 46, 47, 48, 49, 50, 51] B [42, 43]
+2026-12-13T14:40:23 worker E7_1 done

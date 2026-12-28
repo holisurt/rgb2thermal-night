@@ -1,0 +1,3 @@
+domain,n_hot_person,n_images,n_clusters,n_clusters_with_hot_person,m_eff,rho,deff,var_d_ref_MSRS_clean98,MDE_delta_recall_person,alpha_power
+KAIST-N,202,240,82,54,6.930693069306931,0.082,1.4863168316831683,0.19085328422344996,0.10498655120044717,"0.05 two-sided, 80%"
+KAIST-N,202,240,82,54,6.930693069306931,0.2,2.1861386138613863,0.19085328422344996,0.12732591888596495,"0.05 two-sided, 80%"

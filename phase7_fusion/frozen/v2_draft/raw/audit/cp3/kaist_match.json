@@ -1,0 +1,13 @@
+{
+ "n_test_list": 2252,
+ "n_test_annotated_images": 2252,
+ "n_night": 797,
+ "n_night_matched_mirror": 797,
+ "n_clusters_night": 82,
+ "n_after_3_per_cluster": 244,
+ "n_selected": 240,
+ "n_selected_clusters": 82,
+ "n_night_with_person": 419,
+ "selected_bytes_listed": 104472562,
+ "selected_unmatched": []
+}

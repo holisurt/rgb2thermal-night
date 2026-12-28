@@ -1,0 +1,121 @@
+domain,tag,pipeline,source,seed,images_have,images_need,complete,fusion_evaluated,dir
+MSRS,msrs,TG10 (in-dist),TG,42,98,98,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42
+MSRS,msrs,TG10 (in-dist),TG,43,98,98,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_night152_s43
+MSRS,msrs,TG10 (in-dist),TG,44,98,98,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_night152_s44
+MSRS,msrs,TG10 (in-dist),TG,45,98,98,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_night152_s45
+MSRS,msrs,TG10 (in-dist),TG,46,98,98,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_night152_s46
+MSRS,msrs,TG10 (in-dist),TG,47,98,98,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_night152_s47
+MSRS,msrs,TG10 (in-dist),TG,48,98,98,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_night152_s48
+MSRS,msrs,TG10 (in-dist),TG,49,98,98,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_night152_s49
+MSRS,msrs,TG10 (in-dist),TG,50,98,98,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_night152_s50
+MSRS,msrs,TG10 (in-dist),TG,51,98,98,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_night152_s51
+MSRS,msrs,TG10 (in-dist),B,42,98,98,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_night152_s42
+MSRS,msrs,TG10 (in-dist),B,43,98,98,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_clean98_s43
+MSRS,msrs,TG10 (in-dist),B,44,98,98,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_clean98_s44
+MSRS,msrs,TG10 (in-dist),B,45,98,98,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_clean98_s45
+MSRS,msrs,TG10 (in-dist),B,46,98,98,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_clean98_s46
+MSRS,msrs,TG10 (in-dist),B,47,98,98,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_clean98_s47
+MSRS,msrs,TG10 (in-dist),B,48,98,98,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_clean98_s48
+MSRS,msrs,TG10 (in-dist),B,49,98,98,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_clean98_s49
+MSRS,msrs,TG10 (in-dist),B,50,98,98,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_clean98_s50
+MSRS,msrs,TG10 (in-dist),B,51,98,98,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_clean98_s51
+FMB,fmb,TG10,TG,42,175,175,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_s42
+FMB,fmb,TG10,TG,43,175,175,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_s43
+FMB,fmb,TG10,TG,44,175,175,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_s44
+FMB,fmb,TG10,TG,45,175,175,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_s45
+FMB,fmb,TG10,TG,46,175,175,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_s46
+FMB,fmb,TG10,TG,47,175,175,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_s47
+FMB,fmb,TG10,TG,48,175,175,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_s48
+FMB,fmb,TG10,TG,49,175,175,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_s49
+FMB,fmb,TG10,TG,50,175,175,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_s50
+FMB,fmb,TG10,TG,51,175,175,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_s51
+FMB,fmb,TG10,B,42,175,175,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_fmb_s42
+FMB,fmb,TG10,B,43,175,175,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_fmb_s43
+FMB,fmb,TG10,B,44,175,175,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_fmb_s44
+FMB,fmb,TG10,B,45,175,175,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_fmb_s45
+FMB,fmb,TG10,B,46,175,175,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_fmb_s46
+FMB,fmb,TG10,B,47,175,175,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_fmb_s47
+FMB,fmb,TG10,B,48,175,175,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_fmb_s48
+FMB,fmb,TG10,B,49,175,175,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_fmb_s49
+FMB,fmb,TG10,B,50,175,175,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_fmb_s50
+FMB,fmb,TG10,B,51,175,175,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_fmb_s51
+FMB,fmb7,TG7 (D26),TG,42,175,175,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_style7_s42
+FMB,fmb7,TG7 (D26),TG,43,175,175,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_style7_s43
+FMB,fmb7,TG7 (D26),TG,44,175,175,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_style7_s44
+FMB,fmb7,TG7 (D26),TG,45,175,175,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_style7_s45
+FMB,fmb7,TG7 (D26),TG,46,175,175,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_style7_s46
+FMB,fmb7,TG7 (D26),TG,47,175,175,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_style7_s47
+FMB,fmb7,TG7 (D26),TG,48,175,175,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_style7_s48
+FMB,fmb7,TG7 (D26),TG,49,175,175,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_style7_s49
+FMB,fmb7,TG7 (D26),TG,50,175,175,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_style7_s50
+FMB,fmb7,TG7 (D26),TG,51,175,175,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_style7_s51
+FMB,fmb7,TG7 (D26),B,42,175,175,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_fmb_s42
+FMB,fmb7,TG7 (D26),B,43,175,175,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_fmb_s43
+FMB,fmb7,TG7 (D26),B,44,175,175,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_fmb_s44
+FMB,fmb7,TG7 (D26),B,45,175,175,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_fmb_s45
+FMB,fmb7,TG7 (D26),B,46,175,175,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_fmb_s46
+FMB,fmb7,TG7 (D26),B,47,175,175,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_fmb_s47
+FMB,fmb7,TG7 (D26),B,48,175,175,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_fmb_s48
+FMB,fmb7,TG7 (D26),B,49,175,175,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_fmb_s49
+FMB,fmb7,TG7 (D26),B,50,175,175,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_fmb_s50
+FMB,fmb7,TG7 (D26),B,51,175,175,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_fmb_s51
+M3FD-N,m3fdN,TG7 (CP1),TG,42,81,81,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_m3fdN_s42
+M3FD-N,m3fdN,TG7 (CP1),TG,43,81,81,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_m3fdN_s43
+M3FD-N,m3fdN,TG7 (CP1),TG,44,81,81,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_m3fdN_s44
+M3FD-N,m3fdN,TG7 (CP1),TG,45,81,81,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_m3fdN_s45
+M3FD-N,m3fdN,TG7 (CP1),TG,46,81,81,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_m3fdN_s46
+M3FD-N,m3fdN,TG7 (CP1),TG,47,81,81,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_m3fdN_s47
+M3FD-N,m3fdN,TG7 (CP1),TG,48,81,81,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_m3fdN_s48
+M3FD-N,m3fdN,TG7 (CP1),TG,49,81,81,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_m3fdN_s49
+M3FD-N,m3fdN,TG7 (CP1),TG,50,81,81,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_m3fdN_s50
+M3FD-N,m3fdN,TG7 (CP1),TG,51,81,81,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_m3fdN_s51
+M3FD-N,m3fdN,TG7 (CP1),B,42,81,81,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_m3fdN_s42
+M3FD-N,m3fdN,TG7 (CP1),B,43,81,81,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_m3fdN_s43
+M3FD-N,m3fdN,TG7 (CP1),B,44,81,81,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_m3fdN_s44
+M3FD-N,m3fdN,TG7 (CP1),B,45,81,81,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_m3fdN_s45
+M3FD-N,m3fdN,TG7 (CP1),B,46,81,81,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_m3fdN_s46
+M3FD-N,m3fdN,TG7 (CP1),B,47,81,81,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_m3fdN_s47
+M3FD-N,m3fdN,TG7 (CP1),B,48,81,81,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_m3fdN_s48
+M3FD-N,m3fdN,TG7 (CP1),B,49,81,81,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_m3fdN_s49
+M3FD-N,m3fdN,TG7 (CP1),B,50,81,81,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_m3fdN_s50
+M3FD-N,m3fdN,TG7 (CP1),B,51,81,81,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_m3fdN_s51
+KAIST-N,kaistN,TG14,TG,42,240,240,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_kaistN_s42
+KAIST-N,kaistN,TG14,TG,43,240,240,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_kaistN_s43
+KAIST-N,kaistN,TG14,TG,44,240,240,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_kaistN_s44
+KAIST-N,kaistN,TG14,TG,45,240,240,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_kaistN_s45
+KAIST-N,kaistN,TG14,TG,46,240,240,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_kaistN_s46
+KAIST-N,kaistN,TG14,TG,47,240,240,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_kaistN_s47
+KAIST-N,kaistN,TG14,TG,48,240,240,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_kaistN_s48
+KAIST-N,kaistN,TG14,TG,49,240,240,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_kaistN_s49
+KAIST-N,kaistN,TG14,TG,50,240,240,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_kaistN_s50
+KAIST-N,kaistN,TG14,TG,51,240,240,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_kaistN_s51
+KAIST-N,kaistN,TG14,B,42,240,240,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_kaistN_s42
+KAIST-N,kaistN,TG14,B,43,240,240,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_kaistN_s43
+KAIST-N,kaistN,TG14,B,44,240,240,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_kaistN_s44
+KAIST-N,kaistN,TG14,B,45,240,240,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_kaistN_s45
+KAIST-N,kaistN,TG14,B,46,240,240,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_kaistN_s46
+KAIST-N,kaistN,TG14,B,47,240,240,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_kaistN_s47
+KAIST-N,kaistN,TG14,B,48,240,240,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_kaistN_s48
+KAIST-N,kaistN,TG14,B,49,240,240,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_kaistN_s49
+KAIST-N,kaistN,TG14,B,50,240,240,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_kaistN_s50
+KAIST-N,kaistN,TG14,B,51,240,240,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_kaistN_s51
+LLVIP-N,llvipN,TG LLVIP style,TG,42,120,120,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_llvipN_s42
+LLVIP-N,llvipN,TG LLVIP style,TG,43,120,120,True,yes,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_llvipN_s43
+LLVIP-N,llvipN,TG LLVIP style,TG,44,120,120,True,no,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_llvipN_s44
+LLVIP-N,llvipN,TG LLVIP style,TG,45,120,120,True,no,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_llvipN_s45
+LLVIP-N,llvipN,TG LLVIP style,TG,46,120,120,True,no,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_llvipN_s46
+LLVIP-N,llvipN,TG LLVIP style,TG,47,120,120,True,no,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_llvipN_s47
+LLVIP-N,llvipN,TG LLVIP style,TG,48,120,120,True,no,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_llvipN_s48
+LLVIP-N,llvipN,TG LLVIP style,TG,49,120,120,True,no,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_llvipN_s49
+LLVIP-N,llvipN,TG LLVIP style,TG,50,120,120,True,no,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_llvipN_s50
+LLVIP-N,llvipN,TG LLVIP style,TG,51,120,120,True,no,W:\RGB2Thermal\P4\runs\thermalgen_L2e20_llvipN_s51
+LLVIP-N,llvipN,TG LLVIP style,B,42,120,120,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_llvipN_s42
+LLVIP-N,llvipN,TG LLVIP style,B,43,120,120,True,yes,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_llvipN_s43
+LLVIP-N,llvipN,TG LLVIP style,B,44,0,120,False,no,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_llvipN_s44
+LLVIP-N,llvipN,TG LLVIP style,B,45,0,120,False,no,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_llvipN_s45
+LLVIP-N,llvipN,TG LLVIP style,B,46,0,120,False,no,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_llvipN_s46
+LLVIP-N,llvipN,TG LLVIP style,B,47,0,120,False,no,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_llvipN_s47
+LLVIP-N,llvipN,TG LLVIP style,B,48,0,120,False,no,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_llvipN_s48
+LLVIP-N,llvipN,TG LLVIP style,B,49,0,120,False,no,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_llvipN_s49
+LLVIP-N,llvipN,TG LLVIP style,B,50,0,120,False,no,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_llvipN_s50
+LLVIP-N,llvipN,TG LLVIP style,B,51,0,120,False,no,W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_llvipN_s51

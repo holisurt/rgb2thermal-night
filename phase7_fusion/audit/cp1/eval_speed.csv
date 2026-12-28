@@ -1,0 +1,4 @@
+threads,eval_runs_s_20img,eval_s_per_img,thera_s_per_img_during,thera_baseline_steady_s,slowdown_pct_vs_steady,thera_baseline_script_s,slowdown_pct_vs_script_baseline
+1,43.1;42.3;41.9;41.8,2.09,36.54,36.46,0.2,34.05,7.3
+2,29.9;30.4;30.2;30.6;30.9,1.50,36.64,36.46,0.5,34.05,7.6
+4,24.5;23.6;24.0;23.8;23.7,1.18,36.62,36.46,0.5,34.05,7.6

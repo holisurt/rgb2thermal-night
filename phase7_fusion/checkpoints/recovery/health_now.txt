@@ -1,0 +1,147 @@
+﻿# health_now.txt  generated 2026-12-12T09:13:29  (read-only)
+LastBootUpTime: 12/12/2026 05:29:29
+## nvidia-smi
+name, driver_version, temperature.gpu, memory.used [MiB], memory.total [MiB], power.draw [W], power.limit [W], power.default_limit [W], power.max_limit [W], pstate, clocks_event_reasons.active, utilization.gpu [%]
+NVIDIA GeForce RTX 5060 Ti, 610.88, 35, 1613 MiB, 8151 MiB, 6.15 W, 180.00 W, 180.00 W, 180.00 W, P5, 0x0000000000000000, 2 %
+
+Sat Dec 12 09:13:29 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.88                 KMD Version: 610.88        CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 5060 Ti   WDDM  |   00000000:08:00.0  On |                  N/A |
+|  0%   35C    P5              6W /  180W |    1613MiB /   8151MiB |      2%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A            1752    C+G   ...cord\app-1.0.9273\Discord.exe      N/A      |
+|    0   N/A  N/A            7280    C+G   ...Chrome\Application\chrome.exe      N/A      |
+|    0   N/A  N/A            9292    C+G   C:\Windows\explorer.exe               N/A      |
+|    0   N/A  N/A            9736    C+G   ...indows\System32\ShellHost.exe      N/A      |
+|    0   N/A  N/A            9920    C+G   ...2txyewy\CrossDeviceResume.exe      N/A      |
+|    0   N/A  N/A           10952    C+G   ..._cw5n1h2txyewy\SearchHost.exe      N/A      |
+|    0   N/A  N/A           11272    C+G   ...y\StartMenuExperienceHost.exe      N/A      |
+|    0   N/A  N/A           11360    C+G   ...IA App\CEF\NVIDIA Overlay.exe      N/A      |
+|    0   N/A  N/A           12556    C+G   ...IA App\CEF\NVIDIA Overlay.exe      N/A      |
+|    0   N/A  N/A           13528    C+G   ...5n1h2txyewy\TextInputHost.exe      N/A      |
+|    0   N/A  N/A           13864    C+G   ....0.4370.61\msedgewebview2.exe      N/A      |
+|    0   N/A  N/A           14364    C+G   ...yb3d8bbwe\WindowsTerminal.exe      N/A      |
+|    0   N/A  N/A           14700    C+G   ...Chrome\Application\chrome.exe      N/A      |
+|    0   N/A  N/A           15852    C+G   ...App_cw5n1h2txyewy\LockApp.exe      N/A      |
+|    0   N/A  N/A           16624    C+G   ...lare WARP\Cloudflare WARP.exe      N/A      |
+|    0   N/A  N/A           17284    C+G   ...8bbwe\PhoneExperienceHost.exe      N/A      |
+|    0   N/A  N/A           17648    C+G   ...iles\Riot Vanguard\vgtray.exe      N/A      |
+|    0   N/A  N/A           18172    C+G   ...m Files (x86)\Steam\steam.exe      N/A      |
+|    0   N/A  N/A           18588    C+G   ...\cef.win64\steamwebhelper.exe      N/A      |
+|    0   N/A  N/A           20796    C+G   ...4__8wekyb3d8bbwe\ms-teams.exe      N/A      |
+|    0   N/A  N/A           21124    C+G   ...4__8wekyb3d8bbwe\ms-teams.exe      N/A      |
+|    0   N/A  N/A           21488    C+G   ....0.4370.61\msedgewebview2.exe      N/A      |
+|    0   N/A  N/A           22092    C+G   ...em32\ApplicationFrameHost.exe      N/A      |
+|    0   N/A  N/A           23248    C+G   ...s\Zalo\Zalo-26.12.10\Zalo.exe      N/A      |
+|    0   N/A  N/A           24736    C+G   ...t\Edge\Application\msedge.exe      N/A      |
+|    0   N/A  N/A           24904    C+G   ...\plugins\capture\ZaloCall.exe      N/A      |
+|    0   N/A  N/A           26576    C+G   ...ot\Application\copilotapp.exe      N/A      |
+|    0   N/A  N/A           26860    C+G   ...ed_copilot\copilotapphost.exe      N/A      |
+|    0   N/A  N/A           29552    C+G   ...\Creative Cloud UI Helper.exe      N/A      |
+|    0   N/A  N/A           30036    C+G   ...ntrolPanel\SystemSettings.exe      N/A      |
+|    0   N/A  N/A           30360    C+G   ...n\AdobeNotificationClient.exe      N/A      |
+|    0   N/A  N/A           30916    C+G   ...xyewy\ShellExperienceHost.exe      N/A      |
++-----------------------------------------------------------------------------------------+
+
+## Get-PhysicalDisk
+
+FriendlyName             DeviceId HealthStatus OperationalStatus MediaType BusType          Size
+------------             -------- ------------ ----------------- --------- -------          ----
+KIOXIA-EXCERIA BASIC SSD 0        Healthy      OK                SSD       NVMe    1000204886016
+KINGSTON SNV2S500G       1        Healthy      OK                SSD       NVMe     500107862016
+
+
+
+## Volumes free
+
+DriveLetter FileSystemLabel HealthStatus FreeGB SizeGB
+----------- --------------- ------------ ------ ------
+          W New Volume      Healthy        24.9   62.5
+          G New Volume      Healthy       145.2  681.5
+          F New Volume      Healthy       132.2    250
+          C                 Healthy        16.4  209.7
+          P New Volume      Healthy       109.5  192.5
+
+
+
+## RAM: total 31.9 GB, free 19.6 GB, used 12.2 GB
+## python processes
+
+## powercfg /getactivescheme
+Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)
+
+## powercfg /query SCHEME_CURRENT SUB_SLEEP
+Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)
+  GUID Alias: SCHEME_BALANCED
+  Subgroup GUID: 238c9fa8-0aad-41ed-83f4-97be242c8f20  (Sleep)
+    GUID Alias: SUB_SLEEP
+    Power Setting GUID: 29f6c1db-86da-48c5-9fdb-f2b67b1f44da  (Sleep after)
+      GUID Alias: STANDBYIDLE
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0xffffffff
+      Possible Settings increment: 0x00000001
+      Possible Settings units: Seconds
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000258
+
+    Power Setting GUID: 94ac6d29-73ce-41a6-809f-6363ba21b47e  (Allow hybrid sleep)
+      GUID Alias: HYBRIDSLEEP
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: Off
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: On
+    Current AC Power Setting Index: 0x00000001
+    Current DC Power Setting Index: 0x00000001
+
+    Power Setting GUID: 9d7815a6-7ee4-497e-8888-515a05f02364  (Hibernate after)
+      GUID Alias: HIBERNATEIDLE
+      Minimum Possible Setting: 0x00000000
+      Maximum Possible Setting: 0xffffffff
+      Possible Settings increment: 0x00000001
+      Possible Settings units: Seconds
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000000
+
+    Power Setting GUID: bd3b718a-0680-4d9d-8ab2-e1d2b4ac806d  (Allow wake timers)
+      GUID Alias: RTCWAKE
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: Disable
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Enable
+      Possible Setting Index: 002
+      Possible Setting Friendly Name: Important Wake Timers Only
+    Current AC Power Setting Index: 0x00000001
+    Current DC Power Setting Index: 0x00000001
+
+
+## powercfg /a
+The following sleep states are available on this system:
+    Standby (S3)
+    Hibernate
+    Hybrid Sleep
+    Fast Startup
+
+The following sleep states are not available on this system:
+    Standby (S1)
+	The system firmware does not support this standby state.
+
+    Standby (S2)
+	The system firmware does not support this standby state.
+
+    Standby (S0 Low Power Idle)
+	The system firmware does not support this standby state.
+
+

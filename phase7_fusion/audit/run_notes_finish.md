@@ -1,0 +1,12 @@
+- 05:29 Windows Update restarted the machine (KB5143579), CP0+ G3 interrupted at TherA-B s44 49/98 (no corrupt file; checkpoints\recovery\RECOVERY_REPORT.md).
+- 14:07 WARN Windows Update not paused -> CP0-finish stopped at step 0; 14:08 user paused Windows Update (PauseUpdatesExpiryTime 2027-01-01), no reboot flag -> resolved.
+- 14:08 CP0-finish start. FROZEN\v1\MANIFEST_v1.1.sha256 (ledger v1.1 only) created, ledger v1.1 +R; old MANIFEST.sha256 re-checked 58/58.
+- 14:09 s44 resumed with --skip-existing (audit\tools\g3_s44_resume_v2.ps1, deadline 15:24); pre-resume SHA256 of the 49 old images: audit\s44_pre_resume_sha.csv. Per-image seed = seed + crc32(name) (thera_infer_lora.py:155) -> resume = uninterrupted run up to GPU noise.
+- Deviation: the s44 resume launcher overwrote audit\gpu_progress.txt (status line, old content '... seed 44 ... finished TherA seeds: 43 (updated 04:59)' preserved in RECOVERY_REPORT / RUN_STATUS_before_finish.md). Later status lines go to *_finish.txt files.
+- 14:15 V19 (KAIST) written; V20: 662 FMB candidates (46<=Y_med<=110), 6 sheets = 288 lowest-Y_med candidates (prompt cap 6x48), rest listed in fmb_candidates.csv; power_MDE_v2.csv (M3FD scene clusters).
+- HF_LISTING = KHONG -> step 4 skipped (no network).- 14:40 s44 COMPLETE 98/98 (resume 14:09-14:40, 49 new images); s44_resume_check.csv: 98/98 verify OK, 49/49 old images unchanged (SHA256 + mtime + size vs pre-snapshot and recovery g3_image_verify.csv); seed_progress.csv has 98 s44 rows.
+- Deviation: thera_infer_lora.py:140 rewrites _run_config.json on every run -> s44\_run_config.json now has deadline 2026-12-12T15:24 (was 2026-12-12T07:48; all other fields identical).
+- 14:40 step 6 background GPU queue started: audit\tools\g3_filler.ps1 (TherA-B s45..s51 clean98), PID 24024, detached; stop = create empty file W:\RGB2Thermal\checkpoints\STOP_G3 (checked before each seed and each image).
+- 14:40 phase E started: audit\tools\e_run_v2.ps1 PID 9264 (b 43, b 44, summary; E-TG10 only if started before 15:50), CPU 1 thread IDLE.
+- 14:40-15:19 phase E (e_run_v2.ps1): b 43 (14:40-14:49), b 44 (14:49-14:58), E-TG10 (14:58-15:19); seed_variance.csv (112 rows), seed_summary.md; R2-B passes all 4 D20 criteria on clean98 at seeds 42 (frozen), 43, 44 (per seed). Temp R2-B dirs deleted.
+- 15:19 CP0_REPORT.md filled (SUMMARY, GPU, TIME, sections 10-11, V19/V20, MDE v2); CP0 zip built with audit\tools\build_zip_v2.py.

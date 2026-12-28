@@ -1,0 +1,13 @@
+table,tag,item,kind,v2,v3
+T3,fmb,B c5_better_than_R2,đổi,False,True
+T3,fmb,E1_a0.6 c5_better_than_R2,đổi,False,True
+T3,fmb,E1_a0.9 c5_better_than_R2,đổi,False,True
+T3,m3fdN,E2a-TG c5_better_than_R2,đổi,False,True
+T3,m3fdN,E8_k3 − R2 / recall_person,dịch đáng kể,+0.0000 [+0.0000; +0.0000],-0.0015
+T3,m3fdN,E8_k3 − R2 / recall_vehicle,dịch đáng kể,-0.0067 [-0.0197; +0.0000],+0.0013
+T3,m3fdN,E8_k3 − R2 / pearson,dịch đáng kể,-0.0001 [-0.0002; -0.0000],-0.0002
+criteria,fmb,B c5_better_than_R2,đổi,False,True
+criteria,fmb,E1_a0.6 c5_better_than_R2,đổi,False,True
+criteria,fmb,E1_a0.9 c5_better_than_R2,đổi,False,True
+criteria,m3fdN,E2a-TG c5_better_than_R2,đổi,False,True
+E7,fmb7,R2-1 − Bp-ens-2 / recall_person (dấu),đổi,+0.0091,-0.0046 (5 cặp rời)

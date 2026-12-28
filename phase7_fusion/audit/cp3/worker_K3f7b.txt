@@ -1,0 +1,4 @@
+﻿2026-12-13T23:37:34 worker K3f7b pid 21792 jobs: e8 fmb 46 --kappa 3 --tg7
+2026-12-13T23:37:34 start e8 fmb 46 --kappa 3 --tg7
+2026-12-13T23:38:35 end e8 fmb 46 --kappa 3 --tg7 exit 0 :: 2026-12-13T23:38:34 e8 fmb7 46  kappa 3.0 images 51 58s
+2026-12-13T23:38:35 worker K3f7b done

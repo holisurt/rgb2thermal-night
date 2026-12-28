@@ -1,0 +1,6 @@
+﻿2026-12-13T13:59:16 worker F7_0 pid 32388 jobs: full fmb 42 --tg7 --part 0/3 | full fmb 43 --tg7 --part 0/3
+2026-12-13T13:59:16 start full fmb 42 --tg7 --part 0/3
+2026-12-13T14:25:24 end full fmb 42 --tg7 --part 0/3 exit 0 :: 2026-12-13T14:25:24 full fmb7 42 0/3 images 59 1563s
+2026-12-13T14:25:24 start full fmb 43 --tg7 --part 0/3
+2026-12-13T14:52:36 end full fmb 43 --tg7 --part 0/3 exit 0 :: 2026-12-13T14:52:35 full fmb7 43 0/3 images 59 1628s
+2026-12-13T14:52:36 worker F7_0 done

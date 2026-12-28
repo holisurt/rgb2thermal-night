@@ -1,0 +1,142 @@
+﻿>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F0 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F0 --skip-existing
+[fuse] F0 (tg_bicubic) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F0  (0.4s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F1 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r2_eps0.0001 --skip-existing --guide W:\RGB2Thermal\P4\C1\msrs\rgb_all --r 2 --eps 0.0001
+[fuse] F1 (tg_guided_rgb) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r2_eps0.0001  (0.9s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F1 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r2_eps0.001 --skip-existing --guide W:\RGB2Thermal\P4\C1\msrs\rgb_all --r 2 --eps 0.001
+[fuse] F1 (tg_guided_rgb) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r2_eps0.001  (0.9s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F1 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r2_eps0.01 --skip-existing --guide W:\RGB2Thermal\P4\C1\msrs\rgb_all --r 2 --eps 0.01
+[fuse] F1 (tg_guided_rgb) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r2_eps0.01  (0.9s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F1 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r4_eps0.0001 --skip-existing --guide W:\RGB2Thermal\P4\C1\msrs\rgb_all --r 4 --eps 0.0001
+[fuse] F1 (tg_guided_rgb) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r4_eps0.0001  (0.9s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F1 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r4_eps0.001 --skip-existing --guide W:\RGB2Thermal\P4\C1\msrs\rgb_all --r 4 --eps 0.001
+[fuse] F1 (tg_guided_rgb) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r4_eps0.001  (0.9s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F1 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r4_eps0.01 --skip-existing --guide W:\RGB2Thermal\P4\C1\msrs\rgb_all --r 4 --eps 0.01
+[fuse] F1 (tg_guided_rgb) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r4_eps0.01  (0.9s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F1 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r8_eps0.0001 --skip-existing --guide W:\RGB2Thermal\P4\C1\msrs\rgb_all --r 8 --eps 0.0001
+[fuse] F1 (tg_guided_rgb) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r8_eps0.0001  (0.9s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F1 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r8_eps0.001 --skip-existing --guide W:\RGB2Thermal\P4\C1\msrs\rgb_all --r 8 --eps 0.001
+[fuse] F1 (tg_guided_rgb) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r8_eps0.001  (1.0s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F1 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r8_eps0.01 --skip-existing --guide W:\RGB2Thermal\P4\C1\msrs\rgb_all --r 8 --eps 0.01
+[fuse] F1 (tg_guided_rgb) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r8_eps0.01  (0.9s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F2 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r2_eps0.0001 --skip-existing --guide W:\RGB2Thermal\P4\runs\thera_matched_msrs_s42 --r 2 --eps 0.0001
+[fuse] F2 (tg_guided_thera) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r2_eps0.0001  (0.9s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F2 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r2_eps0.001 --skip-existing --guide W:\RGB2Thermal\P4\runs\thera_matched_msrs_s42 --r 2 --eps 0.001
+[fuse] F2 (tg_guided_thera) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r2_eps0.001  (0.9s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F2 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r2_eps0.01 --skip-existing --guide W:\RGB2Thermal\P4\runs\thera_matched_msrs_s42 --r 2 --eps 0.01
+[fuse] F2 (tg_guided_thera) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r2_eps0.01  (0.9s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F2 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r4_eps0.0001 --skip-existing --guide W:\RGB2Thermal\P4\runs\thera_matched_msrs_s42 --r 4 --eps 0.0001
+[fuse] F2 (tg_guided_thera) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r4_eps0.0001  (0.9s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F2 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r4_eps0.001 --skip-existing --guide W:\RGB2Thermal\P4\runs\thera_matched_msrs_s42 --r 4 --eps 0.001
+[fuse] F2 (tg_guided_thera) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r4_eps0.001  (0.9s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F2 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r4_eps0.01 --skip-existing --guide W:\RGB2Thermal\P4\runs\thera_matched_msrs_s42 --r 4 --eps 0.01
+[fuse] F2 (tg_guided_thera) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r4_eps0.01  (0.9s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F2 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r8_eps0.0001 --skip-existing --guide W:\RGB2Thermal\P4\runs\thera_matched_msrs_s42 --r 8 --eps 0.0001
+[fuse] F2 (tg_guided_thera) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r8_eps0.0001  (0.9s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F2 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r8_eps0.001 --skip-existing --guide W:\RGB2Thermal\P4\runs\thera_matched_msrs_s42 --r 8 --eps 0.001
+[fuse] F2 (tg_guided_thera) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r8_eps0.001  (0.9s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F2 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r8_eps0.01 --skip-existing --guide W:\RGB2Thermal\P4\runs\thera_matched_msrs_s42 --r 8 --eps 0.01
+[fuse] F2 (tg_guided_thera) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r8_eps0.01  (0.9s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F3 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F3_w0.5 --skip-existing --guide W:\RGB2Thermal\P4\runs\thera_matched_msrs_s42 --w 0.5
+[fuse] F3 (laplacian) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F3_w0.5  (0.8s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F3 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F3_w1 --skip-existing --guide W:\RGB2Thermal\P4\runs\thera_matched_msrs_s42 --w 1.0
+[fuse] F3 (laplacian) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F3_w1  (0.7s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F4 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F4_w0.5_tau_pct70 --skip-existing --guide W:\RGB2Thermal\P4\runs\thera_matched_msrs_s42 --w 0.5 --tau-pct 70
+[fuse] F4 (gated) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F4_w0.5_tau_pct70  (1.0s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F4 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F4_w0.5_tau_pct80 --skip-existing --guide W:\RGB2Thermal\P4\runs\thera_matched_msrs_s42 --w 0.5 --tau-pct 80
+[fuse] F4 (gated) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F4_w0.5_tau_pct80  (1.1s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F4 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F4_w0.5_tau_pct90 --skip-existing --guide W:\RGB2Thermal\P4\runs\thera_matched_msrs_s42 --w 0.5 --tau-pct 90
+[fuse] F4 (gated) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F4_w0.5_tau_pct90  (1.0s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F4 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F4_w1_tau_pct70 --skip-existing --guide W:\RGB2Thermal\P4\runs\thera_matched_msrs_s42 --w 1.0 --tau-pct 70
+[fuse] F4 (gated) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F4_w1_tau_pct70  (1.0s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F4 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F4_w1_tau_pct80 --skip-existing --guide W:\RGB2Thermal\P4\runs\thera_matched_msrs_s42 --w 1.0 --tau-pct 80
+[fuse] F4 (gated) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F4_w1_tau_pct80  (1.1s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\fuse.py --tg W:\RGB2Thermal\P4\runs\thermalgen_L2e20_msrsN_s42 --method F4 --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\F4_w1_tau_pct90 --skip-existing --guide W:\RGB2Thermal\P4\runs\thera_matched_msrs_s42 --w 1.0 --tau-pct 90
+[fuse] F4 (gated) wrote 30/30 -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\F4_w1_tau_pct90  (1.1s)
+>> W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py --gt W:\RGB2Thermal\P4\C1\msrs\ir_all --rgb W:\RGB2Thermal\P4\C1\msrs\rgb_all --names-dir W:\RGB2Thermal\P4\C1\msrs\rgb_night30 --size 480 --tol 4 --no-kid --no-baselines --device cpu --out W:\RGB2Thermal\P4\P5\fusion\sel_night30\eval480 --pred F0=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F0 --pred F1_r2_eps0.0001=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r2_eps0.0001 --pred F1_r2_eps0.001=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r2_eps0.001 --pred F1_r2_eps0.01=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r2_eps0.01 --pred F1_r4_eps0.0001=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r4_eps0.0001 --pred F1_r4_eps0.001=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r4_eps0.001 --pred F1_r4_eps0.01=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r4_eps0.01 --pred F1_r8_eps0.0001=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r8_eps0.0001 --pred F1_r8_eps0.001=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r8_eps0.001 --pred F1_r8_eps0.01=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F1_r8_eps0.01 --pred F2_r2_eps0.0001=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r2_eps0.0001 --pred F2_r2_eps0.001=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r2_eps0.001 --pred F2_r2_eps0.01=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r2_eps0.01 --pred F2_r4_eps0.0001=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r4_eps0.0001 --pred F2_r4_eps0.001=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r4_eps0.001 --pred F2_r4_eps0.01=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r4_eps0.01 --pred F2_r8_eps0.0001=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r8_eps0.0001 --pred F2_r8_eps0.001=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r8_eps0.001 --pred F2_r8_eps0.01=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F2_r8_eps0.01 --pred F3_w0.5=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F3_w0.5 --pred F3_w1=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F3_w1 --pred F4_w0.5_tau_pct70=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F4_w0.5_tau_pct70 --pred F4_w0.5_tau_pct80=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F4_w0.5_tau_pct80 --pred F4_w0.5_tau_pct90=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F4_w0.5_tau_pct90 --pred F4_w1_tau_pct70=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F4_w1_tau_pct70 --pred F4_w1_tau_pct80=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F4_w1_tau_pct80 --pred F4_w1_tau_pct90=W:\RGB2Thermal\P4\P5\fusion\sel_night30\F4_w1_tau_pct90
+python.exe : W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The 
+parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+At line:1 char:348
++ ... hermal\P4"; & "$P4\TherA\.venv\Scripts\python.exe" "$P4\thera_pid_kit ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W:\RGB2Thermal\...ights' instead.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a 
+weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior 
+is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` 
+to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a 
+weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior 
+is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to 
+get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\thera_pid_kit\diag_eval_v2.py:155: UserWarning: The given NumPy array is not writable, and PyTorch 
+does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may 
+want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning 
+will be suppressed for the rest of this program. (Triggered internally at 
+C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  to_t = lambda x: torch.from_numpy(x).float().div(127.5).sub(1)[None, None].repeat(1, 3, 1, 1).to(a.device)
+[diag2] image set n=30  (00004N .. 01376N)
+  F0                 PSNR  25.27 SSIM 0.739 LPIPS 0.350 DISTS 0.220 mEF1 0.362 lost 0.567 KID nan | r 0.554 mEF1s 0.591 hot 0.478 leak 0.056
+  F1_r2_eps0.0001    PSNR  25.51 SSIM 0.751 LPIPS 0.430 DISTS 0.285 mEF1 0.297 lost 0.710 KID nan | r 0.566 mEF1s 0.478 hot 0.488 leak 0.054
+  F1_r2_eps0.001     PSNR  25.53 SSIM 0.752 LPIPS 0.446 DISTS 0.295 mEF1 0.280 lost 0.741 KID nan | r 0.567 mEF1s 0.450 hot 0.489 leak 0.052
+  F1_r2_eps0.01      PSNR  25.56 SSIM 0.753 LPIPS 0.459 DISTS 0.302 mEF1 0.259 lost 0.760 KID nan | r 0.568 mEF1s 0.429 hot 0.493 leak 0.046
+  F1_r4_eps0.0001    PSNR  25.74 SSIM 0.756 LPIPS 0.454 DISTS 0.321 mEF1 0.235 lost 0.764 KID nan | r 0.577 mEF1s 0.414 hot 0.491 leak 0.059
+  F1_r4_eps0.001     PSNR  25.77 SSIM 0.758 LPIPS 0.475 DISTS 0.337 mEF1 0.209 lost 0.807 KID nan | r 0.578 mEF1s 0.367 hot 0.493 leak 0.060
+  F1_r4_eps0.01      PSNR  25.81 SSIM 0.758 LPIPS 0.496 DISTS 0.351 mEF1 0.167 lost 0.846 KID nan | r 0.580 mEF1s 0.317 hot 0.492 leak 0.052
+  F1_r8_eps0.0001    PSNR  25.95 SSIM 0.758 LPIPS 0.474 DISTS 0.350 mEF1 0.159 lost 0.812 KID nan | r 0.586 mEF1s 0.355 hot 0.465 leak 0.066
+  F1_r8_eps0.001     PSNR  25.98 SSIM 0.759 LPIPS 0.495 DISTS 0.373 mEF1 0.138 lost 0.853 KID nan | r 0.587 mEF1s 0.308 hot 0.465 leak 0.075
+  F1_r8_eps0.01      PSNR  26.00 SSIM 0.759 LPIPS 0.521 DISTS 0.402 mEF1 0.100 lost 0.895 KID nan | r 0.587 mEF1s 0.243 hot 0.446 leak 0.073
+  F2_r2_eps0.0001    PSNR  25.50 SSIM 0.750 LPIPS 0.417 DISTS 0.279 mEF1 0.310 lost 0.688 KID nan | r 0.565 mEF1s 0.496 hot 0.488 leak 0.048
+  F2_r2_eps0.001     PSNR  25.52 SSIM 0.751 LPIPS 0.432 DISTS 0.288 mEF1 0.297 lost 0.713 KID nan | r 0.566 mEF1s 0.473 hot 0.490 leak 0.046
+  F2_r2_eps0.01      PSNR  25.55 SSIM 0.752 LPIPS 0.451 DISTS 0.298 mEF1 0.270 lost 0.746 KID nan | r 0.568 mEF1s 0.440 hot 0.491 leak 0.043
+  F2_r4_eps0.0001    PSNR  25.73 SSIM 0.755 LPIPS 0.438 DISTS 0.310 mEF1 0.251 lost 0.736 KID nan | r 0.576 mEF1s 0.445 hot 0.485 leak 0.048
+  F2_r4_eps0.001     PSNR  25.75 SSIM 0.756 LPIPS 0.452 DISTS 0.322 mEF1 0.235 lost 0.762 KID nan | r 0.577 mEF1s 0.415 hot 0.485 leak 0.046
+  F2_r4_eps0.01      PSNR  25.79 SSIM 0.758 LPIPS 0.481 DISTS 0.341 mEF1 0.200 lost 0.813 KID nan | r 0.579 mEF1s 0.354 hot 0.498 leak 0.043
+  F2_r8_eps0.0001    PSNR  25.94 SSIM 0.757 LPIPS 0.460 DISTS 0.340 mEF1 0.187 lost 0.791 KID nan | r 0.585 mEF1s 0.386 hot 0.428 leak 0.052
+  F2_r8_eps0.001     PSNR  25.95 SSIM 0.758 LPIPS 0.470 DISTS 0.352 mEF1 0.178 lost 0.810 KID nan | r 0.586 mEF1s 0.364 hot 0.427 leak 0.052
+  F2_r8_eps0.01      PSNR  25.98 SSIM 0.759 LPIPS 0.501 DISTS 0.383 mEF1 0.144 lost 0.860 KID nan | r 0.587 mEF1s 0.299 hot 0.429 leak 0.049
+  F3_w0.5            PSNR  25.71 SSIM 0.735 LPIPS 0.375 DISTS 0.243 mEF1 0.279 lost 0.560 KID nan | r 0.574 mEF1s 0.563 hot 0.491 leak 0.067
+  F3_w1              PSNR  25.46 SSIM 0.697 LPIPS 0.400 DISTS 0.261 mEF1 0.220 lost 0.463 KID nan | r 0.549 mEF1s 0.559 hot 0.426 leak 0.078
+  F4_w0.5_tau_pct70  PSNR  25.73 SSIM 0.740 LPIPS 0.355 DISTS 0.231 mEF1 0.280 lost 0.599 KID nan | r 0.576 mEF1s 0.581 hot 0.501 leak 0.054
+  F4_w0.5_tau_pct80  PSNR  25.72 SSIM 0.741 LPIPS 0.353 DISTS 0.231 mEF1 0.280 lost 0.582 KID nan | r 0.576 mEF1s 0.581 hot 0.497 leak 0.054
+  F4_w0.5_tau_pct90  PSNR  25.70 SSIM 0.741 LPIPS 0.351 DISTS 0.229 mEF1 0.282 lost 0.563 KID nan | r 0.574 mEF1s 0.590 hot 0.494 leak 0.055
+  F4_w1_tau_pct70    PSNR  25.66 SSIM 0.725 LPIPS 0.366 DISTS 0.234 mEF1 0.232 lost 0.564 KID nan | r 0.565 mEF1s 0.585 hot 0.451 leak 0.062
+  F4_w1_tau_pct80    PSNR  25.71 SSIM 0.731 LPIPS 0.361 DISTS 0.232 mEF1 0.234 lost 0.568 KID nan | r 0.570 mEF1s 0.590 hot 0.450 leak 0.055
+  F4_w1_tau_pct90    PSNR  25.76 SSIM 0.737 LPIPS 0.355 DISTS 0.230 mEF1 0.237 lost 0.555 KID nan | r 0.573 mEF1s 0.600 hot 0.477 leak 0.056
+[diag2] -> W:\RGB2Thermal\P4\P5\fusion\sel_night30\eval480
+# Fusion parameter selection on dev = night30 (480 px, tol 4)
+
+Criterion: max mef1_stretch s.t. c_leak <= c_leak(F0)+0.01 and pearson >= pearson(F0)-0.02 (dev means). F0: leak 0.0556, pearson 0.5537 -> leak <= 0.0656, pearson >= 0.5337.
+
+| method | config | mef1_stretch | leak | pearson | hot_frac | DISTS | feasible | selected |
+|---|---|---|---|---|---|---|---|---|
+| F0 | F0 | 0.5909 | 0.0556 | 0.5537 | 0.478 | 0.2205 | yes | **SEL** |
+| F1 | F1_r2_eps0.0001 | 0.4777 | 0.0539 | 0.5659 | 0.488 | 0.2855 | yes | **SEL** |
+| F1 | F1_r2_eps0.001 | 0.4500 | 0.0518 | 0.5673 | 0.489 | 0.2954 | yes |  |
+| F1 | F1_r2_eps0.01 | 0.4289 | 0.0460 | 0.5685 | 0.493 | 0.3022 | yes |  |
+| F1 | F1_r4_eps0.0001 | 0.4142 | 0.0591 | 0.5769 | 0.491 | 0.3209 | yes |  |
+| F1 | F1_r4_eps0.001 | 0.3670 | 0.0596 | 0.5785 | 0.493 | 0.3374 | yes |  |
+| F1 | F1_r4_eps0.01 | 0.3168 | 0.0518 | 0.5801 | 0.492 | 0.3510 | yes |  |
+| F1 | F1_r8_eps0.0001 | 0.3554 | 0.0662 | 0.5859 | 0.465 | 0.3500 | no |  |
+| F1 | F1_r8_eps0.001 | 0.3076 | 0.0746 | 0.5865 | 0.465 | 0.3734 | no |  |
+| F1 | F1_r8_eps0.01 | 0.2430 | 0.0725 | 0.5868 | 0.446 | 0.4018 | no |  |
+| F2 | F2_r2_eps0.0001 | 0.4956 | 0.0479 | 0.5652 | 0.488 | 0.2792 | yes | **SEL** |
+| F2 | F2_r2_eps0.001 | 0.4733 | 0.0460 | 0.5663 | 0.490 | 0.2881 | yes |  |
+| F2 | F2_r2_eps0.01 | 0.4405 | 0.0434 | 0.5679 | 0.491 | 0.2982 | yes |  |
+| F2 | F2_r4_eps0.0001 | 0.4446 | 0.0484 | 0.5765 | 0.485 | 0.3103 | yes |  |
+| F2 | F2_r4_eps0.001 | 0.4152 | 0.0456 | 0.5774 | 0.485 | 0.3224 | yes |  |
+| F2 | F2_r4_eps0.01 | 0.3540 | 0.0434 | 0.5791 | 0.498 | 0.3414 | yes |  |
+| F2 | F2_r8_eps0.0001 | 0.3858 | 0.0523 | 0.5854 | 0.428 | 0.3397 | yes |  |
+| F2 | F2_r8_eps0.001 | 0.3635 | 0.0520 | 0.5859 | 0.427 | 0.3522 | yes |  |
+| F2 | F2_r8_eps0.01 | 0.2990 | 0.0486 | 0.5866 | 0.429 | 0.3825 | yes |  |
+| F3 | F3_w0.5 | 0.5630 | 0.0674 | 0.5743 | 0.491 | 0.2433 | no |  |
+| F3 | F3_w1 | 0.5589 | 0.0781 | 0.5492 | 0.426 | 0.2606 | no |  |
+| F4 | F4_w0.5_tau_pct70 | 0.5805 | 0.0545 | 0.5758 | 0.501 | 0.2313 | yes |  |
+| F4 | F4_w0.5_tau_pct80 | 0.5810 | 0.0539 | 0.5756 | 0.497 | 0.2305 | yes |  |
+| F4 | F4_w0.5_tau_pct90 | 0.5896 | 0.0549 | 0.5742 | 0.494 | 0.2294 | yes |  |
+| F4 | F4_w1_tau_pct70 | 0.5852 | 0.0616 | 0.5655 | 0.451 | 0.2336 | yes |  |
+| F4 | F4_w1_tau_pct80 | 0.5897 | 0.0553 | 0.5696 | 0.450 | 0.2324 | yes |  |
+| F4 | F4_w1_tau_pct90 | 0.6001 | 0.0556 | 0.5734 | 0.477 | 0.2297 | yes | **SEL** |

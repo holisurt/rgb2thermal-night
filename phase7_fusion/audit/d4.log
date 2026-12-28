@@ -1,0 +1,89 @@
+[stats] {'set': 'MSRS_night152', 'n_night_images': 152, 'n_lamp': 0, 'mean_thermal_brightness_256': 19.36094153554816, 'n_person': 303, 'n_person_hot_in_GT': 295, 'person_area256_median': 137.0, 'person_area256_p10': 39.0, 'n_vehicle': 92, 'n_vehicle_hot_in_GT': 41, 'vehicle_area256_median': 884.5, 'vehicle_area256_p10': 172.6, 'n_two_wheeler': 67, 'n_two_wheeler_hot_in_GT': 5, 'two_wheeler_area256_median': 714.0, 'two_wheeler_area256_p10': 58.400000000000006}
+[stats] {'set': 'MSRS_clean98', 'n_night_images': 98, 'n_lamp': 0, 'mean_thermal_brightness_256': 18.50356946672712, 'n_person': 187, 'n_person_hot_in_GT': 181, 'person_area256_median': 160.0, 'person_area256_p10': 42.0, 'n_vehicle': 66, 'n_vehicle_hot_in_GT': 34, 'vehicle_area256_median': 508.5, 'vehicle_area256_p10': 147.5, 'n_two_wheeler': 39, 'n_two_wheeler_hot_in_GT': 3, 'two_wheeler_area256_median': 751.0, 'two_wheeler_area256_p10': 52.6}
+[stats] {'set': 'FMB', 'n_night_images': 38, 'n_lamp': 4, 'mean_thermal_brightness_256': 76.47346215499074, 'n_person': 31, 'n_person_hot_in_GT': 31, 'person_area256_median': 349.0, 'person_area256_p10': 91.0, 'n_vehicle': 72, 'n_vehicle_hot_in_GT': 16, 'vehicle_area256_median': 424.0, 'vehicle_area256_p10': 218.1, 'n_two_wheeler': 2, 'n_two_wheeler_hot_in_GT': 2, 'two_wheeler_area256_median': 316.5, 'two_wheeler_area256_p10': 230.5}
+[stats] {'set': 'M3FD', 'n_night_images': 255, 'n_lamp': 1, 'mean_thermal_brightness_256': 91.584797818053, 'n_person': 675, 'n_person_hot_in_GT': 449, 'person_area256_median': 1260.0, 'person_area256_p10': 267.0000000000001, 'n_vehicle': 1111, 'n_vehicle_hot_in_GT': 151, 'vehicle_area256_median': 462.0, 'vehicle_area256_p10': 187.0, 'n_two_wheeler': 25, 'n_two_wheeler_hot_in_GT': 25, 'two_wheeler_area256_median': 273.0, 'two_wheeler_area256_p10': 140.8}
+# adapter_tests (CP0+ D4)
+
+Module: `audit\tools\eval_adapter.py`. Hot rule z > 0.25, objects >= 15 px at 256 px.
+
+- T1/T2 MSRS_night152 person: GT-as-pred recall = 1.000 (n GT-hot = 295) -> PASS; constant recall = 0.000 -> PASS
+- T1/T2 MSRS_night152 vehicle: GT-as-pred recall = 1.000 (n GT-hot = 41) -> PASS; constant recall = 0.000 -> PASS
+- T1/T2 MSRS_night152 two_wheeler: GT-as-pred recall = 1.000 (n GT-hot = 5) -> PASS; constant recall = 0.000 -> PASS
+- T1/T2 FMB person: GT-as-pred recall = 1.000 (n GT-hot = 31) -> PASS; constant recall = 0.000 -> PASS
+- T1/T2 FMB vehicle: GT-as-pred recall = 1.000 (n GT-hot = 16) -> PASS; constant recall = 0.000 -> PASS
+- T1/T2 FMB two_wheeler: GT-as-pred recall = 1.000 (n GT-hot = 2) -> PASS; constant recall = 0.000 -> PASS
+- T1/T2 M3FD person: GT-as-pred recall = 1.000 (n GT-hot = 449) -> PASS; constant recall = 0.000 -> PASS
+- T1/T2 M3FD vehicle: GT-as-pred recall = 1.000 (n GT-hot = 151) -> PASS; constant recall = 0.000 -> PASS
+- T1/T2 M3FD two_wheeler: GT-as-pred recall = 1.000 (n GT-hot = 25) -> PASS; constant recall = 0.000 -> PASS
+- T3 synthetic (noise GT, +80 blob 14x14 inside lamp box): {'n_pred_blobs': 1, 'n_false': 1, 'n_false_on_lamp': 1} ; same blob, lamp box elsewhere: {'n_pred_blobs': 1, 'n_false': 1, 'n_false_on_lamp': 0} -> PASS
+- T3b M3FD 01284: lamp area 333 px, z_GT(lamp) = 0.45; GT-as-pred {'n_pred_blobs': 0, 'n_false': 0, 'n_false_on_lamp': 0} -> GT+blob {'n_pred_blobs': 1, 'n_false': 1, 'n_false_on_lamp': 1} -> caught = True (if z_GT(lamp) > 0.25 the lamp is hot in GT, so the blob is a TRUE hot blob by EVAL-v1 and is correctly not counted)
+- T3b FMB 00137: lamp area 38 px, z_GT(lamp) = -0.22; GT-as-pred {'n_pred_blobs': 0, 'n_false': 0, 'n_false_on_lamp': 0} -> GT+blob {'n_pred_blobs': 0, 'n_false': 0, 'n_false_on_lamp': 0} -> caught = False (if z_GT(lamp) > 0.25 the lamp is hot in GT, so the blob is a TRUE hot blob by EVAL-v1 and is correctly not counted)
+- T3b FMB 00138: lamp area 111 px, z_GT(lamp) = 0.25; GT-as-pred {'n_pred_blobs': 0, 'n_false': 0, 'n_false_on_lamp': 0} -> GT+blob {'n_pred_blobs': 0, 'n_false': 0, 'n_false_on_lamp': 0} -> caught = False (if z_GT(lamp) > 0.25 the lamp is hot in GT, so the blob is a TRUE hot blob by EVAL-v1 and is correctly not counted)
+- T4 MSRS night152 person: recall mask = 0.505 (n 295); bbox-from-mask = 0.540 (n 291); bias (bbox - mask) = +0.034
+- T4 MSRS clean98 person: recall mask = 0.492 (n 181); bbox-from-mask = 0.531 (n 179); bias (bbox - mask) = +0.039
+- T4 MSRS night152 vehicle: recall mask = 0.634 (n 41); bbox-from-mask = 0.723 (n 47); bias (bbox - mask) = +0.089
+- T4 MSRS clean98 vehicle: recall mask = 0.618 (n 34); bbox-from-mask = 0.737 (n 38); bias (bbox - mask) = +0.119
+- T4-ref person: adapter mask recall 0.505085 (n 295) vs p6_objects_v2 0.505085 (n 295) -> IDENTICAL
+- T4-ref vehicle: adapter mask recall 0.634146 (n 41) vs p6_objects_v2 0.634146 (n 41) -> IDENTICAL
+
+{
+ "clusters": {
+  "n_images": 255,
+  "n_clusters": 127,
+  "cluster_size_median": 1.0,
+  "cluster_size_max": 24,
+  "n_singletons": 104,
+  "fmb_night_with_m3fd_night_ncc_ge_0.90": 0,
+  "fmb_night_max_ncc_to_m3fd_night_median": 0.6601255035591678
+ },
+ "power": [
+  {
+   "set": "MSRS_clean98 (reference)",
+   "n_hot_person": 181,
+   "n_images": 75,
+   "persons_per_image": 2.4133333333333336,
+   "var_d": 0.19085328422344996,
+   "mean_d": 0.16022099447513813,
+   "deff": 1.1160133306649198,
+   "icc_rho": 0.08208490377234891,
+   "MDE_deff_msrs": 0.09610568086699399,
+   "MDE_deff_scaled": 0.09610568086699399
+  },
+  {
+   "set": "MSRS_night152",
+   "n_hot_person": 295,
+   "n_images": 152,
+   "persons_per_image": 1.9407894736842106,
+   "var_d": 0.19085328422344996,
+   "mean_d": "",
+   "deff": 1.1160133306649198,
+   "icc_rho": 0.08208490377234891,
+   "MDE_deff_msrs": 0.07527960632694931,
+   "MDE_deff_scaled": 0.073959809212824
+  },
+  {
+   "set": "FMB",
+   "n_hot_person": 31,
+   "n_images": 38,
+   "persons_per_image": 0.8157894736842105,
+   "var_d": 0.19085328422344996,
+   "mean_d": "",
+   "deff": 1.1160133306649198,
+   "icc_rho": 0.08208490377234891,
+   "MDE_deff_msrs": 0.2322242133313599,
+   "MDE_deff_scaled": 0.21982283737470182
+  },
+  {
+   "set": "M3FD",
+   "n_hot_person": 449,
+   "n_images": 255,
+   "persons_per_image": 1.7607843137254902,
+   "var_d": 0.19085328422344996,
+   "mean_d": "",
+   "deff": 1.1160133306649198,
+   "icc_rho": 0.08208490377234891,
+   "MDE_deff_msrs": 0.06101901275460487,
+   "MDE_deff_scaled": 0.059536666252948595
+  }
+ ]
+}

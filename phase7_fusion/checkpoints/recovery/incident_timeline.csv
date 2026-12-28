@@ -1,0 +1,22 @@
+time,source,id,level,key_fields
+2026-12-11 21:26:10,WindowsUpdateClient,44,Information,WU started downloading updates
+2026-12-12 00:39:47,disk,158,Warning,Disk 3 duplicate disk identifiers (Disk 3 not present now; before T0)
+2026-12-12 01:34:25,disk,158,Warning,Disk 3 duplicate disk identifiers
+2026-12-12 01:34:37,disk,153,Warning,IO retried LBA 0x1ec58 Disk 3 (before T0; not W:/G:)
+2026-12-12 03:13:13,CP0+ RUN_STATUS,,Info,"T0 of CP0+ run (deadline 08:13, GPU stop 07:48, zip 07:58)"
+2026-12-12 03:21:00,WindowsUpdateClient,43,Information,Store app updates (HEIF/Raw/VP9) installed; Store update failed 0x80073D02 - no restart
+2026-12-12 04:59:03,CP0+ seed_progress,,Info,TherA-B s43 complete 98/98
+2026-12-12 05:19:07,CP0+ RUN_STATUS,,Info,last RUN_STATUS update (s44 33/98)
+2026-12-12 05:28:47,CP0+ files,,Info,LAST WRITE: s44 01008N.png + seed_progress.csv + g3_log.txt (49/98); 01012N was in progress
+2026-12-12 05:29:06,User32,1074,Information,MoUsoCoreWorker.exe (SYSTEM) initiated restart; reason Operating System: Service pack (Planned) 0x80020
+2026-12-12 05:29:06,nvlddmkm,153,Error,"\Device\Video3 GPUID 800 - same second as 1074: CUDA job torn down during shutdown (consequence, not cause)"
+2026-12-12 05:29:12,EventLog,6006,Information,Event log service stopped (clean shutdown)
+2026-12-12 05:29:16,Kernel-Power,109,Information,"Kernel power manager initiated shutdown: Power Action Reboot, Reason Kernel API"
+2026-12-12 05:29:16,Kernel-Power,577,Information,System prepared for system-initiated reboot
+2026-12-12 05:29:29,Kernel-Boot,20,Information,"LastBootUpTime; last shutdown success=true, last boot success=true"
+2026-12-12 05:29:29,Kernel-Boot,25/27,Information,boot menu policy 0x1; boot type 0x0
+2026-12-12 05:29:38,Kernel-Power,578,Information,System detected system-initiated reboot
+2026-12-12 05:29:45,EventLog,6005,Information,Event log service started
+2026-12-12 05:31:56,WindowsUpdateClient,19,Information,Installed 2026-12 Security Update KB5143579 (26300.10251)
+(12h window),Kernel-Power 41 / EventLog 6008 / WHEA / Display 4101 / Ntfs / stornvme / KP 42 / Power-Troubleshooter 1,,-,NONE found
+(files),"C:\Windows\Minidump, MEMORY.DMP",,-,NONE (no dump)

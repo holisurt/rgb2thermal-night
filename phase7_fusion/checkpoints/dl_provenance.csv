@@ -1,0 +1,4 @@
+set,file,file_url,folder_url,downloaded_at,size_bytes,sha256,status
+FMB,test.zip,https://drive.google.com/uc?id=1AamLVgMG5JCkhUOZi-xKTymZXCNklnaq,https://drive.google.com/drive/folders/1T_jVi80tjgyHTQDpn-TjfySyW4CK1LlF,2026-12-12T03:19:55,215770349,40776f5fe666bc5f43858f69d2781a498ab99f16c6e62f1d51c4989733ce1712,ok
+FMB,train.zip,https://drive.google.com/uc?id=1nk2R2yZ05SDe2lDpsk2D5RAngMBPUPsB,https://drive.google.com/drive/folders/1T_jVi80tjgyHTQDpn-TjfySyW4CK1LlF,2026-12-12T03:20:12,913506312,2b17d9ef076c78ad9b418d73714e0a6fdef0b7444d4fb3d4e5fa25f91f1be9b0,ok
+M3FD,M3FD_Detection.zip,https://drive.google.com/uc?id=1C8kkYkj1Xls6UtvJ4h6UajiPcvaQ7eeI,https://drive.google.com/drive/folders/1H-oO7bgRuVFYDcMGvxstT1nmy0WF_Y_6,2026-12-12T03:21:46,6117900029,62780f67569cd35e631aba449a45781e4eff4f3e2a4bb962dd02551f110a3407,ok

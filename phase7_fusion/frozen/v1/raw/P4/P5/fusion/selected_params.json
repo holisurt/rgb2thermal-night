@@ -1,0 +1,105 @@
+{
+ "dev_set": {
+  "names_dir": "W:\\RGB2Thermal\\P4\\C1\\msrs\\rgb_night30",
+  "n": 30,
+  "size": 480,
+  "tol": 4
+ },
+ "inputs": {
+  "tg": "W:\\RGB2Thermal\\P4\\runs\\thermalgen_L2e20_msrsN_s42",
+  "thera": "W:\\RGB2Thermal\\P4\\runs\\thera_matched_msrs_s42",
+  "rgb_guide_F1": "W:\\RGB2Thermal\\P4\\C1\\msrs\\rgb_all"
+ },
+ "criterion": "max mef1_stretch s.t. c_leak <= c_leak(F0)+0.01 and pearson >= pearson(F0)-0.02 (dev means)",
+ "F0_ref": {
+  "c_leak": 0.055572450277602825,
+  "pearson": 0.5537474661593241,
+  "mef1_stretch": 0.5909367987941133
+ },
+ "bounds": {
+  "c_leak_max": 0.06557245027760282,
+  "pearson_min": 0.5337474661593241
+ },
+ "fixed": {
+  "levels": 4,
+  "gate_sigma": 2.0,
+  "gf_norm": "p1-p99 per image"
+ },
+ "selected": {
+  "F0": {
+   "params": {},
+   "tag": "F0",
+   "dev": {
+    "mef1_stretch": 0.5909367987941133,
+    "c_leak": 0.055572450277602825,
+    "pearson": 0.5537474661593241,
+    "hot_frac": 0.4779479010268484,
+    "spearman": 0.5891917128226974,
+    "dists": 0.22049672802289327,
+    "lpips": 0.35010117093722026,
+    "ssim": 0.7385603783880836,
+    "c_lost": 0.5667837436588176
+   }
+  },
+  "F1": {
+   "params": {
+    "r": 2,
+    "eps": 0.0001
+   },
+   "tag": "F1_r2_eps0.0001",
+   "dev": {
+    "mef1_stretch": 0.4776848430284674,
+    "c_leak": 0.053876129676171655,
+    "pearson": 0.5659230913184377,
+    "hot_frac": 0.48849707699707706,
+    "spearman": 0.5998802147309202,
+    "dists": 0.2854909082253774,
+    "lpips": 0.4295699735482534,
+    "ssim": 0.7507704397211242,
+    "c_lost": 0.7098825042641178
+   }
+  },
+  "F2": {
+   "params": {
+    "r": 2,
+    "eps": 0.0001
+   },
+   "tag": "F2_r2_eps0.0001",
+   "dev": {
+    "mef1_stretch": 0.4955501324605681,
+    "c_leak": 0.04787185852190497,
+    "pearson": 0.5652389650445183,
+    "hot_frac": 0.4884982162087425,
+    "spearman": 0.5992619913125791,
+    "dists": 0.2792035500208537,
+    "lpips": 0.41678797205289203,
+    "ssim": 0.749792872166089,
+    "c_lost": 0.688193371195905
+   }
+  },
+  "F4": {
+   "params": {
+    "w": 1.0,
+    "tau_pct": 90
+   },
+   "tag": "F4_w1_tau_pct90",
+   "dev": {
+    "mef1_stretch": 0.6001151246770983,
+    "c_leak": 0.055626269644852386,
+    "pearson": 0.5734205072940178,
+    "hot_frac": 0.47712033629138895,
+    "spearman": 0.5872759073403523,
+    "dists": 0.22973958253860474,
+    "lpips": 0.35461825927098595,
+    "ssim": 0.7370963008735283,
+    "c_lost": 0.5552658086236144
+   }
+  },
+  "F3": {
+   "params": null,
+   "tag": null,
+   "note": "no config satisfies the constraints on dev"
+  }
+ },
+ "eval_summary": "W:\\RGB2Thermal\\P4\\P5\\fusion\\sel_night30\\eval480\\summary.json"
+}

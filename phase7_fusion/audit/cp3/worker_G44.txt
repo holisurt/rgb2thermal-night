@@ -1,0 +1,4 @@
+﻿2026-12-13T23:25:51 worker G44 pid 28348 jobs: e8grid msrs 44
+2026-12-13T23:25:51 start e8grid msrs 44
+2026-12-13T23:26:33 end e8grid msrs 44 exit 0 :: 2026-12-13T23:26:33 e8grid msrs 44  kappa None images 98 39s
+2026-12-13T23:26:33 worker G44 done

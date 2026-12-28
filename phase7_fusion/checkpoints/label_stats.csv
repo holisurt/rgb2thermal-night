@@ -1,0 +1,5 @@
+set,n_night_images,n_lamp,mean_thermal_brightness_256,n_person,n_person_hot_in_GT,person_area256_median,person_area256_p10,n_vehicle,n_vehicle_hot_in_GT,vehicle_area256_median,vehicle_area256_p10,n_two_wheeler,n_two_wheeler_hot_in_GT,two_wheeler_area256_median,two_wheeler_area256_p10
+MSRS_night152,152,0,19.36094153554816,303,295,137.0,39.0,92,41,884.5,172.6,67,5,714.0,58.400000000000006
+MSRS_clean98,98,0,18.50356946672712,187,181,160.0,42.0,66,34,508.5,147.5,39,3,751.0,52.6
+FMB,38,4,76.47346215499074,31,31,349.0,91.0,72,16,424.0,218.1,2,2,316.5,230.5
+M3FD,255,1,91.584797818053,675,449,1260.0,267.0000000000001,1111,151,462.0,187.0,25,25,273.0,140.8

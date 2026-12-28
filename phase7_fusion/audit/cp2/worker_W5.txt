@@ -1,0 +1,4 @@
+﻿2026-12-13T13:58:24 worker W5 pid 27804 jobs: py cp2_mech.py run 47 48 49 50 51
+2026-12-13T13:58:24 start py cp2_mech.py run 47 48 49 50 51
+2026-12-13T13:59:26 end py cp2_mech.py run 47 48 49 50 51 exit  :: 2026-12-13T13:59:26 mech seed 51 units 1625 13s
+2026-12-13T13:59:26 worker W5 done

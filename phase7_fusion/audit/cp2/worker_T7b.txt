@@ -1,0 +1,10 @@
+﻿2026-12-13T14:27:47 worker T7b pid 21928 jobs: full fmb 48 --tg7 | full fmb 49 --tg7 | full fmb 50 --tg7 | full fmb 51 --tg7
+2026-12-13T14:27:47 start full fmb 48 --tg7
+2026-12-13T14:31:38 end full fmb 48 --tg7 exit 0 :: 2026-12-13T14:31:38 full fmb7 48  images 175 227s
+2026-12-13T14:31:38 start full fmb 49 --tg7
+2026-12-13T14:35:39 end full fmb 49 --tg7 exit 0 :: 2026-12-13T14:35:38 full fmb7 49  images 175 237s
+2026-12-13T14:35:39 start full fmb 50 --tg7
+2026-12-13T14:40:01 end full fmb 50 --tg7 exit 0 :: 2026-12-13T14:40:00 full fmb7 50  images 175 257s
+2026-12-13T14:40:01 start full fmb 51 --tg7
+2026-12-13T14:43:41 end full fmb 51 --tg7 exit 0 :: 2026-12-13T14:43:40 full fmb7 51  images 175 215s
+2026-12-13T14:43:41 worker T7b done

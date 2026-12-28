@@ -1,0 +1,38 @@
+{
+ "tau_star": 46,
+ "FMB": {
+  "n_total": 1500,
+  "n_night": 38,
+  "n_borderline": 52,
+  "n_night_by_split": {
+   "test": 5,
+   "train": 33
+  },
+  "stem_collision_prefixed": false,
+  "sizes": [
+   "800x600"
+  ],
+  "n_extracted_pairs": 38
+ },
+ "M3FD": {
+  "n_total": 4200,
+  "n_night": 255,
+  "n_borderline": 314,
+  "n_night_by_split": {
+   "all": 255
+  },
+  "stem_collision_prefixed": false,
+  "sizes": [
+   "1024x768",
+   "400x280",
+   "440x280",
+   "440x320",
+   "480x360",
+   "740x400",
+   "780x420",
+   "800x480",
+   "880x520"
+  ],
+  "n_extracted_pairs": 255
+ }
+}

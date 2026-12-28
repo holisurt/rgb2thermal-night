@@ -11,3 +11,5 @@ docker/Dockerfile text eol=lf
 checkpoints/MODEL_CARD.md -text
 checkpoints/SHA256SUMS.txt -text
 checkpoints/LICENSE-CreativeML-OpenRAIL-M.txt -text
+# phase 7 copies: keep bytes as they are
+phase7_fusion/** -text

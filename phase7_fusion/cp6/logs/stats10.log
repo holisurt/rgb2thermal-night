@@ -1,0 +1,16 @@
+dedup: 2897 duplicate rows replaced by the later root
+dedup: 9885 duplicate rows replaced by the later root
+dedup: 3997 duplicate rows replaced by the later root
+dedup: 13899 duplicate rows replaced by the later root
+dedup: 405 duplicate rows replaced by the later root
+dedup: 3020 duplicate rows replaced by the later root
+dedup: 3600 duplicate rows replaced by the later root
+dedup: 4155 duplicate rows replaced by the later root
+seeds {'msrs': 10, 'fmb7': 10, 'fmb': 10, 'm3fdN': 10, 'kaistN': 10, 'llvipN': 2} COMPLETE
+wrote seeds_used.csv 6
+wrote sweep.csv 330
+wrote score.csv 11
+wrote score_checks.csv 16
+wrote criterion_alpha.csv 60
+J TAB {0.0: np.float64(0.35), 0.1: np.float64(0.475), 0.2: np.float64(0.624), 0.3: np.float64(0.74), 0.4: np.float64(0.809), 0.5: np.float64(0.833), 0.6: np.float64(0.798), 0.7: np.float64(0.757), 0.8: np.float64(0.693), 0.9: np.float64(0.583), 1.0: np.float64(0.454)}
+J FEQ {0.0: np.float64(0.362), 0.1: np.float64(0.485), 0.2: np.float64(0.629), 0.3: np.float64(0.744), 0.4: np.float64(0.81), 0.5: np.float64(0.828), 0.6: np.float64(0.797), 0.7: np.float64(0.75), 0.8: np.float64(0.684), 0.9: np.float64(0.572), 1.0: np.float64(0.444)}

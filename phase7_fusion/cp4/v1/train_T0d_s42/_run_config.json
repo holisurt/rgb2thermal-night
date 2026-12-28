@@ -1,0 +1,11 @@
+{
+ "wrapper": "W:\\RGB2Thermal\\P4\\P7\\tools\\tg_run_cp2.py",
+ "protocol": "tg_seed_run.py protocol (L/2 euler20 cfg2 256px warmup2) + style",
+ "style_dataset_index": 14,
+ "domain": "train_day",
+ "seed": 42,
+ "sample_seed_rule": "seed + index in sorted file list of index_dir",
+ "index_dir": "W:\\RGB2Thermal\\P4\\P8\\data\\train_day\\rgb_tg",
+ "n_index": 10,
+ "n_todo_this_call": 10
+}

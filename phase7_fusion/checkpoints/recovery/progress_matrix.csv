@@ -1,0 +1,74 @@
+phase,item,status,evidence,n_expected,n_found,n_corrupt,last_mtime
+0,env.txt,DONE,exists,1,1,0,2026-12-12 03:52:47
+0,disk_free.txt,DONE,exists,1,1,0,2026-12-12 03:20:57
+0,gdown in TherA venv (eval env),DONE,gdown-6.5.2.dist-info,1,1,0,
+0,DECISIONS D21 heading count,DONE,W:\RGB2Thermal\P4\P6\DECISIONS.md: 1,1,1,0,2026-12-12 03:17:03
+0,DECISIONS D22 heading count,DONE,W:\RGB2Thermal\P4\P6\DECISIONS.md: 1,1,1,0,2026-12-12 03:17:03
+G1,timing.csv,DONE,parse=12,,12,0,2026-12-12 03:41:27
+G2,repro_check.csv,DONE,parse=20,,20,0,2026-12-12 03:30:57
+G3,TG s43 (night152),DONE,"files=155 nonpng=['_run_config.json', '_seeds.csv', '_timing.csv']; seed_progress done=152 last=01372N.png@2026-12-12T03:35:13; png_not_in_progress=[]; progress_not_on_disk=[]; extra=[]; bad=[]",152,152,0,2026-12-12 03:35:13
+G3,TG s44 (night152),DONE,"files=155 nonpng=['_run_config.json', '_seeds.csv', '_timing.csv']; seed_progress done=152 last=01372N.png@2026-12-12T03:38:15; png_not_in_progress=[]; progress_not_on_disk=[]; extra=[]; bad=[]",152,152,0,2026-12-12 03:38:15
+G3,TG s45 (night152),DONE,"files=155 nonpng=['_run_config.json', '_seeds.csv', '_timing.csv']; seed_progress done=152 last=01372N.png@2026-12-12T03:41:18; png_not_in_progress=[]; progress_not_on_disk=[]; extra=[]; bad=[]",152,152,0,2026-12-12 03:41:18
+G3,TG s46 (night152),DONE,"files=155 nonpng=['_run_config.json', '_seeds.csv', '_timing.csv']; seed_progress done=152 last=01372N.png@2026-12-12T03:44:22; png_not_in_progress=[]; progress_not_on_disk=[]; extra=[]; bad=[]",152,152,0,2026-12-12 03:44:22
+G3,TG s47 (night152),DONE,"files=155 nonpng=['_run_config.json', '_seeds.csv', '_timing.csv']; seed_progress done=152 last=01372N.png@2026-12-12T03:47:24; png_not_in_progress=[]; progress_not_on_disk=[]; extra=[]; bad=[]",152,152,0,2026-12-12 03:47:24
+G3,TG s48 (night152),DONE,"files=155 nonpng=['_run_config.json', '_seeds.csv', '_timing.csv']; seed_progress done=152 last=01372N.png@2026-12-12T03:50:23; png_not_in_progress=[]; progress_not_on_disk=[]; extra=[]; bad=[]",152,152,0,2026-12-12 03:50:23
+G3,TG s49 (night152),DONE,"files=155 nonpng=['_run_config.json', '_seeds.csv', '_timing.csv']; seed_progress done=152 last=01372N.png@2026-12-12T03:53:22; png_not_in_progress=[]; progress_not_on_disk=[]; extra=[]; bad=[]",152,152,0,2026-12-12 03:53:22
+G3,TG s50 (night152),DONE,"files=155 nonpng=['_run_config.json', '_seeds.csv', '_timing.csv']; seed_progress done=152 last=01372N.png@2026-12-12T03:56:22; png_not_in_progress=[]; progress_not_on_disk=[]; extra=[]; bad=[]",152,152,0,2026-12-12 03:56:22
+G3,TG s51 (night152),DONE,"files=155 nonpng=['_run_config.json', '_seeds.csv', '_timing.csv']; seed_progress done=152 last=01372N.png@2026-12-12T03:59:21; png_not_in_progress=[]; progress_not_on_disk=[]; extra=[]; bad=[]",152,152,0,2026-12-12 03:59:21
+G3,TherA-B s43 (clean98),DONE,"files=100 nonpng=['_run_config.json', '_timing.csv']; seed_progress done=98 last=01372N.png@2026-12-12T04:59:03; png_not_in_progress=[]; progress_not_on_disk=[]; extra=[]; bad=[]",98,98,0,2026-12-12 04:59:03
+G3,TherA-B s44 (clean98),PARTIAL,"files=51 nonpng=['_run_config.json', '_timing.csv']; seed_progress done=49 last=01008N.png@2026-12-12T05:28:47; png_not_in_progress=[]; progress_not_on_disk=[]; extra=[]; bad=[]",98,49,0,2026-12-12 05:28:47
+G3,TherA-B s45,NOT_STARTED,"no dir; queue killed by restart before reaching this seed (s45 planned ~07:02, s46 could not finish by 07:48)",98,0,0,
+G3,TherA-B s46,NOT_STARTED,"no dir; queue killed by restart before reaching this seed (s45 planned ~07:02, s46 could not finish by 07:48)",98,0,0,
+A1,checkpoints/run_dirs.csv,DONE,parse=232,1,1,0,2026-12-12 03:20:44
+A1,checkpoints/tree.txt,DONE,parse=548 lines; ends_newline=False,1,1,0,2026-12-12 03:20:56
+A1,checkpoints/filetype_stats.csv,DONE,parse=430,1,1,0,2026-12-12 03:20:56
+A1,checkpoints/large_dups.csv,DONE,parse=41,1,1,0,2026-12-12 03:20:57
+A1,checkpoints/data_inventory.csv,DONE,parse=49,1,1,0,2026-12-12 03:37:09
+A2,checkpoints/ledger_check.csv,DONE,parse=542,1,1,0,2026-12-12 03:28:07
+A2,checkpoints/ledger_ci_fill.csv,DONE,parse=59,1,1,0,2026-12-12 03:28:07
+A3,audit/a3_compare.md,DONE,parse=5 lines; ends_newline=True,1,1,0,2026-12-12 03:33:35
+A3,audit/a3_log.txt,DONE,parse=179 lines; ends_newline=True,1,1,0,2026-12-12 03:46:45
+A3,audit/a3b_imgcmp.log,DONE,parse=exists,1,1,0,2026-12-12 03:47:26
+A3,checkpoints/repro_cpu.md,DONE,parse=17 lines; ends_newline=True,1,1,0,2026-12-12 03:47:38
+A4,audit/a4_splits.json,DONE,parse=json_ok,1,1,0,2026-12-12 03:24:29
+A4,checkpoints/msrs_train_ymed.csv,DONE,parse=1083,1,1,0,2026-12-12 03:24:02
+A4,checkpoints/tau_sweep.csv,DONE,parse=111,1,1,0,2026-12-12 03:24:02
+A4,checkpoints/tau_star.json,DONE,parse=json_ok,1,1,0,2026-12-12 03:24:02
+A5,checkpoints/VERIFY_ANSWERS.md,DONE,parse=353 lines; ends_newline=True,1,1,0,2026-12-12 03:47:17
+A6,audit/a6_hygiene.json,DONE,parse=json_ok,1,1,0,2026-12-12 03:38:10
+A6,checkpoints/audit_extended.md,DONE,parse=65 lines; ends_newline=True,1,1,0,2026-12-12 03:44:27
+D1,checkpoints/dl_listing_FMB.csv,DONE,parse=2,1,1,0,2026-12-12 03:19:25
+D1,checkpoints/dl_listing_M3FD.csv,DONE,parse=4,1,1,0,2026-12-12 03:19:30
+D1,checkpoints/dl_provenance.csv,DONE,parse=3,1,1,0,2026-12-12 03:21:51
+D1,checkpoints/DATA_PROVENANCE.md,DONE,parse=68 lines; ends_newline=True,1,1,0,2026-12-12 03:45:09
+D1,audit/dl_status.txt,DONE,parse=7 lines; ends_newline=True,1,1,0,2026-12-12 03:21:51
+D2,checkpoints/night_list_FMB.csv,DONE,parse=1500,1,1,0,2026-12-12 03:30:21
+D2,checkpoints/night_list_M3FD.csv,DONE,parse=4200,1,1,0,2026-12-12 03:30:22
+D2,checkpoints/d2_summary.json,DONE,parse=json_ok,1,1,0,2026-12-12 03:30:26
+D3,checkpoints/alignment_report.csv,DONE,parse=445,1,1,0,2026-12-12 03:34:20
+D3,checkpoints/alignment_summary.json,DONE,parse=json_ok,1,1,0,2026-12-12 03:34:20
+D4,checkpoints/label_stats.csv,DONE,parse=4,1,1,0,2026-12-12 03:36:32
+D4,checkpoints/adapter_tests.md,DONE,parse=44 lines; ends_newline=True,1,1,0,2026-12-12 03:49:43
+D4,audit/d4_summary.json,DONE,parse=json_ok,1,1,0,2026-12-12 03:36:49
+D5,checkpoints/power_MDE.csv,DONE,parse=4,1,1,0,2026-12-12 03:36:49
+D5,checkpoints/scene_clusters.csv,DONE,parse=255,1,1,0,2026-12-12 03:36:49
+REPORT,checkpoints/CP0_REPORT.md,PARTIAL,"parse=156 lines; ends_newline=True; DRAFT written 03:51 before G3/E finished - content incomplete by design, file itself intact",1,1,0,2026-12-12 03:51:19
+A3,audit/repro_eval/,DONE,3 files; unparsable=[],,3,0,2026-12-12 03:32:19
+A3,audit/repro_eval20/,DONE,3 files; unparsable=[],,3,0,2026-12-12 03:33:35
+A3,audit/repro_d20/,DONE,928 files; unparsable=[],,928,0,2026-12-12 03:46:45
+A3,audit/a3c_names/,DONE,20 files; unparsable=[],,20,0,2026-12-12 03:32:20
+A7,FROZEN/v1 MANIFEST sha256,DONE,ok=58 mismatch=0 missing=0 [],58,58,0,2026-12-12 03:41:04
+A7,FROZEN/v1/raw read-only attr,DONE,56/56 raw files read-only,56,56,0,2026-12-12 03:31:19
+D1,FMB/test.zip,DONE,215770349 bytes; members=1125; testzip=None,1,1,0,2023-09-30 15:34:54
+D1,FMB/train.zip,DONE,913506312 bytes; members=4885; testzip=None,1,1,0,2023-09-30 15:40:37
+D1,M3FD/M3FD_Detection.zip,DONE,6117900029 bytes; members=12603; testzip=None,1,1,0,2022-03-27 17:58:35
+D1,M3FD/M3FD_Fusion.zip,DONE,intentionally not downloaded (DATA_PROVENANCE.md: Fusion has no bbox labels; roadscene/tno out of scope),0,0,0,
+D1,M3FD/roadscene.zip,DONE,intentionally not downloaded (DATA_PROVENANCE.md: Fusion has no bbox labels; roadscene/tno out of scope),0,0,0,
+D1,M3FD/tno.zip,DONE,intentionally not downloaded (DATA_PROVENANCE.md: Fusion has no bbox labels; roadscene/tno out of scope),0,0,0,
+D1,"partial download files (*.part,~*,*.tmp)",DONE,[],0,0,0,
+D2,data/FMB/night extracted,DONE,"counts={'rgb': 38, 'thermal': 38, 'labels': 38, 'labels_color': 38}; night_list is_night=38",38,38,0,2026-12-12 03:30:22
+D2,data/M3FD/night extracted,DONE,"counts={'rgb': 255, 'thermal': 255, 'labels': 255}; night_list is_night=255",255,255,0,2026-12-12 03:30:26
+E,TEST_LOG #29 entry,DONE,W:\RGB2Thermal\P4\P6\TEST_LOG.md: 1 rows '| 29 |',1,1,0,2026-12-12 03:31:19
+E,seed_variance.csv,NOT_STARTED,not found; audit\e_log.txt only 'E runner start 03:52:27' - gate (>=2 new complete TherA-B seeds) never met,1,0,0,
+ZIP,checkpoints/CP0_*.zip,NOT_STARTED,[],1,0,0,
+GPU,TherA-B s44 in-flight image 01012N.png,NOT_STARTED,process killed mid-inference at 05:29:06; no file written (no partial PNG on disk),1,0,0,

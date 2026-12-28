@@ -1,0 +1,49 @@
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\P7\tools\cp1_eval.py:100: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  to_t = lambda x: torch.from_numpy(x).float().div(127.5).sub(1)[None, None].repeat(1, 3, 1, 1)
+04:30:34 msrs 44 2/4 rows 192 1.28 s/row
+04:37:57 fmb7 44 2/4 rows 544 1.27 s/row
+04:45:20 fmb 44 2/4 rows 896 1.26 s/row
+04:48:41 m3fdN 44 2/4 rows 1056 1.26 s/row
+04:58:44 kaistN 44 2/4 rows 1536 1.26 s/row
+05:02:48 msrs 45 2/4 rows 1728 1.26 s/row
+05:10:14 fmb7 45 2/4 rows 2080 1.26 s/row
+05:17:40 fmb 45 2/4 rows 2432 1.26 s/row
+05:21:03 m3fdN 45 2/4 rows 2592 1.26 s/row
+05:31:11 kaistN 45 2/4 rows 3072 1.26 s/row
+05:35:18 msrs 46 2/4 rows 3264 1.27 s/row
+05:42:45 fmb7 46 2/4 rows 3616 1.27 s/row
+05:50:12 fmb 46 2/4 rows 3968 1.27 s/row
+05:53:35 m3fdN 46 2/4 rows 4128 1.27 s/row
+06:03:40 kaistN 46 2/4 rows 4608 1.27 s/row
+06:07:43 msrs 47 2/4 rows 4800 1.27 s/row
+06:15:08 fmb7 47 2/4 rows 5152 1.27 s/row
+06:22:35 fmb 47 2/4 rows 5504 1.27 s/row
+06:25:57 m3fdN 47 2/4 rows 5664 1.27 s/row
+06:35:58 kaistN 47 2/4 rows 6144 1.26 s/row
+06:40:01 msrs 48 2/4 rows 6336 1.26 s/row
+06:47:25 fmb7 48 2/4 rows 6688 1.26 s/row
+06:54:52 fmb 48 2/4 rows 7040 1.26 s/row
+06:58:13 m3fdN 48 2/4 rows 7200 1.26 s/row
+07:08:14 kaistN 48 2/4 rows 7680 1.26 s/row
+07:12:17 msrs 49 2/4 rows 7872 1.26 s/row
+07:19:41 fmb7 49 2/4 rows 8224 1.26 s/row
+07:27:06 fmb 49 2/4 rows 8576 1.26 s/row
+07:30:28 m3fdN 49 2/4 rows 8736 1.26 s/row
+07:40:32 kaistN 49 2/4 rows 9216 1.26 s/row
+07:44:37 msrs 50 2/4 rows 9408 1.26 s/row
+07:52:03 fmb7 50 2/4 rows 9760 1.26 s/row
+07:59:29 fmb 50 2/4 rows 10112 1.26 s/row
+08:02:52 m3fdN 50 2/4 rows 10272 1.26 s/row
+08:12:54 kaistN 50 2/4 rows 10752 1.26 s/row
+08:16:59 msrs 51 2/4 rows 10944 1.26 s/row
+08:24:26 fmb7 51 2/4 rows 11296 1.26 s/row
+08:31:52 fmb 51 2/4 rows 11648 1.26 s/row
+08:35:17 m3fdN 51 2/4 rows 11808 1.26 s/row
+08:45:00 kaistN 51 2/4 rows 12288 1.26 s/row
+DONE sweepx 2/4

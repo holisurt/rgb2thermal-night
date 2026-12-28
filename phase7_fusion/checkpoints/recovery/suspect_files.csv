@@ -1,0 +1,33 @@
+path,reason,size,mtime,verdict
+W:\RGB2Thermal\audit\a1_inv.err,zero_byte (empty stderr log = benign),0,2026-12-12 03:20:38,benign
+W:\RGB2Thermal\audit\a1_rd.err,zero_byte (empty stderr log = benign),0,2026-12-12 03:20:38,benign
+W:\RGB2Thermal\audit\d2.err,zero_byte (empty stderr log = benign),0,2026-12-12 03:23:48,benign
+W:\RGB2Thermal\audit\d3.err,zero_byte (empty stderr log = benign),0,2026-12-12 03:34:06,benign
+W:\RGB2Thermal\audit\d4.err,zero_byte (empty stderr log = benign),0,2026-12-12 03:36:23,benign
+W:\RGB2Thermal\audit\v14.err,zero_byte (empty stderr log = benign),0,2026-12-12 03:37:08,benign
+W:\RGB2Thermal\audit\a3c_names\00008N.png,zero_byte - BENIGN: intentional empty name-placeholder (audit\tools\a3_run.ps1:14 New-Item),0,2026-12-12 03:32:20,benign
+W:\RGB2Thermal\audit\a3c_names\00012N.png,zero_byte - BENIGN: intentional empty name-placeholder (audit\tools\a3_run.ps1:14 New-Item),0,2026-12-12 03:32:20,benign
+W:\RGB2Thermal\audit\a3c_names\00016N.png,zero_byte - BENIGN: intentional empty name-placeholder (audit\tools\a3_run.ps1:14 New-Item),0,2026-12-12 03:32:20,benign
+W:\RGB2Thermal\audit\a3c_names\00020N.png,zero_byte - BENIGN: intentional empty name-placeholder (audit\tools\a3_run.ps1:14 New-Item),0,2026-12-12 03:32:20,benign
+W:\RGB2Thermal\audit\a3c_names\00024N.png,zero_byte - BENIGN: intentional empty name-placeholder (audit\tools\a3_run.ps1:14 New-Item),0,2026-12-12 03:32:20,benign
+W:\RGB2Thermal\audit\a3c_names\00032N.png,zero_byte - BENIGN: intentional empty name-placeholder (audit\tools\a3_run.ps1:14 New-Item),0,2026-12-12 03:32:20,benign
+W:\RGB2Thermal\audit\a3c_names\00036N.png,zero_byte - BENIGN: intentional empty name-placeholder (audit\tools\a3_run.ps1:14 New-Item),0,2026-12-12 03:32:20,benign
+W:\RGB2Thermal\audit\a3c_names\00040N.png,zero_byte - BENIGN: intentional empty name-placeholder (audit\tools\a3_run.ps1:14 New-Item),0,2026-12-12 03:32:20,benign
+W:\RGB2Thermal\audit\a3c_names\00047N.png,zero_byte - BENIGN: intentional empty name-placeholder (audit\tools\a3_run.ps1:14 New-Item),0,2026-12-12 03:32:20,benign
+W:\RGB2Thermal\audit\a3c_names\00051N.png,zero_byte - BENIGN: intentional empty name-placeholder (audit\tools\a3_run.ps1:14 New-Item),0,2026-12-12 03:32:20,benign
+W:\RGB2Thermal\audit\a3c_names\00686N.png,zero_byte - BENIGN: intentional empty name-placeholder (audit\tools\a3_run.ps1:14 New-Item),0,2026-12-12 03:32:20,benign
+W:\RGB2Thermal\audit\a3c_names\00690N.png,zero_byte - BENIGN: intentional empty name-placeholder (audit\tools\a3_run.ps1:14 New-Item),0,2026-12-12 03:32:20,benign
+W:\RGB2Thermal\audit\a3c_names\00695N.png,zero_byte - BENIGN: intentional empty name-placeholder (audit\tools\a3_run.ps1:14 New-Item),0,2026-12-12 03:32:20,benign
+W:\RGB2Thermal\audit\a3c_names\00702N.png,zero_byte - BENIGN: intentional empty name-placeholder (audit\tools\a3_run.ps1:14 New-Item),0,2026-12-12 03:32:20,benign
+W:\RGB2Thermal\audit\a3c_names\00706N.png,zero_byte - BENIGN: intentional empty name-placeholder (audit\tools\a3_run.ps1:14 New-Item),0,2026-12-12 03:32:20,benign
+W:\RGB2Thermal\audit\a3c_names\00710N.png,zero_byte - BENIGN: intentional empty name-placeholder (audit\tools\a3_run.ps1:14 New-Item),0,2026-12-12 03:32:20,benign
+W:\RGB2Thermal\audit\a3c_names\00718N.png,zero_byte - BENIGN: intentional empty name-placeholder (audit\tools\a3_run.ps1:14 New-Item),0,2026-12-12 03:32:20,benign
+W:\RGB2Thermal\audit\a3c_names\00722N.png,zero_byte - BENIGN: intentional empty name-placeholder (audit\tools\a3_run.ps1:14 New-Item),0,2026-12-12 03:32:20,benign
+W:\RGB2Thermal\audit\a3c_names\00726N.png,zero_byte - BENIGN: intentional empty name-placeholder (audit\tools\a3_run.ps1:14 New-Item),0,2026-12-12 03:32:20,benign
+W:\RGB2Thermal\audit\a3c_names\00730N.png,zero_byte - BENIGN: intentional empty name-placeholder (audit\tools\a3_run.ps1:14 New-Item),0,2026-12-12 03:32:20,benign
+W:\RGB2Thermal\checkpoints\seed_progress.csv,"modified within 2 min before restart (2026-12-12 05:28:47) - parsed OK, last line complete (01008N done)",75154,2026-12-12 05:28:47,benign
+W:\RGB2Thermal\audit\g3_log.txt,"modified within 2 min before restart (2026-12-12 05:28:47) - parsed OK, last line complete (01008N done)",10880,2026-12-12 05:28:47,benign
+W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_clean98_s44\01000N.png,modified within 2 min before restart (2026-12-12 05:27:34) - PIL verify()+load() OK,261022,2026-12-12 05:27:34,benign
+W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_clean98_s44\01004N.png,modified within 2 min before restart (2026-12-12 05:28:10) - PIL verify()+load() OK,259931,2026-12-12 05:28:10,benign
+W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_clean98_s44\01008N.png,modified within 2 min before restart (2026-12-12 05:28:47) - PIL verify()+load() OK,269019,2026-12-12 05:28:47,benign
+W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_clean98_s44\_timing.csv,"modified within 2 min before restart (2026-12-12 05:28:47) - parsed OK, last line complete (01008N done)",1176,2026-12-12 05:28:47,benign

@@ -1,0 +1,2 @@
+domain,n_images,n_person,n_ignore_boxes,n_two_wheeler,n_hot_person,n_gt_blobs,n_images_with_person,n_images_blob_metric_valid,n_images_thr_ge_255,person_area_px256_median_of_image_medians
+KAIST-N,240,277,100,0,202,677,121,206,0,273.0

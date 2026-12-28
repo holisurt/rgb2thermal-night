@@ -1,0 +1,24 @@
+domain,config,label,c1,c2,c3,c4,all_1_4,c5_i,c5_ii,c5_better_than_R2
+fmb,B,,True,True,True,True,True,True,True,True
+fmb,Bp,,True,True,True,True,True,False,True,False
+fmb,E1_a0.1,,False,True,True,True,False,False,False,False
+fmb,E1_a0.2,,True,True,True,True,True,False,False,False
+fmb,E1_a0.3,,True,True,True,True,True,False,False,False
+fmb,E1_a0.4,exploratory (D27),True,True,True,True,True,False,False,False
+fmb,E1_a0.6,,True,True,True,True,True,True,True,True
+fmb,E1_a0.7,,True,True,True,True,True,True,True,True
+fmb,E1_a0.8,,True,True,True,True,True,True,True,True
+fmb,E1_a0.9,,True,True,True,True,True,True,True,True
+fmb,E2a-TG,,False,True,True,True,False,False,False,False
+fmb,E2a-R2,,True,True,True,True,True,False,True,False
+fmb,E2b-TG,,True,True,True,True,True,False,False,False
+fmb,E2b-R2,,True,True,True,True,True,False,True,False
+fmb,E2c-TG,,False,True,True,True,False,False,False,False
+fmb,E2c-R2,,True,True,True,True,True,False,True,False
+fmb,E3_p1,,True,True,True,True,True,False,False,False
+fmb,E3_pinf,,True,True,True,True,True,False,False,False
+fmb,E4-TG,,False,True,True,True,False,False,False,False
+fmb,E4-R2,,True,True,True,True,True,False,True,False
+fmb,R2,,True,True,True,True,True,,,
+fmb,E8_k3,exploratory (D29),True,True,True,True,True,False,True,False
+fmb,R2-sym,exploratory (D27),True,True,True,True,True,False,True,False

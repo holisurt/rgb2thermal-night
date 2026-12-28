@@ -1,0 +1,4 @@
+﻿2026-12-13T17:25:20 worker E10_2 pid 21148 jobs: ens fmb --part 2/3
+2026-12-13T17:25:20 start ens fmb --part 2/3
+2026-12-13T17:36:02 end ens fmb --part 2/3 exit 0 :: 2026-12-13T17:36:01 fmb ens done; TG [42, 43, 44, 45] B [42, 43, 44, 45]
+2026-12-13T17:36:02 worker E10_2 done

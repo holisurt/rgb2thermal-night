@@ -1,0 +1,4 @@
+﻿2026-12-13T13:58:24 worker W4 pid 31784 jobs: py cp2_mech.py run 42 43 44 45 46
+2026-12-13T13:58:24 start py cp2_mech.py run 42 43 44 45 46
+2026-12-13T13:59:27 end py cp2_mech.py run 42 43 44 45 46 exit  :: 2026-12-13T13:59:26 mech seed 46 units 1612 13s
+2026-12-13T13:59:27 worker W4 done

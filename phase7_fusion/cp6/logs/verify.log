@@ -1,0 +1,15 @@
+﻿PASS msrs | max gray diff a=0:0 a=0.5:0 a=1:0 | vs stored R2-sym: r 0.0e+00 DISTS 0.0e+00 FHR 0.0
+dedup: 2897 duplicate rows replaced by the later root
+dedup: 9885 duplicate rows replaced by the later root
+PASS fmb7 | max gray diff a=0:0 a=0.5:0 a=1:0 | vs stored R2-sym: r 0.0e+00 DISTS 0.0e+00 FHR 0.0
+dedup: 3997 duplicate rows replaced by the later root
+dedup: 13899 duplicate rows replaced by the later root
+PASS fmb | max gray diff a=0:0 a=0.5:0 a=1:0 | vs stored R2-sym: r 0.0e+00 DISTS 0.0e+00 FHR 0.0
+dedup: 405 duplicate rows replaced by the later root
+dedup: 3020 duplicate rows replaced by the later root
+PASS m3fdN | max gray diff a=0:0 a=0.5:0 a=1:0 | vs stored R2-sym: r 0.0e+00 DISTS 0.0e+00 FHR 0.0
+dedup: 3600 duplicate rows replaced by the later root
+dedup: 4155 duplicate rows replaced by the later root
+PASS kaistN | max gray diff a=0:0 a=0.5:0 a=1:0 | vs stored R2-sym: r 0.0e+00 DISTS 0.0e+00 FHR 0.0
+PASS llvipN | max gray diff a=0:0 a=0.5:0 a=1:0 | vs stored R2-sym: r 0.0e+00 DISTS 0.0e+00 FHR 0.0
+VERIFY PASS

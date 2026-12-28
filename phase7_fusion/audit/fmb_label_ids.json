@@ -1,0 +1,77 @@
+{
+ "0": {
+  "pixels": 13233211,
+  "n_images": 1490,
+  "color_mode": "(0, 0, 0)"
+ },
+ "1": {
+  "pixels": 93997567,
+  "n_images": 1455,
+  "color_mode": "(179, 228, 228)"
+ },
+ "2": {
+  "pixels": 11358607,
+  "n_images": 977,
+  "color_mode": "(181, 57, 133)"
+ },
+ "3": {
+  "pixels": 114460189,
+  "n_images": 1333,
+  "color_mode": "(67, 162, 177)"
+ },
+ "4": {
+  "pixels": 816176,
+  "n_images": 470,
+  "color_mode": "(200, 178, 50)"
+ },
+ "5": {
+  "pixels": 2031588,
+  "n_images": 679,
+  "color_mode": "(132, 45, 199)"
+ },
+ "6": {
+  "pixels": 172237713,
+  "n_images": 1470,
+  "color_mode": "(66, 172, 84)"
+ },
+ "7": {
+  "pixels": 253724926,
+  "n_images": 1483,
+  "color_mode": "(179, 73, 79)"
+ },
+ "8": {
+  "pixels": 2774516,
+  "n_images": 1074,
+  "color_mode": "(76, 99, 166)"
+ },
+ "9": {
+  "pixels": 38004473,
+  "n_images": 1412,
+  "color_mode": "(66, 121, 253)"
+ },
+ "10": {
+  "pixels": 2651218,
+  "n_images": 217,
+  "color_mode": "(137, 165, 91)"
+ },
+ "11": {
+  "pixels": 3148187,
+  "n_images": 271,
+  "color_mode": "(155, 97, 152)"
+ },
+ "12": {
+  "pixels": 332086,
+  "n_images": 181,
+  "color_mode": "(105, 153, 140)"
+ },
+ "13": {
+  "pixels": 9115,
+  "n_images": 12,
+  "color_mode": "(222, 215, 158)"
+ },
+ "14": {
+  "pixels": 11220428,
+  "n_images": 1370,
+  "color_mode": "(135, 113, 90)"
+ }
+}

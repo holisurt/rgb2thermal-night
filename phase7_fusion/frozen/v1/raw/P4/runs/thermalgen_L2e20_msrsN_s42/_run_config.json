@@ -1,0 +1,21 @@
+{
+ "wrapper": "W:\\RGB2Thermal\\P4\\thera_pid_kit\\tg_infer_dir.py",
+ "thermalgen_root": "W:\\RGB2Thermal\\ThermalGen",
+ "model": "xjh19972/ThermalGen-L-2",
+ "arch": "L",
+ "patch_size": 2,
+ "solver": "euler",
+ "nfe": 20,
+ "num_steps_passed_to_sampler": 21,
+ "cfg": 2.0,
+ "style": "MSRS",
+ "dataset_index": 10,
+ "seed": 42,
+ "sample_seed_rule": "seed + index in sorted input filenames",
+ "resolution": [
+  256,
+  256
+ ],
+ "input": "W:\\RGB2Thermal\\P4\\C1\\msrs\\rgb_night",
+ "n_inputs": 182
+}

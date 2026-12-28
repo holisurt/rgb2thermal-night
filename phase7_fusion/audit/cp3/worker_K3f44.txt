@@ -1,0 +1,6 @@
+﻿2026-12-13T23:37:34 worker K3f44 pid 34300 jobs: e8 fmb 44 --kappa 3 | e8 fmb 44 --kappa 3 --tg7
+2026-12-13T23:37:34 start e8 fmb 44 --kappa 3
+2026-12-13T23:40:39 end e8 fmb 44 --kappa 3 exit 0 :: 2026-12-13T23:40:38 e8 fmb 44  kappa 3.0 images 175 182s
+2026-12-13T23:40:39 start e8 fmb 44 --kappa 3 --tg7
+2026-12-13T23:43:37 end e8 fmb 44 --kappa 3 --tg7 exit 0 :: 2026-12-13T23:43:36 e8 fmb7 44  kappa 3.0 images 175 175s
+2026-12-13T23:43:37 worker K3f44 done

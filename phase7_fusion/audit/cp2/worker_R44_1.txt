@@ -1,0 +1,4 @@
+﻿2026-12-13T15:45:03 worker R44_1 pid 19240 jobs: full fmb 44 --part 1/2
+2026-12-13T15:45:03 start full fmb 44 --part 1/2
+2026-12-13T16:03:20 end full fmb 44 --part 1/2 exit 0 :: 2026-12-13T16:03:19 full fmb 44 1/2 images 38 1092s
+2026-12-13T16:03:20 worker R44_1 done

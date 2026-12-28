@@ -1,0 +1,61 @@
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+W:\RGB2Thermal\P4\P7\tools\cp1_eval.py:100: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  to_t = lambda x: torch.from_numpy(x).float().div(127.5).sub(1)[None, None].repeat(1, 3, 1, 1)
+02:38:55 avg msrs 42 1/4 rows 25 1.10 s/row
+02:39:38 avg fmb7 42 1/4 rows 69 1.02 s/row
+02:40:20 avg fmb 42 1/4 rows 113 0.99 s/row
+02:40:39 avg m3fdN 42 1/4 rows 133 0.99 s/row
+02:41:37 avg kaistN 42 1/4 rows 193 0.98 s/row
+02:42:07 avg llvipN 42 1/4 rows 223 0.98 s/row
+02:42:31 avg msrs 43 1/4 rows 248 0.98 s/row
+02:43:12 avg fmb7 43 1/4 rows 292 0.98 s/row
+02:43:54 avg fmb 43 1/4 rows 336 0.97 s/row
+02:44:14 avg m3fdN 43 1/4 rows 356 0.97 s/row
+02:45:11 avg kaistN 43 1/4 rows 416 0.97 s/row
+02:45:41 avg llvipN 43 1/4 rows 446 0.97 s/row
+02:46:05 avg msrs 44 1/4 rows 471 0.97 s/row
+02:46:46 avg fmb7 44 1/4 rows 515 0.97 s/row
+02:47:27 avg fmb 44 1/4 rows 559 0.97 s/row
+02:47:46 avg m3fdN 44 1/4 rows 579 0.97 s/row
+02:48:43 avg kaistN 44 1/4 rows 639 0.96 s/row
+02:49:07 avg msrs 45 1/4 rows 664 0.96 s/row
+02:49:48 avg fmb7 45 1/4 rows 708 0.96 s/row
+02:50:30 avg fmb 45 1/4 rows 752 0.96 s/row
+02:50:48 avg m3fdN 45 1/4 rows 772 0.96 s/row
+02:51:45 avg kaistN 45 1/4 rows 832 0.96 s/row
+02:52:08 avg msrs 46 1/4 rows 857 0.96 s/row
+02:52:50 avg fmb7 46 1/4 rows 901 0.96 s/row
+02:53:32 avg fmb 46 1/4 rows 945 0.96 s/row
+02:53:51 avg m3fdN 46 1/4 rows 965 0.96 s/row
+02:54:47 avg kaistN 46 1/4 rows 1025 0.96 s/row
+02:55:11 avg msrs 47 1/4 rows 1050 0.96 s/row
+02:55:52 avg fmb7 47 1/4 rows 1094 0.95 s/row
+02:56:33 avg fmb 47 1/4 rows 1138 0.95 s/row
+02:56:52 avg m3fdN 47 1/4 rows 1158 0.95 s/row
+02:57:48 avg kaistN 47 1/4 rows 1218 0.95 s/row
+02:58:12 avg msrs 48 1/4 rows 1243 0.95 s/row
+02:58:53 avg fmb7 48 1/4 rows 1287 0.95 s/row
+02:59:35 avg fmb 48 1/4 rows 1331 0.95 s/row
+02:59:54 avg m3fdN 48 1/4 rows 1351 0.95 s/row
+03:00:50 avg kaistN 48 1/4 rows 1411 0.95 s/row
+03:01:14 avg msrs 49 1/4 rows 1436 0.95 s/row
+03:01:55 avg fmb7 49 1/4 rows 1480 0.95 s/row
+03:02:36 avg fmb 49 1/4 rows 1524 0.95 s/row
+03:02:55 avg m3fdN 49 1/4 rows 1544 0.95 s/row
+03:03:51 avg kaistN 49 1/4 rows 1604 0.95 s/row
+03:04:15 avg msrs 50 1/4 rows 1629 0.95 s/row
+03:04:56 avg fmb7 50 1/4 rows 1673 0.95 s/row
+03:05:37 avg fmb 50 1/4 rows 1717 0.95 s/row
+03:05:56 avg m3fdN 50 1/4 rows 1737 0.95 s/row
+03:07:09 avg kaistN 50 1/4 rows 1797 0.96 s/row
+03:07:42 avg msrs 51 1/4 rows 1822 0.96 s/row
+03:08:39 avg fmb7 51 1/4 rows 1866 0.97 s/row
+03:09:36 avg fmb 51 1/4 rows 1910 0.98 s/row
+03:10:02 avg m3fdN 51 1/4 rows 1930 0.98 s/row
+03:11:18 avg kaistN 51 1/4 rows 1990 0.99 s/row
+DONE avg 1/4

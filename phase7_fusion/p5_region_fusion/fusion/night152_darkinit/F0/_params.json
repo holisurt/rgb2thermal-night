@@ -1,0 +1,8 @@
+{
+ "method": "F0",
+ "method_name": "tg_bicubic",
+ "tg": "W:\\RGB2Thermal\\P4\\runs\\thermalgen_L2e20_msrsN_s42",
+ "guide": null,
+ "size": 480,
+ "tg_upsample": "PIL bicubic 256->size"
+}

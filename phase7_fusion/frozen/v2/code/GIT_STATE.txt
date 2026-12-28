@@ -1,0 +1,13 @@
+# GIT_STATE 2026-12-14T20:21:05
+repo: W:\RGB2Thermal\repo\rgb2thermal-night
+git rev-parse HEAD (rc 0):
+e5ab37bb5f2ea144e8ba5333cdd7e60208761d31
+branch (rc 0): handover/prompt-tuning
+git status --porcelain (rc 0):
+(empty: clean)
+
+Note: the CP1-CP3 tools import struct_eval from P4/thera_pid_kit (sys.path order: P4/P7/tools, P4/thera_pid_kit, audit/tools);
+repo copy code/thera_kit/struct_eval.py sha256 22465556eb06011dae2549be8cfdb27035381cea9a9cdd2b5f70d18d84726ac3
+P4/thera_pid_kit/struct_eval.py sha256 22465556eb06011dae2549be8cfdb27035381cea9a9cdd2b5f70d18d84726ac3
+identical: True
+code files copied (69), paths relative to W:/RGB2Thermal; tools' *.py/*.ps1/*.json plus their transitive local imports.

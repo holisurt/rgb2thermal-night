@@ -1,0 +1,1045 @@
+﻿G3 filler start 2026-12-12T14:40:36 pid 24024 seeds 45..51
+2026-12-12T14:40:36 seed 45 start
+W1212 14:40:41.587000 30172 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 00008N.png
+[infer] 00012N.png
+[infer] 00020N.png
+[infer] 00024N.png
+[infer] 00036N.png
+[infer] 00040N.png
+[infer] 00047N.png
+[infer] 00051N.png
+[infer] 00690N.png
+[infer] 00695N.png
+[infer] 00702N.png
+[infer] 00706N.png
+[infer] 00710N.png
+[infer] 00730N.png
+[infer] 00742N.png
+[infer] 00750N.png
+[infer] 00754N.png
+[infer] 00758N.png
+[infer] 00798N.png
+[infer] 00802N.png
+[infer] 00806N.png
+[infer] 00810N.png
+[infer] 00823N.png
+[infer] 00828N.png
+[infer] 00838N.png
+[infer] 00846N.png
+[infer] 00854N.png
+[infer] 00858N.png
+[infer] 00878N.png
+[infer] 00886N.png
+[infer] 00898N.png
+[infer] 00902N.png
+[infer] 00906N.png
+[infer] 00910N.png
+[infer] 00914N.png
+[infer] 00922N.png
+[infer] 00927N.png
+[infer] 00931N.png
+[infer] 00939N.png
+[infer] 00951N.png
+[infer] 00964N.png
+[infer] 00976N.png
+[infer] 00980N.png
+[infer] 00984N.png
+[infer] 00988N.png
+[infer] 00996N.png
+[infer] 01000N.png
+[infer] 01004N.png
+[infer] 01008N.png
+[infer] 01012N.png
+[infer] 01016N.png
+[infer] 01024N.png
+[infer] 01037N.png
+[infer] 01041N.png
+[infer] 01066N.png
+[infer] 01086N.png
+[infer] 01098N.png
+[infer] 01102N.png
+[infer] 01110N.png
+[infer] 01118N.png
+[infer] 01126N.png
+[infer] 01130N.png
+[infer] 01135N.png
+[infer] 01139N.png
+[infer] 01162N.png
+[infer] 01166N.png
+[infer] 01178N.png
+[infer] 01186N.png
+[infer] 01190N.png
+[infer] 01194N.png
+[infer] 01202N.png
+[infer] 01210N.png
+[infer] 01218N.png
+[infer] 01222N.png
+[infer] 01230N.png
+[infer] 01234N.png
+[infer] 01238N.png
+[infer] 01242N.png
+[infer] 01246N.png
+[infer] 01254N.png
+[infer] 01258N.png
+[infer] 01262N.png
+[infer] 01266N.png
+[infer] 01270N.png
+[infer] 01278N.png
+[infer] 01282N.png
+[infer] 01290N.png
+[infer] 01302N.png
+[infer] 01306N.png
+[infer] 01310N.png
+[infer] 01315N.png
+[infer] 01319N.png
+[infer] 01335N.png
+[infer] 01340N.png
+[infer] 01356N.png
+[infer] 01360N.png
+[infer] 01368N.png
+[infer] 01372N.png
+TherA-B s45 exit 0 verify: COMPLETE n=98 bad=0 [] 2026-12-12T15:29:41
+2026-12-12T15:29:41 seed 46 start
+W1212 15:29:45.317000 9320 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 00008N.png
+[infer] 00012N.png
+[infer] 00020N.png
+[infer] 00024N.png
+[infer] 00036N.png
+[infer] 00040N.png
+[infer] 00047N.png
+[infer] 00051N.png
+[infer] 00690N.png
+[infer] 00695N.png
+[infer] 00702N.png
+[infer] 00706N.png
+[infer] 00710N.png
+[infer] 00730N.png
+[infer] 00742N.png
+[infer] 00750N.png
+[infer] 00754N.png
+[infer] 00758N.png
+[infer] 00798N.png
+[infer] 00802N.png
+[infer] 00806N.png
+[infer] 00810N.png
+[infer] 00823N.png
+[infer] 00828N.png
+[infer] 00838N.png
+[infer] 00846N.png
+[infer] 00854N.png
+[infer] 00858N.png
+[infer] 00878N.png
+[infer] 00886N.png
+[infer] 00898N.png
+[infer] 00902N.png
+[infer] 00906N.png
+[infer] 00910N.png
+[infer] 00914N.png
+[infer] 00922N.png
+[infer] 00927N.png
+[infer] 00931N.png
+[infer] 00939N.png
+[infer] 00951N.png
+[infer] 00964N.png
+[infer] 00976N.png
+[infer] 00980N.png
+[infer] 00984N.png
+[infer] 00988N.png
+[infer] 00996N.png
+[infer] 01000N.png
+[infer] 01004N.png
+[infer] 01008N.png
+[infer] 01012N.png
+[infer] 01016N.png
+[infer] 01024N.png
+[infer] 01037N.png
+[infer] 01041N.png
+[infer] 01066N.png
+[infer] 01086N.png
+[infer] 01098N.png
+[infer] 01102N.png
+[infer] 01110N.png
+[infer] 01118N.png
+[infer] 01126N.png
+[infer] 01130N.png
+[infer] 01135N.png
+[infer] 01139N.png
+[infer] 01162N.png
+[infer] 01166N.png
+[infer] 01178N.png
+[infer] 01186N.png
+[infer] 01190N.png
+[infer] 01194N.png
+[infer] 01202N.png
+[infer] 01210N.png
+[infer] 01218N.png
+[infer] 01222N.png
+[infer] 01230N.png
+[infer] 01234N.png
+[infer] 01238N.png
+[infer] 01242N.png
+[infer] 01246N.png
+[infer] 01254N.png
+[infer] 01258N.png
+[infer] 01262N.png
+[infer] 01266N.png
+[infer] 01270N.png
+[infer] 01278N.png
+[infer] 01282N.png
+[infer] 01290N.png
+[infer] 01302N.png
+[infer] 01306N.png
+[infer] 01310N.png
+[infer] 01315N.png
+[infer] 01319N.png
+[infer] 01335N.png
+[infer] 01340N.png
+[infer] 01356N.png
+[infer] 01360N.png
+[infer] 01368N.png
+[infer] 01372N.png
+TherA-B s46 exit 0 verify: COMPLETE n=98 bad=0 [] 2026-12-12T16:19:09
+2026-12-12T16:19:09 seed 47 start
+W1212 16:19:13.493000 26404 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 00008N.png
+[infer] 00012N.png
+[infer] 00020N.png
+[infer] 00024N.png
+[infer] 00036N.png
+[infer] 00040N.png
+[infer] 00047N.png
+[infer] 00051N.png
+[infer] 00690N.png
+[infer] 00695N.png
+[infer] 00702N.png
+[infer] 00706N.png
+[infer] 00710N.png
+[infer] 00730N.png
+[infer] 00742N.png
+[infer] 00750N.png
+[infer] 00754N.png
+[infer] 00758N.png
+[infer] 00798N.png
+[infer] 00802N.png
+[infer] 00806N.png
+[infer] 00810N.png
+[infer] 00823N.png
+[infer] 00828N.png
+[infer] 00838N.png
+[infer] 00846N.png
+[infer] 00854N.png
+[infer] 00858N.png
+[infer] 00878N.png
+[infer] 00886N.png
+[infer] 00898N.png
+[infer] 00902N.png
+[infer] 00906N.png
+[infer] 00910N.png
+[infer] 00914N.png
+[infer] 00922N.png
+[infer] 00927N.png
+[infer] 00931N.png
+[infer] 00939N.png
+[infer] 00951N.png
+[infer] 00964N.png
+[infer] 00976N.png
+[infer] 00980N.png
+[infer] 00984N.png
+[infer] 00988N.png
+[infer] 00996N.png
+[infer] 01000N.png
+[infer] 01004N.png
+[infer] 01008N.png
+[infer] 01012N.png
+[infer] 01016N.png
+[infer] 01024N.png
+[infer] 01037N.png
+[infer] 01041N.png
+[infer] 01066N.png
+[infer] 01086N.png
+[infer] 01098N.png
+[infer] 01102N.png
+[infer] 01110N.png
+[infer] 01118N.png
+[infer] 01126N.png
+[infer] 01130N.png
+[infer] 01135N.png
+[infer] 01139N.png
+[infer] 01162N.png
+[infer] 01166N.png
+[infer] 01178N.png
+[infer] 01186N.png
+[infer] 01190N.png
+[infer] 01194N.png
+[infer] 01202N.png
+[infer] 01210N.png
+[infer] 01218N.png
+[infer] 01222N.png
+[infer] 01230N.png
+[infer] 01234N.png
+[infer] 01238N.png
+[infer] 01242N.png
+[infer] 01246N.png
+[infer] 01254N.png
+[infer] 01258N.png
+[infer] 01262N.png
+[infer] 01266N.png
+[infer] 01270N.png
+[infer] 01278N.png
+[infer] 01282N.png
+[infer] 01290N.png
+[infer] 01302N.png
+[infer] 01306N.png
+[infer] 01310N.png
+[infer] 01315N.png
+[infer] 01319N.png
+[infer] 01335N.png
+[infer] 01340N.png
+[infer] 01356N.png
+[infer] 01360N.png
+[infer] 01368N.png
+[infer] 01372N.png
+TherA-B s47 exit 0 verify: COMPLETE n=98 bad=0 [] 2026-12-12T17:08:17
+2026-12-12T17:08:17 seed 48 start
+W1212 17:08:21.938000 25464 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 00008N.png
+[infer] 00012N.png
+[infer] 00020N.png
+[infer] 00024N.png
+[infer] 00036N.png
+[infer] 00040N.png
+[infer] 00047N.png
+[infer] 00051N.png
+[infer] 00690N.png
+[infer] 00695N.png
+[infer] 00702N.png
+[infer] 00706N.png
+[infer] 00710N.png
+[infer] 00730N.png
+[infer] 00742N.png
+[infer] 00750N.png
+[infer] 00754N.png
+[infer] 00758N.png
+[infer] 00798N.png
+[infer] 00802N.png
+[infer] 00806N.png
+[infer] 00810N.png
+[infer] 00823N.png
+[infer] 00828N.png
+[infer] 00838N.png
+[infer] 00846N.png
+[infer] 00854N.png
+[infer] 00858N.png
+[infer] 00878N.png
+[infer] 00886N.png
+[infer] 00898N.png
+[infer] 00902N.png
+[infer] 00906N.png
+[infer] 00910N.png
+[infer] 00914N.png
+[infer] 00922N.png
+[infer] 00927N.png
+[infer] 00931N.png
+[infer] 00939N.png
+[infer] 00951N.png
+[infer] 00964N.png
+[infer] 00976N.png
+[infer] 00980N.png
+[infer] 00984N.png
+[infer] 00988N.png
+[infer] 00996N.png
+[infer] 01000N.png
+[infer] 01004N.png
+[infer] 01008N.png
+[infer] 01012N.png
+[infer] 01016N.png
+[infer] 01024N.png
+[infer] 01037N.png
+[infer] 01041N.png
+[infer] 01066N.png
+[infer] 01086N.png
+[infer] 01098N.png
+[infer] 01102N.png
+[infer] 01110N.png
+[infer] 01118N.png
+[infer] 01126N.png
+[infer] 01130N.png
+[infer] 01135N.png
+[infer] 01139N.png
+[infer] 01162N.png
+[infer] 01166N.png
+[infer] 01178N.png
+[infer] 01186N.png
+[infer] 01190N.png
+[infer] 01194N.png
+[infer] 01202N.png
+[infer] 01210N.png
+[infer] 01218N.png
+[infer] 01222N.png
+[infer] 01230N.png
+[infer] 01234N.png
+[infer] 01238N.png
+[infer] 01242N.png
+[infer] 01246N.png
+[infer] 01254N.png
+[infer] 01258N.png
+[infer] 01262N.png
+[infer] 01266N.png
+[infer] 01270N.png
+[infer] 01278N.png
+[infer] 01282N.png
+[infer] 01290N.png
+[infer] 01302N.png
+[infer] 01306N.png
+[infer] 01310N.png
+[infer] 01315N.png
+[infer] 01319N.png
+[infer] 01335N.png
+[infer] 01340N.png
+[infer] 01356N.png
+[infer] 01360N.png
+[infer] 01368N.png
+[infer] 01372N.png
+TherA-B s48 exit 0 verify: COMPLETE n=98 bad=0 [] 2026-12-12T17:57:11
+2026-12-12T17:57:11 seed 49 start
+W1212 17:57:15.168000 8692 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 00008N.png
+[infer] 00012N.png
+[infer] 00020N.png
+[infer] 00024N.png
+[infer] 00036N.png
+[infer] 00040N.png
+[infer] 00047N.png
+[infer] 00051N.png
+[infer] 00690N.png
+[infer] 00695N.png
+[infer] 00702N.png
+[infer] 00706N.png
+[infer] 00710N.png
+[infer] 00730N.png
+[infer] 00742N.png
+[infer] 00750N.png
+[infer] 00754N.png
+[infer] 00758N.png
+[infer] 00798N.png
+[infer] 00802N.png
+[infer] 00806N.png
+[infer] 00810N.png
+[infer] 00823N.png
+[infer] 00828N.png
+[infer] 00838N.png
+[infer] 00846N.png
+[infer] 00854N.png
+[infer] 00858N.png
+[infer] 00878N.png
+[infer] 00886N.png
+[infer] 00898N.png
+[infer] 00902N.png
+[infer] 00906N.png
+[infer] 00910N.png
+[infer] 00914N.png
+[infer] 00922N.png
+[infer] 00927N.png
+[infer] 00931N.png
+[infer] 00939N.png
+[infer] 00951N.png
+[infer] 00964N.png
+[infer] 00976N.png
+[infer] 00980N.png
+[infer] 00984N.png
+[infer] 00988N.png
+[infer] 00996N.png
+[infer] 01000N.png
+[infer] 01004N.png
+[infer] 01008N.png
+[infer] 01012N.png
+[infer] 01016N.png
+[infer] 01024N.png
+[infer] 01037N.png
+[infer] 01041N.png
+[infer] 01066N.png
+[infer] 01086N.png
+[infer] 01098N.png
+[infer] 01102N.png
+[infer] 01110N.png
+[infer] 01118N.png
+[infer] 01126N.png
+[infer] 01130N.png
+[infer] 01135N.png
+[infer] 01139N.png
+[infer] 01162N.png
+[infer] 01166N.png
+[infer] 01178N.png
+[infer] 01186N.png
+[infer] 01190N.png
+[infer] 01194N.png
+[infer] 01202N.png
+[infer] 01210N.png
+[infer] 01218N.png
+[infer] 01222N.png
+[infer] 01230N.png
+[infer] 01234N.png
+[infer] 01238N.png
+[infer] 01242N.png
+[infer] 01246N.png
+[infer] 01254N.png
+[infer] 01258N.png
+[infer] 01262N.png
+[infer] 01266N.png
+[infer] 01270N.png
+[infer] 01278N.png
+[infer] 01282N.png
+[infer] 01290N.png
+[infer] 01302N.png
+[infer] 01306N.png
+[infer] 01310N.png
+[infer] 01315N.png
+[infer] 01319N.png
+[infer] 01335N.png
+[infer] 01340N.png
+[infer] 01356N.png
+[infer] 01360N.png
+[infer] 01368N.png
+[infer] 01372N.png
+TherA-B s49 exit 0 verify: COMPLETE n=98 bad=0 [] 2026-12-12T18:45:12
+2026-12-12T18:45:12 seed 50 start
+W1212 18:45:16.143000 7564 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 00008N.png
+[infer] 00012N.png
+[infer] 00020N.png
+[infer] 00024N.png
+[infer] 00036N.png
+[infer] 00040N.png
+[infer] 00047N.png
+[infer] 00051N.png
+[infer] 00690N.png
+[infer] 00695N.png
+[infer] 00702N.png
+[infer] 00706N.png
+[infer] 00710N.png
+[infer] 00730N.png
+[infer] 00742N.png
+[infer] 00750N.png
+[infer] 00754N.png
+[infer] 00758N.png
+[infer] 00798N.png
+[infer] 00802N.png
+[infer] 00806N.png
+[infer] 00810N.png
+[infer] 00823N.png
+[infer] 00828N.png
+[infer] 00838N.png
+[infer] 00846N.png
+[infer] 00854N.png
+[infer] 00858N.png
+[infer] 00878N.png
+[infer] 00886N.png
+[infer] 00898N.png
+[infer] 00902N.png
+[infer] 00906N.png
+[infer] 00910N.png
+[infer] 00914N.png
+[infer] 00922N.png
+[infer] 00927N.png
+[infer] 00931N.png
+[infer] 00939N.png
+[infer] 00951N.png
+[infer] 00964N.png
+[infer] 00976N.png
+[infer] 00980N.png
+[infer] 00984N.png
+[infer] 00988N.png
+[infer] 00996N.png
+[infer] 01000N.png
+[infer] 01004N.png
+[infer] 01008N.png
+[infer] 01012N.png
+[infer] 01016N.png
+[infer] 01024N.png
+[infer] 01037N.png
+[infer] 01041N.png
+[infer] 01066N.png
+[infer] 01086N.png
+[infer] 01098N.png
+[infer] 01102N.png
+[infer] 01110N.png
+[infer] 01118N.png
+[infer] 01126N.png
+[infer] 01130N.png
+[infer] 01135N.png
+[infer] 01139N.png
+[infer] 01162N.png
+[infer] 01166N.png
+[infer] 01178N.png
+[infer] 01186N.png
+[infer] 01190N.png
+[infer] 01194N.png
+[infer] 01202N.png
+[infer] 01210N.png
+[infer] 01218N.png
+[infer] 01222N.png
+[infer] 01230N.png
+[infer] 01234N.png
+[infer] 01238N.png
+[infer] 01242N.png
+[infer] 01246N.png
+[infer] 01254N.png
+[infer] 01258N.png
+[infer] 01262N.png
+[infer] 01266N.png
+[infer] 01270N.png
+[infer] 01278N.png
+[infer] 01282N.png
+[infer] 01290N.png
+[infer] 01302N.png
+[infer] 01306N.png
+[infer] 01310N.png
+[infer] 01315N.png
+[infer] 01319N.png
+[infer] 01335N.png
+[infer] 01340N.png
+[infer] 01356N.png
+[infer] 01360N.png
+[infer] 01368N.png
+[infer] 01372N.png
+TherA-B s50 exit 0 verify: COMPLETE n=98 bad=0 [] 2026-12-12T19:33:12
+2026-12-12T19:33:12 seed 51 start
+W1212 19:33:16.061000 30460 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 00008N.png
+[infer] 00012N.png
+[infer] 00020N.png
+[infer] 00024N.png
+[infer] 00036N.png
+[infer] 00040N.png
+[infer] 00047N.png
+[infer] 00051N.png
+[infer] 00690N.png
+[infer] 00695N.png
+[infer] 00702N.png
+[infer] 00706N.png
+[infer] 00710N.png
+[infer] 00730N.png
+[infer] 00742N.png
+[infer] 00750N.png
+[infer] 00754N.png
+[infer] 00758N.png
+[infer] 00798N.png
+[infer] 00802N.png
+[infer] 00806N.png
+[infer] 00810N.png
+[infer] 00823N.png
+[infer] 00828N.png
+[infer] 00838N.png
+[infer] 00846N.png
+[infer] 00854N.png
+[infer] 00858N.png
+[infer] 00878N.png
+[infer] 00886N.png
+[infer] 00898N.png
+[infer] 00902N.png
+[infer] 00906N.png
+[infer] 00910N.png
+[infer] 00914N.png
+[infer] 00922N.png
+[infer] 00927N.png
+[infer] 00931N.png
+[infer] 00939N.png
+[infer] 00951N.png
+[infer] 00964N.png
+[infer] 00976N.png
+[infer] 00980N.png
+[infer] 00984N.png
+[infer] 00988N.png
+[infer] 00996N.png
+[infer] 01000N.png
+[infer] 01004N.png
+[infer] 01008N.png
+[infer] 01012N.png
+[infer] 01016N.png
+[infer] 01024N.png
+[infer] 01037N.png
+[infer] 01041N.png
+[infer] 01066N.png
+[infer] 01086N.png
+[infer] 01098N.png
+[infer] 01102N.png
+[infer] 01110N.png
+[infer] 01118N.png
+[infer] 01126N.png
+[infer] 01130N.png
+[infer] 01135N.png
+[infer] 01139N.png
+[infer] 01162N.png
+[infer] 01166N.png
+[infer] 01178N.png
+[infer] 01186N.png
+[infer] 01190N.png
+[infer] 01194N.png
+[infer] 01202N.png
+[infer] 01210N.png
+[infer] 01218N.png
+[infer] 01222N.png
+[infer] 01230N.png
+[infer] 01234N.png
+[infer] 01238N.png
+[infer] 01242N.png
+[infer] 01246N.png
+[infer] 01254N.png
+[infer] 01258N.png
+[infer] 01262N.png
+[infer] 01266N.png
+[infer] 01270N.png
+[infer] 01278N.png
+[infer] 01282N.png
+[infer] 01290N.png
+[infer] 01302N.png
+[infer] 01306N.png
+[infer] 01310N.png
+[infer] 01315N.png
+[infer] 01319N.png
+[infer] 01335N.png
+[infer] 01340N.png
+[infer] 01356N.png
+[infer] 01360N.png
+[infer] 01368N.png
+[infer] 01372N.png
+TherA-B s51 exit 0 verify: COMPLETE n=98 bad=0 [] 2026-12-12T20:21:10
+G3 filler end 2026-12-12T20:21:10 complete: 45,46,47,48,49,50,51

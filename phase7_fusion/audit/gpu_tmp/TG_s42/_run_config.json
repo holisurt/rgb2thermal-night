@@ -1,0 +1,10 @@
+{
+ "wrapper": "W:\\RGB2Thermal\\audit\\tools\\tg_seed_run.py",
+ "protocol": "identical to tg_infer_dir.py (L/2 euler20 cfg2 MSRS idx10 256px warmup2)",
+ "seed": 42,
+ "sample_seed_rule": "seed + index in sorted file list of index_dir",
+ "index_dir": "W:\\RGB2Thermal\\P4\\C1\\msrs\\rgb_night",
+ "n_index": 182,
+ "names": "W:\\RGB2Thermal\\audit\\gpu_tmp\\clean98_first10.txt",
+ "n_selected": 10
+}

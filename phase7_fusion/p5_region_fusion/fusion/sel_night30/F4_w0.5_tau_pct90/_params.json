@@ -1,0 +1,13 @@
+{
+ "method": "F4",
+ "method_name": "gated",
+ "tg": "W:\\RGB2Thermal\\P4\\runs\\thermalgen_L2e20_msrsN_s42",
+ "guide": "W:\\RGB2Thermal\\P4\\runs\\thera_matched_msrs_s42",
+ "size": 480,
+ "tg_upsample": "PIL bicubic 256->size",
+ "w": 0.5,
+ "levels": 4,
+ "guide_norm": "per-image mean/std to TG",
+ "tau_pct": 90.0,
+ "gate_sigma": 2.0
+}

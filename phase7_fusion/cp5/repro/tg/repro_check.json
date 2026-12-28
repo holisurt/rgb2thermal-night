@@ -1,0 +1,21 @@
+{
+ "threshold_db": 99.0,
+ "images": [
+  {
+   "image": "00008N.png",
+   "psnr_db": 100.0,
+   "max_abs": 0.0
+  },
+  {
+   "image": "00012N.png",
+   "psnr_db": 100.0,
+   "max_abs": 0.0
+  },
+  {
+   "image": "00020N.png",
+   "psnr_db": 100.0,
+   "max_abs": 0.0
+  }
+ ],
+ "pass": true
+}

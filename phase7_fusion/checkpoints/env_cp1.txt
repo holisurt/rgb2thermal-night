@@ -1,0 +1,12 @@
+# env_cp1 2026-12-13T02:24:19
+python 3.11.9 (W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe)
+platform Windows-10-10.0.26300-SP0
+numpy 2.4.6  scipy 1.17.1  PIL 12.3.0  torch 2.11.0+cu128  cv2 5.0.0
+cv2.SIFT_create available: True -> D-c uses SIFT
+sklearn: not installed (logistic regression written in numpy)
+cuda available True  device NVIDIA GeForce RTX 5060 Ti
+nvidia-smi: NVIDIA GeForce RTX 5060 Ti, 610.88, 8151 MiB, 180.00 W
+free W:\ 24.7 GB
+free G:\ 145.2 GB
+MANIFEST.sha256: ok 58 bad 0 missing 0
+MANIFEST_v1.1.sha256: ok 1 bad 0 missing 0

@@ -1,0 +1,89 @@
+{
+ "prompt": "How would this RGB scene appear in long-wave thermal infrared spectrum at night? Nighttime thermal scene: asphalt and walls have cooled, sky is cold, people and running vehicles are the hottest objects",
+ "base": "F:\\RGB2Thermal_P5\\weights\\llava-v1.5-7b",
+ "lora": "W:\\RGB2Thermal\\P4\\TherA\\weights\\TherA_VLM",
+ "quant": "4-bit NF4 double-quant, fp16 compute",
+ "skip_modules": [
+  "mm_projector",
+  "lm_head"
+ ],
+ "load_s": 21.392800300003728,
+ "peak_alloc_MiB": 5676.51953125,
+ "peak_reserved_MiB": 6096.0,
+ "L_values": [
+  627
+ ],
+ "night_palette_L": 596,
+ "cos_text_tail15_vs_NIGHT_mean": 0.2920370757579803,
+ "cos_image_tokens_vs_NIGHT_note": "NIGHT comes from an unknown reference image -> image tokens not comparable",
+ "merge_lora": false,
+ "n_images": 10,
+ "n_new": 10,
+ "n_reused_hash_ok": 0,
+ "n_overwritten_hash_diff": 0,
+ "prev_config_same_prompt_base_lora": false,
+ "complete": true,
+ "reuse_check": [],
+ "images": [
+  {
+   "name": "00008N.png",
+   "L": 627,
+   "s": 1.0810439999913797,
+   "absmax": 81.5625
+  },
+  {
+   "name": "00012N.png",
+   "L": 627,
+   "s": 0.3411879999912344,
+   "absmax": 81.5625
+  },
+  {
+   "name": "00020N.png",
+   "L": 627,
+   "s": 0.3409651000110898,
+   "absmax": 81.5625
+  },
+  {
+   "name": "00024N.png",
+   "L": 627,
+   "s": 0.3383237999805715,
+   "absmax": 81.5625
+  },
+  {
+   "name": "00036N.png",
+   "L": 627,
+   "s": 0.33910400001332164,
+   "absmax": 81.5625
+  },
+  {
+   "name": "00040N.png",
+   "L": 627,
+   "s": 0.3416295000060927,
+   "absmax": 81.5625
+  },
+  {
+   "name": "00047N.png",
+   "L": 627,
+   "s": 0.3464679000026081,
+   "absmax": 81.5625
+  },
+  {
+   "name": "00051N.png",
+   "L": 627,
+   "s": 0.34626099999877624,
+   "absmax": 81.5625
+  },
+  {
+   "name": "00690N.png",
+   "L": 627,
+   "s": 0.34111040001153015,
+   "absmax": 81.5625
+  },
+  {
+   "name": "00695N.png",
+   "L": 627,
+   "s": 0.3427656999847386,
+   "absmax": 81.5625
+  }
+ ]
+}

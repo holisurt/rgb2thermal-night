@@ -1,0 +1,2 @@
+﻿2026-12-14T20:26:54 [cp4a] TG repro start
+2026-12-14T20:26:57 [cp4a] TG repro rc  png 0

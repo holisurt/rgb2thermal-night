@@ -1,0 +1,396 @@
+﻿2026-12-15T00:51:20 auto start pid 12060 jobs 196 maxproc 5 until 2026-12-17T12:00
+2026-12-15T00:51:21 start msrs_pair_42_43_p0 (try 1) pid 31256: pair msrs 42 43 --part 0/2
+2026-12-15T00:51:21 start msrs_pair_42_43_p1 (try 1) pid 20032: pair msrs 42 43 --part 1/2
+2026-12-15T00:51:21 start msrs_pair_44_45_p0 (try 1) pid 5368: pair msrs 44 45 --part 0/2
+2026-12-15T00:51:21 start msrs_pair_44_45_p1 (try 1) pid 24684: pair msrs 44 45 --part 1/2
+2026-12-15T00:51:21 start msrs_pair_46_47_p0 (try 1) pid 32752: pair msrs 46 47 --part 0/2
+2026-12-15T00:54:21 end msrs_pair_44_45_p0 exit 0 :: 2026-12-15T00:53:36 pair msrs 44 45 0/2 images 49 131s
+2026-12-15T00:54:21 end msrs_pair_46_47_p0 exit 0 :: 2026-12-15T00:53:36 pair msrs 46 47 0/2 images 49 131s
+2026-12-15T00:54:21 end msrs_pair_42_43_p1 exit 0 :: 2026-12-15T00:53:36 pair msrs 42 43 1/2 images 49 131s
+2026-12-15T00:54:21 end msrs_pair_42_43_p0 exit 0 :: 2026-12-15T00:53:36 pair msrs 42 43 0/2 images 49 131s
+2026-12-15T00:54:21 end msrs_pair_44_45_p1 exit 0 :: 2026-12-15T00:53:36 pair msrs 44 45 1/2 images 49 131s
+2026-12-15T00:54:21 start msrs_pair_46_47_p1 (try 1) pid 27824: pair msrs 46 47 --part 1/2
+2026-12-15T00:54:21 start msrs_pair_48_49_p0 (try 1) pid 2552: pair msrs 48 49 --part 0/2
+2026-12-15T00:54:21 start msrs_pair_48_49_p1 (try 1) pid 3048: pair msrs 48 49 --part 1/2
+2026-12-15T00:54:21 start msrs_pair_50_51_p0 (try 1) pid 35392: pair msrs 50 51 --part 0/2
+2026-12-15T00:54:21 start msrs_pair_50_51_p1 (try 1) pid 9388: pair msrs 50 51 --part 1/2
+2026-12-15T00:57:21 end msrs_pair_50_51_p1 exit 0 :: 2026-12-15T00:56:34 pair msrs 50 51 1/2 images 49 129s
+2026-12-15T00:57:21 end msrs_pair_48_49_p1 exit 0 :: 2026-12-15T00:56:34 pair msrs 48 49 1/2 images 49 129s
+2026-12-15T00:57:21 end msrs_pair_48_49_p0 exit 0 :: 2026-12-15T00:56:34 pair msrs 48 49 0/2 images 49 129s
+2026-12-15T00:57:21 end msrs_pair_46_47_p1 exit 0 :: 2026-12-15T00:56:34 pair msrs 46 47 1/2 images 49 129s
+2026-12-15T00:57:21 end msrs_pair_50_51_p0 exit 0 :: 2026-12-15T00:56:33 pair msrs 50 51 0/2 images 49 128s
+2026-12-15T00:57:22 start l_tgonly_s44_p0 (try 1) pid 6648: full llvipN 44 --part 0/2
+2026-12-15T00:57:22 start l_tgonly_s44_p1 (try 1) pid 28436: full llvipN 44 --part 1/2
+2026-12-15T00:57:22 start l_tgonly_s45_p0 (try 1) pid 28824: full llvipN 45 --part 0/2
+2026-12-15T00:57:22 start l_tgonly_s45_p1 (try 1) pid 16564: full llvipN 45 --part 1/2
+2026-12-15T00:59:32 end l_tgonly_s45_p1 exit 0 :: 2026-12-15T00:58:43 full llvipN 45 1/2 images 60 78s
+2026-12-15T00:59:32 end l_tgonly_s44_p1 exit 0 :: 2026-12-15T00:58:43 full llvipN 44 1/2 images 60 78s
+2026-12-15T00:59:32 end l_tgonly_s44_p0 exit 0 :: 2026-12-15T00:58:43 full llvipN 44 0/2 images 60 78s
+2026-12-15T00:59:32 end l_tgonly_s45_p0 exit 0 :: 2026-12-15T00:58:43 full llvipN 45 0/2 images 60 78s
+2026-12-15T01:00:37 start l_tgonly_s46_p0 (try 1) pid 23532: full llvipN 46 --part 0/2
+2026-12-15T01:00:37 start l_tgonly_s46_p1 (try 1) pid 35420: full llvipN 46 --part 1/2
+2026-12-15T01:02:47 end l_tgonly_s46_p0 exit 0 :: 2026-12-15T01:01:48 full llvipN 46 0/2 images 60 68s
+2026-12-15T01:02:47 end l_tgonly_s46_p1 exit 0 :: 2026-12-15T01:01:48 full llvipN 46 1/2 images 60 67s
+2026-12-15T01:02:47 start l_tgonly_s47_p0 (try 1) pid 27172: full llvipN 47 --part 0/2
+2026-12-15T01:02:47 start l_tgonly_s47_p1 (try 1) pid 29400: full llvipN 47 --part 1/2
+2026-12-15T01:04:57 end l_tgonly_s47_p0 exit 0 :: 2026-12-15T01:03:58 full llvipN 47 0/2 images 60 67s
+2026-12-15T01:04:57 end l_tgonly_s47_p1 exit 0 :: 2026-12-15T01:03:58 full llvipN 47 1/2 images 60 68s
+2026-12-15T01:04:57 start l_tgonly_s48_p0 (try 1) pid 25652: full llvipN 48 --part 0/2
+2026-12-15T01:04:57 start l_tgonly_s48_p1 (try 1) pid 24892: full llvipN 48 --part 1/2
+2026-12-15T01:07:06 end l_tgonly_s48_p1 exit 0 :: 2026-12-15T01:06:07 full llvipN 48 1/2 images 60 67s
+2026-12-15T01:07:06 end l_tgonly_s48_p0 exit 0 :: 2026-12-15T01:06:08 full llvipN 48 0/2 images 60 68s
+2026-12-15T01:07:07 start l_tgonly_s49_p0 (try 1) pid 20828: full llvipN 49 --part 0/2
+2026-12-15T01:07:07 start l_tgonly_s49_p1 (try 1) pid 15704: full llvipN 49 --part 1/2
+2026-12-15T01:09:16 end l_tgonly_s49_p0 exit 0 :: 2026-12-15T01:08:18 full llvipN 49 0/2 images 60 67s
+2026-12-15T01:09:16 end l_tgonly_s49_p1 exit 0 :: 2026-12-15T01:08:17 full llvipN 49 1/2 images 60 67s
+2026-12-15T01:10:21 start l_tgonly_s50_p0 (try 1) pid 3140: full llvipN 50 --part 0/2
+2026-12-15T01:10:21 start l_tgonly_s50_p1 (try 1) pid 24732: full llvipN 50 --part 1/2
+2026-12-15T01:12:31 end l_tgonly_s50_p0 exit 0 :: 2026-12-15T01:11:32 full llvipN 50 0/2 images 60 68s
+2026-12-15T01:12:31 end l_tgonly_s50_p1 exit 0 :: 2026-12-15T01:11:31 full llvipN 50 1/2 images 60 67s
+2026-12-15T01:12:31 start l_tgonly_s51_p0 (try 1) pid 19232: full llvipN 51 --part 0/2
+2026-12-15T01:12:31 start l_tgonly_s51_p1 (try 1) pid 32020: full llvipN 51 --part 1/2
+2026-12-15T01:14:41 end l_tgonly_s51_p1 exit 0 :: 2026-12-15T01:13:42 full llvipN 51 1/2 images 60 68s
+2026-12-15T01:14:41 end l_tgonly_s51_p0 exit 0 :: 2026-12-15T01:13:42 full llvipN 51 0/2 images 60 68s
+2026-12-15T02:16:54 start l_full_s42_p0 (try 1) pid 24944: full llvipN 42 --part 0/4
+2026-12-15T02:16:54 start l_full_s42_p1 (try 1) pid 30420: full llvipN 42 --part 1/4
+2026-12-15T02:16:54 start l_full_s42_p2 (try 1) pid 18736: full llvipN 42 --part 2/4
+2026-12-15T02:16:54 start l_full_s42_p3 (try 1) pid 33236: full llvipN 42 --part 3/4
+2026-12-15T02:16:54 start l_e8k3_s42 (try 1) pid 27148: e8 llvipN 42 --kappa 3
+2026-12-15T02:19:54 end l_e8k3_s42 exit 0 :: 2026-12-15T02:19:51 e8 llvipN 42  kappa 3.0 images 120 173s
+2026-12-15T02:19:54 start l_mech_s42 (try 1) pid 5488: mech llvipN 42
+2026-12-15T02:20:54 end l_mech_s42 exit 0 :: 2026-12-15T02:20:20 mech llvipN 42 units 1855 22s
+2026-12-15T02:20:54 start l10_full_s42_p0 (try 1) pid 6944: full llvipN10 42 --part 0/2
+2026-12-15T02:31:54 end l_full_s42_p3 exit 0 :: 2026-12-15T02:31:53 full llvipN 42 3/4 images 30 896s
+2026-12-15T02:31:54 end l_full_s42_p2 exit 0 :: 2026-12-15T02:31:51 full llvipN 42 2/4 images 30 894s
+2026-12-15T02:31:54 end l_full_s42_p0 exit 0 :: 2026-12-15T02:31:53 full llvipN 42 0/4 images 30 896s
+2026-12-15T02:31:54 end l_full_s42_p1 exit 0 :: 2026-12-15T02:31:53 full llvipN 42 1/4 images 30 896s
+2026-12-15T02:31:54 start l10_full_s42_p1 (try 1) pid 26696: full llvipN10 42 --part 1/2
+2026-12-15T02:47:01 end l10_full_s42_p0 exit 0 :: 2026-12-15T02:46:59 full llvipN10 42 0/2 images 60 1561s
+2026-12-15T02:55:37 end l10_full_s42_p1 exit 0 :: 2026-12-15T02:54:42 full llvipN10 42 1/2 images 60 1364s
+2026-12-15T03:16:00 start l_full_s43_p0 (try 1) pid 25144: full llvipN 43 --part 0/4
+2026-12-15T03:16:00 start l_full_s43_p1 (try 1) pid 7132: full llvipN 43 --part 1/4
+2026-12-15T03:16:00 start l_full_s43_p2 (try 1) pid 32720: full llvipN 43 --part 2/4
+2026-12-15T03:16:00 start l_full_s43_p3 (try 1) pid 28268: full llvipN 43 --part 3/4
+2026-12-15T03:16:00 start l_e8k3_s43 (try 1) pid 31488: e8 llvipN 43 --kappa 3
+2026-12-15T03:20:00 end l_e8k3_s43 exit 0 :: 2026-12-15T03:19:00 e8 llvipN 43  kappa 3.0 images 120 175s
+2026-12-15T03:20:00 start l_mech_s43 (try 1) pid 18272: mech llvipN 43
+2026-12-15T03:21:00 end l_mech_s43 exit 0 :: 2026-12-15T03:20:26 mech llvipN 43 units 1794 22s
+2026-12-15T03:21:00 start l10_full_s43_p0 (try 1) pid 1988: full llvipN10 43 --part 0/2
+2026-12-15T03:31:00 end l_full_s43_p1 exit 0 :: 2026-12-15T03:30:53 full llvipN 43 1/4 images 30 888s
+2026-12-15T03:31:00 end l_full_s43_p0 exit 0 :: 2026-12-15T03:30:57 full llvipN 43 0/4 images 30 892s
+2026-12-15T03:31:00 end l_full_s43_p2 exit 0 :: 2026-12-15T03:30:54 full llvipN 43 2/4 images 30 888s
+2026-12-15T03:31:00 end l_full_s43_p3 exit 0 :: 2026-12-15T03:30:56 full llvipN 43 3/4 images 30 890s
+2026-12-15T03:31:00 start l10_full_s43_p1 (try 1) pid 31796: full llvipN10 43 --part 1/2
+2026-12-15T03:31:00 start l_ens_p0 (try 1) pid 22968: ens llvipN --part 0/3
+2026-12-15T03:31:00 start l_ens_p1 (try 1) pid 6688: ens llvipN --part 1/3
+2026-12-15T03:31:00 start l_ens_p2 (try 1) pid 6648: ens llvipN --part 2/3
+2026-12-15T03:36:00 end l_ens_p1 exit 0 :: 2026-12-15T03:35:31 llvipN ens done; TG [42, 43, 44, 45, 46, 47, 48, 49, 50, 51] B [42, 43]
+2026-12-15T03:36:00 end l_ens_p2 exit 0 :: 2026-12-15T03:35:30 llvipN ens done; TG [42, 43, 44, 45, 46, 47, 48, 49, 50, 51] B [42, 43]
+2026-12-15T03:36:00 end l_ens_p0 exit 0 :: 2026-12-15T03:35:30 llvipN ens done; TG [42, 43, 44, 45, 46, 47, 48, 49, 50, 51] B [42, 43]
+2026-12-15T03:36:00 start fmb_full_s49_p0 (try 1) pid 31104: full fmb 49 --part 0/2
+2026-12-15T03:36:00 start fmb_full_s49_p1 (try 1) pid 32400: full fmb 49 --part 1/2
+2026-12-15T03:36:00 start fmb_e8k3_s49 (try 1) pid 18792: e8 fmb 49 --kappa 3
+2026-12-15T03:41:00 end fmb_e8k3_s49 exit 0 :: 2026-12-15T03:40:12 e8 fmb 49  kappa 3.0 images 175 248s
+2026-12-15T03:41:00 start fmb_mech_s49 (try 1) pid 30580: mech fmb 49
+2026-12-15T03:42:00 end fmb_mech_s49 exit 0 :: 2026-12-15T03:41:28 mech fmb 49 units 2137 23s
+2026-12-15T03:42:00 start fmb7_full_s49_p0 (try 1) pid 12052: full fmb 49 --part 0/2 --tg7
+2026-12-15T03:51:01 end l10_full_s43_p0 exit 0 :: 2026-12-15T03:50:34 full llvipN10 43 0/2 images 60 1771s
+2026-12-15T03:51:01 start fmb7_full_s49_p1 (try 1) pid 18060: full fmb 49 --part 1/2 --tg7
+2026-12-15T04:01:01 end l10_full_s43_p1 exit 0 :: 2026-12-15T04:00:39 full llvipN10 43 1/2 images 60 1776s
+2026-12-15T04:01:01 start fmb7_e8k3_s49 (try 1) pid 19344: e8 fmb 49 --kappa 3 --tg7
+2026-12-15T04:06:01 end fmb7_e8k3_s49 exit 0 :: 2026-12-15T04:05:08 e8 fmb7 49  kappa 3.0 images 175 243s
+2026-12-15T04:06:01 start fmb7_mech_s49 (try 1) pid 27204: mech fmb7 49
+2026-12-15T04:07:01 end fmb7_mech_s49 exit 0 :: 2026-12-15T04:06:25 mech fmb7 49 units 1550 20s
+2026-12-15T04:07:06 start llvipN_pair_42_43_p0 (try 1) pid 23544: pair llvipN 42 43 --part 0/2
+2026-12-15T04:10:06 end llvipN_pair_42_43_p0 exit 0 :: 2026-12-15T04:09:54 pair llvipN 42 43 0/2 images 60 164s
+2026-12-15T04:10:12 start llvipN_pair_42_43_p1 (try 1) pid 20160: pair llvipN 42 43 --part 1/2
+2026-12-15T04:13:12 end llvipN_pair_42_43_p1 exit 0 :: 2026-12-15T04:12:59 pair llvipN 42 43 1/2 images 60 164s
+2026-12-15T04:18:38 end fmb_full_s49_p1 exit 0 :: 2026-12-15T04:18:33 full fmb 49 1/2 images 87 2549s
+2026-12-15T04:19:43 end fmb_full_s49_p0 exit 0 :: 2026-12-15T04:18:53 full fmb 49 0/2 images 88 2569s
+2026-12-15T04:24:01 end fmb7_full_s49_p0 exit 0 :: 2026-12-15T04:23:48 full fmb7 49 0/2 images 88 2503s
+2026-12-15T04:30:26 end fmb7_full_s49_p1 exit 0 :: 2026-12-15T04:29:44 full fmb7 49 1/2 images 87 2319s
+2026-12-15T05:01:28 start fmb_full_s50_p0 (try 1) pid 22768: full fmb 50 --part 0/2
+2026-12-15T05:01:28 start fmb_full_s50_p1 (try 1) pid 6180: full fmb 50 --part 1/2
+2026-12-15T05:01:28 start fmb_e8k3_s50 (try 1) pid 24200: e8 fmb 50 --kappa 3
+2026-12-15T05:01:28 start fmb_mech_s50 (try 1) pid 34100: mech fmb 50
+2026-12-15T05:01:28 start fmb7_full_s50_p0 (try 1) pid 24700: full fmb 50 --part 0/2 --tg7
+2026-12-15T05:02:28 end fmb_mech_s50 exit 0 :: 2026-12-15T05:01:57 mech fmb 50 units 2119 25s
+2026-12-15T05:02:28 start fmb7_full_s50_p1 (try 1) pid 23256: full fmb 50 --part 1/2 --tg7
+2026-12-15T05:06:28 end fmb_e8k3_s50 exit 0 :: 2026-12-15T05:05:29 e8 fmb 50  kappa 3.0 images 175 237s
+2026-12-15T05:06:29 start fmb7_e8k3_s50 (try 1) pid 8692: e8 fmb 50 --kappa 3 --tg7
+2026-12-15T05:11:29 end fmb7_e8k3_s50 exit 0 :: 2026-12-15T05:10:35 e8 fmb7 50  kappa 3.0 images 175 242s
+2026-12-15T05:11:29 start fmb7_mech_s50 (try 1) pid 34660: mech fmb7 50
+2026-12-15T05:12:29 end fmb7_mech_s50 exit 0 :: 2026-12-15T05:11:53 mech fmb7 50 units 1467 20s
+2026-12-15T05:42:59 end fmb_full_s50_p1 exit 0 :: 2026-12-15T05:42:09 full fmb 50 1/2 images 87 2437s
+2026-12-15T05:42:59 end fmb_full_s50_p0 exit 0 :: 2026-12-15T05:42:42 full fmb 50 0/2 images 88 2470s
+2026-12-15T05:42:59 end fmb7_full_s50_p1 exit 0 :: 2026-12-15T05:42:53 full fmb7 50 1/2 images 87 2420s
+2026-12-15T05:42:59 end fmb7_full_s50_p0 exit 0 :: 2026-12-15T05:42:36 full fmb7 50 0/2 images 88 2464s
+2026-12-15T06:26:51 start fmb_full_s51_p0 (try 1) pid 15068: full fmb 51 --part 0/2
+2026-12-15T06:26:51 start fmb_full_s51_p1 (try 1) pid 20768: full fmb 51 --part 1/2
+2026-12-15T06:26:51 start fmb_e8k3_s51 (try 1) pid 25296: e8 fmb 51 --kappa 3
+2026-12-15T06:26:51 start fmb_mech_s51 (try 1) pid 9516: mech fmb 51
+2026-12-15T06:26:51 start fmb7_full_s51_p0 (try 1) pid 18596: full fmb 51 --part 0/2 --tg7
+2026-12-15T06:27:51 end fmb_mech_s51 exit 0 :: 2026-12-15T06:27:33 mech fmb 51 units 2094 29s
+2026-12-15T06:27:51 start fmb7_full_s51_p1 (try 1) pid 17172: full fmb 51 --part 1/2 --tg7
+2026-12-15T06:31:51 end fmb_e8k3_s51 exit 0 :: 2026-12-15T06:30:52 e8 fmb 51  kappa 3.0 images 175 229s
+2026-12-15T06:31:51 start fmb7_e8k3_s51 (try 1) pid 3088: e8 fmb 51 --kappa 3 --tg7
+2026-12-15T06:35:51 end fmb7_e8k3_s51 exit 0 :: 2026-12-15T06:35:45 e8 fmb7 51  kappa 3.0 images 175 230s
+2026-12-15T06:35:51 start fmb7_mech_s51 (try 1) pid 18440: mech fmb7 51
+2026-12-15T06:36:51 end fmb7_mech_s51 exit 0 :: 2026-12-15T06:36:17 mech fmb7 51 units 1483 21s
+2026-12-15T06:36:52 start fmb_pair_42_43_p0 (try 1) pid 17300: pair fmb 42 43 --part 0/2
+2026-12-15T06:41:52 end fmb_pair_42_43_p0 exit 0 :: 2026-12-15T06:40:52 pair fmb 42 43 0/2 images 88 236s
+2026-12-15T06:41:53 start fmb_pair_42_43_p1 (try 1) pid 22348: pair fmb 42 43 --part 1/2
+2026-12-15T06:46:53 end fmb_pair_42_43_p1 exit 0 :: 2026-12-15T06:45:52 pair fmb 42 43 1/2 images 87 235s
+2026-12-15T06:46:53 start fmb_pair_44_45_p0 (try 1) pid 29132: pair fmb 44 45 --part 0/2
+2026-12-15T06:51:53 end fmb_pair_44_45_p0 exit 0 :: 2026-12-15T06:50:55 pair fmb 44 45 0/2 images 88 238s
+2026-12-15T06:51:54 start fmb_pair_44_45_p1 (try 1) pid 30812: pair fmb 44 45 --part 1/2
+2026-12-15T06:55:54 end fmb_pair_44_45_p1 exit 0 :: 2026-12-15T06:55:53 pair fmb 44 45 1/2 images 87 235s
+2026-12-15T06:55:54 start fmb_pair_46_47_p0 (try 1) pid 5524: pair fmb 46 47 --part 0/2
+2026-12-15T07:00:54 end fmb_pair_46_47_p0 exit 0 :: 2026-12-15T06:59:56 pair fmb 46 47 0/2 images 88 237s
+2026-12-15T07:00:55 start fmb_pair_46_47_p1 (try 1) pid 31424: pair fmb 46 47 --part 1/2
+2026-12-15T07:04:55 end fmb_pair_46_47_p1 exit 0 :: 2026-12-15T07:04:54 pair fmb 46 47 1/2 images 87 235s
+2026-12-15T07:04:56 start fmb_pair_48_49_p0 (try 1) pid 19796: pair fmb 48 49 --part 0/2
+2026-12-15T07:09:56 end fmb_pair_48_49_p0 exit 0 :: 2026-12-15T07:08:57 pair fmb 48 49 0/2 images 88 237s
+2026-12-15T07:09:56 end fmb7_full_s51_p1 exit 0 :: 2026-12-15T07:09:47 full fmb7 51 1/2 images 87 2512s
+2026-12-15T07:09:56 end fmb_full_s51_p1 exit 0 :: 2026-12-15T07:09:09 full fmb 51 1/2 images 87 2525s
+2026-12-15T07:09:56 end fmb_full_s51_p0 exit 0 :: 2026-12-15T07:09:34 full fmb 51 0/2 images 88 2550s
+2026-12-15T07:09:56 end fmb7_full_s51_p0 exit 0 :: 2026-12-15T07:09:29 full fmb7 51 0/2 images 88 2545s
+2026-12-15T07:09:56 start fmb_pair_48_49_p1 (try 1) pid 23492: pair fmb 48 49 --part 1/2
+2026-12-15T07:09:56 start fmb_pair_50_51_p0 (try 1) pid 16592: pair fmb 50 51 --part 0/2
+2026-12-15T07:09:56 start fmb_pair_50_51_p1 (try 1) pid 19288: pair fmb 50 51 --part 1/2
+2026-12-15T07:09:57 start fmb_ens_p0 (try 1) pid 31696: ens fmb --part 0/3
+2026-12-15T07:09:57 start fmb_ens_p1 (try 1) pid 10100: ens fmb --part 1/3
+2026-12-15T07:13:57 end fmb_pair_50_51_p0 exit 0 :: 2026-12-15T07:13:56 pair fmb 50 51 0/2 images 88 236s
+2026-12-15T07:13:57 end fmb_pair_50_51_p1 exit 0 :: 2026-12-15T07:13:53 pair fmb 50 51 1/2 images 87 233s
+2026-12-15T07:13:57 end fmb_pair_48_49_p1 exit 0 :: 2026-12-15T07:13:54 pair fmb 48 49 1/2 images 87 234s
+2026-12-15T07:13:57 start fmb_ens_p2 (try 1) pid 20724: ens fmb --part 2/3
+2026-12-15T07:13:57 start fmb7_pair_42_43_p0 (try 1) pid 27520: pair fmb 42 43 --part 0/2 --tg7
+2026-12-15T07:13:57 start fmb7_pair_42_43_p1 (try 1) pid 25804: pair fmb 42 43 --part 1/2 --tg7
+2026-12-15T07:17:57 end fmb7_pair_42_43_p0 exit 0 :: 2026-12-15T07:17:56 pair fmb7 42 43 0/2 images 88 235s
+2026-12-15T07:17:57 end fmb7_pair_42_43_p1 exit 0 :: 2026-12-15T07:17:54 pair fmb7 42 43 1/2 images 87 232s
+2026-12-15T07:17:58 start fmb7_pair_44_45_p0 (try 1) pid 16556: pair fmb 44 45 --part 0/2 --tg7
+2026-12-15T07:17:58 start fmb7_pair_44_45_p1 (try 1) pid 21960: pair fmb 44 45 --part 1/2 --tg7
+2026-12-15T07:21:58 end fmb7_pair_44_45_p0 exit 0 :: 2026-12-15T07:21:57 pair fmb7 44 45 0/2 images 88 236s
+2026-12-15T07:21:58 end fmb7_pair_44_45_p1 exit 0 :: 2026-12-15T07:21:56 pair fmb7 44 45 1/2 images 87 234s
+2026-12-15T07:21:58 start m3fdN_full_s44_p0 (try 1) pid 34156: full m3fdN 44 --part 0/2
+2026-12-15T07:21:58 start m3fdN_full_s44_p1 (try 1) pid 2916: full m3fdN 44 --part 1/2
+2026-12-15T07:23:58 end fmb_ens_p1 exit 0 :: 2026-12-15T07:23:47 fmb ens done; TG [42, 43, 44, 45, 46, 47, 48, 49, 50, 51] B [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+2026-12-15T07:23:58 start m3fdN_e8k3_s44 (try 1) pid 13516: e8 m3fdN 44 --kappa 3
+2026-12-15T07:24:58 end fmb_ens_p0 exit 0 :: 2026-12-15T07:23:58 fmb ens done; TG [42, 43, 44, 45, 46, 47, 48, 49, 50, 51] B [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+2026-12-15T07:24:58 start m3fdN_mech_s44 (try 1) pid 31536: mech m3fdN 44
+2026-12-15T07:25:58 end m3fdN_e8k3_s44 exit 0 :: 2026-12-15T07:25:50 e8 m3fdN 44  kappa 3.0 images 81 108s
+2026-12-15T07:25:58 end m3fdN_mech_s44 exit 0 :: 2026-12-15T07:25:14 mech m3fdN 44 units 680 12s
+2026-12-15T07:25:59 start fmb7_pair_46_47_p0 (try 1) pid 33116: pair fmb 46 47 --part 0/2 --tg7
+2026-12-15T07:25:59 start fmb7_pair_46_47_p1 (try 1) pid 25592: pair fmb 46 47 --part 1/2 --tg7
+2026-12-15T07:27:59 end fmb_ens_p2 exit 0 :: 2026-12-15T07:27:39 fmb ens done; TG [42, 43, 44, 45, 46, 47, 48, 49, 50, 51] B [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+2026-12-15T07:28:00 start fmb7_pair_48_49_p0 (try 1) pid 34084: pair fmb 48 49 --part 0/2 --tg7
+2026-12-15T07:30:00 end fmb7_pair_46_47_p1 exit 0 :: 2026-12-15T07:29:54 pair fmb7 46 47 1/2 images 87 232s
+2026-12-15T07:30:00 end fmb7_pair_46_47_p0 exit 0 :: 2026-12-15T07:29:57 pair fmb7 46 47 0/2 images 88 234s
+2026-12-15T07:30:00 start fmb7_pair_48_49_p1 (try 1) pid 19252: pair fmb 48 49 --part 1/2 --tg7
+2026-12-15T07:30:00 start fmb7_pair_50_51_p0 (try 1) pid 9144: pair fmb 50 51 --part 0/2 --tg7
+2026-12-15T07:32:00 end fmb7_pair_48_49_p0 exit 0 :: 2026-12-15T07:31:58 pair fmb7 48 49 0/2 images 88 234s
+2026-12-15T07:32:01 start fmb7_pair_50_51_p1 (try 1) pid 28624: pair fmb 50 51 --part 1/2 --tg7
+2026-12-15T07:34:01 end fmb7_pair_48_49_p1 exit 0 :: 2026-12-15T07:33:56 pair fmb7 48 49 1/2 images 87 232s
+2026-12-15T07:34:01 end fmb7_pair_50_51_p0 exit 0 :: 2026-12-15T07:33:58 pair fmb7 50 51 0/2 images 88 234s
+2026-12-15T07:34:01 start fmb7_ens_p0 (try 1) pid 4988: ens fmb --part 0/3 --tg7
+2026-12-15T07:34:02 start fmb7_ens_p1 (try 1) pid 33072: ens fmb --part 1/3 --tg7
+2026-12-15T07:36:02 end fmb7_pair_50_51_p1 exit 0 :: 2026-12-15T07:35:56 pair fmb7 50 51 1/2 images 87 231s
+2026-12-15T07:36:02 start fmb7_ens_p2 (try 1) pid 24164: ens fmb --part 2/3 --tg7
+2026-12-15T07:42:02 end m3fdN_full_s44_p1 exit 0 :: 2026-12-15T07:41:38 full m3fdN 44 1/2 images 40 1176s
+2026-12-15T07:43:05 end m3fdN_full_s44_p0 exit 0 :: 2026-12-15T07:42:07 full m3fdN 44 0/2 images 41 1205s
+2026-12-15T07:48:19 end fmb7_ens_p0 exit 0 :: 2026-12-15T07:47:29 fmb7 ens done; TG [42, 43, 44, 45, 46, 47, 48, 49, 50, 51] B [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+2026-12-15T07:48:19 end fmb7_ens_p1 exit 0 :: 2026-12-15T07:47:16 fmb7 ens done; TG [42, 43, 44, 45, 46, 47, 48, 49, 50, 51] B [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+2026-12-15T07:49:21 end fmb7_ens_p2 exit 0 :: 2026-12-15T07:48:38 fmb7 ens done; TG [42, 43, 44, 45, 46, 47, 48, 49, 50, 51] B [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+2026-12-15T07:58:41 start m3fdN_full_s45_p0 (try 1) pid 26492: full m3fdN 45 --part 0/2
+2026-12-15T07:58:41 start m3fdN_full_s45_p1 (try 1) pid 19224: full m3fdN 45 --part 1/2
+2026-12-15T07:58:41 start m3fdN_e8k3_s45 (try 1) pid 18576: e8 m3fdN 45 --kappa 3
+2026-12-15T07:58:41 start m3fdN_mech_s45 (try 1) pid 24184: mech m3fdN 45
+2026-12-15T07:59:44 end m3fdN_mech_s45 exit 0 :: 2026-12-15T07:58:56 mech m3fdN 45 units 693 12s
+2026-12-15T08:00:47 end m3fdN_e8k3_s45 exit 0 :: 2026-12-15T08:00:27 e8 m3fdN 45  kappa 3.0 images 81 103s
+2026-12-15T08:15:23 end m3fdN_full_s45_p1 exit 0 :: 2026-12-15T08:15:08 full m3fdN 45 1/2 images 40 983s
+2026-12-15T08:16:26 end m3fdN_full_s45_p0 exit 0 :: 2026-12-15T08:15:29 full m3fdN 45 0/2 images 41 1004s
+2026-12-15T08:39:16 start m3fdN_full_s46_p0 (try 1) pid 27012: full m3fdN 46 --part 0/2
+2026-12-15T08:39:16 start m3fdN_full_s46_p1 (try 1) pid 6292: full m3fdN 46 --part 1/2
+2026-12-15T08:39:16 start m3fdN_e8k3_s46 (try 1) pid 21608: e8 m3fdN 46 --kappa 3
+2026-12-15T08:39:16 start m3fdN_mech_s46 (try 1) pid 26392: mech m3fdN 46
+2026-12-15T08:40:19 end m3fdN_mech_s46 exit 0 :: 2026-12-15T08:39:31 mech m3fdN 46 units 669 12s
+2026-12-15T08:41:22 end m3fdN_e8k3_s46 exit 0 :: 2026-12-15T08:41:02 e8 m3fdN 46  kappa 3.0 images 81 103s
+2026-12-15T08:55:58 end m3fdN_full_s46_p1 exit 0 :: 2026-12-15T08:55:41 full m3fdN 46 1/2 images 40 981s
+2026-12-15T08:57:01 end m3fdN_full_s46_p0 exit 0 :: 2026-12-15T08:56:05 full m3fdN 46 0/2 images 41 1005s
+2026-12-15T09:18:50 start m3fdN_full_s47_p0 (try 1) pid 15628: full m3fdN 47 --part 0/2
+2026-12-15T09:18:50 start m3fdN_full_s47_p1 (try 1) pid 34316: full m3fdN 47 --part 1/2
+2026-12-15T09:18:50 start m3fdN_e8k3_s47 (try 1) pid 19748: e8 m3fdN 47 --kappa 3
+2026-12-15T09:18:50 start m3fdN_mech_s47 (try 1) pid 17404: mech m3fdN 47
+2026-12-15T09:19:52 end m3fdN_mech_s47 exit 0 :: 2026-12-15T09:19:04 mech m3fdN 47 units 667 11s
+2026-12-15T09:20:55 end m3fdN_e8k3_s47 exit 0 :: 2026-12-15T09:20:35 e8 m3fdN 47  kappa 3.0 images 81 102s
+2026-12-15T09:35:32 end m3fdN_full_s47_p1 exit 0 :: 2026-12-15T09:35:14 full m3fdN 47 1/2 images 40 981s
+2026-12-15T09:36:34 end m3fdN_full_s47_p0 exit 0 :: 2026-12-15T09:35:36 full m3fdN 47 0/2 images 41 1003s
+2026-12-15T09:58:24 start m3fdN_full_s48_p0 (try 1) pid 22384: full m3fdN 48 --part 0/2
+2026-12-15T09:58:24 start m3fdN_full_s48_p1 (try 1) pid 5264: full m3fdN 48 --part 1/2
+2026-12-15T09:58:24 start m3fdN_e8k3_s48 (try 1) pid 832: e8 m3fdN 48 --kappa 3
+2026-12-15T09:58:24 start m3fdN_mech_s48 (try 1) pid 34420: mech m3fdN 48
+2026-12-15T09:59:26 end m3fdN_mech_s48 exit 0 :: 2026-12-15T09:58:38 mech m3fdN 48 units 643 11s
+2026-12-15T10:00:29 end m3fdN_e8k3_s48 exit 0 :: 2026-12-15T10:00:10 e8 m3fdN 48  kappa 3.0 images 81 102s
+2026-12-15T10:15:06 end m3fdN_full_s48_p1 exit 0 :: 2026-12-15T10:14:46 full m3fdN 48 1/2 images 40 979s
+2026-12-15T10:16:09 end m3fdN_full_s48_p0 exit 0 :: 2026-12-15T10:15:06 full m3fdN 48 0/2 images 41 999s
+2026-12-15T10:37:58 start m3fdN_full_s49_p0 (try 1) pid 18628: full m3fdN 49 --part 0/2
+2026-12-15T10:37:58 start m3fdN_full_s49_p1 (try 1) pid 26760: full m3fdN 49 --part 1/2
+2026-12-15T10:37:58 start m3fdN_e8k3_s49 (try 1) pid 2628: e8 m3fdN 49 --kappa 3
+2026-12-15T10:37:58 start m3fdN_mech_s49 (try 1) pid 13372: mech m3fdN 49
+2026-12-15T10:39:01 end m3fdN_mech_s49 exit 0 :: 2026-12-15T10:38:13 mech m3fdN 49 units 654 11s
+2026-12-15T10:40:04 end m3fdN_e8k3_s49 exit 0 :: 2026-12-15T10:39:44 e8 m3fdN 49  kappa 3.0 images 81 102s
+2026-12-15T10:54:41 end m3fdN_full_s49_p1 exit 0 :: 2026-12-15T10:54:20 full m3fdN 49 1/2 images 40 978s
+2026-12-15T10:55:43 end m3fdN_full_s49_p0 exit 0 :: 2026-12-15T10:54:42 full m3fdN 49 0/2 images 41 1000s
+2026-12-15T11:17:33 start m3fdN_full_s50_p0 (try 1) pid 6784: full m3fdN 50 --part 0/2
+2026-12-15T11:17:33 start m3fdN_full_s50_p1 (try 1) pid 26732: full m3fdN 50 --part 1/2
+2026-12-15T11:17:33 start m3fdN_e8k3_s50 (try 1) pid 16572: e8 m3fdN 50 --kappa 3
+2026-12-15T11:17:33 start m3fdN_mech_s50 (try 1) pid 5568: mech m3fdN 50
+2026-12-15T11:18:36 end m3fdN_mech_s50 exit 0 :: 2026-12-15T11:17:48 mech m3fdN 50 units 643 11s
+2026-12-15T11:19:39 end m3fdN_e8k3_s50 exit 0 :: 2026-12-15T11:19:19 e8 m3fdN 50  kappa 3.0 images 81 102s
+2026-12-15T11:34:16 end m3fdN_full_s50_p1 exit 0 :: 2026-12-15T11:33:58 full m3fdN 50 1/2 images 40 982s
+2026-12-15T11:35:19 end m3fdN_full_s50_p0 exit 0 :: 2026-12-15T11:34:20 full m3fdN 50 0/2 images 41 1003s
+2026-12-15T11:57:09 start m3fdN_full_s51_p0 (try 1) pid 21344: full m3fdN 51 --part 0/2
+2026-12-15T11:57:09 start m3fdN_full_s51_p1 (try 1) pid 14500: full m3fdN 51 --part 1/2
+2026-12-15T11:57:09 start m3fdN_e8k3_s51 (try 1) pid 528: e8 m3fdN 51 --kappa 3
+2026-12-15T11:57:09 start m3fdN_mech_s51 (try 1) pid 2644: mech m3fdN 51
+2026-12-15T11:57:09 start m3fdN_pair_42_43_p0 (try 1) pid 17884: pair m3fdN 42 43 --part 0/2
+2026-12-15T11:58:09 end m3fdN_mech_s51 exit 0 :: 2026-12-15T11:57:24 mech m3fdN 51 units 669 12s
+2026-12-15T11:58:10 start m3fdN_pair_42_43_p1 (try 1) pid 27728: pair m3fdN 42 43 --part 1/2
+2026-12-15T11:59:10 end m3fdN_e8k3_s51 exit 0 :: 2026-12-15T11:59:02 e8 m3fdN 51  kappa 3.0 images 81 110s
+2026-12-15T11:59:10 end m3fdN_pair_42_43_p0 exit 0 :: 2026-12-15T11:59:01 pair m3fdN 42 43 0/2 images 41 109s
+2026-12-15T11:59:10 start m3fdN_pair_44_45_p0 (try 1) pid 29148: pair m3fdN 44 45 --part 0/2
+2026-12-15T11:59:10 start m3fdN_pair_44_45_p1 (try 1) pid 22920: pair m3fdN 44 45 --part 1/2
+2026-12-15T12:00:10 end m3fdN_pair_42_43_p1 exit 0 :: 2026-12-15T12:00:02 pair m3fdN 42 43 1/2 images 40 108s
+2026-12-15T12:00:10 start m3fdN_pair_46_47_p0 (try 1) pid 7256: pair m3fdN 46 47 --part 0/2
+2026-12-15T12:01:10 end m3fdN_pair_44_45_p1 exit 0 :: 2026-12-15T12:01:02 pair m3fdN 44 45 1/2 images 40 108s
+2026-12-15T12:01:10 end m3fdN_pair_44_45_p0 exit 0 :: 2026-12-15T12:01:04 pair m3fdN 44 45 0/2 images 41 110s
+2026-12-15T12:01:11 start m3fdN_pair_46_47_p1 (try 1) pid 25612: pair m3fdN 46 47 --part 1/2
+2026-12-15T12:01:11 start m3fdN_pair_48_49_p0 (try 1) pid 24336: pair m3fdN 48 49 --part 0/2
+2026-12-15T12:02:11 end m3fdN_pair_46_47_p0 exit 0 :: 2026-12-15T12:02:03 pair m3fdN 46 47 0/2 images 41 109s
+2026-12-15T12:02:11 start m3fdN_pair_48_49_p1 (try 1) pid 26048: pair m3fdN 48 49 --part 1/2
+2026-12-15T12:03:11 end m3fdN_pair_48_49_p0 exit 0 :: 2026-12-15T12:03:05 pair m3fdN 48 49 0/2 images 41 111s
+2026-12-15T12:03:11 end m3fdN_pair_46_47_p1 exit 0 :: 2026-12-15T12:03:02 pair m3fdN 46 47 1/2 images 40 107s
+2026-12-15T12:03:12 start m3fdN_pair_50_51_p0 (try 1) pid 34748: pair m3fdN 50 51 --part 0/2
+2026-12-15T12:03:12 start m3fdN_pair_50_51_p1 (try 1) pid 32204: pair m3fdN 50 51 --part 1/2
+2026-12-15T12:04:12 end m3fdN_pair_48_49_p1 exit 0 :: 2026-12-15T12:04:02 pair m3fdN 48 49 1/2 images 40 107s
+2026-12-15T12:04:12 start m3fdN_ens_p0 (try 1) pid 17264: ens m3fdN --part 0/3
+2026-12-15T12:05:12 end m3fdN_pair_50_51_p1 exit 0 :: 2026-12-15T12:05:03 pair m3fdN 50 51 1/2 images 40 108s
+2026-12-15T12:05:12 end m3fdN_pair_50_51_p0 exit 0 :: 2026-12-15T12:05:06 pair m3fdN 50 51 0/2 images 41 110s
+2026-12-15T12:05:13 start m3fdN_ens_p1 (try 1) pid 27624: ens m3fdN --part 1/3
+2026-12-15T12:05:13 start m3fdN_ens_p2 (try 1) pid 35796: ens m3fdN --part 2/3
+2026-12-15T12:11:13 end m3fdN_ens_p0 exit 0 :: 2026-12-15T12:10:42 m3fdN ens done; TG [42, 43, 44, 45, 46, 47, 48, 49, 50, 51] B [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+2026-12-15T12:12:15 end m3fdN_ens_p1 exit 0 :: 2026-12-15T12:11:40 m3fdN ens done; TG [42, 43, 44, 45, 46, 47, 48, 49, 50, 51] B [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+2026-12-15T12:12:15 end m3fdN_ens_p2 exit 0 :: 2026-12-15T12:11:40 m3fdN ens done; TG [42, 43, 44, 45, 46, 47, 48, 49, 50, 51] B [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+2026-12-15T12:16:23 end m3fdN_full_s51_p0 exit 0 :: 2026-12-15T12:16:07 full m3fdN 51 0/2 images 41 1134s
+2026-12-15T12:16:23 end m3fdN_full_s51_p1 exit 0 :: 2026-12-15T12:15:48 full m3fdN 51 1/2 images 40 1116s
+2026-12-15T13:56:23 start kaistN_full_s46_p0 (try 1) pid 21668: full kaistN 46 --part 0/4
+2026-12-15T13:56:23 start kaistN_full_s46_p1 (try 1) pid 4964: full kaistN 46 --part 1/4
+2026-12-15T13:56:23 start kaistN_full_s46_p2 (try 1) pid 13512: full kaistN 46 --part 2/4
+2026-12-15T13:56:23 start kaistN_full_s46_p3 (try 1) pid 18356: full kaistN 46 --part 3/4
+2026-12-15T13:56:24 start kaistN_e8k3_s46 (try 1) pid 26192: e8 kaistN 46 --kappa 3
+2026-12-15T14:02:24 end kaistN_e8k3_s46 exit 0 :: 2026-12-15T14:02:08 e8 kaistN 46  kappa 3.0 images 240 341s
+2026-12-15T14:02:24 start kaistN_mech_s46 (try 1) pid 21328: mech kaistN 46
+2026-12-15T14:03:24 end kaistN_mech_s46 exit 0 :: 2026-12-15T14:02:53 mech kaistN 46 units 1669 25s
+2026-12-15T14:25:13 end kaistN_full_s46_p2 exit 0 :: 2026-12-15T14:24:49 full kaistN 46 2/4 images 60 1702s
+2026-12-15T14:25:13 end kaistN_full_s46_p0 exit 0 :: 2026-12-15T14:24:50 full kaistN 46 0/4 images 60 1703s
+2026-12-15T14:25:13 end kaistN_full_s46_p1 exit 0 :: 2026-12-15T14:24:49 full kaistN 46 1/4 images 60 1702s
+2026-12-15T14:25:13 end kaistN_full_s46_p3 exit 0 :: 2026-12-15T14:24:50 full kaistN 46 3/4 images 60 1703s
+2026-12-15T15:54:58 start kaistN_full_s47_p0 (try 1) pid 28712: full kaistN 47 --part 0/4
+2026-12-15T15:54:58 start kaistN_full_s47_p1 (try 1) pid 17196: full kaistN 47 --part 1/4
+2026-12-15T15:54:58 start kaistN_full_s47_p2 (try 1) pid 32624: full kaistN 47 --part 2/4
+2026-12-15T15:54:58 start kaistN_full_s47_p3 (try 1) pid 32204: full kaistN 47 --part 3/4
+2026-12-15T15:54:58 start kaistN_e8k3_s47 (try 1) pid 19348: e8 kaistN 47 --kappa 3
+2026-12-15T16:00:58 end kaistN_e8k3_s47 exit 0 :: 2026-12-15T16:00:16 e8 kaistN 47  kappa 3.0 images 240 309s
+2026-12-15T16:00:58 start kaistN_mech_s47 (try 1) pid 23692: mech kaistN 47
+2026-12-15T16:01:58 end kaistN_mech_s47 exit 0 :: 2026-12-15T16:01:25 mech kaistN 47 units 1636 23s
+2026-12-15T16:22:46 end kaistN_full_s47_p2 exit 0 :: 2026-12-15T16:22:35 full kaistN 47 2/4 images 60 1648s
+2026-12-15T16:22:46 end kaistN_full_s47_p0 exit 0 :: 2026-12-15T16:22:35 full kaistN 47 0/4 images 60 1648s
+2026-12-15T16:22:46 end kaistN_full_s47_p3 exit 0 :: 2026-12-15T16:22:34 full kaistN 47 3/4 images 60 1647s
+2026-12-15T16:22:46 end kaistN_full_s47_p1 exit 0 :: 2026-12-15T16:22:34 full kaistN 47 1/4 images 60 1647s
+2026-12-15T17:53:37 start kaistN_full_s48_p0 (try 1) pid 32552: full kaistN 48 --part 0/4
+2026-12-15T17:53:37 start kaistN_full_s48_p1 (try 1) pid 2824: full kaistN 48 --part 1/4
+2026-12-15T17:53:37 start kaistN_full_s48_p2 (try 1) pid 21116: full kaistN 48 --part 2/4
+2026-12-15T17:53:37 start kaistN_full_s48_p3 (try 1) pid 26732: full kaistN 48 --part 3/4
+2026-12-15T17:53:37 start kaistN_e8k3_s48 (try 1) pid 12992: e8 kaistN 48 --kappa 3
+2026-12-15T17:59:37 end kaistN_e8k3_s48 exit 0 :: 2026-12-15T17:59:22 e8 kaistN 48  kappa 3.0 images 240 341s
+2026-12-15T17:59:37 start kaistN_mech_s48 (try 1) pid 23596: mech kaistN 48
+2026-12-15T18:00:37 end kaistN_mech_s48 exit 0 :: 2026-12-15T18:00:07 mech kaistN 48 units 1580 26s
+2026-12-15T18:22:31 end kaistN_full_s48_p2 exit 0 :: 2026-12-15T18:22:19 full kaistN 48 2/4 images 60 1719s
+2026-12-15T18:22:31 end kaistN_full_s48_p0 exit 0 :: 2026-12-15T18:22:20 full kaistN 48 0/4 images 60 1719s
+2026-12-15T18:22:31 end kaistN_full_s48_p1 exit 0 :: 2026-12-15T18:22:21 full kaistN 48 1/4 images 60 1720s
+2026-12-15T18:22:31 end kaistN_full_s48_p3 exit 0 :: 2026-12-15T18:22:21 full kaistN 48 3/4 images 60 1720s
+2026-12-15T19:53:33 start kaistN_full_s49_p0 (try 1) pid 2688: full kaistN 49 --part 0/4
+2026-12-15T19:53:33 start kaistN_full_s49_p1 (try 1) pid 8428: full kaistN 49 --part 1/4
+2026-12-15T19:53:33 start kaistN_full_s49_p2 (try 1) pid 4012: full kaistN 49 --part 2/4
+2026-12-15T19:53:33 start kaistN_full_s49_p3 (try 1) pid 1880: full kaistN 49 --part 3/4
+2026-12-15T19:53:33 start kaistN_e8k3_s49 (try 1) pid 24444: e8 kaistN 49 --kappa 3
+2026-12-15T19:59:33 end kaistN_e8k3_s49 exit 0 :: 2026-12-15T19:59:12 e8 kaistN 49  kappa 3.0 images 240 335s
+2026-12-15T19:59:33 start kaistN_mech_s49 (try 1) pid 19644: mech kaistN 49
+2026-12-15T20:00:33 end kaistN_mech_s49 exit 0 :: 2026-12-15T20:00:02 mech kaistN 49 units 1601 25s
+2026-12-15T20:22:26 end kaistN_full_s49_p2 exit 0 :: 2026-12-15T20:21:36 full kaistN 49 2/4 images 60 1680s
+2026-12-15T20:22:26 end kaistN_full_s49_p0 exit 0 :: 2026-12-15T20:21:37 full kaistN 49 0/4 images 60 1680s
+2026-12-15T20:22:26 end kaistN_full_s49_p1 exit 0 :: 2026-12-15T20:21:35 full kaistN 49 1/4 images 60 1679s
+2026-12-15T20:22:26 end kaistN_full_s49_p3 exit 0 :: 2026-12-15T20:21:36 full kaistN 49 3/4 images 60 1680s
+2026-12-15T21:53:31 start kaistN_full_s50_p0 (try 1) pid 27412: full kaistN 50 --part 0/4
+2026-12-15T21:53:31 start kaistN_full_s50_p1 (try 1) pid 8844: full kaistN 50 --part 1/4
+2026-12-15T21:53:31 start kaistN_full_s50_p2 (try 1) pid 4616: full kaistN 50 --part 2/4
+2026-12-15T21:53:31 start kaistN_full_s50_p3 (try 1) pid 27156: full kaistN 50 --part 3/4
+2026-12-15T21:53:31 start kaistN_e8k3_s50 (try 1) pid 25864: e8 kaistN 50 --kappa 3
+2026-12-15T21:59:31 end kaistN_e8k3_s50 exit 0 :: 2026-12-15T21:59:10 e8 kaistN 50  kappa 3.0 images 240 335s
+2026-12-15T21:59:31 start kaistN_mech_s50 (try 1) pid 32012: mech kaistN 50
+2026-12-15T22:00:31 end kaistN_mech_s50 exit 0 :: 2026-12-15T22:00:00 mech kaistN 50 units 1665 25s
+2026-12-15T22:22:27 end kaistN_full_s50_p2 exit 0 :: 2026-12-15T22:21:47 full kaistN 50 2/4 images 60 1693s
+2026-12-15T22:22:27 end kaistN_full_s50_p3 exit 0 :: 2026-12-15T22:21:45 full kaistN 50 3/4 images 60 1691s
+2026-12-15T22:22:27 end kaistN_full_s50_p1 exit 0 :: 2026-12-15T22:21:49 full kaistN 50 1/4 images 60 1694s
+2026-12-15T22:22:27 end kaistN_full_s50_p0 exit 0 :: 2026-12-15T22:21:51 full kaistN 50 0/4 images 60 1697s
+2026-12-15T23:51:34 start kaistN_full_s51_p0 (try 1) pid 7732: full kaistN 51 --part 0/4
+2026-12-15T23:51:34 start kaistN_full_s51_p1 (try 1) pid 35116: full kaistN 51 --part 1/4
+2026-12-15T23:51:34 start kaistN_full_s51_p2 (try 1) pid 33372: full kaistN 51 --part 2/4
+2026-12-15T23:51:34 start kaistN_full_s51_p3 (try 1) pid 5420: full kaistN 51 --part 3/4
+2026-12-15T23:51:34 start kaistN_e8k3_s51 (try 1) pid 7656: e8 kaistN 51 --kappa 3
+2026-12-15T23:57:34 end kaistN_e8k3_s51 exit 0 :: 2026-12-15T23:56:49 e8 kaistN 51  kappa 3.0 images 240 303s
+2026-12-15T23:57:35 start kaistN_mech_s51 (try 1) pid 25504: mech kaistN 51
+2026-12-15T23:59:35 end kaistN_mech_s51 exit 0 :: 2026-12-15T23:59:12 mech kaistN 51 units 1665 26s
+2026-12-15T23:59:35 start kaistN_pair_42_43_p0 (try 1) pid 11048: pair kaistN 42 43 --part 0/3
+2026-12-16T00:04:35 end kaistN_pair_42_43_p0 exit 0 :: 2026-12-16T00:03:39 pair kaistN 42 43 0/3 images 80 239s
+2026-12-16T00:04:35 start kaistN_pair_42_43_p1 (try 1) pid 26644: pair kaistN 42 43 --part 1/3
+2026-12-16T00:09:35 end kaistN_pair_42_43_p1 exit 0 :: 2026-12-16T00:08:36 pair kaistN 42 43 1/3 images 80 235s
+2026-12-16T00:09:35 start kaistN_pair_42_43_p2 (try 1) pid 10112: pair kaistN 42 43 --part 2/3
+2026-12-16T00:14:36 end kaistN_pair_42_43_p2 exit 0 :: 2026-12-16T00:13:46 pair kaistN 42 43 2/3 images 80 245s
+2026-12-16T00:14:36 start kaistN_pair_44_45_p0 (try 1) pid 2848: pair kaistN 44 45 --part 0/3
+2026-12-16T00:19:36 end kaistN_pair_44_45_p0 exit 0 :: 2026-12-16T00:18:43 pair kaistN 44 45 0/3 images 80 242s
+2026-12-16T00:19:36 start kaistN_pair_44_45_p1 (try 1) pid 4836: pair kaistN 44 45 --part 1/3
+2026-12-16T00:23:36 end kaistN_full_s51_p0 exit 0 :: 2026-12-16T00:22:56 full kaistN 51 0/4 images 60 1870s
+2026-12-16T00:23:36 end kaistN_full_s51_p1 exit 0 :: 2026-12-16T00:22:57 full kaistN 51 1/4 images 60 1871s
+2026-12-16T00:23:36 end kaistN_full_s51_p3 exit 0 :: 2026-12-16T00:22:56 full kaistN 51 3/4 images 60 1870s
+2026-12-16T00:23:36 end kaistN_pair_44_45_p1 exit 0 :: 2026-12-16T00:23:20 pair kaistN 44 45 1/3 images 80 219s
+2026-12-16T00:23:36 end kaistN_full_s51_p2 exit 0 :: 2026-12-16T00:22:57 full kaistN 51 2/4 images 60 1870s
+2026-12-16T00:23:36 start kaistN_pair_44_45_p2 (try 1) pid 6948: pair kaistN 44 45 --part 2/3
+2026-12-16T00:23:37 start kaistN_pair_46_47_p0 (try 1) pid 32604: pair kaistN 46 47 --part 0/3
+2026-12-16T00:23:37 start kaistN_pair_46_47_p1 (try 1) pid 2624: pair kaistN 46 47 --part 1/3
+2026-12-16T00:23:37 start kaistN_pair_46_47_p2 (try 1) pid 424: pair kaistN 46 47 --part 2/3
+2026-12-16T00:23:37 start kaistN_pair_48_49_p0 (try 1) pid 19504: pair kaistN 48 49 --part 0/3
+2026-12-16T00:28:37 end kaistN_pair_48_49_p0 exit 0 :: 2026-12-16T00:27:36 pair kaistN 48 49 0/3 images 80 235s
+2026-12-16T00:28:37 end kaistN_pair_44_45_p2 exit 0 :: 2026-12-16T00:27:37 pair kaistN 44 45 2/3 images 80 237s
+2026-12-16T00:28:37 end kaistN_pair_46_47_p2 exit 0 :: 2026-12-16T00:27:38 pair kaistN 46 47 2/3 images 80 237s
+2026-12-16T00:28:37 end kaistN_pair_46_47_p0 exit 0 :: 2026-12-16T00:27:37 pair kaistN 46 47 0/3 images 80 237s
+2026-12-16T00:28:37 end kaistN_pair_46_47_p1 exit 0 :: 2026-12-16T00:27:36 pair kaistN 46 47 1/3 images 80 236s
+2026-12-16T00:28:37 start kaistN_pair_48_49_p1 (try 1) pid 5420: pair kaistN 48 49 --part 1/3
+2026-12-16T00:28:37 start kaistN_pair_48_49_p2 (try 1) pid 24820: pair kaistN 48 49 --part 2/3
+2026-12-16T00:28:38 start kaistN_pair_50_51_p0 (try 1) pid 24972: pair kaistN 50 51 --part 0/3
+2026-12-16T00:28:38 start kaistN_pair_50_51_p1 (try 1) pid 19872: pair kaistN 50 51 --part 1/3
+2026-12-16T00:28:38 start kaistN_pair_50_51_p2 (try 1) pid 8860: pair kaistN 50 51 --part 2/3
+2026-12-16T00:33:38 end kaistN_pair_50_51_p0 exit 0 :: 2026-12-16T00:32:44 pair kaistN 50 51 0/3 images 80 243s
+2026-12-16T00:33:38 end kaistN_pair_48_49_p2 exit 0 :: 2026-12-16T00:32:47 pair kaistN 48 49 2/3 images 80 245s
+2026-12-16T00:33:38 end kaistN_pair_50_51_p2 exit 0 :: 2026-12-16T00:32:45 pair kaistN 50 51 2/3 images 80 243s
+2026-12-16T00:33:38 end kaistN_pair_48_49_p1 exit 0 :: 2026-12-16T00:32:47 pair kaistN 48 49 1/3 images 80 245s
+2026-12-16T00:33:38 end kaistN_pair_50_51_p1 exit 0 :: 2026-12-16T00:32:45 pair kaistN 50 51 1/3 images 80 244s
+2026-12-16T00:33:38 start kaistN_ens_p0 (try 1) pid 24704: ens kaistN --part 0/3
+2026-12-16T00:33:38 start kaistN_ens_p1 (try 1) pid 25152: ens kaistN --part 1/3
+2026-12-16T00:33:38 start kaistN_ens_p2 (try 1) pid 18024: ens kaistN --part 2/3
+2026-12-16T02:37:07 end kaistN_ens_p1 exit 0 :: 2026-12-16T02:36:50 kaistN ens done; TG [42, 43, 44, 45, 46, 47, 48, 49, 50, 51] B [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+2026-12-16T02:37:07 end kaistN_ens_p0 exit 0 :: 2026-12-16T02:36:51 kaistN ens done; TG [42, 43, 44, 45, 46, 47, 48, 49, 50, 51] B [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+2026-12-16T02:37:07 end kaistN_ens_p2 exit 0 :: 2026-12-16T02:36:45 kaistN ens done; TG [42, 43, 44, 45, 46, 47, 48, 49, 50, 51] B [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+2026-12-16T02:37:07 all jobs done
+2026-12-16T02:37:07 auto loop end; waiting for 0 running
+2026-12-16T02:37:07 auto end

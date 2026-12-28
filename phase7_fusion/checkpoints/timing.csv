@@ -1,0 +1,13 @@
+component,phase,n,mean_s,sd_s,min_s,max_s,note
+"ThermalGen L/2 (euler20, cfg2)",python import (+ utils.metrics stub),1,46.529,,46.529,46.529,CP0+ G1 2026-12-12; CPU jobs at IDLE running concurrently
+"ThermalGen L/2 (euler20, cfg2)","model load (from_pretrained, local)",1,13.724,,13.724,13.724,
+"ThermalGen L/2 (euler20, cfg2)",warmup (2 forward),1,2.788,,2.788,2.788,
+"ThermalGen L/2 (euler20, cfg2)","per image 256 px (GPU, synchronized)",10,1.158,0.002,1.154,1.161,first 10 clean98
+"ThermalGen L/2 (euler20, cfg2)","per image, frozen s42 run (reference)",182,1.213,0.021,1.188,1.285,P4\runs\thermalgen_L2e20_msrsN_s42\_timing.csv (182 images)
+TherA-VLM LLaVA-1.5-7B 4-bit (prompt v1),model load (4-bit + LoRA),1,21.393,,21.393,21.393,G:\fresh_test\venv_vlm; HF offline
+TherA-VLM LLaVA-1.5-7B 4-bit (prompt v1),per image embedding,10,0.416,0.234,0.338,1.081,"first 10 clean98; seed-independent, cache reusable"
+"TherA (DDIM100, CFG 3.5/1.5, dark init, fp32)",python import,1,74.119,,74.119,74.119,
+"TherA (DDIM100, CFG 3.5/1.5, dark init, fp32)",model load (infer_custom.load_models),1,12.649,,12.649,12.649,
+"TherA (DDIM100, CFG 3.5/1.5, dark init, fp32)","per image 480 px, all 10",10,35.901,1.831,30.693,36.558,"incl. cache + image load; images 2-10 ran with CPU jobs (A3, D2) at IDLE"
+"TherA (DDIM100, CFG 3.5/1.5, dark init, fp32)","per image 480 px, image 1 only (no concurrent CPU job)",1,30.693,,30.693,30.693,
+"TherA (DDIM100, CFG 3.5/1.5, dark init, fp32)","per image, frozen s42 run (reference)",152,29.337,0.126,29.267,30.116,P5\runs\thera_vlm4b_night_darkinit_night152_s42\_timing.csv (152)

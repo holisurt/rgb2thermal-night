@@ -1,0 +1,11 @@
+# env_cp3 2026-12-13T23:09:41
+python 3.11.9 (W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe)
+platform Windows-10-10.0.26300-SP0
+nvidia-smi: NVIDIA GeForce RTX 5060 Ti, 610.88, 8151 MiB, 2 %, 1285 MiB
+free W:\ 22.8 GB
+free G:\ 145.2 GB
+MANIFEST.sha256: ok 58 bad 0 missing 0
+MANIFEST_v1.1.sha256: ok 1 bad 0 missing 0
+WU paused until: 2027-01-01T07:08:03Z
+reboot pending: False
+desktop apps: ApplicationFrameHost,NVIDIA Overlay,SnippingTool,SystemSettings,Taskmgr,TextInputHost,WindowsTerminal

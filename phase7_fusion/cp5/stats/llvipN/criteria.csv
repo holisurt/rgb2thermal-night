@@ -1,0 +1,24 @@
+domain,config,label,c1,c2,c3,c4,all_1_4,c5_i,c5_ii,c5_better_than_R2
+llvipN,E8_k3,exploratory (D29),False,True,True,True,False,False,True,False
+llvipN,B,,False,True,True,True,False,False,False,False
+llvipN,Bp,,False,True,True,True,False,False,False,False
+llvipN,E1_a0.1,,False,True,True,True,False,False,False,False
+llvipN,E1_a0.2,,True,True,True,True,True,False,False,False
+llvipN,E1_a0.3,,True,True,True,True,True,False,False,False
+llvipN,E1_a0.4,exploratory (D27),True,True,True,True,True,False,False,False
+llvipN,E1_a0.6,,False,True,True,True,False,False,False,False
+llvipN,E1_a0.7,,False,True,True,True,False,False,False,False
+llvipN,E1_a0.8,,False,True,True,True,False,False,False,False
+llvipN,E1_a0.9,,False,True,True,True,False,False,False,False
+llvipN,E2a-TG,,True,True,True,True,True,False,False,False
+llvipN,E2a-R2,,False,True,True,True,False,False,False,False
+llvipN,E2b-TG,,False,False,True,False,False,False,False,False
+llvipN,E2b-R2,,False,True,True,True,False,False,False,False
+llvipN,E2c-TG,,False,True,True,True,False,False,False,False
+llvipN,E2c-R2,,False,True,True,True,False,False,False,False
+llvipN,E3_p1,,True,True,True,False,False,False,False,False
+llvipN,E3_pinf,,True,True,True,False,False,False,False,False
+llvipN,E4-TG,,True,True,True,True,True,False,False,False
+llvipN,E4-R2,,False,True,True,True,False,False,False,False
+llvipN,R2,,False,True,True,True,False,,,
+llvipN,R2-sym,exploratory (D27),False,True,True,True,False,False,True,False

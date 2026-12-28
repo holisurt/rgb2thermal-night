@@ -1,0 +1,13 @@
+{
+ "tau_star": 0.22240949055828502,
+ "label": "q0.1",
+ "mean_pearson_dev": 0.6131896504496233,
+ "frac_R2_dev": 0.8974358974358975,
+ "dev": [
+  "msrs",
+  "fmb"
+ ],
+ "n_dev_images": 273,
+ "time": "2026-12-14T20:36:41",
+ "structural": false
+}

@@ -1,0 +1,3 @@
+domain,n_hot_person,n_images,n_clusters,n_clusters_with_hot_person,m_eff,rho,deff,var_d_ref_MSRS_clean98,MDE_delta_recall_person,alpha_power
+LLVIP-N,57,120,64,35,2.6140350877192984,0.082,1.1323508771929824,0.19085328422344996,0.1725070064192866,"0.05 two-sided, 80%"
+LLVIP-N,57,120,64,35,2.6140350877192984,0.2,1.3228070175438598,0.19085328422344996,0.18645089544061727,"0.05 two-sided, 80%"

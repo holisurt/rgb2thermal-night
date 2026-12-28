@@ -1,0 +1,11 @@
+# env_cp2 2026-12-13T13:50:12
+python 3.11.9 (W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe)
+platform Windows-10-10.0.26300-SP0
+nvidia-smi: NVIDIA GeForce RTX 5060 Ti, 610.88, 8151 MiB, 1 %, 1287 MiB
+free W:\ 22.9 GB
+free G:\ 145.2 GB
+MANIFEST.sha256: ok 58 bad 0 missing 0
+MANIFEST_v1.1.sha256: ok 1 bad 0 missing 0
+WindowsUpdate: paused until 2027-01-01T07:08Z; RebootRequired=False; RebootPending=False
+desktop apps (MainWindowTitle): chrome, NVIDIA Overlay, SnippingTool, SystemSettings, Taskmgr, WindowsTerminal (Chrome allowed); GPU util 1%, no CUDA job
+start 13:50 (10 min before the 14:00 slot)

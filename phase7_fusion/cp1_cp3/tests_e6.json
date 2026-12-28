@@ -1,0 +1,26 @@
+{
+ "time": "2026-12-13T02:40:09",
+ "tests": [
+  {
+   "image": "00008N.png",
+   "t_last": 1,
+   "steps": 1,
+   "psnr_vs_vae_recon_db": 53.893349423062546,
+   "psnr_vs_base_db": 41.84142905006742,
+   "T1_pass(psnr_vs_vae_recon>=30)": true,
+   "T2_deterministic_t_last": true,
+   "T2_deterministic_t400_maxabs": 0.0
+  },
+  {
+   "image": "00012N.png",
+   "t_last": 1,
+   "steps": 1,
+   "psnr_vs_vae_recon_db": 54.515540585177135,
+   "psnr_vs_base_db": 41.75864558390762,
+   "T1_pass(psnr_vs_vae_recon>=30)": true,
+   "T2_deterministic_t_last": true,
+   "T2_deterministic_t400_maxabs": 0.0
+  }
+ ],
+ "all_pass": true
+}

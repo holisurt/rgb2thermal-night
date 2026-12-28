@@ -1,0 +1,6 @@
+﻿2026-12-13T23:33:35 worker K3m46 pid 32612 jobs: e8 msrs 46 --kappa 3 | e8 msrs 47 --kappa 3
+2026-12-13T23:33:35 start e8 msrs 46 --kappa 3
+2026-12-13T23:35:30 end e8 msrs 46 --kappa 3 exit 0 :: 2026-12-13T23:35:29 e8 msrs 46  kappa 3.0 images 98 112s
+2026-12-13T23:35:30 start e8 msrs 47 --kappa 3
+2026-12-13T23:37:25 end e8 msrs 47 --kappa 3 exit 0 :: 2026-12-13T23:37:24 e8 msrs 47  kappa 3.0 images 98 111s
+2026-12-13T23:37:25 worker K3m46 done

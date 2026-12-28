@@ -1,0 +1,4 @@
+﻿2026-12-13T17:25:20 worker F45_3 pid 3832 jobs: full fmb 45 --part 3/4
+2026-12-13T17:25:20 start full fmb 45 --part 3/4
+2026-12-13T17:46:12 end full fmb 45 --part 3/4 exit 0 :: 2026-12-13T17:46:12 full fmb 45 3/4 images 43 1249s
+2026-12-13T17:46:12 worker F45_3 done

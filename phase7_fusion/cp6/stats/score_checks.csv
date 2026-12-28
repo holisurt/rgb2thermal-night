@@ -1,0 +1,17 @@
+check,value
+argmax J,0.5
+argmax J without msrs,0.5
+argmax J without fmb7,0.5
+argmax J without fmb,0.4
+argmax J without m3fdN,0.5
+argmax J without kaistN,0.5
+argmax J without llvipN,0.5
+"bootstrap over settings: share of argmax J in [0.4, 0.6]",0.921
+argmax J_noDISTS,0.5
+argmax J_noDISTS without msrs,0.5
+argmax J_noDISTS without fmb7,0.5
+argmax J_noDISTS without fmb,0.4
+argmax J_noDISTS without m3fdN,0.5
+argmax J_noDISTS without kaistN,0.5
+argmax J_noDISTS without llvipN,0.5
+"bootstrap over settings: share of argmax J_noDISTS in [0.4, 0.6]",0.9655

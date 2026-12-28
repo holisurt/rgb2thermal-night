@@ -1,0 +1,5 @@
+[diag2] image set n=152  (00008N .. 01372N)
+  ThermalGen         PSNR  25.80 SSIM 0.734 LPIPS 0.240 DISTS 0.195 mEF1 0.429 lost 0.415 KID nan | r 0.568 mEF1s 0.640 hot 0.585 leak 0.097
+  TherA_NIGHT_darkinit PSNR  21.38 SSIM 0.547 LPIPS 0.355 DISTS 0.258 mEF1 0.314 lost 0.252 KID nan | r 0.325 mEF1s 0.590 hot 0.447 leak 0.126
+  TherA_VLM4b_night_darkinit PSNR  23.57 SSIM 0.608 LPIPS 0.296 DISTS 0.225 mEF1 0.408 lost 0.204 KID nan | r 0.450 mEF1s 0.635 hot 0.578 leak 0.130
+[diag2] -> W:\RGB2Thermal\P4\P5\fusion_region\step0_check

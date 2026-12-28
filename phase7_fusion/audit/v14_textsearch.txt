@@ -1,0 +1,22 @@
+W:\RGB2Thermal\ckpt_release_work\MODEL_CARD_v1_draft.md:74: [R2T2] - **Possible test overlap in TherA's own training data.** TherA's R2T2 training set contains about 1,340 MSRS pairs. They may include images from the MSRS test split used here. This has **not** been checked. ThermalGen was trained on MSRS-train.
+W:\RGB2Thermal\ckpt_release_work\release\MODEL_CARD.md:75: [R2T2] - **Possible test overlap in TherA's own training data.** TherA's R2T2 training set contains about 1,340 MSRS pairs. They may include images from the MSRS test split used here. This has **not** been checked. ThermalGen was trained on MSRS-train (ThermalGen paper, arXiv 2509.24878: Table 1, p. 5, lis
+W:\RGB2Thermal\FROZEN\v1\FROZEN_LEDGER_v1_12-12.md:220: [R2T2] | X05 | "TherA chưa thấy MSRS" | R2T2 chứa 1.340 cặp MSRS, split "Train". Con số này > 1.083 ảnh của MSRS-train [P V03] | các tài liệu cũ |
+W:\RGB2Thermal\FROZEN\v1\FROZEN_LEDGER_v1_12-12.md:238: [R2T2] | V03 | R2T2-MSRS (1.340 cặp) có chứa ảnh nào thuộc night152 hoặc MSRS-test không? | Rò rỉ phía TherA trên tập chính |
+W:\RGB2Thermal\FROZEN\v1\FROZEN_LEDGER_v1_12-12.md:249: [Registered test domain] | V14 | Trên máy đã có dữ liệu nào trong datasets.csv; csv ghi "Registered test domain" (LLVIP) và "acquired and evaluated" (M3SVD): ai làm, kết quả ở đâu | Chọn 2 CSDL |
+W:\RGB2Thermal\FROZEN\v1\FROZEN_LEDGER_v1_12-12.md:249: [acquired and evaluated] | V14 | Trên máy đã có dữ liệu nào trong datasets.csv; csv ghi "Registered test domain" (LLVIP) và "acquired and evaluated" (M3SVD): ai làm, kết quả ở đâu | Chọn 2 CSDL |
+W:\RGB2Thermal\FROZEN\v1\FROZEN_LEDGER_v1_12-12.md:258: [R2T2] | Bộ | Số cặp (csv) | Góc nhìn | Đêm | Nhãn | Căn chỉnh (csv) | TG đã thấy | TherA (R2T2) đã thấy | License | Đề xuất |
+W:\RGB2Thermal\FROZEN\v1\FROZEN_LEDGER_v1_12-12.md:264: [R2T2] | VTUAV | 96 cặp, 6 sequence test | UAV | ? | bbox tracking 1 đối tượng | căn khung đầu cố định; sai lệch còn lại chưa kiểm | không | R2T2 không nhắc; có VTMOT | CC BY-NC 4.0 | Chỉ khi thầy đồng ý, phụ lục |
+W:\RGB2Thermal\P4\P5\AUDIT_THERA_TRAIN.md:90: [R2T2] - **Dữ liệu train gốc**: R2T2 (code lọc nhắc tới VIVID, VTMOT, NSAVP, IR500k, M3FD; FLIR bị loại trong cached dataset). **Chưa biết R2T2 có MSRS hay không.** Chưa kiểm tra dataset card. [H]
+W:\RGB2Thermal\P4\P5\P1_REPORT.md:48: [R2T2] - TherA (R2T2) có chứa MSRS hay không: **chưa rõ** [H].
+W:\RGB2Thermal\P4\TherA\README.md:24: [R2T2] [![Dataset](https://img.shields.io/badge/HuggingFace-R2T2-orange)](https://huggingface.co/datasets/donkeymouse/TherA-R2T2)
+W:\RGB2Thermal\P4\TherA\README.md:39: [R2T2] - **2026-05-22**: TherA inference code and R2T2 dataset release.
+W:\RGB2Thermal\P4\TherA\README.md:348: [R2T2] ## R2T2 Dataset
+W:\RGB2Thermal\P4\TherA\README.md:350: [R2T2] TherA is trained with **R2T2**, a large-scale RGB–TIR–Text dataset.
+W:\RGB2Thermal\P4\TherA\README.md:352: [R2T2] R2T2 includes:
+W:\RGB2Thermal\P4\TherA\README.md:364: [R2T2] https://huggingface.co/datasets/donkeymouse/TherA-R2T2
+W:\RGB2Thermal\P4\TherA\README.md:370: [R2T2] R2T2/
+W:\RGB2Thermal\P4\TherA\README.md:464: [R2T2] - [x] inference code and R2T2 dataset
+W:\RGB2Thermal\repo\rgb2thermal-night\checkpoints\MODEL_CARD.md:115: [R2T2] - **Possible test overlap in TherA's own training data.** TherA's R2T2 training set contains about 1,340 MSRS pairs. They may include images from the MSRS test split used here. This has **not** been checked. ThermalGen was trained on MSRS-train (ThermalGen paper, arXiv 2509.24878: Table 1, p. 5, lis
+W:\RGB2Thermal\repo\rgb2thermal-night\handover\prompt_tuning\RULES.md:37: [R2T2] - **MSRS nằm trong dữ liệu train của TherA** (bộ R2T2 của TherA có MSRS) **và của ThermalGen** (ThermalGen train trên MSRS-train). night152 là ảnh MSRS **test**, nhưng 54/152 ảnh gần trùng ảnh train (D5), vì vậy bảng chính là night152-clean.
+W:\RGB2Thermal\repo\rgb2thermal-night\phase5_thera_diagnosis\AUDIT_THERA_TRAIN.md:90: [R2T2] - **Dữ liệu train gốc**: R2T2 (code lọc nhắc tới VIVID, VTMOT, NSAVP, IR500k, M3FD; FLIR bị loại trong cached dataset). **Chưa biết R2T2 có MSRS hay không.** Chưa kiểm tra dataset card. [H]
+W:\RGB2Thermal\repo\rgb2thermal-night\phase5_thera_diagnosis\P1_REPORT.md:48: [R2T2] - TherA (R2T2) có chứa MSRS hay không: **chưa rõ** [H].

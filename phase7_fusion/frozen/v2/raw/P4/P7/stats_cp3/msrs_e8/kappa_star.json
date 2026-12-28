@@ -1,0 +1,6 @@
+{
+ "kappa_star": Infinity,
+ "rule": "max d_recall_person s.t. d_false_hot <= 0 and d_pearson >= -0.005 on seeds 42-46; ties -> larger kappa",
+ "feasible_on_select": [],
+ "time": "2026-12-13T23:28:39"
+}

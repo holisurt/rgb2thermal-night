@@ -1,0 +1,4 @@
+﻿2026-12-13T17:25:20 worker F45_2 pid 4908 jobs: full fmb 45 --part 2/4
+2026-12-13T17:25:20 start full fmb 45 --part 2/4
+2026-12-13T17:46:39 end full fmb 45 --part 2/4 exit 0 :: 2026-12-13T17:46:39 full fmb 45 2/4 images 44 1276s
+2026-12-13T17:46:39 worker F45_2 done

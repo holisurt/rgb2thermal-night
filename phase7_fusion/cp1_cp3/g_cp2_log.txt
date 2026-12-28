@@ -1,0 +1,499 @@
+﻿2026-12-13T13:51:28 [cp2q] cp2 queue start pid 8636 deadline 2026-12-13T18:30
+2026-12-13T13:51:28 [cp2q] TG repro: 3 MSRS s42 images (tg_seed_run.py via base interpreter + shim)
+[tg_seed] utils.metrics stubbed (DLL load failed while importing _regex: An Application Control policy has blocked this fil)
+W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\huggingface_hub\utils\_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+[tg_seed] seed=42 3 to run (index dir 182 files) -> W:\RGB2Thermal\P4\P7\repro\cp2\tg_msrs_seed42_repro3
+W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\torch\functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\TensorShape.cpp:4383.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+[tg_seed] done -> W:\RGB2Thermal\P4\P7\repro\cp2\tg_msrs_seed42_repro3 mean=1.132s
+2026-12-13T13:52:26 [cp2q] TG repro rc 0 : PASS n=3 min_psnr=100.00 -> ok=True
+2026-12-13T13:52:26 [cp2q] G1 TG style 7 FMB s42-51 (D26)
+W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\huggingface_hub\utils\_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+[tg_cp2] fmb seed=42 style=7 175 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_style7_s42
+W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\torch\functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\TensorShape.cpp:4383.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+[tg_cp2] done seed 42
+[tg_cp2] fmb seed=43 style=7 175 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_style7_s43
+[tg_cp2] done seed 43
+[tg_cp2] fmb seed=44 style=7 175 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_style7_s44
+[tg_cp2] done seed 44
+[tg_cp2] fmb seed=45 style=7 175 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_style7_s45
+[tg_cp2] done seed 45
+[tg_cp2] fmb seed=46 style=7 175 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_style7_s46
+[tg_cp2] done seed 46
+[tg_cp2] fmb seed=47 style=7 175 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_style7_s47
+[tg_cp2] done seed 47
+[tg_cp2] fmb seed=48 style=7 175 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_style7_s48
+[tg_cp2] done seed 48
+[tg_cp2] fmb seed=49 style=7 175 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_style7_s49
+[tg_cp2] done seed 49
+[tg_cp2] fmb seed=50 style=7 175 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_style7_s50
+[tg_cp2] done seed 50
+[tg_cp2] fmb seed=51 style=7 175 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_style7_s51
+[tg_cp2] done seed 51
+2026-12-13T14:27:45 [cp2q] G1 rc 0 images s42..51 = 175/175/175/175/175/175/175/175/175/175
+2026-12-13T14:27:45 [cp2q] K1 skipped: KAIST not ready
+2026-12-13T14:27:46 [cp2q] G2a_TherA-B TherA-B s44 fmb -> W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_fmb_s44
+W1213 14:27:52.597000 28744 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 00036.png
+[infer] 00037.png
+[infer] 00038.png
+[infer] 00045.png
+[infer] 00047.png
+[infer] 00049.png
+[infer] 00053.png
+[infer] 00054.png
+[infer] 00059.png
+[infer] 00062.png
+[infer] 00064.png
+[infer] 00070.png
+[infer] 00071.png
+[infer] 00074.png
+[infer] 00076.png
+[infer] 00077.png
+[infer] 00078.png
+[infer] 00116.png
+[infer] 00119.png
+[infer] 00120.png
+[infer] 00128.png
+[infer] 00129.png
+[infer] 00130.png
+[infer] 00131.png
+[infer] 00132.png
+[infer] 00135.png
+[infer] 00382.png
+[infer] 00429.png
+[infer] 00432.png
+[infer] 00433.png
+[infer] 00436.png
+[infer] 00438.png
+[infer] 00441.png
+[infer] 00447.png
+[infer] 00449.png
+[infer] 00451.png
+[infer] 00453.png
+[infer] 00456.png
+[infer] 00458.png
+[infer] 00460.png
+[infer] 00462.png
+[infer] 00469.png
+[infer] 00470.png
+[infer] 00471.png
+[infer] 00472.png
+[infer] 00474.png
+[infer] 00482.png
+[infer] 00483.png
+[infer] 00486.png
+[infer] 00487.png
+[infer] 00489.png
+[infer] 00501.png
+[infer] 00503.png
+[infer] 00511.png
+[infer] 00557.png
+[infer] 00568.png
+[infer] 00569.png
+[infer] 00577.png
+[infer] 00578.png
+[infer] 00581.png
+[infer] 00584.png
+[infer] 00585.png
+[infer] 00586.png
+[infer] 00587.png
+[infer] 00588.png
+[infer] 00589.png
+[infer] 00591.png
+[infer] 00593.png
+[infer] 00604.png
+[infer] 00614.png
+[infer] 00626.png
+[infer] 00631.png
+[infer] 00632.png
+[infer] 00633.png
+[infer] 00638.png
+[infer] 00642.png
+[infer] 00643.png
+[infer] 00645.png
+[infer] 00647.png
+[infer] 00648.png
+[infer] 00656.png
+[infer] 00667.png
+[infer] 00669.png
+[infer] 00670.png
+[infer] 00672.png
+[infer] 00673.png
+[infer] 00684.png
+[infer] 00687.png
+[infer] 00688.png
+[infer] 00690.png
+[infer] 00693.png
+[infer] 00696.png
+[infer] 00697.png
+[infer] 00698.png
+[infer] 00702.png
+[infer] 00715.png
+[infer] 00726.png
+[infer] 00730.png
+[infer] 00741.png
+[infer] 00743.png
+[infer] 00757.png
+[infer] 00758.png
+[infer] 00769.png
+[infer] 00795.png
+[infer] 00797.png
+[infer] 00801.png
+[infer] 00806.png
+[infer] 00809.png
+[infer] 00810.png
+[infer] 00814.png
+[infer] 00815.png
+[infer] 00825.png
+[infer] 00827.png
+[infer] 00833.png
+[infer] 00837.png
+[infer] 00839.png
+[infer] 00843.png
+[infer] 00844.png
+[infer] 00847.png
+[infer] 00855.png
+[infer] 00856.png
+[infer] 00857.png
+[infer] 00865.png
+[infer] 00866.png
+[infer] 00873.png
+[infer] 00891.png
+[infer] 00895.png
+[infer] 00896.png
+[infer] 00897.png
+[infer] 00899.png
+[infer] 00900.png
+[infer] 00917.png
+[infer] 00922.png
+[infer] 00947.png
+[infer] 00949.png
+[infer] 00950.png
+[infer] 00951.png
+[infer] 00952.png
+[infer] 00955.png
+[infer] 00958.png
+[infer] 00961.png
+[infer] 00970.png
+[infer] 00972.png
+[infer] 00982.png
+[infer] 00984.png
+[infer] 00986.png
+[infer] 00991.png
+[infer] 00992.png
+[infer] 00995.png
+[infer] 01003.png
+[infer] 01013.png
+[infer] 01019.png
+[infer] 01034.png
+[infer] 01036.png
+[infer] 01039.png
+[infer] 01045.png
+[infer] 01046.png
+[infer] 01048.png
+[infer] 01050.png
+[infer] 01051.png
+[infer] 01052.png
+[infer] 01053.png
+[infer] 01056.png
+[infer] 01057.png
+[infer] 01063.png
+[infer] 01070.png
+[infer] 01077.png
+[infer] 01083.png
+[infer] 01084.png
+[infer] 01086.png
+[infer] 01087.png
+[infer] 01090.png
+[infer] 01098.png
+[infer] 01099.png
+[infer] 01100.png
+2026-12-13T15:54:23 [cp2q] G2a_TherA-B fmb s44 rc 0 images 175/175
+2026-12-13T15:54:23 [cp2q] K1 skipped: KAIST not ready
+2026-12-13T15:54:23 [cp2q] G2b_TherA-B TherA-B s45 fmb -> W:\RGB2Thermal\P4\P5\runs\thera_vlm4b_night_darkinit_fmb_s45
+W1213 15:54:30.045000 19996 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+================================================================================
+Loading models on device cuda...
+================================================================================
+
+[1/5] Loading VAE...
+Γ£ô VAE loaded
+
+[2/5] Loading scheduler...
+Γ£ô Scheduler loaded
+
+[3/5] Loading UNet from checkpoint: W:\RGB2Thermal\P4\TherA\weights
+  Converting UNet to 8-channel input...
+
+============================================================
+Converting UNet to 8-channel input (IP2P style)
+============================================================
+Original conv_in: Conv2d(4, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  in_channels: 4
+  out_channels: 320
+  kernel_size: (3, 3)
+  weight shape: torch.Size([320, 4, 3, 3])
+
+Γ£ô New conv_in: Conv2d(8, 320, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  weight shape: torch.Size([320, 8, 3, 3])
+  Channels 0-3: copied from pretrained
+  Channels 4-7: initialized with std=1e-05
+============================================================
+
+Γ£ô UNet loaded (step=44436, epoch=80)
+
+[4/5] Loading LLaVA Adapter...
+
+============================================================
+Creating LLaVA Token Adapter
+============================================================
+Mode: SIMPLE (frozen)
+
+Loading TextAdapter from W:\RGB2Thermal\P4\TherA\weights\merged_models\adapter...
+Γ£ô TextAdapter loaded (4096ΓåÆ768)
+  Γ£ô FROZEN (using pretrained weights)
+
+Parameters: 228,920,192 total, 0 trainable
+============================================================
+
+Γ£ô Adapter loaded from checkpoint
+
+[5/5] Skipping LLaVA extractor (using cached features)
+[infer] 00036.png
+[infer] 00037.png
+[infer] 00038.png
+[infer] 00045.png
+[infer] 00047.png
+[infer] 00049.png
+[infer] 00053.png
+[infer] 00054.png
+[infer] 00059.png
+[infer] 00062.png
+[infer] 00064.png
+[infer] 00070.png
+[infer] 00071.png
+[infer] 00074.png
+[infer] 00076.png
+[infer] 00077.png
+[infer] 00078.png
+[infer] 00116.png
+[infer] 00119.png
+[infer] 00120.png
+[infer] 00128.png
+[infer] 00129.png
+[infer] 00130.png
+[infer] 00131.png
+[infer] 00132.png
+[infer] 00135.png
+[infer] 00382.png
+[infer] 00429.png
+[infer] 00432.png
+[infer] 00433.png
+[infer] 00436.png
+[infer] 00438.png
+[infer] 00441.png
+[infer] 00447.png
+[infer] 00449.png
+[infer] 00451.png
+[infer] 00453.png
+[infer] 00456.png
+[infer] 00458.png
+[infer] 00460.png
+[infer] 00462.png
+[infer] 00469.png
+[infer] 00470.png
+[infer] 00471.png
+[infer] 00472.png
+[infer] 00474.png
+[infer] 00482.png
+[infer] 00483.png
+[infer] 00486.png
+[infer] 00487.png
+[infer] 00489.png
+[infer] 00501.png
+[infer] 00503.png
+[infer] 00511.png
+[infer] 00557.png
+[infer] 00568.png
+[infer] 00569.png
+[infer] 00577.png
+[infer] 00578.png
+[infer] 00581.png
+[infer] 00584.png
+[infer] 00585.png
+[infer] 00586.png
+[infer] 00587.png
+[infer] 00588.png
+[infer] 00589.png
+[infer] 00591.png
+[infer] 00593.png
+[infer] 00604.png
+[infer] 00614.png
+[infer] 00626.png
+[infer] 00631.png
+[infer] 00632.png
+[infer] 00633.png
+[infer] 00638.png
+[infer] 00642.png
+[infer] 00643.png
+[infer] 00645.png
+[infer] 00647.png
+[infer] 00648.png
+[infer] 00656.png
+[infer] 00667.png
+[infer] 00669.png
+[infer] 00670.png
+[infer] 00672.png
+[infer] 00673.png
+[infer] 00684.png
+[infer] 00687.png
+[infer] 00688.png
+[infer] 00690.png
+[infer] 00693.png
+[infer] 00696.png
+[infer] 00697.png
+[infer] 00698.png
+[infer] 00702.png
+[infer] 00715.png
+[infer] 00726.png
+[infer] 00730.png
+[infer] 00741.png
+[infer] 00743.png
+[infer] 00757.png
+[infer] 00758.png
+[infer] 00769.png
+[infer] 00795.png
+[infer] 00797.png
+[infer] 00801.png
+[infer] 00806.png
+[infer] 00809.png
+[infer] 00810.png
+[infer] 00814.png
+[infer] 00815.png
+[infer] 00825.png
+[infer] 00827.png
+[infer] 00833.png
+[infer] 00837.png
+[infer] 00839.png
+[infer] 00843.png
+[infer] 00844.png
+[infer] 00847.png
+[infer] 00855.png
+[infer] 00856.png
+[infer] 00857.png
+[infer] 00865.png
+[infer] 00866.png
+[infer] 00873.png
+[infer] 00891.png
+[infer] 00895.png
+[infer] 00896.png
+[infer] 00897.png
+[infer] 00899.png
+[infer] 00900.png
+[infer] 00917.png
+[infer] 00922.png
+[infer] 00947.png
+[infer] 00949.png
+[infer] 00950.png
+[infer] 00951.png
+[infer] 00952.png
+[infer] 00955.png
+[infer] 00958.png
+[infer] 00961.png
+[infer] 00970.png
+[infer] 00972.png
+[infer] 00982.png
+[infer] 00984.png
+[infer] 00986.png
+[infer] 00991.png
+[infer] 00992.png
+[infer] 00995.png
+[infer] 01003.png
+[infer] 01013.png
+[infer] 01019.png
+[infer] 01034.png
+[infer] 01036.png
+[infer] 01039.png
+[infer] 01045.png
+[infer] 01046.png
+[infer] 01048.png
+[infer] 01050.png
+[infer] 01051.png
+[infer] 01052.png
+[infer] 01053.png
+[infer] 01056.png
+[infer] 01057.png
+[infer] 01063.png
+[infer] 01070.png
+[infer] 01077.png
+[infer] 01083.png
+[infer] 01084.png
+[infer] 01086.png
+[infer] 01087.png
+[infer] 01090.png
+[infer] 01098.png
+[infer] 01099.png
+[infer] 01100.png
+2026-12-13T17:20:36 [cp2q] G2b_TherA-B fmb s45 rc 0 images 175/175
+2026-12-13T17:20:36 [cp2q] cp2 queue finished
+2026-12-13T17:20:36 [cp2q] cp2 queue end
+W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\huggingface_hub\utils\_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+[tg_cp2] fmb seed=45 style=10 175 to run -> W:\RGB2Thermal\P4\runs\thermalgen_L2e20_fmb_s45
+W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\torch\functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\TensorShape.cpp:4383.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+[tg_cp2] done seed 45
+2026-12-13T17:25:14 [tail] TG10 s45 rc 0 images 175/175

@@ -1,0 +1,32 @@
+{
+ "steps": [
+  {
+   "time": "2026-12-14T20:28:06",
+   "phase": "0",
+   "result": "manifest+env PASS, TG repro BLOCKED (SAC)"
+  },
+  {
+   "time": "2026-12-14T20:30:12",
+   "phase": "1",
+   "result": "registered D30 D31 #38 #39"
+  },
+  {
+   "time": "2026-12-14T20:36:41",
+   "phase": "3",
+   "step": "tau",
+   "tau": "q0.1"
+  },
+  {
+   "time": "2026-12-14T20:37:00",
+   "phase": "3",
+   "step": "eval",
+   "H7": "ĐẠT",
+   "H8": "KHÔNG ĐẠT"
+  },
+  {
+   "time": "2026-12-14T21:28:39",
+   "phase": "CP4b-3",
+   "verdict": "Nhánh A: TG14 yếu trên KAIST-N là giới hạn của style/tổng quát hóa, không phải lỗi pipeline; kết luận KAIST v2 giữ nguyên"
+  }
+ ]
+}

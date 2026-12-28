@@ -1,0 +1,135 @@
+﻿2026-12-13T23:39:15 auto start pid 1988 jobs 90 maxproc 5 until 2026-12-14T14:05
+2026-12-14T00:39:20 start f7_full_s46_p0 (try 1) pid 25456: full fmb 46 --tg7 --part 0/2
+2026-12-14T00:39:20 start f7_full_s46_p1 (try 1) pid 6976: full fmb 46 --tg7 --part 1/2
+2026-12-14T00:39:20 start f7_e8k3_s46 (try 1) pid 25652: e8 fmb 46 --kappa 3 --tg7
+2026-12-14T00:39:20 start f7_mech_s46 (try 1) pid 8020: py cp3_mech.py run fmb7 46
+2026-12-14T00:40:20 end f7_mech_s46 exit 0 :: 2026-12-14T00:39:37 mech fmb7 46 units 1460 14s
+2026-12-14T00:42:20 end f7_e8k3_s46 exit 0 :: 2026-12-14T00:41:35 e8 fmb7 46  kappa 3.0 images 175 132s
+2026-12-14T00:44:20 start f10_full_s46_p0 (try 1) pid 7060: full fmb 46 --part 0/2
+2026-12-14T00:44:20 start f10_full_s46_p1 (try 1) pid 28180: full fmb 46 --part 1/2
+2026-12-14T00:44:20 start f10_e8k3_s46 (try 1) pid 17976: e8 fmb 46 --kappa 3
+2026-12-14T00:48:20 end f10_e8k3_s46 exit 0 :: 2026-12-14T00:48:10 e8 fmb 46  kappa 3.0 images 175 226s
+2026-12-14T00:48:21 start f10_mech_s46 (try 1) pid 23328: py cp3_mech.py run fmb 46
+2026-12-14T00:49:21 end f10_mech_s46 exit 0 :: 2026-12-14T00:48:47 mech fmb 46 units 2087 23s
+2026-12-14T01:15:26 end f7_full_s46_p1 exit 0 :: 2026-12-14T01:15:03 full fmb7 46 1/2 images 87 2141s
+2026-12-14T01:16:26 end f7_full_s46_p0 exit 0 :: 2026-12-14T01:15:28 full fmb7 46 0/2 images 88 2166s
+2026-12-14T01:20:28 end f10_full_s46_p1 exit 0 :: 2026-12-14T01:20:08 full fmb 46 1/2 images 87 2145s
+2026-12-14T01:20:28 end f10_full_s46_p0 exit 0 :: 2026-12-14T01:20:27 full fmb 46 0/2 images 88 2163s
+2026-12-14T01:28:31 start k_tgonly_s46_p0 (try 1) pid 35172: full kaistN 46 --part 0/2
+2026-12-14T01:28:31 start k_tgonly_s46_p1 (try 1) pid 29608: full kaistN 46 --part 1/2
+2026-12-14T01:30:32 end k_tgonly_s46_p0 exit 0 :: 2026-12-14T01:30:30 full kaistN 46 0/2 images 120 116s
+2026-12-14T01:30:32 end k_tgonly_s46_p1 exit 0 :: 2026-12-14T01:30:30 full kaistN 46 1/2 images 120 116s
+2026-12-14T01:33:33 start k_tgonly_s47_p0 (try 1) pid 16828: full kaistN 47 --part 0/2
+2026-12-14T01:33:33 start k_tgonly_s47_p1 (try 1) pid 31676: full kaistN 47 --part 1/2
+2026-12-14T01:35:34 end k_tgonly_s47_p0 exit 0 :: 2026-12-14T01:35:30 full kaistN 47 0/2 images 120 115s
+2026-12-14T01:35:34 end k_tgonly_s47_p1 exit 0 :: 2026-12-14T01:35:30 full kaistN 47 1/2 images 120 115s
+2026-12-14T01:38:36 start k_tgonly_s48_p0 (try 1) pid 27500: full kaistN 48 --part 0/2
+2026-12-14T01:38:36 start k_tgonly_s48_p1 (try 1) pid 4484: full kaistN 48 --part 1/2
+2026-12-14T01:40:36 end k_tgonly_s48_p1 exit 0 :: 2026-12-14T01:40:33 full kaistN 48 1/2 images 120 115s
+2026-12-14T01:40:36 end k_tgonly_s48_p0 exit 0 :: 2026-12-14T01:40:33 full kaistN 48 0/2 images 120 115s
+2026-12-14T01:42:37 start k_tgonly_s49_p0 (try 1) pid 24552: full kaistN 49 --part 0/2
+2026-12-14T01:42:37 start k_tgonly_s49_p1 (try 1) pid 19916: full kaistN 49 --part 1/2
+2026-12-14T01:44:38 end k_tgonly_s49_p0 exit 0 :: 2026-12-14T01:44:35 full kaistN 49 0/2 images 120 115s
+2026-12-14T01:44:38 end k_tgonly_s49_p1 exit 0 :: 2026-12-14T01:44:35 full kaistN 49 1/2 images 120 115s
+2026-12-14T01:47:40 start k_tgonly_s50_p0 (try 1) pid 31532: full kaistN 50 --part 0/2
+2026-12-14T01:47:40 start k_tgonly_s50_p1 (try 1) pid 4552: full kaistN 50 --part 1/2
+2026-12-14T01:49:41 end k_tgonly_s50_p1 exit 0 :: 2026-12-14T01:49:38 full kaistN 50 1/2 images 120 115s
+2026-12-14T01:49:41 end k_tgonly_s50_p0 exit 0 :: 2026-12-14T01:49:38 full kaistN 50 0/2 images 120 115s
+2026-12-14T01:52:43 start k_tgonly_s51_p0 (try 1) pid 4420: full kaistN 51 --part 0/2
+2026-12-14T01:52:43 start k_tgonly_s51_p1 (try 1) pid 18696: full kaistN 51 --part 1/2
+2026-12-14T01:54:43 end k_tgonly_s51_p1 exit 0 :: 2026-12-14T01:54:31 full kaistN 51 1/2 images 120 106s
+2026-12-14T01:54:43 end k_tgonly_s51_p0 exit 0 :: 2026-12-14T01:54:31 full kaistN 51 0/2 images 120 106s
+2026-12-14T03:50:38 start k_full_s42_p0 (try 1) pid 16716: full kaistN 42 --part 0/4
+2026-12-14T03:50:38 start k_full_s42_p1 (try 1) pid 21184: full kaistN 42 --part 1/4
+2026-12-14T03:50:38 start k_full_s42_p2 (try 1) pid 17452: full kaistN 42 --part 2/4
+2026-12-14T03:50:38 start k_full_s42_p3 (try 1) pid 29920: full kaistN 42 --part 3/4
+2026-12-14T03:50:38 start k_e8k3_s42 (try 1) pid 28756: e8 kaistN 42 --kappa 3
+2026-12-14T03:55:38 end k_e8k3_s42 exit 0 :: 2026-12-14T03:54:55 e8 kaistN 42  kappa 3.0 images 240 255s
+2026-12-14T03:55:38 start k_mech_s42 (try 1) pid 24492: py cp3_mech.py run kaistN 42
+2026-12-14T03:56:38 end k_mech_s42 exit 0 :: 2026-12-14T03:56:00 mech kaistN 42 units 1637 19s
+2026-12-14T04:12:48 end k_full_s42_p3 exit 0 :: 2026-12-14T04:12:41 full kaistN 42 3/4 images 60 1321s
+2026-12-14T04:12:48 end k_full_s42_p2 exit 0 :: 2026-12-14T04:12:40 full kaistN 42 2/4 images 60 1319s
+2026-12-14T04:12:48 end k_full_s42_p1 exit 0 :: 2026-12-14T04:12:41 full kaistN 42 1/4 images 60 1321s
+2026-12-14T04:12:48 end k_full_s42_p0 exit 0 :: 2026-12-14T04:12:41 full kaistN 42 0/4 images 60 1320s
+2026-12-14T05:48:37 start k_full_s43_p0 (try 1) pid 21940: full kaistN 43 --part 0/4
+2026-12-14T05:48:37 start k_full_s43_p1 (try 1) pid 23232: full kaistN 43 --part 1/4
+2026-12-14T05:48:37 start k_full_s43_p2 (try 1) pid 30624: full kaistN 43 --part 2/4
+2026-12-14T05:48:37 start k_full_s43_p3 (try 1) pid 20520: full kaistN 43 --part 3/4
+2026-12-14T05:48:37 start k_e8k3_s43 (try 1) pid 32124: e8 kaistN 43 --kappa 3
+2026-12-14T05:54:37 end k_e8k3_s43 exit 0 :: 2026-12-14T05:53:59 e8 kaistN 43  kappa 3.0 images 240 319s
+2026-12-14T05:54:37 start k_mech_s43 (try 1) pid 21392: py cp3_mech.py run kaistN 43
+2026-12-14T05:55:37 end k_mech_s43 exit 0 :: 2026-12-14T05:55:04 mech kaistN 43 units 1676 24s
+2026-12-14T05:55:37 start k_ens_b2_p0 (try 1) pid 34804: ens kaistN --part 0/3
+2026-12-14T06:04:37 end k_ens_b2_p0 exit 0 :: 2026-12-14T06:04:01 kaistN ens done; TG [42, 43, 44, 45, 46, 47, 48, 49, 50, 51] B [42, 43]
+2026-12-14T06:04:38 start k_ens_b2_p1 (try 1) pid 32692: ens kaistN --part 1/3
+2026-12-14T06:13:38 end k_ens_b2_p1 exit 0 :: 2026-12-14T06:13:08 kaistN ens done; TG [42, 43, 44, 45, 46, 47, 48, 49, 50, 51] B [42, 43]
+2026-12-14T06:13:38 start k_ens_b2_p2 (try 1) pid 12780: ens kaistN --part 2/3
+2026-12-14T06:17:38 end k_full_s43_p3 exit 0 :: 2026-12-14T06:17:19 full kaistN 43 3/4 images 60 1719s
+2026-12-14T06:17:38 end k_full_s43_p2 exit 0 :: 2026-12-14T06:17:21 full kaistN 43 2/4 images 60 1721s
+2026-12-14T06:17:38 end k_full_s43_p0 exit 0 :: 2026-12-14T06:17:16 full kaistN 43 0/4 images 60 1717s
+2026-12-14T06:17:38 end k_full_s43_p1 exit 0 :: 2026-12-14T06:17:20 full kaistN 43 1/4 images 60 1720s
+2026-12-14T06:21:40 end k_ens_b2_p2 exit 0 :: 2026-12-14T06:20:43 kaistN ens done; TG [42, 43, 44, 45, 46, 47, 48, 49, 50, 51] B [42, 43]
+2026-12-14T07:47:17 start k_full_s44_p0 (try 1) pid 6908: full kaistN 44 --part 0/4
+2026-12-14T07:47:17 start k_full_s44_p1 (try 1) pid 22072: full kaistN 44 --part 1/4
+2026-12-14T07:47:17 start k_full_s44_p2 (try 1) pid 25300: full kaistN 44 --part 2/4
+2026-12-14T07:47:17 start k_full_s44_p3 (try 1) pid 10136: full kaistN 44 --part 3/4
+2026-12-14T07:47:17 start k_e8k3_s44 (try 1) pid 29652: e8 kaistN 44 --kappa 3
+2026-12-14T07:53:17 end k_e8k3_s44 exit 0 :: 2026-12-14T07:52:37 e8 kaistN 44  kappa 3.0 images 240 317s
+2026-12-14T07:53:17 start k_mech_s44 (try 1) pid 20484: py cp3_mech.py run kaistN 44
+2026-12-14T07:54:18 end k_mech_s44 exit 0 :: 2026-12-14T07:53:44 mech kaistN 44 units 1623 24s
+2026-12-14T08:14:27 end k_full_s44_p2 exit 0 :: 2026-12-14T08:14:18 full kaistN 44 2/4 images 60 1617s
+2026-12-14T08:14:27 end k_full_s44_p3 exit 0 :: 2026-12-14T08:14:23 full kaistN 44 3/4 images 60 1623s
+2026-12-14T08:14:27 end k_full_s44_p1 exit 0 :: 2026-12-14T08:14:24 full kaistN 44 1/4 images 60 1624s
+2026-12-14T08:14:27 end k_full_s44_p0 exit 0 :: 2026-12-14T08:14:25 full kaistN 44 0/4 images 60 1625s
+2026-12-14T09:45:05 start k_full_s45_p0 (try 1) pid 34564: full kaistN 45 --part 0/4
+2026-12-14T09:45:05 start k_full_s45_p1 (try 1) pid 35120: full kaistN 45 --part 1/4
+2026-12-14T09:45:05 start k_full_s45_p2 (try 1) pid 23448: full kaistN 45 --part 2/4
+2026-12-14T09:45:05 start k_full_s45_p3 (try 1) pid 25308: full kaistN 45 --part 3/4
+2026-12-14T09:45:05 start k_e8k3_s45 (try 1) pid 32672: e8 kaistN 45 --kappa 3
+2026-12-14T09:51:05 end k_e8k3_s45 exit 0 :: 2026-12-14T09:50:26 e8 kaistN 45  kappa 3.0 images 240 318s
+2026-12-14T09:51:05 start k_mech_s45 (try 1) pid 11928: py cp3_mech.py run kaistN 45
+2026-12-14T09:52:05 end k_mech_s45 exit 0 :: 2026-12-14T09:51:32 mech kaistN 45 units 1675 24s
+2026-12-14T09:52:05 start k_ens_b4_p0 (try 1) pid 5156: ens kaistN --part 0/3
+2026-12-14T09:59:05 end k_ens_b4_p0 exit 0 :: 2026-12-14T09:58:52 kaistN ens done; TG [42, 43, 44, 45, 46, 47, 48, 49, 50, 51] B [42, 43, 44, 45]
+2026-12-14T09:59:05 start k_ens_b4_p1 (try 1) pid 23400: ens kaistN --part 1/3
+2026-12-14T10:06:05 end k_ens_b4_p1 exit 0 :: 2026-12-14T10:05:55 kaistN ens done; TG [42, 43, 44, 45, 46, 47, 48, 49, 50, 51] B [42, 43, 44, 45]
+2026-12-14T10:06:05 start k_ens_b4_p2 (try 1) pid 4452: ens kaistN --part 2/3
+2026-12-14T10:13:05 end k_ens_b4_p2 exit 0 :: 2026-12-14T10:12:57 kaistN ens done; TG [42, 43, 44, 45, 46, 47, 48, 49, 50, 51] B [42, 43, 44, 45]
+2026-12-14T10:14:06 end k_full_s45_p0 exit 0 :: 2026-12-14T10:13:41 full kaistN 45 0/4 images 60 1713s
+2026-12-14T10:14:06 end k_full_s45_p1 exit 0 :: 2026-12-14T10:13:42 full kaistN 45 1/4 images 60 1714s
+2026-12-14T10:14:06 end k_full_s45_p3 exit 0 :: 2026-12-14T10:13:40 full kaistN 45 3/4 images 60 1712s
+2026-12-14T10:14:06 end k_full_s45_p2 exit 0 :: 2026-12-14T10:13:41 full kaistN 45 2/4 images 60 1713s
+2026-12-14T11:11:14 start f10_full_s47_p0 (try 1) pid 27520: full fmb 47 --part 0/2
+2026-12-14T11:11:14 start f7_full_s47_p0 (try 1) pid 18340: full fmb 47 --tg7 --part 0/2
+2026-12-14T11:11:14 start f10_full_s47_p1 (try 1) pid 23288: full fmb 47 --part 1/2
+2026-12-14T11:11:14 start f7_full_s47_p1 (try 1) pid 30328: full fmb 47 --tg7 --part 1/2
+2026-12-14T11:11:14 start f10_e8k3_s47 (try 1) pid 3828: e8 fmb 47 --kappa 3
+2026-12-14T11:15:14 end f10_e8k3_s47 exit 0 :: 2026-12-14T11:15:11 e8 fmb 47  kappa 3.0 images 175 234s
+2026-12-14T11:15:14 start f7_e8k3_s47 (try 1) pid 33228: e8 fmb 47 --kappa 3 --tg7
+2026-12-14T11:19:14 end f7_e8k3_s47 exit 0 :: 2026-12-14T11:19:09 e8 fmb7 47  kappa 3.0 images 175 231s
+2026-12-14T11:19:14 start f10_mech_s47 (try 1) pid 12912: py cp3_mech.py run fmb 47
+2026-12-14T11:20:14 end f10_mech_s47 exit 0 :: 2026-12-14T11:19:39 mech fmb 47 units 2110 21s
+2026-12-14T11:20:14 start f7_mech_s47 (try 1) pid 27488: py cp3_mech.py run fmb7 47
+2026-12-14T11:21:14 end f7_mech_s47 exit 0 :: 2026-12-14T11:20:37 mech fmb7 47 units 1447 19s
+2026-12-14T11:51:18 end f7_full_s47_p0 exit 0 :: 2026-12-14T11:50:56 full fmb7 47 0/2 images 88 2379s
+2026-12-14T11:51:18 end f10_full_s47_p1 exit 0 :: 2026-12-14T11:50:40 full fmb 47 1/2 images 87 2362s
+2026-12-14T11:51:18 end f7_full_s47_p1 exit 0 :: 2026-12-14T11:50:25 full fmb7 47 1/2 images 87 2348s
+2026-12-14T11:51:18 end f10_full_s47_p0 exit 0 :: 2026-12-14T11:51:04 full fmb 47 0/2 images 88 2387s
+2026-12-14T12:37:24 start f10_full_s48_p0 (try 1) pid 34664: full fmb 48 --part 0/2
+2026-12-14T12:37:24 start f7_full_s48_p0 (try 1) pid 17652: full fmb 48 --tg7 --part 0/2
+2026-12-14T12:37:24 start f10_full_s48_p1 (try 1) pid 12220: full fmb 48 --part 1/2
+2026-12-14T12:37:24 start f7_full_s48_p1 (try 1) pid 32896: full fmb 48 --tg7 --part 1/2
+2026-12-14T12:37:24 start f10_e8k3_s48 (try 1) pid 16772: e8 fmb 48 --kappa 3
+2026-12-14T12:41:25 end f10_e8k3_s48 exit 0 :: 2026-12-14T12:41:23 e8 fmb 48  kappa 3.0 images 175 235s
+2026-12-14T12:41:25 start f7_e8k3_s48 (try 1) pid 7228: e8 fmb 48 --kappa 3 --tg7
+2026-12-14T12:45:25 end f7_e8k3_s48 exit 0 :: 2026-12-14T12:45:20 e8 fmb7 48  kappa 3.0 images 175 232s
+2026-12-14T12:45:25 start f10_mech_s48 (try 1) pid 34156: py cp3_mech.py run fmb 48
+2026-12-14T12:46:25 end f10_mech_s48 exit 0 :: 2026-12-14T12:45:50 mech fmb 48 units 2070 22s
+2026-12-14T12:46:25 start f7_mech_s48 (try 1) pid 29020: py cp3_mech.py run fmb7 48
+2026-12-14T12:47:25 end f7_mech_s48 exit 0 :: 2026-12-14T12:46:47 mech fmb7 48 units 1488 20s
+2026-12-14T13:17:28 end f10_full_s48_p1 exit 0 :: 2026-12-14T13:16:44 full fmb 48 1/2 images 87 2357s
+2026-12-14T13:17:28 end f7_full_s48_p1 exit 0 :: 2026-12-14T13:16:35 full fmb7 48 1/2 images 87 2347s
+2026-12-14T13:17:28 end f10_full_s48_p0 exit 0 :: 2026-12-14T13:17:02 full fmb 48 0/2 images 88 2374s
+2026-12-14T13:17:28 end f7_full_s48_p0 exit 0 :: 2026-12-14T13:17:03 full fmb7 48 0/2 images 88 2376s
+2026-12-14T13:23:29 auto loop end (time or STOP_EVAL); waiting for 0 running
+2026-12-14T13:23:29 auto end

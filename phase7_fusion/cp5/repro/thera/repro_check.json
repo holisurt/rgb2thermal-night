@@ -1,0 +1,21 @@
+{
+ "threshold_db": 60.0,
+ "images": [
+  {
+   "image": "00008N.png",
+   "psnr_db": 68.72510846696153,
+   "max_abs": 1.0
+  },
+  {
+   "image": "00012N.png",
+   "psnr_db": 69.63552893104249,
+   "max_abs": 1.0
+  },
+  {
+   "image": "00020N.png",
+   "psnr_db": 69.64264268336036,
+   "max_abs": 1.0
+  }
+ ],
+ "pass": true
+}

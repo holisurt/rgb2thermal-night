@@ -1,0 +1,28 @@
+{
+ "phase": "DONE",
+ "step": "zip",
+ "done": [
+  "0-manifest-env",
+  "C1-kappa",
+  "K-build",
+  "K-ready",
+  "cp3_auto.ps1 pid 1988",
+  "K1",
+  "K2",
+  "GPU,EVAL,STATS,TABLES,FIGS,FROZEN",
+  "GPU,EVAL,STATS,TABLES,FIGS,FROZEN,REPORT,ZIP"
+ ],
+ "outputs": {
+  "env": "checkpoints/env_cp3.txt",
+  "kappa_star": "inf",
+  "evalset_kaistN": "data/KAIST_v2/eval_set.csv"
+ },
+ "bg_pids": {
+  "gpu_queue_cp3": 28164
+ },
+ "notes": [
+  "2026-12-14T13:45:35 GPU dừng 13:44:35; cp3_auto dừng 13:23; FROZEN v2_draft 13:45",
+  "2026-12-14T13:46:02 CP3_20261214-1345.zip sha256 258b4000…69fd60"
+ ],
+ "updated": "2026-12-14T13:46:02"
+}

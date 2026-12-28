@@ -1,0 +1,13 @@
+# env_cp4a 2026-12-14T21:01:47
+python 3.11.9 (W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe)
+nvidia-smi: NVIDIA GeForce RTX 5060 Ti, 610.88, 8151 MiB, 5 %, 1500 MiB
+compute apps (Windows WDDM lists graphics clients too): 26
+python/compute processes on GPU: []
+MANIFEST_v2.sha256 sha256 9cd41d054cc31eb3a3874433cd43d31a1604ac064c4033cb60d371137cf1227d
+FROZEN v2 manifest: ok 506 bad 0 missing 0
+free W:\ 20.9 GB
+free G:\ 145.1 GB
+CP4b phase 0
+WU paused until: 2027-01-01T07:08:03Z
+SAC: VerifiedAndReputablePolicyState=0, Mp SmartAppControlState=Off (user turned off ~20:57)
+desktop apps: ApplicationFrameHost,chrome,NVIDIA Overlay,SecHealthUI,Taskmgr,TextInputHost,WindowsTerminal

@@ -1,0 +1,6 @@
+hypothesis,verdict,numbers,seeds
+H9,ĐẠT,"g = pearson(B) − pearson(TG) = +0.234 [+0.158; +0.319]; nguồn tốt hơn B; pearson(R2) − pearson(B) = -0.058 [-0.096; -0.022]; |g| > 0,10 → cần pearson(R2) < nguồn tốt hơn, CI loại 0",42/43
+H10,ĐẠT,"S = B; pearson(R2-1, TB 2 cách gán seed 42/43) − pearson(Bp-ens-2, cặp 42–43) = -0.075 [-0.116; -0.039]; |g| > 0,10 → cần CI trên < 0",42/43
+H11,ĐẠT,luật đạt tiêu chí 5 so với R2: không có (kiểm 10/10 luật); thêm: Δfalse_hot(E2c-R2 − R2) = +0.021 [-0.354; +0.413],42/43
+H12,ĐẠT,"Spearman(a1, Δ_img) = +0.689 [+0.538; +0.795], 120 ảnh, 64 cụm",42/43
+H8 (kiểm trên V2),KHÔNG ĐẠT,"τ* = 0.2224 cố định; tỉ lệ ảnh dùng R2 0.46; G−R2 pearson: +0.057 [+0.026; +0.089]; G−R2 false_hot_per_img: +0.000 [-0.604; +0.652]; G−R2 recall_person: -0.114 [-0.202; -0.036]; G−B pearson: -0.001 [-0.016; +0.013]; G−B false_hot_per_img: -0.458 [-0.892; -0.096]; G−B recall_person: +0.088 [+0.017; +0.173]; phần: {'G−R2 pearson lo>0': True, 'G−B false_hot hi<0': True, 'recall G−R2 lo≥−0.03': False}",42/43

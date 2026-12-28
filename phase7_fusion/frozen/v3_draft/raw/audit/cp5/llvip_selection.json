@@ -1,0 +1,10 @@
+{
+ "time": "2026-12-15T00:46:13",
+ "n_test": 3463,
+ "n_scenes": 7,
+ "n_clusters_test": 73,
+ "n_after_3_per_cluster": 217,
+ "n_selected": 120,
+ "n_selected_clusters": 64,
+ "rule": "cluster = (scene, frame // 50); seed 0; <= 3 per cluster; 120"
+}

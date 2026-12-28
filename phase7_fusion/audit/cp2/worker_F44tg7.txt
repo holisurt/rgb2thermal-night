@@ -1,0 +1,4 @@
+﻿2026-12-13T16:04:06 worker F44tg7 pid 32872 jobs: full fmb 44 --tg7 --part 0/1
+2026-12-13T16:04:06 start full fmb 44 --tg7 --part 0/1
+2026-12-13T16:06:28 end full fmb 44 --tg7 --part 0/1 exit 0 :: 2026-12-13T16:06:27 full fmb7 44 0/1 images 36 138s
+2026-12-13T16:06:28 worker F44tg7 done

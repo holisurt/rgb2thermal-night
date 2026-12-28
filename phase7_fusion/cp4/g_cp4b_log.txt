@@ -1,0 +1,58 @@
+﻿2026-12-14T21:01:55 [cp4b] TG repro start
+W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\huggingface_hub\utils\_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+[tg_seed] seed=42 3 to run (index dir 182 files) -> W:\RGB2Thermal\P4\P8\repro\cp4b_tg_msrs_seed42_repro3
+W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\torch\functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\TensorShape.cpp:4383.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+[tg_seed] done -> W:\RGB2Thermal\P4\P8\repro\cp4b_tg_msrs_seed42_repro3 mean=1.162s
+2026-12-14T21:02:27 [cp4b] TG repro rc 0 png 3 : PASS n=3 min_psnr=100.00
+2026-12-14T21:06:03 [cp4b] cp4b queue start pid 5380 phase 3 style 14 seeds 42
+2026-12-14T21:06:03 [cp4b] V1-T0d TG style 14 train_day seeds 42 <- W:\RGB2Thermal\P4\P8\data\train_day\rgb_tg
+W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\huggingface_hub\utils\_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+[tg_cp2] train_day seed=42 style=14 10 to run -> W:\RGB2Thermal\P4\P8\v1\train_T0d_s42
+W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\torch\functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\TensorShape.cpp:4383.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+[tg_cp2] done seed 42
+2026-12-14T21:06:30 [cp4b] V1-T0d rc 0 images (42) = 10 of 10
+2026-12-14T21:06:30 [cp4b] V1-T0 TG style 14 train_night seeds 42 <- W:\RGB2Thermal\P4\P8\data\train_night\rgb_tg
+W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\huggingface_hub\utils\_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+[tg_cp2] train_night seed=42 style=14 11 to run -> W:\RGB2Thermal\P4\P8\v1\train_T0_s42
+W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\torch\functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\TensorShape.cpp:4383.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+[tg_cp2] done seed 42
+2026-12-14T21:06:58 [cp4b] V1-T0 rc 0 images (42) = 11 of 11
+2026-12-14T21:06:58 [cp4b] V1-T1 TG style 14 train_night seeds 42 <- W:\RGB2Thermal\P4\P8\data\train_night\rgb_full
+W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\huggingface_hub\utils\_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+[tg_cp2] train_night seed=42 style=14 11 to run -> W:\RGB2Thermal\P4\P8\v1\train_T1_s42_raw
+W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\torch\functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\TensorShape.cpp:4383.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+[tg_cp2] done seed 42
+2026-12-14T21:07:31 [cp4b] V1-T1 rc 0 images (42) = 11 of 11
+2026-12-14T21:07:31 [cp4b] V1-P1 TG style 14 kaistN seeds 42 <- G:\RGB2Thermal_dl\KAIST\kaistN_full_cp4b
+W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\huggingface_hub\utils\_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+[tg_cp2] kaistN seed=42 style=14 240 to run -> W:\RGB2Thermal\P4\P8\v1\kaistN_P1_s42_raw
+W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\torch\functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\TensorShape.cpp:4383.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+[tg_cp2] done seed 42
+2026-12-14T21:12:37 [cp4b] V1-P1 rc 0 images (42) = 240 of 240
+2026-12-14T21:12:37 [cp4b] V1-S10 TG style 10 kaistN seeds 42 <- W:\RGB2Thermal\data\KAIST_v2\rgb_tg
+W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\huggingface_hub\utils\_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+[tg_cp2] kaistN seed=42 style=10 240 to run -> W:\RGB2Thermal\P4\P8\v1\kaistN_S10_s42
+W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\torch\functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\TensorShape.cpp:4383.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+[tg_cp2] done seed 42
+2026-12-14T21:17:39 [cp4b] V1-S10 rc 0 images (42) = 240 of 240
+2026-12-14T21:17:39 [cp4b] V1-S7 TG style 7 kaistN seeds 42 <- W:\RGB2Thermal\data\KAIST_v2\rgb_tg
+W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\huggingface_hub\utils\_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+[tg_cp2] kaistN seed=42 style=7 240 to run -> W:\RGB2Thermal\P4\P8\v1\kaistN_S7_s42
+W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\torch\functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\TensorShape.cpp:4383.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+[tg_cp2] done seed 42
+2026-12-14T21:22:48 [cp4b] V1-S7 rc 0 images (42) = 240 of 240
+2026-12-14T21:22:48 [cp4b] cp4b queue phase 3 end ok=True

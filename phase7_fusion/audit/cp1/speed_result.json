@@ -1,0 +1,59 @@
+{
+ "thera_baseline_s_per_img": 34.04866666666667,
+ "thera_baseline_images": [
+  "01262N.png",
+  "01266N.png",
+  "01270N.png"
+ ],
+ "settings": {
+  "1": {
+   "eval_s": [
+    43.074437618255615,
+    42.33493399620056,
+    41.941354274749756,
+    41.78195309638977
+   ],
+   "eval_s_per_img": 2.0890976548194886,
+   "thera_s": 36.537,
+   "n_thera": 3,
+   "slowdown_pct": 7.30816674172261,
+   "slowdown_vs_steady_pct": 0.22287293499654304
+  },
+  "2": {
+   "eval_s": [
+    29.944400310516357,
+    30.361570358276367,
+    30.15279269218445,
+    30.639970541000366,
+    30.854543447494507
+   ],
+   "eval_s_per_img": 1.497220015525818,
+   "thera_s": 36.644,
+   "n_thera": 3,
+   "slowdown_pct": 7.622422806570972,
+   "slowdown_vs_steady_pct": 0.5163794463150628
+  },
+  "4": {
+   "eval_s": [
+    24.477848529815674,
+    23.627344131469727,
+    23.982506036758423,
+    23.763827323913574,
+    23.73775863647461
+   ],
+   "eval_s_per_img": 1.1813672065734864,
+   "thera_s": 36.623333333333335,
+   "n_thera": 3,
+   "slowdown_pct": 7.5617253734850065,
+   "slowdown_vs_steady_pct": 0.45968971515697454
+  }
+ },
+ "chosen_threads": 4,
+ "chosen_rule": "largest tested thread count with TherA slowdown <= 5 % vs steady baseline; CPU jobs at IDLE priority",
+ "thera_first2_s": [
+  29.74,
+  29.338
+ ],
+ "thera_baseline_steady_s_per_img": 36.455749999999995,
+ "baseline_note": "images 1-2 = 29.5 s (GPU boost before steady state), every later image 36.4-36.7 s with or without the CPU eval -> baseline = steady state 36.5 s (images 3-4 before and 17-18 after the CPU windows); the script's own baseline (images 2-4, 34.05 s) mixed boost and steady state"
+}

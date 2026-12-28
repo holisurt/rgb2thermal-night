@@ -1,0 +1,802 @@
+{
+ "syntax": {
+  "n_py_files": 495,
+  "n_errors": 0,
+  "errors": []
+ },
+ "secrets_tracked": {
+  "n_tracked_files": 1896,
+  "n_hits": 4,
+  "hits": [
+   {
+    "file": "code/thermalgen_scripts/tests/test_phase2_commons.py",
+    "line": 75,
+    "kind": "email",
+    "masked": "res***"
+   },
+   {
+    "file": "code/thermalgen_scripts/tests/test_phase2_commons.py",
+    "line": 99,
+    "kind": "email",
+    "masked": "res***"
+   },
+   {
+    "file": "code/thermalgen_scripts/tests/test_phase2_commons.py",
+    "line": 122,
+    "kind": "email",
+    "masked": "res***"
+   },
+   {
+    "file": "code/thermalgen_scripts/tests/test_phase2_commons.py",
+    "line": 147,
+    "kind": "email",
+    "masked": "res***"
+   }
+  ]
+ },
+ "gitignore": {
+  "files_gt_5MB": [
+   {
+    "file": "phase1_thermalgen_baseline/results/sampling_steps/sweep_boson_mixed_flights_ThermalGen-L-2_euler_cfg2_seed42_20260919_072448/results_full.json",
+    "kind": "tracked",
+    "MB": 8.6
+   },
+   {
+    "file": "phase3_downstream_yolo/results/manifests/split_manifest.json",
+    "kind": "tracked",
+    "MB": 10.8
+   }
+  ],
+  "n_tracked_png_jpg": 115,
+  "probe_ignored": {
+   "image (x.png)": true,
+   "image (x.jpg)": true,
+   "dataset dir (datasets/a.bin)": true,
+   "data dir (data/a.bin)": true,
+   "weights (.pt)": true,
+   "weights (.safetensors)": true,
+   "weights (.ckpt)": true,
+   "venv (.venv/x)": true,
+   "venv (venv/x)": true
+  },
+  "gitignore_lines": [
+   "*.pt",
+   "*.pth",
+   "*.ckpt",
+   "*.safetensors",
+   "*.bin",
+   "*.onnx",
+   "*.npy",
+   "*.npz",
+   "*.h5",
+   "*.zip",
+   "*.tar",
+   "*.tar.gz",
+   "*.7z",
+   ".venv/",
+   "venv/",
+   "__pycache__/",
+   "*.pyc",
+   ".ipynb_checkpoints/",
+   "datasets*/",
+   "**/pred/",
+   "**/preds/",
+   "**/vlm_cache/",
+   "**/source_images/",
+   "**/inputs_preprocessed/",
+   "**/predictions/",
+   "*.jpg",
+   "*.jpeg",
+   "*.tif",
+   "*.tiff",
+   "*.png",
+   "!**/figures/*.png",
+   "!**/figures/**/*.png",
+   "!phase3_downstream_yolo/results/**/*.png",
+   "!**/figures/**/*.jpg",
+   ".env",
+   "*.key",
+   "*token*",
+   "_docker/",
+   "weights/",
+   "third_party/",
+   ".venv-vlm/",
+   "out/"
+  ]
+ },
+ "superseded_phrases": [
+  {
+   "file": "W:\\RGB2Thermal\\FROZEN\\v1\\FROZEN_LEDGER_v1_12-12.md",
+   "needle": "−0,033",
+   "count": 2
+  },
+  {
+   "file": "W:\\RGB2Thermal\\FROZEN\\v1\\FROZEN_LEDGER_v1_12-12.md",
+   "needle": "chỉ xuất hiện sau khi fine-tune",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P5\\fusion_region\\tables.md",
+   "needle": "-0.033",
+   "count": 3
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P5\\hotprec\\hotprec_night152.md",
+   "needle": "-0.033",
+   "count": 2
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P5\\results\\eval_v2_check\\v2_night30\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P5\\results\\eval_v2_check\\v2_night30_cuda\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P5\\results\\fusion_night152_darkinit_480\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P5\\results\\night152_darkinit\\summary.md",
+   "needle": "-0.033",
+   "count": 2
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P5\\results\\night152_darkinit_2c\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P5\\results\\night152_hotprec\\summary.md",
+   "needle": "-0.033",
+   "count": 2
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P5\\results\\val30_2b\\summary.md",
+   "needle": "-0.033",
+   "count": 4
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P5\\results\\val30_2c\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P5\\results\\val30_darkinit\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P5\\results\\val30_darkinit_ab\\summary.md",
+   "needle": "-0.033",
+   "count": 3
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P5\\results\\val30_p1\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\P6_FINAL_REPORT.md",
+   "needle": "-0.033",
+   "count": 5
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\SESSION_P2_REPORT.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\SESSION_P3_REPORT.md",
+   "needle": "-0.033",
+   "count": 2
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\SESSION_P4_REPORT.md",
+   "needle": "-0.033",
+   "count": 12
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\SESSION_P5b_REPORT.md",
+   "needle": "-0.033",
+   "count": 10
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\SESSION_P5_REPORT.md",
+   "needle": "-0.033",
+   "count": 10
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\final\\eval_extra_clean_256\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\inf\\I1\\eval\\summary.md",
+   "needle": "-0.033",
+   "count": 2
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\n152\\B0_s6000\\eval_clean_256\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\n152\\B0_s6000\\eval_clean_480\\summary.md",
+   "needle": "-0.033",
+   "count": 2
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\n152\\E7_s4000\\eval_clean_256\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\n152\\E7_s4000\\eval_full_256\\summary.md",
+   "needle": "-0.033",
+   "count": 3
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\n152\\FV_s0\\eval_clean_256\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\n152\\FV_s1\\eval_clean_256\\summary.md",
+   "needle": "-0.033",
+   "count": 2
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\n152\\FV_s1\\eval_full_480\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\n152\\FV_s2\\eval_clean_256\\summary.md",
+   "needle": "-0.033",
+   "count": 2
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\n152\\F_s0\\eval_clean_256\\summary.md",
+   "needle": "-0.033",
+   "count": 2
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\n152\\F_s0\\eval_full_480\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\n152\\F_s1\\eval_clean_256\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\n152\\F_s1\\eval_clean_480\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\n152\\F_s1\\eval_full_256\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\n152\\F_s1\\eval_full_480\\summary.md",
+   "needle": "-0.033",
+   "count": 2
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\n152\\F_s2\\eval_clean_256\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\n152\\F_s2\\eval_clean_480\\summary.md",
+   "needle": "-0.033",
+   "count": 2
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\n152\\F_s2\\eval_full_256\\summary.md",
+   "needle": "-0.033",
+   "count": 5
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\n152\\I1_s6000\\eval_clean_256\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\n152\\I1_s6000\\eval_clean_480\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\paired\\night152_S4.md",
+   "needle": "-0.033",
+   "count": 4
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\paired\\summary_4000.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\paired\\val30_D4.md",
+   "needle": "-0.033",
+   "count": 4
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\runs\\B0\\eval\\select_2000\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\runs\\B0\\eval\\select_4000\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\runs\\B0\\eval\\select_6000\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\runs\\B0\\eval\\select_8000\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\runs\\B0\\eval\\select_8000_ema\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\runs\\DAY\\eval\\select_4000\\summary.md",
+   "needle": "-0.033",
+   "count": 3
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\runs\\E1\\eval\\select_2000\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\runs\\E1\\eval\\select_4000\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\runs\\E2\\eval\\select_4000\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\runs\\E3a\\eval\\select_4000\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\runs\\E3b\\eval\\select_4000\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\runs\\E4\\eval\\select_4000\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\runs\\E6\\eval\\select_4000\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\runs\\E7\\eval\\select_4000\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\runs\\E7\\eval\\select_4000_darkinit\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\runs\\F_S1\\eval\\select_4000\\summary.md",
+   "needle": "-0.033",
+   "count": 2
+  },
+  {
+   "file": "W:\\RGB2Thermal\\P4\\P6\\runs\\F_S2\\eval\\select_4000\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase5_thera_diagnosis\\hotprec\\hotprec_night152.md",
+   "needle": "-0.033",
+   "count": 2
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase5_thera_diagnosis\\results\\eval_v2_check\\v2_night30\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase5_thera_diagnosis\\results\\eval_v2_check\\v2_night30_cuda\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase5_thera_diagnosis\\results\\night152_darkinit\\summary.md",
+   "needle": "-0.033",
+   "count": 2
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase5_thera_diagnosis\\results\\night152_darkinit_2c\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase5_thera_diagnosis\\results\\night152_hotprec\\summary.md",
+   "needle": "-0.033",
+   "count": 2
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase5_thera_diagnosis\\results\\val30_2b\\summary.md",
+   "needle": "-0.033",
+   "count": 4
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase5_thera_diagnosis\\results\\val30_2c\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase5_thera_diagnosis\\results\\val30_darkinit\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase5_thera_diagnosis\\results\\val30_darkinit_ab\\summary.md",
+   "needle": "-0.033",
+   "count": 3
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase5_thera_diagnosis\\results\\val30_p1\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\P6_FINAL_REPORT.md",
+   "needle": "-0.033",
+   "count": 5
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\SESSION_P2_REPORT.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\SESSION_P3_REPORT.md",
+   "needle": "-0.033",
+   "count": 2
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\SESSION_P4_REPORT.md",
+   "needle": "-0.033",
+   "count": 12
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\SESSION_P5b_REPORT.md",
+   "needle": "-0.033",
+   "count": 10
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\SESSION_P5_REPORT.md",
+   "needle": "-0.033",
+   "count": 10
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\final\\eval_extra_clean_256\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\inf\\I1\\eval\\summary.md",
+   "needle": "-0.033",
+   "count": 2
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\n152\\B0_s6000\\eval_clean_256\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\n152\\B0_s6000\\eval_clean_480\\summary.md",
+   "needle": "-0.033",
+   "count": 2
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\n152\\E7_s4000\\eval_clean_256\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\n152\\E7_s4000\\eval_full_256\\summary.md",
+   "needle": "-0.033",
+   "count": 3
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\n152\\FV_s0\\eval_clean_256\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\n152\\FV_s1\\eval_clean_256\\summary.md",
+   "needle": "-0.033",
+   "count": 2
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\n152\\FV_s1\\eval_full_480\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\n152\\FV_s2\\eval_clean_256\\summary.md",
+   "needle": "-0.033",
+   "count": 2
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\n152\\F_s0\\eval_clean_256\\summary.md",
+   "needle": "-0.033",
+   "count": 2
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\n152\\F_s0\\eval_full_480\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\n152\\F_s1\\eval_clean_256\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\n152\\F_s1\\eval_clean_480\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\n152\\F_s1\\eval_full_256\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\n152\\F_s1\\eval_full_480\\summary.md",
+   "needle": "-0.033",
+   "count": 2
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\n152\\F_s2\\eval_clean_256\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\n152\\F_s2\\eval_clean_480\\summary.md",
+   "needle": "-0.033",
+   "count": 2
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\n152\\F_s2\\eval_full_256\\summary.md",
+   "needle": "-0.033",
+   "count": 5
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\n152\\I1_s6000\\eval_clean_256\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\n152\\I1_s6000\\eval_clean_480\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\paired\\night152_S4.md",
+   "needle": "-0.033",
+   "count": 4
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\paired\\summary_4000.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\paired\\val30_D4.md",
+   "needle": "-0.033",
+   "count": 4
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\runs\\B0\\eval\\select_2000\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\runs\\B0\\eval\\select_4000\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\runs\\B0\\eval\\select_6000\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\runs\\B0\\eval\\select_8000\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\runs\\B0\\eval\\select_8000_ema\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\runs\\DAY\\eval\\select_4000\\summary.md",
+   "needle": "-0.033",
+   "count": 3
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\runs\\E1\\eval\\select_2000\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\runs\\E1\\eval\\select_4000\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\runs\\E2\\eval\\select_4000\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\runs\\E3a\\eval\\select_4000\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\runs\\E3b\\eval\\select_4000\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\runs\\E4\\eval\\select_4000\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\runs\\E6\\eval\\select_4000\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\runs\\E7\\eval\\select_4000\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\runs\\E7\\eval\\select_4000_darkinit\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\runs\\F_S1\\eval\\select_4000\\summary.md",
+   "needle": "-0.033",
+   "count": 2
+  },
+  {
+   "file": "W:\\RGB2Thermal\\repo\\rgb2thermal-night\\phase6_lora_finetune\\runs\\F_S2\\eval\\select_4000\\summary.md",
+   "needle": "-0.033",
+   "count": 1
+  }
+ ],
+ "decisions": {
+  "codes_in_order": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22
+  ],
+  "duplicates": [],
+  "gaps": []
+ },
+ "test_log": {
+  "numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29
+  ],
+  "duplicates": [],
+  "gaps": [],
+  "dates_non_decreasing": true,
+  "date_inversions": [],
+  "entries_with_invalid_D_refs": [],
+  "entries_without_D_ref": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   22
+  ]
+ },
+ "V16": {
+  "n_commits_all": 26,
+  "n_commits_with_non_noreply_email": 1,
+  "hashes": [
+   "[commit removed]"
+  ],
+  "distinct_non_noreply_emails_masked": [
+   "[email removed]"
+  ]
+ }
+}

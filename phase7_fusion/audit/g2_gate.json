@@ -1,0 +1,18 @@
+{
+ "TG": {
+  "identical_first5": true,
+  "min_psnr_first5": Infinity,
+  "mean_abs_dpearson_first5": 0.0,
+  "max_abs_dpixel_first5": 0.0,
+  "mean_abs_ddists_first5": 0.0,
+  "PASS": true
+ },
+ "TherA-B": {
+  "identical_first5": false,
+  "min_psnr_first5": 68.75184770748382,
+  "mean_abs_dpearson_first5": 4.470361544632873e-05,
+  "max_abs_dpixel_first5": 1.0,
+  "mean_abs_ddists_first5": 0.0002255678176879883,
+  "PASS": true
+ }
+}

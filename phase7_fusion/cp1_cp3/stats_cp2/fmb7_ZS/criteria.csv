@@ -1,0 +1,23 @@
+domain,config,label,c1,c2,c3,c4,all_1_4,c5_i,c5_ii,c5_better_than_R2
+fmb7_ZS,B,,True,True,False,True,False,False,False,False
+fmb7_ZS,Bp,,True,True,True,True,True,False,False,False
+fmb7_ZS,E1_a0.1,,False,True,True,True,False,False,False,False
+fmb7_ZS,E1_a0.2,,True,True,True,True,True,False,False,False
+fmb7_ZS,E1_a0.3,,True,True,True,True,True,False,False,False
+fmb7_ZS,E1_a0.4,exploratory (D27),True,True,True,True,True,False,False,False
+fmb7_ZS,E1_a0.6,,True,True,True,True,True,False,True,False
+fmb7_ZS,E1_a0.7,,True,True,True,True,True,False,False,False
+fmb7_ZS,E1_a0.8,,True,True,True,True,True,False,False,False
+fmb7_ZS,E1_a0.9,,True,True,True,True,True,False,False,False
+fmb7_ZS,E2a-TG,,False,True,True,True,False,False,False,False
+fmb7_ZS,E2a-R2,,True,True,True,True,True,False,True,False
+fmb7_ZS,E2b-TG,,True,True,True,True,True,False,False,False
+fmb7_ZS,E2b-R2,,True,True,True,True,True,False,True,False
+fmb7_ZS,E2c-TG,,False,True,True,True,False,False,False,False
+fmb7_ZS,E2c-R2,,True,True,True,True,True,False,True,False
+fmb7_ZS,E3_p1,,True,True,True,True,True,False,False,False
+fmb7_ZS,E3_pinf,,True,True,True,True,True,False,False,False
+fmb7_ZS,E4-TG,,False,True,True,True,False,False,False,False
+fmb7_ZS,E4-R2,,True,True,True,True,True,False,True,False
+fmb7_ZS,R2,,True,True,True,True,True,,,
+fmb7_ZS,R2-sym,exploratory (D27),True,True,True,True,True,False,True,False

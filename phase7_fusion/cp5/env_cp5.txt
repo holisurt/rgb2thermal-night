@@ -1,0 +1,12 @@
+# env_cp5 2026-12-15T00:36:42
+python 3.11.9 (W:\RGB2Thermal\P4\TherA\.venv\Scripts\python.exe)
+nvidia-smi: NVIDIA GeForce RTX 5060 Ti, 610.88, 8151 MiB, 1 %, 1280 MiB
+python/compute processes on GPU: []
+MANIFEST_v2.sha256 sha256 9cd41d054cc31eb3a3874433cd43d31a1604ac064c4033cb60d371137cf1227d
+FROZEN v2 manifest: ok 506 bad 0 missing 0
+free W:\ 20.9 GB
+free G:\ 145.0 GB
+WU PauseUpdatesExpiryTime=2027-01-01T07:08:03Z
+SAC (read-only Get-MpComputerStatus) SmartAppControlState=Off
+TGBASE sha256 ac1e17eba07f7f5fef1021f0b3539c8f765ed671cc2b33717ee7215d7967f7db
+browser processes 14

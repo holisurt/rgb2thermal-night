@@ -1,0 +1,55 @@
+{
+ "dom": "kaistN",
+ "name": "set11_V001_I01119",
+ "seed": 42,
+ "grid": 256,
+ "bbox_format": "[x0, y0, x1, y1], x1/y1 exclusive",
+ "contrast": "EA.objz: (mean core - mean ring)/(std ring + std core)",
+ "gray_diff": "mean core - mean ring, gray levels",
+ "persons": [
+  {
+   "obj": "person0",
+   "bbox": [
+    238,
+    108,
+    252,
+    136
+   ],
+   "area": 392,
+   "contrast": {
+    "real": 0.26274881118135196,
+    "thermalgen": 0.30595570790889065,
+    "thera": -0.1164740671069053,
+    "tabfuse": 0.17848438032340608
+   },
+   "gray_diff": {
+    "real": 4.4611919235779425,
+    "thermalgen": 5.631133304385585,
+    "thera": -0.7688884064263988,
+    "tabfuse": 1.6345527572731129
+   }
+  },
+  {
+   "obj": "person1",
+   "bbox": [
+    229,
+    108,
+    244,
+    136
+   ],
+   "area": 420,
+   "contrast": {
+    "real": 0.35993038305728114,
+    "thermalgen": 0.20367635031597855,
+    "thera": 0.08434896285275013,
+    "tabfuse": 0.18492735790491113
+   },
+   "gray_diff": {
+    "real": 5.628195488721808,
+    "thermalgen": 3.5393483709273283,
+    "thera": 1.006140350877189,
+    "tabfuse": 2.060025062656635
+   }
+  }
+ ]
+}

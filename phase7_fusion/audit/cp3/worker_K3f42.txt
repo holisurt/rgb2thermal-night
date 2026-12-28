@@ -1,0 +1,6 @@
+﻿2026-12-13T23:37:34 worker K3f42 pid 9956 jobs: e8 fmb 42 --kappa 3 | e8 fmb 42 --kappa 3 --tg7
+2026-12-13T23:37:34 start e8 fmb 42 --kappa 3
+2026-12-13T23:40:40 end e8 fmb 42 --kappa 3 exit 0 :: 2026-12-13T23:40:39 e8 fmb 42  kappa 3.0 images 175 183s
+2026-12-13T23:40:40 start e8 fmb 42 --kappa 3 --tg7
+2026-12-13T23:43:37 end e8 fmb 42 --kappa 3 --tg7 exit 0 :: 2026-12-13T23:43:37 e8 fmb7 42  kappa 3.0 images 175 175s
+2026-12-13T23:43:37 worker K3f42 done

@@ -1,0 +1,14 @@
+﻿2026-12-13T23:34:30 worker MechF pid 5084 jobs: py cp3_mech.py run fmb7 42 | py cp3_mech.py run fmb7 43 | py cp3_mech.py run fmb7 44 | py cp3_mech.py run fmb7 45 | py cp3_mech.py run fmb 43 | py cp3_mech.py run fmb 45
+2026-12-13T23:34:30 start py cp3_mech.py run fmb7 42
+2026-12-13T23:34:52 end py cp3_mech.py run fmb7 42 exit 0 :: 2026-12-13T23:34:51 mech fmb7 42 units 1461 18s
+2026-12-13T23:34:52 start py cp3_mech.py run fmb7 43
+2026-12-13T23:35:13 end py cp3_mech.py run fmb7 43 exit 0 :: 2026-12-13T23:35:12 mech fmb7 43 units 1474 17s
+2026-12-13T23:35:13 start py cp3_mech.py run fmb7 44
+2026-12-13T23:35:34 end py cp3_mech.py run fmb7 44 exit 0 :: 2026-12-13T23:35:33 mech fmb7 44 units 1460 17s
+2026-12-13T23:35:34 start py cp3_mech.py run fmb7 45
+2026-12-13T23:35:54 end py cp3_mech.py run fmb7 45 exit 0 :: 2026-12-13T23:35:54 mech fmb7 45 units 1541 17s
+2026-12-13T23:35:54 start py cp3_mech.py run fmb 43
+2026-12-13T23:36:16 end py cp3_mech.py run fmb 43 exit 0 :: 2026-12-13T23:36:16 mech fmb 43 units 2044 18s
+2026-12-13T23:36:16 start py cp3_mech.py run fmb 45
+2026-12-13T23:36:39 end py cp3_mech.py run fmb 45 exit 0 :: 2026-12-13T23:36:38 mech fmb 45 units 2123 19s
+2026-12-13T23:36:39 worker MechF done

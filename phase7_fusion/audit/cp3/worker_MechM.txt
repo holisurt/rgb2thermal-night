@@ -1,0 +1,10 @@
+﻿2026-12-13T23:34:30 worker MechM pid 27672 jobs: py cp3_mech.py run m3fdN 42 | py cp3_mech.py run m3fdN 43 | py cp3_mech.py run fmb 42 | py cp3_mech.py run fmb 44
+2026-12-13T23:34:30 start py cp3_mech.py run m3fdN 42
+2026-12-13T23:34:44 end py cp3_mech.py run m3fdN 42 exit 0 :: 2026-12-13T23:34:43 mech m3fdN 42 units 684 9s
+2026-12-13T23:34:44 start py cp3_mech.py run m3fdN 43
+2026-12-13T23:34:57 end py cp3_mech.py run m3fdN 43 exit 0 :: 2026-12-13T23:34:56 mech m3fdN 43 units 650 9s
+2026-12-13T23:34:57 start py cp3_mech.py run fmb 42
+2026-12-13T23:35:20 end py cp3_mech.py run fmb 42 exit 0 :: 2026-12-13T23:35:19 mech fmb 42 units 2103 19s
+2026-12-13T23:35:20 start py cp3_mech.py run fmb 44
+2026-12-13T23:35:43 end py cp3_mech.py run fmb 44 exit 0 :: 2026-12-13T23:35:42 mech fmb 44 units 2057 19s
+2026-12-13T23:35:43 worker MechM done

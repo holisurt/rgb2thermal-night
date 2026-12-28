@@ -1,0 +1,55 @@
+{
+ "dom": "msrs",
+ "name": "01258N",
+ "seed": 42,
+ "grid": 256,
+ "bbox_format": "[x0, y0, x1, y1], x1/y1 exclusive",
+ "contrast": "EA.objz: (mean core - mean ring)/(std ring + std core)",
+ "gray_diff": "mean core - mean ring, gray levels",
+ "persons": [
+  {
+   "obj": "person1",
+   "bbox": [
+    200,
+    111,
+    215,
+    158
+   ],
+   "area": 439,
+   "contrast": {
+    "real": 0.7405300630720635,
+    "thermalgen": 0.13128708960224544,
+    "thera": 0.47653876826194397,
+    "tabfuse": 0.46907304716445836
+   },
+   "gray_diff": {
+    "real": 33.40282926359585,
+    "thermalgen": 2.8298641112245697,
+    "thera": 27.28640782849078,
+    "tabfuse": 13.555714904690355
+   }
+  },
+  {
+   "obj": "person2",
+   "bbox": [
+    84,
+    121,
+    90,
+    141
+   ],
+   "area": 94,
+   "contrast": {
+    "real": 0.8548351668250482,
+    "thermalgen": 0.44253630889450696,
+    "thera": 0.9536975323617807,
+    "tabfuse": 0.9226721124012095
+   },
+   "gray_diff": {
+    "real": 34.092907801418434,
+    "thermalgen": 23.888031914893617,
+    "thera": 51.42136524822695,
+    "tabfuse": 36.40975177304965
+   }
+  }
+ ]
+}

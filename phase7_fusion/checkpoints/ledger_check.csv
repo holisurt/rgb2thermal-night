@@ -1,0 +1,543 @@
+ledger_section,row,metric,value_ledger,value_raw,abs_diff,source_file,field,status
+4.4 night152,TG,pearson,0.568,0.568144,0.000144,fusion_region\analysis.json,night152/abs/ThermalGen/pearson,MATCH
+4.4 night152,TG,hot_frac,0.585,0.585173,0.000173,fusion_region\analysis.json,night152/abs/ThermalGen/hot_frac,MATCH
+4.4 night152,TG,hot_z_med,0.41,0.409566,0.000434,fusion_region\analysis.json,night152/abs/ThermalGen/hot_z_med,MATCH
+4.4 night152,TG,hot_precision,0.631,0.630520,0.000480,fusion_region\analysis.json,night152/abs/ThermalGen/hot_precision,MATCH
+4.4 night152,TG,false_hot_per_img,3.25,3.250000,0.000000,fusion_region\analysis.json,night152/abs/ThermalGen/false_hot_per_img,MATCH
+4.4 night152,TG,dists,0.195,0.194822,0.000178,fusion_region\analysis.json,night152/abs/ThermalGen/dists,MATCH
+4.4 night152,TG,lpips,0.24,0.240129,0.000129,fusion_region\analysis.json,night152/abs/ThermalGen/lpips,MATCH
+4.4 night152,TG,psnr,25.8,25.800964,0.000964,fusion_region\analysis.json,night152/abs/ThermalGen/psnr,MATCH
+4.4 night152,TG,ssim,0.734,0.734481,0.000481,fusion_region\analysis.json,night152/abs/ThermalGen/ssim,MATCH
+4.4 night152,TG,mef1_stretch,0.64,0.639990,0.000010,fusion_region\analysis.json,night152/abs/ThermalGen/mef1_stretch,MATCH
+4.4 night152,TG,c_hall,0.12,0.119806,0.000194,fusion_region\analysis.json,night152/abs/ThermalGen/c_hall,MATCH
+4.4 night152,TG,c_lost,0.415,0.415279,0.000279,fusion_region\analysis.json,night152/abs/ThermalGen/c_lost,MATCH
+4.4 night152,TG,mean_int,16.98,16.975335,0.004665,fusion_region\analysis.json,night152/abs/ThermalGen/mean_int,MATCH_ROUNDING
+4.4 night152,TG,rec_person,0.505,0.505085,0.000085,fusion_region\analysis.json,night152/objects/ThermalGen/person,MATCH
+4.4 night152,TG,rec_car,0.634,0.634146,0.000146,fusion_region\analysis.json,night152/objects/ThermalGen/car,MATCH
+4.4 night152,A,pearson,0.325,0.324556,0.000444,fusion_region\analysis.json,night152/abs/TherA_NIGHT_darkinit/pearson,MATCH
+4.4 night152,A,hot_frac,0.447,0.447106,0.000106,fusion_region\analysis.json,night152/abs/TherA_NIGHT_darkinit/hot_frac,MATCH
+4.4 night152,A,hot_z_med,0.22,0.219694,0.000306,fusion_region\analysis.json,night152/abs/TherA_NIGHT_darkinit/hot_z_med,MATCH
+4.4 night152,A,hot_precision,0.521,0.521353,0.000353,fusion_region\analysis.json,night152/abs/TherA_NIGHT_darkinit/hot_precision,MATCH
+4.4 night152,A,false_hot_per_img,6.94,6.940789,0.000789,fusion_region\analysis.json,night152/abs/TherA_NIGHT_darkinit/false_hot_per_img,MATCH
+4.4 night152,A,dists,0.258,0.257838,0.000162,fusion_region\analysis.json,night152/abs/TherA_NIGHT_darkinit/dists,MATCH
+4.4 night152,A,lpips,0.355,0.355050,0.000050,fusion_region\analysis.json,night152/abs/TherA_NIGHT_darkinit/lpips,MATCH
+4.4 night152,A,psnr,21.38,21.377592,0.002408,fusion_region\analysis.json,night152/abs/TherA_NIGHT_darkinit/psnr,MATCH
+4.4 night152,A,ssim,0.547,0.546537,0.000463,fusion_region\analysis.json,night152/abs/TherA_NIGHT_darkinit/ssim,MATCH
+4.4 night152,A,mef1_stretch,0.59,0.589888,0.000112,fusion_region\analysis.json,night152/abs/TherA_NIGHT_darkinit/mef1_stretch,MATCH
+4.4 night152,A,c_hall,0.204,0.204167,0.000167,fusion_region\analysis.json,night152/abs/TherA_NIGHT_darkinit/c_hall,MATCH
+4.4 night152,A,c_lost,0.252,0.251513,0.000487,fusion_region\analysis.json,night152/abs/TherA_NIGHT_darkinit/c_lost,MATCH
+4.4 night152,A,mean_int,22.61,22.606628,0.003372,fusion_region\analysis.json,night152/abs/TherA_NIGHT_darkinit/mean_int,MATCH_ROUNDING
+4.4 night152,A,rec_person,0.386,0.386441,0.000441,fusion_region\analysis.json,night152/objects/TherA_NIGHT_darkinit/person,MATCH
+4.4 night152,A,rec_car,0.561,0.560976,0.000024,fusion_region\analysis.json,night152/objects/TherA_NIGHT_darkinit/car,MATCH
+4.4 night152,B,pearson,0.45,0.450150,0.000150,fusion_region\analysis.json,night152/abs/TherA_VLM4b_night_darkinit/pearson,MATCH
+4.4 night152,B,hot_frac,0.578,0.577841,0.000159,fusion_region\analysis.json,night152/abs/TherA_VLM4b_night_darkinit/hot_frac,MATCH
+4.4 night152,B,hot_z_med,0.327,0.326997,0.000003,fusion_region\analysis.json,night152/abs/TherA_VLM4b_night_darkinit/hot_z_med,MATCH
+4.4 night152,B,hot_precision,0.568,0.568075,0.000075,fusion_region\analysis.json,night152/abs/TherA_VLM4b_night_darkinit/hot_precision,MATCH
+4.4 night152,B,false_hot_per_img,5.83,5.828947,0.001053,fusion_region\analysis.json,night152/abs/TherA_VLM4b_night_darkinit/false_hot_per_img,MATCH
+4.4 night152,B,dists,0.225,0.224998,0.000002,fusion_region\analysis.json,night152/abs/TherA_VLM4b_night_darkinit/dists,MATCH
+4.4 night152,B,lpips,0.296,0.296322,0.000322,fusion_region\analysis.json,night152/abs/TherA_VLM4b_night_darkinit/lpips,MATCH
+4.4 night152,B,psnr,23.57,23.572231,0.002231,fusion_region\analysis.json,night152/abs/TherA_VLM4b_night_darkinit/psnr,MATCH
+4.4 night152,B,ssim,0.608,0.607588,0.000412,fusion_region\analysis.json,night152/abs/TherA_VLM4b_night_darkinit/ssim,MATCH
+4.4 night152,B,mef1_stretch,0.635,0.634835,0.000165,fusion_region\analysis.json,night152/abs/TherA_VLM4b_night_darkinit/mef1_stretch,MATCH
+4.4 night152,B,c_hall,0.203,0.202783,0.000217,fusion_region\analysis.json,night152/abs/TherA_VLM4b_night_darkinit/c_hall,MATCH
+4.4 night152,B,c_lost,0.204,0.204466,0.000466,fusion_region\analysis.json,night152/abs/TherA_VLM4b_night_darkinit/c_lost,MATCH
+4.4 night152,B,mean_int,15.79,15.794490,0.004490,fusion_region\analysis.json,night152/abs/TherA_VLM4b_night_darkinit/mean_int,MATCH_ROUNDING
+4.4 night152,B,rec_person,0.58,0.579661,0.000339,fusion_region\analysis.json,night152/objects/TherA_VLM4b_night_darkinit/person,MATCH
+4.4 night152,B,rec_car,0.659,0.658537,0.000463,fusion_region\analysis.json,night152/objects/TherA_VLM4b_night_darkinit/car,MATCH
+4.4 night152,R1-A,pearson,0.536,0.535758,0.000242,fusion_region\analysis.json,night152/abs/R1-A/pearson,MATCH
+4.4 night152,R1-A,hot_frac,0.584,0.583640,0.000360,fusion_region\analysis.json,night152/abs/R1-A/hot_frac,MATCH
+4.4 night152,R1-A,hot_z_med,0.36,0.360436,0.000436,fusion_region\analysis.json,night152/abs/R1-A/hot_z_med,MATCH
+4.4 night152,R1-A,hot_precision,0.558,0.557718,0.000282,fusion_region\analysis.json,night152/abs/R1-A/hot_precision,MATCH
+4.4 night152,R1-A,false_hot_per_img,7.01,7.013158,0.003158,fusion_region\analysis.json,night152/abs/R1-A/false_hot_per_img,MATCH
+4.4 night152,R1-A,dists,0.199,0.198591,0.000409,fusion_region\analysis.json,night152/abs/R1-A/dists,MATCH
+4.4 night152,R1-A,lpips,0.262,0.261827,0.000173,fusion_region\analysis.json,night152/abs/R1-A/lpips,MATCH
+4.4 night152,R1-A,psnr,25.22,25.217643,0.002357,fusion_region\analysis.json,night152/abs/R1-A/psnr,MATCH
+4.4 night152,R1-A,ssim,0.722,0.721533,0.000467,fusion_region\analysis.json,night152/abs/R1-A/ssim,MATCH
+4.4 night152,R1-A,mef1_stretch,0.622,0.622021,0.000021,fusion_region\analysis.json,night152/abs/R1-A/mef1_stretch,MATCH
+4.4 night152,R1-A,c_hall,0.121,0.120909,0.000091,fusion_region\analysis.json,night152/abs/R1-A/c_hall,MATCH
+4.4 night152,R1-A,c_lost,0.407,0.406618,0.000382,fusion_region\analysis.json,night152/abs/R1-A/c_lost,MATCH
+4.4 night152,R1-A,mean_int,17.49,17.491016,0.001016,fusion_region\analysis.json,night152/abs/R1-A/mean_int,MATCH
+4.4 night152,R1-A,rec_person,0.525,0.525424,0.000424,fusion_region\analysis.json,night152/objects/R1-A/person,MATCH
+4.4 night152,R1-A,rec_car,0.634,0.634146,0.000146,fusion_region\analysis.json,night152/objects/R1-A/car,MATCH
+4.4 night152,R2-A,pearson,0.543,0.543378,0.000378,fusion_region\analysis.json,night152/abs/R2-A/pearson,MATCH
+4.4 night152,R2-A,hot_frac,0.623,0.623192,0.000192,fusion_region\analysis.json,night152/abs/R2-A/hot_frac,MATCH
+4.4 night152,R2-A,hot_z_med,0.41,0.410363,0.000363,fusion_region\analysis.json,night152/abs/R2-A/hot_z_med,MATCH
+4.4 night152,R2-A,hot_precision,0.655,0.655419,0.000419,fusion_region\analysis.json,night152/abs/R2-A/hot_precision,MATCH
+4.4 night152,R2-A,false_hot_per_img,4.17,4.171053,0.001053,fusion_region\analysis.json,night152/abs/R2-A/false_hot_per_img,MATCH
+4.4 night152,R2-A,dists,0.213,0.212923,0.000077,fusion_region\analysis.json,night152/abs/R2-A/dists,MATCH
+4.4 night152,R2-A,lpips,0.267,0.266950,0.000050,fusion_region\analysis.json,night152/abs/R2-A/lpips,MATCH
+4.4 night152,R2-A,psnr,26.06,26.062963,0.002963,fusion_region\analysis.json,night152/abs/R2-A/psnr,MATCH
+4.4 night152,R2-A,ssim,0.715,0.715488,0.000488,fusion_region\analysis.json,night152/abs/R2-A/ssim,MATCH
+4.4 night152,R2-A,mef1_stretch,0.637,0.637091,0.000091,fusion_region\analysis.json,night152/abs/R2-A/mef1_stretch,MATCH
+4.4 night152,R2-A,c_hall,0.144,0.144070,0.000070,fusion_region\analysis.json,night152/abs/R2-A/c_hall,MATCH
+4.4 night152,R2-A,c_lost,0.385,0.385213,0.000213,fusion_region\analysis.json,night152/abs/R2-A/c_lost,MATCH
+4.4 night152,R2-A,mean_int,16.98,16.983108,0.003108,fusion_region\analysis.json,night152/abs/R2-A/mean_int,MATCH_ROUNDING
+4.4 night152,R2-A,rec_person,0.529,0.528814,0.000186,fusion_region\analysis.json,night152/objects/R2-A/person,MATCH
+4.4 night152,R2-A,rec_car,0.683,0.682927,0.000073,fusion_region\analysis.json,night152/objects/R2-A/car,MATCH
+4.4 night152,R1-B,pearson,0.568,0.567675,0.000325,fusion_region\analysis.json,night152/abs/R1-B/pearson,MATCH
+4.4 night152,R1-B,hot_frac,0.624,0.624184,0.000184,fusion_region\analysis.json,night152/abs/R1-B/hot_frac,MATCH
+4.4 night152,R1-B,hot_z_med,0.399,0.398731,0.000269,fusion_region\analysis.json,night152/abs/R1-B/hot_z_med,MATCH
+4.4 night152,R1-B,hot_precision,0.587,0.587420,0.000420,fusion_region\analysis.json,night152/abs/R1-B/hot_precision,MATCH
+4.4 night152,R1-B,false_hot_per_img,6.25,6.250000,0.000000,fusion_region\analysis.json,night152/abs/R1-B/false_hot_per_img,MATCH
+4.4 night152,R1-B,dists,0.193,0.192869,0.000131,fusion_region\analysis.json,night152/abs/R1-B/dists,MATCH
+4.4 night152,R1-B,lpips,0.25,0.250253,0.000253,fusion_region\analysis.json,night152/abs/R1-B/lpips,MATCH
+4.4 night152,R1-B,psnr,25.53,25.527322,0.002678,fusion_region\analysis.json,night152/abs/R1-B/psnr,MATCH
+4.4 night152,R1-B,ssim,0.727,0.727336,0.000336,fusion_region\analysis.json,night152/abs/R1-B/ssim,MATCH
+4.4 night152,R1-B,mef1_stretch,0.638,0.637723,0.000277,fusion_region\analysis.json,night152/abs/R1-B/mef1_stretch,MATCH
+4.4 night152,R1-B,c_hall,0.12,0.119615,0.000385,fusion_region\analysis.json,night152/abs/R1-B/c_hall,MATCH
+4.4 night152,R1-B,c_lost,0.406,0.405865,0.000135,fusion_region\analysis.json,night152/abs/R1-B/c_lost,MATCH
+4.4 night152,R1-B,mean_int,17.4,17.403382,0.003382,fusion_region\analysis.json,night152/abs/R1-B/mean_int,MATCH_ROUNDING
+4.4 night152,R1-B,rec_person,0.627,0.627119,0.000119,fusion_region\analysis.json,night152/objects/R1-B/person,MATCH
+4.4 night152,R1-B,rec_car,0.683,0.682927,0.000073,fusion_region\analysis.json,night152/objects/R1-B/car,MATCH
+4.4 night152,R2-B,pearson,0.604,0.604027,0.000027,fusion_region\analysis.json,night152/abs/R2-B/pearson,MATCH
+4.4 night152,R2-B,hot_frac,0.682,0.682497,0.000497,fusion_region\analysis.json,night152/abs/R2-B/hot_frac,MATCH
+4.4 night152,R2-B,hot_z_med,0.486,0.486008,0.000008,fusion_region\analysis.json,night152/abs/R2-B/hot_z_med,MATCH
+4.4 night152,R2-B,hot_precision,0.691,0.691270,0.000270,fusion_region\analysis.json,night152/abs/R2-B/hot_precision,MATCH
+4.4 night152,R2-B,false_hot_per_img,3.55,3.552632,0.002632,fusion_region\analysis.json,night152/abs/R2-B/false_hot_per_img,MATCH
+4.4 night152,R2-B,dists,0.201,0.201001,0.000001,fusion_region\analysis.json,night152/abs/R2-B/dists,MATCH
+4.4 night152,R2-B,lpips,0.245,0.244944,0.000056,fusion_region\analysis.json,night152/abs/R2-B/lpips,MATCH
+4.4 night152,R2-B,psnr,26.49,26.489562,0.000438,fusion_region\analysis.json,night152/abs/R2-B/psnr,MATCH
+4.4 night152,R2-B,ssim,0.733,0.732974,0.000026,fusion_region\analysis.json,night152/abs/R2-B/ssim,MATCH
+4.4 night152,R2-B,mef1_stretch,0.663,0.663445,0.000445,fusion_region\analysis.json,night152/abs/R2-B/mef1_stretch,MATCH
+4.4 night152,R2-B,c_hall,0.139,0.139394,0.000394,fusion_region\analysis.json,night152/abs/R2-B/c_hall,MATCH
+4.4 night152,R2-B,c_lost,0.376,0.375654,0.000346,fusion_region\analysis.json,night152/abs/R2-B/c_lost,MATCH
+4.4 night152,R2-B,mean_int,16.97,16.974970,0.004970,fusion_region\analysis.json,night152/abs/R2-B/mean_int,MATCH_ROUNDING
+4.4 night152,R2-B,rec_person,0.634,0.633898,0.000102,fusion_region\analysis.json,night152/objects/R2-B/person,MATCH
+4.4 night152,R2-B,rec_car,0.805,0.804878,0.000122,fusion_region\analysis.json,night152/objects/R2-B/car,MATCH
+4.4 night152-clean,TG,pearson,0.546,0.546348,0.000348,fusion_region\analysis.json,night152-clean/abs/ThermalGen/pearson,MATCH
+4.4 night152-clean,TG,hot_frac,0.545,0.545419,0.000419,fusion_region\analysis.json,night152-clean/abs/ThermalGen/hot_frac,MATCH
+4.4 night152-clean,TG,hot_z_med,0.352,0.352329,0.000329,fusion_region\analysis.json,night152-clean/abs/ThermalGen/hot_z_med,MATCH
+4.4 night152-clean,TG,hot_precision,0.597,0.597018,0.000018,fusion_region\analysis.json,night152-clean/abs/ThermalGen/hot_precision,MATCH
+4.4 night152-clean,TG,false_hot_per_img,3.53,3.530612,0.000612,fusion_region\analysis.json,night152-clean/abs/ThermalGen/false_hot_per_img,MATCH
+4.4 night152-clean,TG,dists,0.201,0.200737,0.000263,fusion_region\analysis.json,night152-clean/abs/ThermalGen/dists,MATCH
+4.4 night152-clean,TG,lpips,0.247,0.246983,0.000017,fusion_region\analysis.json,night152-clean/abs/ThermalGen/lpips,MATCH
+4.4 night152-clean,TG,psnr,25.87,25.868950,0.001050,fusion_region\analysis.json,night152-clean/abs/ThermalGen/psnr,MATCH
+4.4 night152-clean,TG,ssim,0.728,0.728046,0.000046,fusion_region\analysis.json,night152-clean/abs/ThermalGen/ssim,MATCH
+4.4 night152-clean,TG,mef1_stretch,0.621,0.621017,0.000017,fusion_region\analysis.json,night152-clean/abs/ThermalGen/mef1_stretch,MATCH
+4.4 night152-clean,TG,c_hall,0.128,0.127726,0.000274,fusion_region\analysis.json,night152-clean/abs/ThermalGen/c_hall,MATCH
+4.4 night152-clean,TG,c_lost,0.423,0.423167,0.000167,fusion_region\analysis.json,night152-clean/abs/ThermalGen/c_lost,MATCH
+4.4 night152-clean,TG,mean_int,16.26,16.262620,0.002620,fusion_region\analysis.json,night152-clean/abs/ThermalGen/mean_int,MATCH_ROUNDING
+4.4 night152-clean,TG,rec_person,0.492,0.491713,0.000287,fusion_region\analysis.json,night152-clean/objects/ThermalGen/person,MATCH
+4.4 night152-clean,TG,rec_car,0.618,0.617647,0.000353,fusion_region\analysis.json,night152-clean/objects/ThermalGen/car,MATCH
+4.4 night152-clean,A,pearson,0.322,0.321507,0.000493,fusion_region\analysis.json,night152-clean/abs/TherA_NIGHT_darkinit/pearson,MATCH
+4.4 night152-clean,A,hot_frac,0.428,0.427543,0.000457,fusion_region\analysis.json,night152-clean/abs/TherA_NIGHT_darkinit/hot_frac,MATCH
+4.4 night152-clean,A,hot_z_med,0.217,0.216625,0.000375,fusion_region\analysis.json,night152-clean/abs/TherA_NIGHT_darkinit/hot_z_med,MATCH
+4.4 night152-clean,A,hot_precision,0.516,0.516296,0.000296,fusion_region\analysis.json,night152-clean/abs/TherA_NIGHT_darkinit/hot_precision,MATCH
+4.4 night152-clean,A,false_hot_per_img,6.9,6.897959,0.002041,fusion_region\analysis.json,night152-clean/abs/TherA_NIGHT_darkinit/false_hot_per_img,MATCH
+4.4 night152-clean,A,dists,0.259,0.258577,0.000423,fusion_region\analysis.json,night152-clean/abs/TherA_NIGHT_darkinit/dists,MATCH
+4.4 night152-clean,A,lpips,0.357,0.356983,0.000017,fusion_region\analysis.json,night152-clean/abs/TherA_NIGHT_darkinit/lpips,MATCH
+4.4 night152-clean,A,psnr,21.44,21.439189,0.000811,fusion_region\analysis.json,night152-clean/abs/TherA_NIGHT_darkinit/psnr,MATCH
+4.4 night152-clean,A,ssim,0.555,0.555118,0.000118,fusion_region\analysis.json,night152-clean/abs/TherA_NIGHT_darkinit/ssim,MATCH
+4.4 night152-clean,A,mef1_stretch,0.579,0.578848,0.000152,fusion_region\analysis.json,night152-clean/abs/TherA_NIGHT_darkinit/mef1_stretch,MATCH
+4.4 night152-clean,A,c_hall,0.2,0.200012,0.000012,fusion_region\analysis.json,night152-clean/abs/TherA_NIGHT_darkinit/c_hall,MATCH
+4.4 night152-clean,A,c_lost,0.252,0.251632,0.000368,fusion_region\analysis.json,night152-clean/abs/TherA_NIGHT_darkinit/c_lost,MATCH
+4.4 night152-clean,A,mean_int,23.31,23.308618,0.001382,fusion_region\analysis.json,night152-clean/abs/TherA_NIGHT_darkinit/mean_int,MATCH
+4.4 night152-clean,A,rec_person,0.354,0.353591,0.000409,fusion_region\analysis.json,night152-clean/objects/TherA_NIGHT_darkinit/person,MATCH
+4.4 night152-clean,A,rec_car,0.588,0.588235,0.000235,fusion_region\analysis.json,night152-clean/objects/TherA_NIGHT_darkinit/car,MATCH
+4.4 night152-clean,B,pearson,0.466,0.466060,0.000060,fusion_region\analysis.json,night152-clean/abs/TherA_VLM4b_night_darkinit/pearson,MATCH
+4.4 night152-clean,B,hot_frac,0.577,0.576766,0.000234,fusion_region\analysis.json,night152-clean/abs/TherA_VLM4b_night_darkinit/hot_frac,MATCH
+4.4 night152-clean,B,hot_z_med,0.327,0.326794,0.000206,fusion_region\analysis.json,night152-clean/abs/TherA_VLM4b_night_darkinit/hot_z_med,MATCH
+4.4 night152-clean,B,hot_precision,0.576,0.575852,0.000148,fusion_region\analysis.json,night152-clean/abs/TherA_VLM4b_night_darkinit/hot_precision,MATCH
+4.4 night152-clean,B,false_hot_per_img,5.59,5.591837,0.001837,fusion_region\analysis.json,night152-clean/abs/TherA_VLM4b_night_darkinit/false_hot_per_img,MATCH
+4.4 night152-clean,B,dists,0.223,0.223345,0.000345,fusion_region\analysis.json,night152-clean/abs/TherA_VLM4b_night_darkinit/dists,MATCH
+4.4 night152-clean,B,lpips,0.293,0.292619,0.000381,fusion_region\analysis.json,night152-clean/abs/TherA_VLM4b_night_darkinit/lpips,MATCH
+4.4 night152-clean,B,psnr,23.82,23.823079,0.003079,fusion_region\analysis.json,night152-clean/abs/TherA_VLM4b_night_darkinit/psnr,MATCH
+4.4 night152-clean,B,ssim,0.619,0.618650,0.000350,fusion_region\analysis.json,night152-clean/abs/TherA_VLM4b_night_darkinit/ssim,MATCH
+4.4 night152-clean,B,mef1_stretch,0.628,0.628153,0.000153,fusion_region\analysis.json,night152-clean/abs/TherA_VLM4b_night_darkinit/mef1_stretch,MATCH
+4.4 night152-clean,B,c_hall,0.201,0.200815,0.000185,fusion_region\analysis.json,night152-clean/abs/TherA_VLM4b_night_darkinit/c_hall,MATCH
+4.4 night152-clean,B,c_lost,0.196,0.196094,0.000094,fusion_region\analysis.json,night152-clean/abs/TherA_VLM4b_night_darkinit/c_lost,MATCH
+4.4 night152-clean,B,mean_int,15.81,15.805538,0.004462,fusion_region\analysis.json,night152-clean/abs/TherA_VLM4b_night_darkinit/mean_int,MATCH_ROUNDING
+4.4 night152-clean,B,rec_person,0.597,0.596685,0.000315,fusion_region\analysis.json,night152-clean/objects/TherA_VLM4b_night_darkinit/person,MATCH
+4.4 night152-clean,B,rec_car,0.706,0.705882,0.000118,fusion_region\analysis.json,night152-clean/objects/TherA_VLM4b_night_darkinit/car,MATCH
+4.4 night152-clean,R1-A,pearson,0.523,0.522901,0.000099,fusion_region\analysis.json,night152-clean/abs/R1-A/pearson,MATCH
+4.4 night152-clean,R1-A,hot_frac,0.553,0.552729,0.000271,fusion_region\analysis.json,night152-clean/abs/R1-A/hot_frac,MATCH
+4.4 night152-clean,R1-A,hot_z_med,0.319,0.319147,0.000147,fusion_region\analysis.json,night152-clean/abs/R1-A/hot_z_med,MATCH
+4.4 night152-clean,R1-A,hot_precision,0.555,0.555003,0.000003,fusion_region\analysis.json,night152-clean/abs/R1-A/hot_precision,MATCH
+4.4 night152-clean,R1-A,false_hot_per_img,6.95,6.948980,0.001020,fusion_region\analysis.json,night152-clean/abs/R1-A/false_hot_per_img,MATCH
+4.4 night152-clean,R1-A,dists,0.203,0.202896,0.000104,fusion_region\analysis.json,night152-clean/abs/R1-A/dists,MATCH
+4.4 night152-clean,R1-A,lpips,0.265,0.264943,0.000057,fusion_region\analysis.json,night152-clean/abs/R1-A/lpips,MATCH
+4.4 night152-clean,R1-A,psnr,25.37,25.368488,0.001512,fusion_region\analysis.json,night152-clean/abs/R1-A/psnr,MATCH
+4.4 night152-clean,R1-A,ssim,0.716,0.716426,0.000426,fusion_region\analysis.json,night152-clean/abs/R1-A/ssim,MATCH
+4.4 night152-clean,R1-A,mef1_stretch,0.607,0.606679,0.000321,fusion_region\analysis.json,night152-clean/abs/R1-A/mef1_stretch,MATCH
+4.4 night152-clean,R1-A,c_hall,0.129,0.128729,0.000271,fusion_region\analysis.json,night152-clean/abs/R1-A/c_hall,MATCH
+4.4 night152-clean,R1-A,c_lost,0.414,0.413919,0.000081,fusion_region\analysis.json,night152-clean/abs/R1-A/c_lost,MATCH
+4.4 night152-clean,R1-A,mean_int,16.77,16.771912,0.001912,fusion_region\analysis.json,night152-clean/abs/R1-A/mean_int,MATCH_ROUNDING
+4.4 night152-clean,R1-A,rec_person,0.519,0.519337,0.000337,fusion_region\analysis.json,night152-clean/objects/R1-A/person,MATCH
+4.4 night152-clean,R1-A,rec_car,0.647,0.647059,0.000059,fusion_region\analysis.json,night152-clean/objects/R1-A/car,MATCH
+4.4 night152-clean,R2-A,pearson,0.527,0.526865,0.000135,fusion_region\analysis.json,night152-clean/abs/R2-A/pearson,MATCH
+4.4 night152-clean,R2-A,hot_frac,0.593,0.592931,0.000069,fusion_region\analysis.json,night152-clean/abs/R2-A/hot_frac,MATCH
+4.4 night152-clean,R2-A,hot_z_med,0.357,0.356835,0.000165,fusion_region\analysis.json,night152-clean/abs/R2-A/hot_z_med,MATCH
+4.4 night152-clean,R2-A,hot_precision,0.644,0.643885,0.000115,fusion_region\analysis.json,night152-clean/abs/R2-A/hot_precision,MATCH
+4.4 night152-clean,R2-A,false_hot_per_img,4.29,4.285714,0.004286,fusion_region\analysis.json,night152-clean/abs/R2-A/false_hot_per_img,MATCH
+4.4 night152-clean,R2-A,dists,0.216,0.215961,0.000039,fusion_region\analysis.json,night152-clean/abs/R2-A/dists,MATCH
+4.4 night152-clean,R2-A,lpips,0.266,0.265672,0.000328,fusion_region\analysis.json,night152-clean/abs/R2-A/lpips,MATCH
+4.4 night152-clean,R2-A,psnr,26.19,26.190878,0.000878,fusion_region\analysis.json,night152-clean/abs/R2-A/psnr,MATCH
+4.4 night152-clean,R2-A,ssim,0.717,0.716548,0.000452,fusion_region\analysis.json,night152-clean/abs/R2-A/ssim,MATCH
+4.4 night152-clean,R2-A,mef1_stretch,0.628,0.627652,0.000348,fusion_region\analysis.json,night152-clean/abs/R2-A/mef1_stretch,MATCH
+4.4 night152-clean,R2-A,c_hall,0.145,0.144668,0.000332,fusion_region\analysis.json,night152-clean/abs/R2-A/c_hall,MATCH
+4.4 night152-clean,R2-A,c_lost,0.388,0.388198,0.000198,fusion_region\analysis.json,night152-clean/abs/R2-A/c_lost,MATCH
+4.4 night152-clean,R2-A,mean_int,16.27,16.274525,0.004525,fusion_region\analysis.json,night152-clean/abs/R2-A/mean_int,MATCH_ROUNDING
+4.4 night152-clean,R2-A,rec_person,0.503,0.502762,0.000238,fusion_region\analysis.json,night152-clean/objects/R2-A/person,MATCH
+4.4 night152-clean,R2-A,rec_car,0.735,0.735294,0.000294,fusion_region\analysis.json,night152-clean/objects/R2-A/car,MATCH
+4.4 night152-clean,R1-B,pearson,0.559,0.558646,0.000354,fusion_region\analysis.json,night152-clean/abs/R1-B/pearson,MATCH
+4.4 night152-clean,R1-B,hot_frac,0.608,0.608399,0.000399,fusion_region\analysis.json,night152-clean/abs/R1-B/hot_frac,MATCH
+4.4 night152-clean,R1-B,hot_z_med,0.372,0.372458,0.000458,fusion_region\analysis.json,night152-clean/abs/R1-B/hot_z_med,MATCH
+4.4 night152-clean,R1-B,hot_precision,0.59,0.589679,0.000321,fusion_region\analysis.json,night152-clean/abs/R1-B/hot_precision,MATCH
+4.4 night152-clean,R1-B,false_hot_per_img,6.13,6.132653,0.002653,fusion_region\analysis.json,night152-clean/abs/R1-B/false_hot_per_img,MATCH
+4.4 night152-clean,R1-B,dists,0.196,0.195976,0.000024,fusion_region\analysis.json,night152-clean/abs/R1-B/dists,MATCH
+4.4 night152-clean,R1-B,lpips,0.252,0.252433,0.000433,fusion_region\analysis.json,night152-clean/abs/R1-B/lpips,MATCH
+4.4 night152-clean,R1-B,psnr,25.71,25.711405,0.001405,fusion_region\analysis.json,night152-clean/abs/R1-B/psnr,MATCH
+4.4 night152-clean,R1-B,ssim,0.722,0.722345,0.000345,fusion_region\analysis.json,night152-clean/abs/R1-B/ssim,MATCH
+4.4 night152-clean,R1-B,mef1_stretch,0.624,0.623518,0.000482,fusion_region\analysis.json,night152-clean/abs/R1-B/mef1_stretch,MATCH
+4.4 night152-clean,R1-B,c_hall,0.127,0.127080,0.000080,fusion_region\analysis.json,night152-clean/abs/R1-B/c_hall,MATCH
+4.4 night152-clean,R1-B,c_lost,0.412,0.412253,0.000253,fusion_region\analysis.json,night152-clean/abs/R1-B/c_lost,MATCH
+4.4 night152-clean,R1-B,mean_int,16.71,16.705887,0.004113,fusion_region\analysis.json,night152-clean/abs/R1-B/mean_int,MATCH_ROUNDING
+4.4 night152-clean,R1-B,rec_person,0.646,0.646409,0.000409,fusion_region\analysis.json,night152-clean/objects/R1-B/person,MATCH
+4.4 night152-clean,R1-B,rec_car,0.706,0.705882,0.000118,fusion_region\analysis.json,night152-clean/objects/R1-B/car,MATCH
+4.4 night152-clean,R2-B,pearson,0.599,0.599131,0.000131,fusion_region\analysis.json,night152-clean/abs/R2-B/pearson,MATCH
+4.4 night152-clean,R2-B,hot_frac,0.677,0.677281,0.000281,fusion_region\analysis.json,night152-clean/abs/R2-B/hot_frac,MATCH
+4.4 night152-clean,R2-B,hot_z_med,0.457,0.457126,0.000126,fusion_region\analysis.json,night152-clean/abs/R2-B/hot_z_med,MATCH
+4.4 night152-clean,R2-B,hot_precision,0.706,0.706426,0.000426,fusion_region\analysis.json,night152-clean/abs/R2-B/hot_precision,MATCH
+4.4 night152-clean,R2-B,false_hot_per_img,3.35,3.346939,0.003061,fusion_region\analysis.json,night152-clean/abs/R2-B/false_hot_per_img,MATCH
+4.4 night152-clean,R2-B,dists,0.204,0.203810,0.000190,fusion_region\analysis.json,night152-clean/abs/R2-B/dists,MATCH
+4.4 night152-clean,R2-B,lpips,0.244,0.244198,0.000198,fusion_region\analysis.json,night152-clean/abs/R2-B/lpips,MATCH
+4.4 night152-clean,R2-B,psnr,26.69,26.689260,0.000740,fusion_region\analysis.json,night152-clean/abs/R2-B/psnr,MATCH
+4.4 night152-clean,R2-B,ssim,0.736,0.735597,0.000403,fusion_region\analysis.json,night152-clean/abs/R2-B/ssim,MATCH
+4.4 night152-clean,R2-B,mef1_stretch,0.657,0.656934,0.000066,fusion_region\analysis.json,night152-clean/abs/R2-B/mef1_stretch,MATCH
+4.4 night152-clean,R2-B,c_hall,0.14,0.139561,0.000439,fusion_region\analysis.json,night152-clean/abs/R2-B/c_hall,MATCH
+4.4 night152-clean,R2-B,c_lost,0.383,0.383008,0.000008,fusion_region\analysis.json,night152-clean/abs/R2-B/c_lost,MATCH
+4.4 night152-clean,R2-B,mean_int,16.26,16.261246,0.001246,fusion_region\analysis.json,night152-clean/abs/R2-B/mean_int,MATCH
+4.4 night152-clean,R2-B,rec_person,0.652,0.651934,0.000066,fusion_region\analysis.json,night152-clean/objects/R2-B/person,MATCH
+4.4 night152-clean,R2-B,rec_car,0.794,0.794118,0.000118,fusion_region\analysis.json,night152-clean/objects/R2-B/car,MATCH
+4.5 night152,R1-A − TG,Δrec_person,0.02,0.020339,0.000339,fusion_region\objects_paired\paired.csv,night152/person/R1-A-ThermalGen,MATCH
+4.5 night152,R1-A − TG,Δrec_person CI_lo,-0.017,-0.016952,0.000048,fusion_region\objects_paired\paired.csv,night152/person/R1-A-ThermalGen,MATCH
+4.5 night152,R1-A − TG,Δrec_person CI_hi,0.06,0.060201,0.000201,fusion_region\objects_paired\paired.csv,night152/person/R1-A-ThermalGen,MATCH
+4.5 night152,R1-A − TG,Δrec_car,0.0,0.000000,0.000000,fusion_region\objects_paired\paired.csv,night152/car/R1-A-ThermalGen,MATCH
+4.5 night152,R1-A − TG,Δrec_car CI_lo,-0.156,-0.155573,0.000427,fusion_region\objects_paired\paired.csv,night152/car/R1-A-ThermalGen,MATCH
+4.5 night152,R1-A − TG,Δrec_car CI_hi,0.149,0.148936,0.000064,fusion_region\objects_paired\paired.csv,night152/car/R1-A-ThermalGen,MATCH
+4.5 night152,R1-A − TG,Δpearson,-0.032,-0.032386,0.000386,fusion_region\analysis.json,night152/pairs/R1-A − TG/pearson,MATCH
+4.5 night152,R1-A − TG,Δpearson CI_lo,-0.041,-0.040618,0.000382,fusion_region\analysis.json,night152/pairs/R1-A − TG/pearson,MATCH
+4.5 night152,R1-A − TG,Δpearson CI_hi,-0.024,-0.023896,0.000104,fusion_region\analysis.json,night152/pairs/R1-A − TG/pearson,MATCH
+4.5 night152,R1-A − TG,Δhot_frac,-0.002,-0.001534,0.000466,fusion_region\analysis.json,night152/pairs/R1-A − TG/hot_frac,MATCH
+4.5 night152,R1-A − TG,Δhot_precision,-0.073,-0.072802,0.000198,fusion_region\analysis.json,night152/pairs/R1-A − TG/hot_precision,MATCH
+4.5 night152,R1-A − TG,Δfalse_hot_per_img,3.76,3.763158,0.003158,fusion_region\analysis.json,night152/pairs/R1-A − TG/false_hot_per_img,MATCH
+4.5 night152,R1-A − TG,Δfalse_hot_per_img CI_lo,3.27,3.269572,0.000428,fusion_region\analysis.json,night152/pairs/R1-A − TG/false_hot_per_img,MATCH
+4.5 night152,R1-A − TG,Δfalse_hot_per_img CI_hi,4.24,4.236842,0.003158,fusion_region\analysis.json,night152/pairs/R1-A − TG/false_hot_per_img,MATCH
+4.5 night152,R1-A − TG,Δdists,0.004,0.003769,0.000231,fusion_region\analysis.json,night152/pairs/R1-A − TG/dists,MATCH
+4.5 night152,R1-A − TG,Δpsnr,-0.58,-0.583322,0.003322,fusion_region\analysis.json,night152/pairs/R1-A − TG/psnr,MATCH
+4.5 night152,R2-A − TG,Δrec_person,0.024,0.023729,0.000271,fusion_region\objects_paired\paired.csv,night152/person/R2-A-ThermalGen,MATCH
+4.5 night152,R2-A − TG,Δrec_person CI_lo,-0.035,-0.034965,0.000035,fusion_region\objects_paired\paired.csv,night152/person/R2-A-ThermalGen,MATCH
+4.5 night152,R2-A − TG,Δrec_person CI_hi,0.077,0.077219,0.000219,fusion_region\objects_paired\paired.csv,night152/person/R2-A-ThermalGen,MATCH
+4.5 night152,R2-A − TG,Δrec_car,0.049,0.048780,0.000220,fusion_region\objects_paired\paired.csv,night152/car/R2-A-ThermalGen,MATCH
+4.5 night152,R2-A − TG,Δrec_car CI_lo,-0.143,-0.142857,0.000143,fusion_region\objects_paired\paired.csv,night152/car/R2-A-ThermalGen,MATCH
+4.5 night152,R2-A − TG,Δrec_car CI_hi,0.222,0.222222,0.000222,fusion_region\objects_paired\paired.csv,night152/car/R2-A-ThermalGen,MATCH
+4.5 night152,R2-A − TG,Δpearson,-0.025,-0.024766,0.000234,fusion_region\analysis.json,night152/pairs/R2-A − TG/pearson,MATCH
+4.5 night152,R2-A − TG,Δpearson CI_lo,-0.038,-0.038457,0.000457,fusion_region\analysis.json,night152/pairs/R2-A − TG/pearson,MATCH
+4.5 night152,R2-A − TG,Δpearson CI_hi,-0.011,-0.011361,0.000361,fusion_region\analysis.json,night152/pairs/R2-A − TG/pearson,MATCH
+4.5 night152,R2-A − TG,Δhot_frac,0.038,0.038018,0.000018,fusion_region\analysis.json,night152/pairs/R2-A − TG/hot_frac,MATCH
+4.5 night152,R2-A − TG,Δhot_precision,0.025,0.024899,0.000101,fusion_region\analysis.json,night152/pairs/R2-A − TG/hot_precision,MATCH
+4.5 night152,R2-A − TG,Δfalse_hot_per_img,0.92,0.921053,0.001053,fusion_region\analysis.json,night152/pairs/R2-A − TG/false_hot_per_img,MATCH
+4.5 night152,R2-A − TG,Δfalse_hot_per_img CI_lo,0.57,0.565789,0.004211,fusion_region\analysis.json,night152/pairs/R2-A − TG/false_hot_per_img,MATCH
+4.5 night152,R2-A − TG,Δfalse_hot_per_img CI_hi,1.3,1.302632,0.002632,fusion_region\analysis.json,night152/pairs/R2-A − TG/false_hot_per_img,MATCH
+4.5 night152,R2-A − TG,Δdists,0.018,0.018100,0.000100,fusion_region\analysis.json,night152/pairs/R2-A − TG/dists,MATCH
+4.5 night152,R2-A − TG,Δpsnr,0.26,0.261998,0.001998,fusion_region\analysis.json,night152/pairs/R2-A − TG/psnr,MATCH
+4.5 night152,R1-B − TG,Δrec_person,0.122,0.122034,0.000034,fusion_region\objects_paired\paired.csv,night152/person/R1-B-ThermalGen,MATCH
+4.5 night152,R1-B − TG,Δrec_person CI_lo,0.075,0.075223,0.000223,fusion_region\objects_paired\paired.csv,night152/person/R1-B-ThermalGen,MATCH
+4.5 night152,R1-B − TG,Δrec_person CI_hi,0.175,0.174730,0.000270,fusion_region\objects_paired\paired.csv,night152/person/R1-B-ThermalGen,MATCH
+4.5 night152,R1-B − TG,Δrec_car,0.049,0.048780,0.000220,fusion_region\objects_paired\paired.csv,night152/car/R1-B-ThermalGen,MATCH
+4.5 night152,R1-B − TG,Δrec_car CI_lo,-0.103,-0.102564,0.000436,fusion_region\objects_paired\paired.csv,night152/car/R1-B-ThermalGen,MATCH
+4.5 night152,R1-B − TG,Δrec_car CI_hi,0.195,0.195135,0.000135,fusion_region\objects_paired\paired.csv,night152/car/R1-B-ThermalGen,MATCH
+4.5 night152,R1-B − TG,Δpearson,-0.0,-0.000469,0.000469,fusion_region\analysis.json,night152/pairs/R1-B − TG/pearson,MATCH
+4.5 night152,R1-B − TG,Δpearson CI_lo,-0.0102,-0.010209,0.000009,fusion_region\analysis.json,night152/pairs/R1-B − TG/pearson,MATCH
+4.5 night152,R1-B − TG,Δpearson CI_hi,0.01,0.009721,0.000279,fusion_region\analysis.json,night152/pairs/R1-B − TG/pearson,MATCH
+4.5 night152,R1-B − TG,Δhot_frac,0.039,0.039010,0.000010,fusion_region\analysis.json,night152/pairs/R1-B − TG/hot_frac,MATCH
+4.5 night152,R1-B − TG,Δhot_precision,-0.043,-0.043100,0.000100,fusion_region\analysis.json,night152/pairs/R1-B − TG/hot_precision,MATCH
+4.5 night152,R1-B − TG,Δfalse_hot_per_img,3.0,3.000000,0.000000,fusion_region\analysis.json,night152/pairs/R1-B − TG/false_hot_per_img,MATCH
+4.5 night152,R1-B − TG,Δfalse_hot_per_img CI_lo,2.55,2.552467,0.002467,fusion_region\analysis.json,night152/pairs/R1-B − TG/false_hot_per_img,MATCH
+4.5 night152,R1-B − TG,Δfalse_hot_per_img CI_hi,3.46,3.460526,0.000526,fusion_region\analysis.json,night152/pairs/R1-B − TG/false_hot_per_img,MATCH
+4.5 night152,R1-B − TG,Δdists,-0.002,-0.001953,0.000047,fusion_region\analysis.json,night152/pairs/R1-B − TG/dists,MATCH
+4.5 night152,R1-B − TG,Δpsnr,-0.27,-0.273642,0.003642,fusion_region\analysis.json,night152/pairs/R1-B − TG/psnr,MATCH
+4.5 night152,R2-B − TG,Δrec_person,0.129,0.128814,0.000186,fusion_region\objects_paired\paired.csv,night152/person/R2-B-ThermalGen,MATCH
+4.5 night152,R2-B − TG,Δrec_person CI_lo,0.074,0.073577,0.000423,fusion_region\objects_paired\paired.csv,night152/person/R2-B-ThermalGen,MATCH
+4.5 night152,R2-B − TG,Δrec_person CI_hi,0.183,0.182725,0.000275,fusion_region\objects_paired\paired.csv,night152/person/R2-B-ThermalGen,MATCH
+4.5 night152,R2-B − TG,Δrec_car,0.171,0.170732,0.000268,fusion_region\objects_paired\paired.csv,night152/car/R2-B-ThermalGen,MATCH
+4.5 night152,R2-B − TG,Δrec_car CI_lo,0.0,0.000000,0.000000,fusion_region\objects_paired\paired.csv,night152/car/R2-B-ThermalGen,MATCH
+4.5 night152,R2-B − TG,Δrec_car CI_hi,0.324,0.324324,0.000324,fusion_region\objects_paired\paired.csv,night152/car/R2-B-ThermalGen,MATCH
+4.5 night152,R2-B − TG,Δpearson,0.036,0.035883,0.000117,fusion_region\analysis.json,night152/pairs/R2-B − TG/pearson,MATCH
+4.5 night152,R2-B − TG,Δpearson CI_lo,0.023,0.022989,0.000011,fusion_region\analysis.json,night152/pairs/R2-B − TG/pearson,MATCH
+4.5 night152,R2-B − TG,Δpearson CI_hi,0.049,0.048695,0.000305,fusion_region\analysis.json,night152/pairs/R2-B − TG/pearson,MATCH
+4.5 night152,R2-B − TG,Δhot_frac,0.097,0.097323,0.000323,fusion_region\analysis.json,night152/pairs/R2-B − TG/hot_frac,MATCH
+4.5 night152,R2-B − TG,Δhot_precision,0.061,0.060750,0.000250,fusion_region\analysis.json,night152/pairs/R2-B − TG/hot_precision,MATCH
+4.5 night152,R2-B − TG,Δfalse_hot_per_img,0.3,0.302632,0.002632,fusion_region\analysis.json,night152/pairs/R2-B − TG/false_hot_per_img,MATCH
+4.5 night152,R2-B − TG,Δfalse_hot_per_img CI_lo,-0.1,-0.098684,0.001316,fusion_region\analysis.json,night152/pairs/R2-B − TG/false_hot_per_img,MATCH
+4.5 night152,R2-B − TG,Δfalse_hot_per_img CI_hi,0.72,0.717105,0.002895,fusion_region\analysis.json,night152/pairs/R2-B − TG/false_hot_per_img,MATCH
+4.5 night152,R2-B − TG,Δdists,0.006,0.006179,0.000179,fusion_region\analysis.json,night152/pairs/R2-B − TG/dists,MATCH
+4.5 night152,R2-B − TG,Δdists CI_lo,0.003,0.003045,0.000045,fusion_region\analysis.json,night152/pairs/R2-B − TG/dists,MATCH
+4.5 night152,R2-B − TG,Δdists CI_hi,0.009,0.009492,0.000492,fusion_region\analysis.json,night152/pairs/R2-B − TG/dists,MATCH
+4.5 night152,R2-B − TG,Δpsnr,0.69,0.688597,0.001403,fusion_region\analysis.json,night152/pairs/R2-B − TG/psnr,MATCH
+4.5 night152-clean,R1-A − TG,Δrec_person,0.028,0.027624,0.000376,fusion_region\objects_paired\paired.csv,night152-clean/person/R1-A-ThermalGen,MATCH
+4.5 night152-clean,R1-A − TG,Δrec_person CI_lo,-0.017,-0.016575,0.000425,fusion_region\objects_paired\paired.csv,night152-clean/person/R1-A-ThermalGen,MATCH
+4.5 night152-clean,R1-A − TG,Δrec_person CI_hi,0.074,0.073689,0.000311,fusion_region\objects_paired\paired.csv,night152-clean/person/R1-A-ThermalGen,MATCH
+4.5 night152-clean,R1-A − TG,Δpearson,-0.023,-0.023446,0.000446,fusion_region\analysis.json,night152-clean/pairs/R1-A − TG/pearson,MATCH
+4.5 night152-clean,R1-A − TG,Δpearson CI_lo,-0.033,-0.033463,0.000463,fusion_region\analysis.json,night152-clean/pairs/R1-A − TG/pearson,MATCH
+4.5 night152-clean,R1-A − TG,Δpearson CI_hi,-0.013,-0.013175,0.000175,fusion_region\analysis.json,night152-clean/pairs/R1-A − TG/pearson,MATCH
+4.5 night152-clean,R1-A − TG,Δhot_frac,0.007,0.007310,0.000310,fusion_region\analysis.json,night152-clean/pairs/R1-A − TG/hot_frac,MATCH
+4.5 night152-clean,R1-A − TG,Δhot_precision,-0.042,-0.042014,0.000014,fusion_region\analysis.json,night152-clean/pairs/R1-A − TG/hot_precision,MATCH
+4.5 night152-clean,R1-A − TG,Δfalse_hot_per_img,3.42,3.418367,0.001633,fusion_region\analysis.json,night152-clean/pairs/R1-A − TG/false_hot_per_img,MATCH
+4.5 night152-clean,R1-A − TG,Δfalse_hot_per_img CI_lo,2.84,2.836480,0.003520,fusion_region\analysis.json,night152-clean/pairs/R1-A − TG/false_hot_per_img,MATCH
+4.5 night152-clean,R1-A − TG,Δfalse_hot_per_img CI_hi,4.01,4.010204,0.000204,fusion_region\analysis.json,night152-clean/pairs/R1-A − TG/false_hot_per_img,MATCH
+4.5 night152-clean,R1-A − TG,Δdists,0.002,0.002159,0.000159,fusion_region\analysis.json,night152-clean/pairs/R1-A − TG/dists,MATCH
+4.5 night152-clean,R1-A − TG,Δpsnr,-0.5,-0.500461,0.000461,fusion_region\analysis.json,night152-clean/pairs/R1-A − TG/psnr,MATCH
+4.5 night152-clean,R2-A − TG,Δrec_person,0.011,0.011050,0.000050,fusion_region\objects_paired\paired.csv,night152-clean/person/R2-A-ThermalGen,MATCH
+4.5 night152-clean,R2-A − TG,Δrec_person CI_lo,-0.064,-0.064328,0.000328,fusion_region\objects_paired\paired.csv,night152-clean/person/R2-A-ThermalGen,MATCH
+4.5 night152-clean,R2-A − TG,Δrec_person CI_hi,0.085,0.084658,0.000342,fusion_region\objects_paired\paired.csv,night152-clean/person/R2-A-ThermalGen,MATCH
+4.5 night152-clean,R2-A − TG,Δpearson,-0.019,-0.019482,0.000482,fusion_region\analysis.json,night152-clean/pairs/R2-A − TG/pearson,MATCH
+4.5 night152-clean,R2-A − TG,Δpearson CI_lo,-0.037,-0.037164,0.000164,fusion_region\analysis.json,night152-clean/pairs/R2-A − TG/pearson,MATCH
+4.5 night152-clean,R2-A − TG,Δpearson CI_hi,-0.002,-0.001665,0.000335,fusion_region\analysis.json,night152-clean/pairs/R2-A − TG/pearson,MATCH
+4.5 night152-clean,R2-A − TG,Δhot_frac,0.048,0.047512,0.000488,fusion_region\analysis.json,night152-clean/pairs/R2-A − TG/hot_frac,MATCH
+4.5 night152-clean,R2-A − TG,Δhot_precision,0.047,0.046867,0.000133,fusion_region\analysis.json,night152-clean/pairs/R2-A − TG/hot_precision,MATCH
+4.5 night152-clean,R2-A − TG,Δfalse_hot_per_img,0.76,0.755102,0.004898,fusion_region\analysis.json,night152-clean/pairs/R2-A − TG/false_hot_per_img,MATCH
+4.5 night152-clean,R2-A − TG,Δfalse_hot_per_img CI_lo,0.26,0.255102,0.004898,fusion_region\analysis.json,night152-clean/pairs/R2-A − TG/false_hot_per_img,MATCH
+4.5 night152-clean,R2-A − TG,Δfalse_hot_per_img CI_hi,1.26,1.255102,0.004898,fusion_region\analysis.json,night152-clean/pairs/R2-A − TG/false_hot_per_img,MATCH
+4.5 night152-clean,R2-A − TG,Δdists,0.015,0.015224,0.000224,fusion_region\analysis.json,night152-clean/pairs/R2-A − TG/dists,MATCH
+4.5 night152-clean,R2-A − TG,Δpsnr,0.32,0.321929,0.001929,fusion_region\analysis.json,night152-clean/pairs/R2-A − TG/psnr,MATCH
+4.5 night152-clean,R1-B − TG,Δrec_person,0.155,0.154696,0.000304,fusion_region\objects_paired\paired.csv,night152-clean/person/R1-B-ThermalGen,MATCH
+4.5 night152-clean,R1-B − TG,Δrec_person CI_lo,0.089,0.088534,0.000466,fusion_region\objects_paired\paired.csv,night152-clean/person/R1-B-ThermalGen,MATCH
+4.5 night152-clean,R1-B − TG,Δrec_person CI_hi,0.219,0.218763,0.000237,fusion_region\objects_paired\paired.csv,night152-clean/person/R1-B-ThermalGen,MATCH
+4.5 night152-clean,R1-B − TG,Δpearson,0.012,0.012298,0.000298,fusion_region\analysis.json,night152-clean/pairs/R1-B − TG/pearson,MATCH
+4.5 night152-clean,R1-B − TG,Δpearson CI_lo,0.0,0.000344,0.000344,fusion_region\analysis.json,night152-clean/pairs/R1-B − TG/pearson,MATCH
+4.5 night152-clean,R1-B − TG,Δpearson CI_hi,0.024,0.024016,0.000016,fusion_region\analysis.json,night152-clean/pairs/R1-B − TG/pearson,MATCH
+4.5 night152-clean,R1-B − TG,Δhot_frac,0.063,0.062980,0.000020,fusion_region\analysis.json,night152-clean/pairs/R1-B − TG/hot_frac,MATCH
+4.5 night152-clean,R1-B − TG,Δhot_precision,-0.007,-0.007338,0.000338,fusion_region\analysis.json,night152-clean/pairs/R1-B − TG/hot_precision,MATCH
+4.5 night152-clean,R1-B − TG,Δfalse_hot_per_img,2.6,2.602041,0.002041,fusion_region\analysis.json,night152-clean/pairs/R1-B − TG/false_hot_per_img,MATCH
+4.5 night152-clean,R1-B − TG,Δfalse_hot_per_img CI_lo,2.03,2.030612,0.000612,fusion_region\analysis.json,night152-clean/pairs/R1-B − TG/false_hot_per_img,MATCH
+4.5 night152-clean,R1-B − TG,Δfalse_hot_per_img CI_hi,3.18,3.183673,0.003673,fusion_region\analysis.json,night152-clean/pairs/R1-B − TG/false_hot_per_img,MATCH
+4.5 night152-clean,R1-B − TG,Δdists,-0.005,-0.004761,0.000239,fusion_region\analysis.json,night152-clean/pairs/R1-B − TG/dists,MATCH
+4.5 night152-clean,R1-B − TG,Δpsnr,-0.16,-0.157545,0.002455,fusion_region\analysis.json,night152-clean/pairs/R1-B − TG/psnr,MATCH
+4.5 night152-clean,R2-B − TG,Δrec_person,0.16,0.160221,0.000221,fusion_region\objects_paired\paired.csv,night152-clean/person/R2-B-ThermalGen,MATCH
+4.5 night152-clean,R2-B − TG,Δrec_person CI_lo,0.092,0.092294,0.000294,fusion_region\objects_paired\paired.csv,night152-clean/person/R2-B-ThermalGen,MATCH
+4.5 night152-clean,R2-B − TG,Δrec_person CI_hi,0.229,0.229302,0.000302,fusion_region\objects_paired\paired.csv,night152-clean/person/R2-B-ThermalGen,MATCH
+4.5 night152-clean,R2-B − TG,Δpearson,0.053,0.052783,0.000217,fusion_region\analysis.json,night152-clean/pairs/R2-B − TG/pearson,MATCH
+4.5 night152-clean,R2-B − TG,Δpearson CI_lo,0.038,0.038124,0.000124,fusion_region\analysis.json,night152-clean/pairs/R2-B − TG/pearson,MATCH
+4.5 night152-clean,R2-B − TG,Δpearson CI_hi,0.068,0.067559,0.000441,fusion_region\analysis.json,night152-clean/pairs/R2-B − TG/pearson,MATCH
+4.5 night152-clean,R2-B − TG,Δhot_frac,0.132,0.131862,0.000138,fusion_region\analysis.json,night152-clean/pairs/R2-B − TG/hot_frac,MATCH
+4.5 night152-clean,R2-B − TG,Δhot_precision,0.109,0.109408,0.000408,fusion_region\analysis.json,night152-clean/pairs/R2-B − TG/hot_precision,MATCH
+4.5 night152-clean,R2-B − TG,Δfalse_hot_per_img,-0.18,-0.183673,0.003673,fusion_region\analysis.json,night152-clean/pairs/R2-B − TG/false_hot_per_img,MATCH
+4.5 night152-clean,R2-B − TG,Δfalse_hot_per_img CI_lo,-0.7,-0.704082,0.004082,fusion_region\analysis.json,night152-clean/pairs/R2-B − TG/false_hot_per_img,MATCH
+4.5 night152-clean,R2-B − TG,Δfalse_hot_per_img CI_hi,0.33,0.326531,0.003469,fusion_region\analysis.json,night152-clean/pairs/R2-B − TG/false_hot_per_img,MATCH
+4.5 night152-clean,R2-B − TG,Δdists,0.003,0.003073,0.000073,fusion_region\analysis.json,night152-clean/pairs/R2-B − TG/dists,MATCH
+4.5 night152-clean,R2-B − TG,Δdists CI_lo,-0.001,-0.000955,0.000045,fusion_region\analysis.json,night152-clean/pairs/R2-B − TG/dists,MATCH
+4.5 night152-clean,R2-B − TG,Δdists CI_hi,0.007,0.007010,0.000010,fusion_region\analysis.json,night152-clean/pairs/R2-B − TG/dists,MATCH
+4.5 night152-clean,R2-B − TG,Δpsnr,0.82,0.820310,0.000310,fusion_region\analysis.json,night152-clean/pairs/R2-B − TG/psnr,MATCH
+4.6 night152,R2-B − B,Δrec_person,0.054,0.054237,0.000237,fusion_region\objects_paired\paired.csv,night152/person/R2-B-TherA_VLM4b_night_darkinit,MATCH
+4.6 night152,R2-B − B,Δrec_person CI_lo,0.007,0.006755,0.000245,fusion_region\objects_paired\paired.csv,night152/person/R2-B-TherA_VLM4b_night_darkinit,MATCH
+4.6 night152,R2-B − B,Δrec_person CI_hi,0.103,0.102667,0.000333,fusion_region\objects_paired\paired.csv,night152/person/R2-B-TherA_VLM4b_night_darkinit,MATCH
+4.6 night152,R2-B − B,Δrec_car,0.146,0.146341,0.000341,fusion_region\objects_paired\paired.csv,night152/car/R2-B-TherA_VLM4b_night_darkinit,MATCH
+4.6 night152,R2-B − B,Δrec_car CI_lo,0.028,0.027759,0.000241,fusion_region\objects_paired\paired.csv,night152/car/R2-B-TherA_VLM4b_night_darkinit,MATCH
+4.6 night152,R2-B − B,Δrec_car CI_hi,0.265,0.264721,0.000279,fusion_region\objects_paired\paired.csv,night152/car/R2-B-TherA_VLM4b_night_darkinit,MATCH
+4.6 night152,R2-B − B,Δpearson,0.154,0.153877,0.000123,fusion_region\analysis.json,night152/pairs/R2-B − B/pearson,MATCH
+4.6 night152,R2-B − B,Δhot_precision,0.123,0.123194,0.000194,fusion_region\analysis.json,night152/pairs/R2-B − B/hot_precision,MATCH
+4.6 night152,R2-B − B,Δfalse_hot_per_img,-2.28,-2.276316,0.003684,fusion_region\analysis.json,night152/pairs/R2-B − B/false_hot_per_img,MATCH
+4.6 night152,R2-B − B,Δdists,-0.024,-0.023997,0.000003,fusion_region\analysis.json,night152/pairs/R2-B − B/dists,MATCH
+4.6 night152,R2-B − B,Δpsnr,2.92,2.917331,0.002669,fusion_region\analysis.json,night152/pairs/R2-B − B/psnr,MATCH
+4.6 night152,R1-B − B,Δrec_person,0.047,0.047458,0.000458,fusion_region\objects_paired\paired.csv,night152/person/R1-B-TherA_VLM4b_night_darkinit,MATCH
+4.6 night152,R1-B − B,Δrec_person CI_lo,0.0,0.000000,0.000000,fusion_region\objects_paired\paired.csv,night152/person/R1-B-TherA_VLM4b_night_darkinit,MATCH
+4.6 night152,R1-B − B,Δrec_person CI_hi,0.1,0.100008,0.000008,fusion_region\objects_paired\paired.csv,night152/person/R1-B-TherA_VLM4b_night_darkinit,MATCH
+4.6 night152,R1-B − B,Δrec_car,0.024,0.024390,0.000390,fusion_region\objects_paired\paired.csv,night152/car/R1-B-TherA_VLM4b_night_darkinit,MATCH
+4.6 night152,R1-B − B,Δpearson,0.118,0.117525,0.000475,fusion_region\analysis.json,night152/pairs/R1-B − B/pearson,MATCH
+4.6 night152,R1-B − B,Δhot_precision,0.019,0.019345,0.000345,fusion_region\analysis.json,night152/pairs/R1-B − B/hot_precision,MATCH
+4.6 night152,R1-B − B,Δfalse_hot_per_img,0.42,0.421053,0.001053,fusion_region\analysis.json,night152/pairs/R1-B − B/false_hot_per_img,MATCH
+4.6 night152,R1-B − B,Δdists,-0.032,-0.032129,0.000129,fusion_region\analysis.json,night152/pairs/R1-B − B/dists,MATCH
+4.6 night152,R1-B − B,Δpsnr,1.96,1.955091,0.004909,fusion_region\analysis.json,night152/pairs/R1-B − B/psnr,MATCH
+4.6 night152,R1-B − R2-B,Δrec_person,-0.007,-0.006780,0.000220,fusion_region\objects_paired\paired.csv,night152/person/R1-B-R2-B,MATCH
+4.6 night152,R1-B − R2-B,Δrec_person CI_lo,-0.044,-0.043670,0.000330,fusion_region\objects_paired\paired.csv,night152/person/R1-B-R2-B,MATCH
+4.6 night152,R1-B − R2-B,Δrec_person CI_hi,0.03,0.030116,0.000116,fusion_region\objects_paired\paired.csv,night152/person/R1-B-R2-B,MATCH
+4.6 night152,R1-B − R2-B,Δrec_car,-0.122,-0.121951,0.000049,fusion_region\objects_paired\paired.csv,night152/car/R1-B-R2-B,MATCH
+4.6 night152,R1-B − R2-B,Δrec_car CI_lo,-0.263,-0.263158,0.000158,fusion_region\objects_paired\paired.csv,night152/car/R1-B-R2-B,MATCH
+4.6 night152,R1-B − R2-B,Δrec_car CI_hi,0.0,0.000000,0.000000,fusion_region\objects_paired\paired.csv,night152/car/R1-B-R2-B,MATCH
+4.6 night152,R1-B − R2-B,Δpearson,-0.036,-0.036352,0.000352,fusion_region\analysis.json,night152/pairs/R1-B − R2-B/pearson,MATCH
+4.6 night152,R1-B − R2-B,Δpearson CI_lo,-0.044,-0.043830,0.000170,fusion_region\analysis.json,night152/pairs/R1-B − R2-B/pearson,MATCH
+4.6 night152,R1-B − R2-B,Δpearson CI_hi,-0.029,-0.028821,0.000179,fusion_region\analysis.json,night152/pairs/R1-B − R2-B/pearson,MATCH
+4.6 night152,R1-B − R2-B,Δhot_precision,-0.104,-0.103850,0.000150,fusion_region\analysis.json,night152/pairs/R1-B − R2-B/hot_precision,MATCH
+4.6 night152,R1-B − R2-B,Δfalse_hot_per_img,2.7,2.697368,0.002632,fusion_region\analysis.json,night152/pairs/R1-B − R2-B/false_hot_per_img,MATCH
+4.6 night152,R1-B − R2-B,Δfalse_hot_per_img CI_lo,2.3,2.302632,0.002632,fusion_region\analysis.json,night152/pairs/R1-B − R2-B/false_hot_per_img,MATCH
+4.6 night152,R1-B − R2-B,Δfalse_hot_per_img CI_hi,3.13,3.125000,0.005000,fusion_region\analysis.json,night152/pairs/R1-B − R2-B/false_hot_per_img,MATCH
+4.6 night152,R1-B − R2-B,Δdists,-0.008,-0.008132,0.000132,fusion_region\analysis.json,night152/pairs/R1-B − R2-B/dists,MATCH
+4.6 night152,R1-B − R2-B,Δpsnr,-0.96,-0.962239,0.002239,fusion_region\analysis.json,night152/pairs/R1-B − R2-B/psnr,MATCH
+4.6 night152,R1-A − R2-A,Δrec_person,-0.003,-0.003390,0.000390,fusion_region\objects_paired\paired.csv,night152/person/R1-A-R2-A,MATCH
+4.6 night152,R1-A − R2-A,Δrec_car,-0.049,-0.048780,0.000220,fusion_region\objects_paired\paired.csv,night152/car/R1-A-R2-A,MATCH
+4.6 night152,R1-A − R2-A,Δpearson,-0.008,-0.007619,0.000381,fusion_region\analysis.json,night152/pairs/R1-A − R2-A/pearson,MATCH
+4.6 night152,R1-A − R2-A,Δhot_precision,-0.098,-0.097701,0.000299,fusion_region\analysis.json,night152/pairs/R1-A − R2-A/hot_precision,MATCH
+4.6 night152,R1-A − R2-A,Δfalse_hot_per_img,2.84,2.842105,0.002105,fusion_region\analysis.json,night152/pairs/R1-A − R2-A/false_hot_per_img,MATCH
+4.6 night152,R1-A − R2-A,Δdists,-0.014,-0.014332,0.000332,fusion_region\analysis.json,night152/pairs/R1-A − R2-A/dists,MATCH
+4.6 night152,R1-A − R2-A,Δpsnr,-0.85,-0.845320,0.004680,fusion_region\analysis.json,night152/pairs/R1-A − R2-A/psnr,MATCH
+4.7,R1-A,ceiling_ratio night152,0.14,0.136364,0.003636,fusion_region\analysis.json,night152/ceiling/R1-A,MATCH
+4.7,R1-A,ceiling_ratio night152-clean,0.2,0.200000,0.000000,fusion_region\analysis.json,night152-clean/ceiling/R1-A,MATCH
+4.7,R2-A,ceiling_ratio night152,0.16,0.159091,0.000909,fusion_region\analysis.json,night152/ceiling/R2-A,MATCH
+4.7,R2-A,ceiling_ratio night152-clean,0.08,0.080000,0.000000,fusion_region\analysis.json,night152-clean/ceiling/R2-A,MATCH
+4.7,R1-B,ceiling_ratio night152,0.56,0.562500,0.002500,fusion_region\analysis.json,night152/ceiling/R1-B,MATCH
+4.7,R1-B,ceiling_ratio night152-clean,0.62,0.622222,0.002222,fusion_region\analysis.json,night152-clean/ceiling/R1-B,MATCH
+4.7,R2-B,ceiling_ratio night152,0.59,0.593750,0.003750,fusion_region\analysis.json,night152/ceiling/R2-B,MATCH
+4.7,R2-B,ceiling_ratio night152-clean,0.64,0.644444,0.004444,fusion_region\analysis.json,night152-clean/ceiling/R2-B,MATCH
+4.3 night152,A,rec_person TG,0.505,0.505085,0.000085,fusion_region\analysis.json,night152/objects/ThermalGen/person,MATCH
+4.3 night152,A,rec_person source,0.386,0.386441,0.000441,fusion_region\analysis.json,night152/objects/TherA_NIGHT_darkinit/person,MATCH
+4.3 night152,A,rec_person union,0.654,0.654237,0.000237,fusion_region\analysis.json,night152/union/A/person,MATCH
+4.3 night152,A,rec_car TG,0.634,0.634146,0.000146,fusion_region\analysis.json,night152/objects/ThermalGen/car,MATCH
+4.3 night152,A,rec_car source,0.561,0.560976,0.000024,fusion_region\analysis.json,night152/objects/TherA_NIGHT_darkinit/car,MATCH
+4.3 night152,A,rec_car union,0.878,0.878049,0.000049,fusion_region\analysis.json,night152/union/A/car,MATCH
+4.3 night152,A,n_person_only_source,44.0,44,0.0,fusion_region\objects_v2\per_object_v2.csv,count gt_hot & pred_hot(S) & !pred_hot(TG),MATCH
+4.3 night152,B,rec_person TG,0.505,0.505085,0.000085,fusion_region\analysis.json,night152/objects/ThermalGen/person,MATCH
+4.3 night152,B,rec_person source,0.58,0.579661,0.000339,fusion_region\analysis.json,night152/objects/TherA_VLM4b_night_darkinit/person,MATCH
+4.3 night152,B,rec_person union,0.722,0.722034,0.000034,fusion_region\analysis.json,night152/union/B/person,MATCH
+4.3 night152,B,rec_car TG,0.634,0.634146,0.000146,fusion_region\analysis.json,night152/objects/ThermalGen/car,MATCH
+4.3 night152,B,rec_car source,0.659,0.658537,0.000463,fusion_region\analysis.json,night152/objects/TherA_VLM4b_night_darkinit/car,MATCH
+4.3 night152,B,rec_car union,0.927,0.926829,0.000171,fusion_region\analysis.json,night152/union/B/car,MATCH
+4.3 night152,B,n_person_only_source,64.0,64,0.0,fusion_region\objects_v2\per_object_v2.csv,count gt_hot & pred_hot(S) & !pred_hot(TG),MATCH
+4.3 night152-clean,A,rec_person TG,0.492,0.491713,0.000287,fusion_region\analysis.json,night152-clean/objects/ThermalGen/person,MATCH
+4.3 night152-clean,A,rec_person source,0.354,0.353591,0.000409,fusion_region\analysis.json,night152-clean/objects/TherA_NIGHT_darkinit/person,MATCH
+4.3 night152-clean,A,rec_person union,0.63,0.629834,0.000166,fusion_region\analysis.json,night152-clean/union/A/person,MATCH
+4.3 night152-clean,A,rec_car TG,0.618,0.617647,0.000353,fusion_region\analysis.json,night152-clean/objects/ThermalGen/car,MATCH
+4.3 night152-clean,A,rec_car source,0.588,0.588235,0.000235,fusion_region\analysis.json,night152-clean/objects/TherA_NIGHT_darkinit/car,MATCH
+4.3 night152-clean,A,rec_car union,0.882,0.882353,0.000353,fusion_region\analysis.json,night152-clean/union/A/car,MATCH
+4.3 night152-clean,A,n_person_only_source,25.0,25,0.0,fusion_region\objects_v2\per_object_v2.csv,count gt_hot & pred_hot(S) & !pred_hot(TG),MATCH
+4.3 night152-clean,B,rec_person TG,0.492,0.491713,0.000287,fusion_region\analysis.json,night152-clean/objects/ThermalGen/person,MATCH
+4.3 night152-clean,B,rec_person source,0.597,0.596685,0.000315,fusion_region\analysis.json,night152-clean/objects/TherA_VLM4b_night_darkinit/person,MATCH
+4.3 night152-clean,B,rec_person union,0.74,0.740331,0.000331,fusion_region\analysis.json,night152-clean/union/B/person,MATCH
+4.3 night152-clean,B,rec_car TG,0.618,0.617647,0.000353,fusion_region\analysis.json,night152-clean/objects/ThermalGen/car,MATCH
+4.3 night152-clean,B,rec_car source,0.706,0.705882,0.000118,fusion_region\analysis.json,night152-clean/objects/TherA_VLM4b_night_darkinit/car,MATCH
+4.3 night152-clean,B,rec_car union,0.941,0.941176,0.000176,fusion_region\analysis.json,night152-clean/union/B/car,MATCH
+4.3 night152-clean,B,n_person_only_source,45.0,45,0.0,fusion_region\objects_v2\per_object_v2.csv,count gt_hot & pred_hot(S) & !pred_hot(TG),MATCH
+4.2 night152,F0,pearson,0.569,0.569299,0.000299,P5\results\fusion_night152_256\summary.json,models/F0/pearson[0],MATCH
+4.2 night152,F0,mef1_stretch,0.64,0.639621,0.000379,P5\results\fusion_night152_256\summary.json,models/F0/mef1_stretch[0],MATCH
+4.2 night152,F0,hot_frac,0.584,0.583881,0.000119,P5\results\fusion_night152_256\summary.json,models/F0/hot_frac[0],MATCH
+4.2 night152,F0,hot_z_med,0.413,0.412545,0.000455,P5\results\fusion_night152_256\summary.json,models/F0/hot_z_med[0],MATCH
+4.2 night152,F0,dists,0.203,0.203154,0.000154,P5\results\fusion_night152_256\summary.json,models/F0/dists[0],MATCH
+4.2 night152,F0,lpips,0.247,0.247078,0.000078,P5\results\fusion_night152_256\summary.json,models/F0/lpips[0],MATCH
+4.2 night152,F0,psnr,25.82,25.821285,0.001285,P5\results\fusion_night152_256\summary.json,models/F0/psnr[0],MATCH
+4.2 night152,F0,ssim,0.736,0.735909,0.000091,P5\results\fusion_night152_256\summary.json,models/F0/ssim[0],MATCH
+4.2 night152,F0,c_kept,0.783,0.782695,0.000305,P5\results\fusion_night152_256\summary.json,models/F0/c_kept[0],MATCH
+4.2 night152,F0,c_leak,0.097,0.097469,0.000469,P5\results\fusion_night152_256\summary.json,models/F0/c_leak[0],MATCH
+4.2 night152,F0,c_hall,0.12,0.119836,0.000164,P5\results\fusion_night152_256\summary.json,models/F0/c_hall[0],MATCH
+4.2 night152,F0,c_lost,0.416,0.416472,0.000472,P5\results\fusion_night152_256\summary.json,models/F0/c_lost[0],MATCH
+4.2 night152,F0,mean_int,16.98,16.976986,0.003014,P5\results\fusion_night152_256\summary.json,models/F0/mean_int[0],MATCH_ROUNDING
+4.2 night152,F1,pearson,0.581,0.581252,0.000252,P5\results\fusion_night152_256\summary.json,models/F1/pearson[0],MATCH
+4.2 night152,F1,mef1_stretch,0.589,0.588537,0.000463,P5\results\fusion_night152_256\summary.json,models/F1/mef1_stretch[0],MATCH
+4.2 night152,F1,hot_frac,0.599,0.598648,0.000352,P5\results\fusion_night152_256\summary.json,models/F1/hot_frac[0],MATCH
+4.2 night152,F1,hot_z_med,0.44,0.440390,0.000390,P5\results\fusion_night152_256\summary.json,models/F1/hot_z_med[0],MATCH
+4.2 night152,F1,dists,0.268,0.268268,0.000268,P5\results\fusion_night152_256\summary.json,models/F1/dists[0],MATCH
+4.2 night152,F1,lpips,0.309,0.309088,0.000088,P5\results\fusion_night152_256\summary.json,models/F1/lpips[0],MATCH
+4.2 night152,F1,psnr,26.06,26.056633,0.003367,P5\results\fusion_night152_256\summary.json,models/F1/psnr[0],MATCH
+4.2 night152,F1,ssim,0.749,0.749445,0.000445,P5\results\fusion_night152_256\summary.json,models/F1/ssim[0],MATCH
+4.2 night152,F1,c_kept,0.817,0.817113,0.000113,P5\results\fusion_night152_256\summary.json,models/F1/c_kept[0],MATCH
+4.2 night152,F1,c_leak,0.093,0.092682,0.000318,P5\results\fusion_night152_256\summary.json,models/F1/c_leak[0],MATCH
+4.2 night152,F1,c_hall,0.09,0.090205,0.000205,P5\results\fusion_night152_256\summary.json,models/F1/c_hall[0],MATCH
+4.2 night152,F1,c_lost,0.521,0.520683,0.000317,P5\results\fusion_night152_256\summary.json,models/F1/c_lost[0],MATCH
+4.2 night152,F1,mean_int,16.98,16.983969,0.003969,P5\results\fusion_night152_256\summary.json,models/F1/mean_int[0],MATCH_ROUNDING
+4.2 night152,F2 v1,pearson,0.581,0.580607,0.000393,P5\results\fusion_night152_256\summary.json,models/F2/pearson[0],MATCH
+4.2 night152,F2 v1,mef1_stretch,0.593,0.592901,0.000099,P5\results\fusion_night152_256\summary.json,models/F2/mef1_stretch[0],MATCH
+4.2 night152,F2 v1,hot_frac,0.598,0.598273,0.000273,P5\results\fusion_night152_256\summary.json,models/F2/hot_frac[0],MATCH
+4.2 night152,F2 v1,hot_z_med,0.438,0.438175,0.000175,P5\results\fusion_night152_256\summary.json,models/F2/hot_z_med[0],MATCH
+4.2 night152,F2 v1,dists,0.262,0.262109,0.000109,P5\results\fusion_night152_256\summary.json,models/F2/dists[0],MATCH
+4.2 night152,F2 v1,lpips,0.303,0.302502,0.000498,P5\results\fusion_night152_256\summary.json,models/F2/lpips[0],MATCH
+4.2 night152,F2 v1,psnr,26.04,26.044020,0.004020,P5\results\fusion_night152_256\summary.json,models/F2/psnr[0],MATCH
+4.2 night152,F2 v1,ssim,0.749,0.748632,0.000368,P5\results\fusion_night152_256\summary.json,models/F2/ssim[0],MATCH
+4.2 night152,F2 v1,c_kept,0.814,0.813837,0.000163,P5\results\fusion_night152_256\summary.json,models/F2/c_kept[0],MATCH
+4.2 night152,F2 v1,c_leak,0.09,0.090419,0.000419,P5\results\fusion_night152_256\summary.json,models/F2/c_leak[0],MATCH
+4.2 night152,F2 v1,c_hall,0.096,0.095744,0.000256,P5\results\fusion_night152_256\summary.json,models/F2/c_hall[0],MATCH
+4.2 night152,F2 v1,c_lost,0.513,0.513166,0.000166,P5\results\fusion_night152_256\summary.json,models/F2/c_lost[0],MATCH
+4.2 night152,F2 v1,mean_int,16.98,16.984103,0.004103,P5\results\fusion_night152_256\summary.json,models/F2/mean_int[0],MATCH_ROUNDING
+4.2 night152,F4 v1,pearson,0.587,0.587203,0.000203,P5\results\fusion_night152_256\summary.json,models/F4/pearson[0],MATCH
+4.2 night152,F4 v1,mef1_stretch,0.641,0.640690,0.000310,P5\results\fusion_night152_256\summary.json,models/F4/mef1_stretch[0],MATCH
+4.2 night152,F4 v1,hot_frac,0.6,0.599530,0.000470,P5\results\fusion_night152_256\summary.json,models/F4/hot_frac[0],MATCH
+4.2 night152,F4 v1,hot_z_med,0.427,0.426664,0.000336,P5\results\fusion_night152_256\summary.json,models/F4/hot_z_med[0],MATCH
+4.2 night152,F4 v1,dists,0.216,0.215550,0.000450,P5\results\fusion_night152_256\summary.json,models/F4/dists[0],MATCH
+4.2 night152,F4 v1,lpips,0.266,0.265605,0.000395,P5\results\fusion_night152_256\summary.json,models/F4/lpips[0],MATCH
+4.2 night152,F4 v1,psnr,26.31,26.310615,0.000615,P5\results\fusion_night152_256\summary.json,models/F4/psnr[0],MATCH
+4.2 night152,F4 v1,ssim,0.736,0.736203,0.000203,P5\results\fusion_night152_256\summary.json,models/F4/ssim[0],MATCH
+4.2 night152,F4 v1,c_kept,0.782,0.781773,0.000227,P5\results\fusion_night152_256\summary.json,models/F4/c_kept[0],MATCH
+4.2 night152,F4 v1,c_leak,0.1,0.099646,0.000354,P5\results\fusion_night152_256\summary.json,models/F4/c_leak[0],MATCH
+4.2 night152,F4 v1,c_hall,0.119,0.118582,0.000418,P5\results\fusion_night152_256\summary.json,models/F4/c_hall[0],MATCH
+4.2 night152,F4 v1,c_lost,0.406,0.406105,0.000105,P5\results\fusion_night152_256\summary.json,models/F4/c_lost[0],MATCH
+4.2 night152,F4 v1,mean_int,16.83,16.830590,0.000590,P5\results\fusion_night152_256\summary.json,models/F4/mean_int[0],MATCH
+4.2 night152,F2 v2,pearson,0.581,0.580954,0.000046,P5\results\fusion_night152_darkinit_256\summary.json,models/F2/pearson[0],MATCH
+4.2 night152,F2 v2,mef1_stretch,0.592,0.592034,0.000034,P5\results\fusion_night152_darkinit_256\summary.json,models/F2/mef1_stretch[0],MATCH
+4.2 night152,F2 v2,hot_frac,0.598,0.598100,0.000100,P5\results\fusion_night152_darkinit_256\summary.json,models/F2/hot_frac[0],MATCH
+4.2 night152,F2 v2,hot_z_med,0.44,0.440369,0.000369,P5\results\fusion_night152_darkinit_256\summary.json,models/F2/hot_z_med[0],MATCH
+4.2 night152,F2 v2,dists,0.263,0.263373,0.000373,P5\results\fusion_night152_darkinit_256\summary.json,models/F2/dists[0],MATCH
+4.2 night152,F2 v2,lpips,0.303,0.302719,0.000281,P5\results\fusion_night152_darkinit_256\summary.json,models/F2/lpips[0],MATCH
+4.2 night152,F2 v2,psnr,26.05,26.049692,0.000308,P5\results\fusion_night152_darkinit_256\summary.json,models/F2/psnr[0],MATCH
+4.2 night152,F2 v2,ssim,0.749,0.749106,0.000106,P5\results\fusion_night152_darkinit_256\summary.json,models/F2/ssim[0],MATCH
+4.2 night152,F2 v2,c_kept,0.817,0.816547,0.000453,P5\results\fusion_night152_darkinit_256\summary.json,models/F2/c_kept[0],MATCH
+4.2 night152,F2 v2,c_leak,0.088,0.087749,0.000251,P5\results\fusion_night152_darkinit_256\summary.json,models/F2/c_leak[0],MATCH
+4.2 night152,F2 v2,c_hall,0.096,0.095705,0.000295,P5\results\fusion_night152_darkinit_256\summary.json,models/F2/c_hall[0],MATCH
+4.2 night152,F2 v2,c_lost,0.517,0.517043,0.000043,P5\results\fusion_night152_darkinit_256\summary.json,models/F2/c_lost[0],MATCH
+4.2 night152,F2 v2,mean_int,16.98,16.983943,0.003943,P5\results\fusion_night152_darkinit_256\summary.json,models/F2/mean_int[0],MATCH_ROUNDING
+4.2 night152,F4 v2,pearson,0.575,0.575323,0.000323,P5\results\fusion_night152_darkinit_256\summary.json,models/F4/pearson[0],MATCH
+4.2 night152,F4 v2,mef1_stretch,0.65,0.650231,0.000231,P5\results\fusion_night152_darkinit_256\summary.json,models/F4/mef1_stretch[0],MATCH
+4.2 night152,F4 v2,hot_frac,0.592,0.591662,0.000338,P5\results\fusion_night152_darkinit_256\summary.json,models/F4/hot_frac[0],MATCH
+4.2 night152,F4 v2,hot_z_med,0.382,0.382236,0.000236,P5\results\fusion_night152_darkinit_256\summary.json,models/F4/hot_z_med[0],MATCH
+4.2 night152,F4 v2,dists,0.205,0.204715,0.000285,P5\results\fusion_night152_darkinit_256\summary.json,models/F4/dists[0],MATCH
+4.2 night152,F4 v2,lpips,0.255,0.254900,0.000100,P5\results\fusion_night152_darkinit_256\summary.json,models/F4/lpips[0],MATCH
+4.2 night152,F4 v2,psnr,26.07,26.067363,0.002637,P5\results\fusion_night152_darkinit_256\summary.json,models/F4/psnr[0],MATCH
+4.2 night152,F4 v2,ssim,0.733,0.732590,0.000410,P5\results\fusion_night152_darkinit_256\summary.json,models/F4/ssim[0],MATCH
+4.2 night152,F4 v2,c_kept,0.782,0.782301,0.000301,P5\results\fusion_night152_darkinit_256\summary.json,models/F4/c_kept[0],MATCH
+4.2 night152,F4 v2,c_leak,0.099,0.098832,0.000168,P5\results\fusion_night152_darkinit_256\summary.json,models/F4/c_leak[0],MATCH
+4.2 night152,F4 v2,c_hall,0.119,0.118868,0.000132,P5\results\fusion_night152_darkinit_256\summary.json,models/F4/c_hall[0],MATCH
+4.2 night152,F4 v2,c_lost,0.402,0.401783,0.000217,P5\results\fusion_night152_darkinit_256\summary.json,models/F4/c_lost[0],MATCH
+4.2 night152,F4 v2,mean_int,16.87,16.870409,0.000409,P5\results\fusion_night152_darkinit_256\summary.json,models/F4/mean_int[0],MATCH
+4.2 night152,RGB xám,pearson,0.103,0.102559,0.000441,P5\results\fusion_night152_256\summary.json,models/BL_RGBgray/pearson[0],MATCH
+4.2 night152,RGB xám,mef1_stretch,0.418,0.418060,0.000060,P5\results\fusion_night152_256\summary.json,models/BL_RGBgray/mef1_stretch[0],MATCH
+4.2 night152,RGB xám,hot_frac,0.322,0.321720,0.000280,P5\results\fusion_night152_256\summary.json,models/BL_RGBgray/hot_frac[0],MATCH
+4.2 night152,RGB xám,hot_z_med,0.018,0.017864,0.000136,P5\results\fusion_night152_256\summary.json,models/BL_RGBgray/hot_z_med[0],MATCH
+4.2 night152,RGB xám,dists,0.294,0.294176,0.000176,P5\results\fusion_night152_256\summary.json,models/BL_RGBgray/dists[0],MATCH
+4.2 night152,RGB xám,lpips,0.459,0.459242,0.000242,P5\results\fusion_night152_256\summary.json,models/BL_RGBgray/lpips[0],MATCH
+4.2 night152,RGB xám,psnr,16.89,16.885986,0.004014,P5\results\fusion_night152_256\summary.json,models/BL_RGBgray/psnr[0],MATCH
+4.2 night152,RGB xám,ssim,0.462,0.461656,0.000344,P5\results\fusion_night152_256\summary.json,models/BL_RGBgray/ssim[0],MATCH
+4.2 night152,RGB xám,c_kept,0.647,0.646531,0.000469,P5\results\fusion_night152_256\summary.json,models/BL_RGBgray/c_kept[0],MATCH
+4.2 night152,RGB xám,c_leak,0.353,0.353469,0.000469,P5\results\fusion_night152_256\summary.json,models/BL_RGBgray/c_leak[0],MATCH
+4.2 night152,RGB xám,c_hall,0.0,0.000000,0.000000,P5\results\fusion_night152_256\summary.json,models/BL_RGBgray/c_hall[0],MATCH
+4.2 night152,RGB xám,c_lost,0.478,0.477750,0.000250,P5\results\fusion_night152_256\summary.json,models/BL_RGBgray/c_lost[0],MATCH
+4.2 night152,RGB xám,mean_int,30.11,30.111142,0.001142,P5\results\fusion_night152_256\summary.json,models/BL_RGBgray/mean_int[0],MATCH
+4.2 KID,F0,kid,0.013,0.013266,0.000266,P5\results\fusion_night152_256\summary.json,models/F0/kid[0],MATCH
+4.2 KID,F1,kid,0.032,0.031910,0.000090,P5\results\fusion_night152_256\summary.json,models/F1/kid[0],MATCH
+4.2 KID,F2 v1,kid,0.03,0.030303,0.000303,P5\results\fusion_night152_256\summary.json,models/F2/kid[0],MATCH
+4.2 KID,F4 v1,kid,0.02,0.019977,0.000023,P5\results\fusion_night152_256\summary.json,models/F4/kid[0],MATCH
+4.2 KID,F4 v2,kid,0.017,0.016652,0.000348,P5\results\fusion_night152_darkinit_256\summary.json,models/F4/kid[0],MATCH
+4.2 Δ vs F0,F4 v2,Δmef1_stretch,0.011,0.010610,0.000390,P5\results\fusion_night152_*256\summary.json,pairs/F4-F0/mef1_stretch,MATCH
+4.2 Δ vs F0,F4 v2,Δpearson,0.006,0.006025,0.000025,P5\results\fusion_night152_*256\summary.json,pairs/F4-F0/pearson,MATCH
+4.2 Δ vs F0,F4 v2,Δhot_frac,0.008,0.007781,0.000219,P5\results\fusion_night152_*256\summary.json,pairs/F4-F0/hot_frac,MATCH
+4.2 Δ vs F0,F4 v2,Δhot_z_med,-0.03,-0.030309,0.000309,P5\results\fusion_night152_*256\summary.json,pairs/F4-F0/hot_z_med,MATCH
+4.2 Δ vs F0,F2 v1,Δhot_frac,0.014,0.014392,0.000392,P5\results\fusion_night152_*256\summary.json,pairs/F2-F0/hot_frac,MATCH
+4.2 Δ vs F0,F2 v1,Δmef1_stretch,-0.047,-0.046721,0.000279,P5\results\fusion_night152_*256\summary.json,pairs/F2-F0/mef1_stretch,MATCH
+4.2 Δ vs F0,F2 v1,Δdists,0.059,0.058954,0.000046,P5\results\fusion_night152_*256\summary.json,pairs/F2-F0/dists,MATCH
+4.2 Δ vs F0,F2 v1,Δc_lost,0.097,0.096694,0.000306,P5\results\fusion_night152_*256\summary.json,pairs/F2-F0/c_lost,MATCH
+4.1 clean,TherA gốc,pearson,0.068,0.067881,0.000119,P6\final\eval_extra_clean_256\summary.json,models/TherA_NIGHT/pearson,MATCH
+4.1 clean,TherA gốc,psnr,10.5,10.523998,0.023998,P6\final\eval_extra_clean_256\summary.json,models/TherA_NIGHT/psnr,MATCH_ROUNDING
+4.1 clean,TherA gốc,mean_int,78.4,78.398918,0.001082,P6\final\eval_extra_clean_256\summary.json,models/TherA_NIGHT/mean_int,MATCH
+4.1 clean,A,pearson,0.322,0.321507,0.000493,fusion_region\analysis.json,night152-clean/abs/A/pearson,MATCH
+4.1 clean,A,psnr,21.4,21.439189,0.039189,fusion_region\analysis.json,night152-clean/abs/A/psnr,MATCH_ROUNDING
+4.1 clean,A,mean_int,23.3,23.308618,0.008618,fusion_region\analysis.json,night152-clean/abs/A/mean_int,MATCH_ROUNDING
+4.1 clean,GT,mean_int,18.5,18.503569,0.003569,P6\final\eval_extra_clean_256\summary.json,set/gt_ref/mean_int,MATCH_ROUNDING
+4.8 clean,FV (mean 3 seeds),pearson,0.498,0.497943,0.000057,"P6\n152\FV_s{0,1,2}\eval_clean_256\summary.json",models/FV*/pearson mean,MATCH
+4.8 clean,FV (mean 3 seeds),hot_frac,0.607,0.606643,0.000357,"P6\n152\FV_s{0,1,2}\eval_clean_256\summary.json",models/FV*/hot_frac mean,MATCH
+4.8 clean,FV (mean 3 seeds),false_hot_per_img,3.61,3.605442,0.004558,"P6\n152\FV_s{0,1,2}\eval_clean_256\summary.json",models/FV*/false_hot_per_img mean,MATCH
+4.8 clean,FV (mean 3 seeds),dists,0.226,0.226269,0.000269,"P6\n152\FV_s{0,1,2}\eval_clean_256\summary.json",models/FV*/dists mean,MATCH
+4.8 clean,FV (mean 3 seeds),psnr,23.42,23.424735,0.004735,"P6\n152\FV_s{0,1,2}\eval_clean_256\summary.json",models/FV*/psnr mean,MATCH
+4.8 clean,FV (mean 3 seeds),rec_person,0.667,0.666667,0.000333,P6\cpu\objects_v2_final\summary_v2.csv,rec night152-clean person FV_s0..2 mean,MATCH
+4.8 clean,FV (mean 3 seeds),rec_car,0.539,0.539216,0.000216,P6\cpu\objects_v2_final\summary_v2.csv,rec night152-clean car FV_s0..2 mean,MATCH
+4.8 clean,R2-B,pearson,0.599,0.599131,0.000131,fusion_region\analysis.json,night152-clean/abs/R2-B/pearson,MATCH
+4.8 clean,R2-B,hot_frac,0.677,0.677281,0.000281,fusion_region\analysis.json,night152-clean/abs/R2-B/hot_frac,MATCH
+4.8 clean,R2-B,false_hot_per_img,3.35,3.346939,0.003061,fusion_region\analysis.json,night152-clean/abs/R2-B/false_hot_per_img,MATCH
+4.8 clean,R2-B,dists,0.204,0.203810,0.000190,fusion_region\analysis.json,night152-clean/abs/R2-B/dists,MATCH
+4.8 clean,R2-B,psnr,26.69,26.689260,0.000740,fusion_region\analysis.json,night152-clean/abs/R2-B/psnr,MATCH
+4.8 clean,R2-B,rec_person,0.652,0.651934,0.000066,fusion_region\analysis.json,objects,MATCH
+4.8 clean,R2-B,rec_car,0.794,0.794118,0.000118,fusion_region\analysis.json,objects,MATCH
+3 dark init,zbar,zbar[0],-0.727,-0.726643,0.000357,P5\core_sanity\overfit\train_night_latent_mean.pt,channel_mean,MATCH
+3 dark init,zbar,zbar[1],-1.65,-1.650201,0.000201,P5\core_sanity\overfit\train_night_latent_mean.pt,channel_mean,MATCH
+3 dark init,zbar,zbar[2],0.633,0.632966,0.000034,P5\core_sanity\overfit\train_night_latent_mean.pt,channel_mean,MATCH
+3 dark init,zbar,zbar[3],0.768,0.767589,0.000411,P5\core_sanity\overfit\train_night_latent_mean.pt,channel_mean,MATCH
+3 dark init,sqrt(abar) at t=991,sqrt_abar,0.072,0.071624,0.000376,TherA weights\stable-diffusion\scheduler\scheduler_config.json (DDIM100),"t0=991, abar=0.005130",MATCH
+2 EVAL-v1,night152,n_gt_hot_person,295,295,0,fusion_region\analysis.json,night152/objects/ThermalGen/person[1],MATCH
+2 EVAL-v1,night152,n_gt_hot_car,41,41,0,fusion_region\analysis.json,night152/objects/ThermalGen/car[1],MATCH
+2 EVAL-v1,night152-clean,n_gt_hot_person,181,181,0,fusion_region\analysis.json,night152-clean/objects/ThermalGen/person[1],MATCH
+2 EVAL-v1,night152-clean,n_gt_hot_car,34,34,0,fusion_region\analysis.json,night152-clean/objects/ThermalGen/car[1],MATCH

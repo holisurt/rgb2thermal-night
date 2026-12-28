@@ -1,0 +1,6 @@
+[diag2] image set n=152  (00008N .. 01372N)
+  R1-B               PSNR  25.53 SSIM 0.727 LPIPS 0.250 DISTS 0.193 mEF1 0.472 lost 0.406 KID nan | r 0.568 mEF1s 0.638 hot 0.624 leak 0.098
+  R2-B               PSNR  26.49 SSIM 0.733 LPIPS 0.245 DISTS 0.201 mEF1 0.445 lost 0.376 KID nan | r 0.604 mEF1s 0.663 hot 0.682 leak 0.102
+  R1-A               PSNR  25.22 SSIM 0.722 LPIPS 0.262 DISTS 0.199 mEF1 0.423 lost 0.407 KID nan | r 0.536 mEF1s 0.622 hot 0.584 leak 0.099
+  R2-A               PSNR  26.06 SSIM 0.715 LPIPS 0.267 DISTS 0.213 mEF1 0.390 lost 0.385 KID nan | r 0.543 mEF1s 0.637 hot 0.623 leak 0.108
+[diag2] -> W:\RGB2Thermal\P4\P5\fusion_region\eval

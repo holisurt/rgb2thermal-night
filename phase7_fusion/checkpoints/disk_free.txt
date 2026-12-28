@@ -1,0 +1,40 @@
+﻿# disk_free.txt 2026-12-12T03:20:38
+## Free space per drive
+C: free 14.3 GB, used 195.4 GB
+F: free 132.2 GB, used 117.8 GB
+G: free 149.4 GB, used 532.1 GB
+P: free 109.5 GB, used 83.0 GB
+W: free 25.4 GB, used 37.1 GB
+
+## 15 largest sub-directories of W:\RGB2Thermal (any depth, recursive size; nested dirs overlap)
+    24.32 GB  W:\RGB2Thermal\P4
+    14.90 GB  W:\RGB2Thermal\P4\TherA
+     9.73 GB  W:\RGB2Thermal\ThermalGen
+     9.70 GB  W:\RGB2Thermal\P4\TherA\weights
+     6.66 GB  W:\RGB2Thermal\P4\P6
+     5.17 GB  W:\RGB2Thermal\P4\TherA\.venv
+     4.91 GB  W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages
+     4.91 GB  W:\RGB2Thermal\P4\TherA\.venv\Lib
+     4.87 GB  W:\RGB2Thermal\ThermalGen\.venv
+     4.86 GB  W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages
+     4.86 GB  W:\RGB2Thermal\ThermalGen\.venv\Lib
+     4.12 GB  W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torch
+     4.10 GB  W:\RGB2Thermal\ThermalGen\.venv\Lib\site-packages\torch
+     4.05 GB  W:\RGB2Thermal\P4\TherA\weights\merged_models
+     3.99 GB  W:\RGB2Thermal\P4\TherA\.venv\Lib\site-packages\torch\lib
+
+## Top-level sub-directories of W:\RGB2Thermal
+    365.9 MB  W:\RGB2Thermal\archive
+    131.2 MB  W:\RGB2Thermal\artifacts
+     51.0 MB  W:\RGB2Thermal\audit
+      0.0 MB  W:\RGB2Thermal\checkpoints
+    288.5 MB  W:\RGB2Thermal\ckpt_release_work
+      0.0 MB  W:\RGB2Thermal\data
+     55.7 MB  W:\RGB2Thermal\deliverables
+      1.4 MB  W:\RGB2Thermal\docs
+      0.0 MB  W:\RGB2Thermal\FROZEN
+    24.32 GB  W:\RGB2Thermal\P4
+    274.9 MB  W:\RGB2Thermal\papers
+    144.5 MB  W:\RGB2Thermal\repo
+      0.0 MB  W:\RGB2Thermal\reports
+     9.73 GB  W:\RGB2Thermal\ThermalGen

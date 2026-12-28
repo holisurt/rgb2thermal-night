@@ -1,0 +1,4 @@
+﻿2026-12-13T14:08:55 worker S1 pid 32448 jobs: py cp2_stats.py msrs
+2026-12-13T14:08:55 start py cp2_stats.py msrs
+2026-12-13T14:09:14 end py cp2_stats.py msrs exit 0 :: 2026-12-13T14:09:14 msrs configs 41 seeds TG ['42', '43', '44', '45', '46', '47', '48', '49', '50', '51'] B ['42', '43', '44', '45', '46', '47', '48', '49', '50', '51'] deltas 568
+2026-12-13T14:09:14 worker S1 done

@@ -1,0 +1,4 @@
+﻿2026-12-13T17:25:20 worker F45_0 pid 8364 jobs: full fmb 45 --part 0/4
+2026-12-13T17:25:20 start full fmb 45 --part 0/4
+2026-12-13T17:46:37 end full fmb 45 --part 0/4 exit 0 :: 2026-12-13T17:46:36 full fmb 45 0/4 images 44 1274s
+2026-12-13T17:46:37 worker F45_0 done

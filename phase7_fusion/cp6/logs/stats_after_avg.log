@@ -1,0 +1,18 @@
+incomplete (config, seed) dropped: [('TAB_a0.1', '42'), ('TAB_a0.2', '42'), ('TAB_a0.3', '42'), ('TAB_a0.4', '42'), ('TAB_a0.6', '42'), ('TAB_a0.7', '42'), ('TAB_a0.8', '42'), ('TAB_a0.9', '42')]  of 98
+dedup: 2897 duplicate rows replaced by the later root
+dedup: 9885 duplicate rows replaced by the later root
+dedup: 3997 duplicate rows replaced by the later root
+dedup: 13899 duplicate rows replaced by the later root
+dedup: 405 duplicate rows replaced by the later root
+dedup: 3020 duplicate rows replaced by the later root
+dedup: 3600 duplicate rows replaced by the later root
+dedup: 4155 duplicate rows replaced by the later root
+msrs AVG seeds ['42', '43', '44', '45', '46', '47', '48', '49', '50', '51']
+fmb7 AVG seeds ['42', '43', '44', '45', '46', '47', '48', '49', '50', '51']
+fmb AVG seeds ['42', '43', '44', '45', '46', '47', '48', '49', '50', '51']
+m3fdN AVG seeds ['42', '43', '44', '45', '46', '47', '48', '49', '50', '51']
+kaistN AVG seeds ['42', '43', '44', '45', '46', '47', '48', '49', '50', '51']
+llvipN AVG seeds ['42', '43']
+wrote levels.csv 150
+wrote deltas_avg.csv 120
+SWEEP INCOMPLETE: J not computed

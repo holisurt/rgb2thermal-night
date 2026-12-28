@@ -1,0 +1,34 @@
+2026-12-23T02:38:25 supervisor pid 26176
+2026-12-23T02:38:25 start avg_p0 try 1
+2026-12-23T02:38:25 start avg_p1 try 1
+2026-12-23T02:38:25 start avg_p2 try 1
+2026-12-23T02:38:25 start avg_p3 try 1
+2026-12-23T03:10:43 end avg_p3 exit 0
+2026-12-23T03:10:43 start sweep_p3 try 1
+2026-12-23T03:11:07 end avg_p2 exit 0
+2026-12-23T03:11:07 start sweep_p2 try 1
+2026-12-23T03:11:19 end avg_p1 exit 0
+2026-12-23T03:11:19 start sweep_p1 try 1
+2026-12-23T03:11:27 end avg_p0 exit 0
+2026-12-23T03:11:27 start sweep_p0 try 1
+2026-12-23T03:11:27 start stats_after_avg try 1
+2026-12-23T03:11:40 end stats_after_avg exit 0
+2026-12-23T03:11:40 flag AVG_DONE
+2026-12-23T04:24:03 end sweep_p3 exit 0
+2026-12-23T04:25:36 end sweep_p2 exit 0
+2026-12-23T04:25:41 end sweep_p1 exit 0
+2026-12-23T04:26:12 end sweep_p0 exit 0
+2026-12-23T04:26:12 start stats_final try 1
+2026-12-23T04:26:25 end stats_final exit 0
+2026-12-23T04:26:25 flag SWEEP_DONE
+2026-12-23T04:26:25 start sweepx_p0 try 1
+2026-12-23T04:26:25 start sweepx_p1 try 1
+2026-12-23T04:26:25 start sweepx_p2 try 1
+2026-12-23T04:26:25 start sweepx_p3 try 1
+2026-12-23T08:42:35 end sweepx_p3 exit 0
+2026-12-23T08:45:01 end sweepx_p2 exit 0
+2026-12-23T08:46:33 end sweepx_p1 exit 0
+2026-12-23T08:47:15 end sweepx_p0 exit 0
+2026-12-23T08:47:15 start stats10 try 1
+2026-12-23T08:47:33 end stats10 exit 0
+2026-12-23T08:47:33 flag SWEEPX_DONE
